@@ -47,12 +47,14 @@
     },
     "Linjie Li": {
       "papers": [
-        "2611.32183"
+        "2611.32183",
+        "2611.12177"
       ],
       "kinds": {
-        "trending": 1
+        "trending": 1,
+        "picked": 1
       },
-      "last": "2026-11-26"
+      "last": "2026-11-29"
     },
     "Yiming Liu": {
       "papers": [
@@ -2555,12 +2557,13 @@
     },
     "Zhengzhong Liu": {
       "papers": [
-        "2611.32786"
+        "2611.32786",
+        "2611.21003"
       ],
       "kinds": {
-        "picked": 1
+        "picked": 2
       },
-      "last": "2026-11-26"
+      "last": "2026-11-29"
     },
     "Guangyi Liu": {
       "papers": [
@@ -4236,12 +4239,13 @@
     },
     "Weijia Xu": {
       "papers": [
-        "2611.32802"
+        "2611.32802",
+        "2611.18114"
       ],
       "kinds": {
-        "picked": 1
+        "picked": 2
       },
-      "last": "2026-11-26"
+      "last": "2026-11-29"
     },
     "Chris Quirk": {
       "papers": [
@@ -4254,12 +4258,13 @@
     },
     "Jianfeng Gao": {
       "papers": [
-        "2611.32802"
+        "2611.32802",
+        "2611.18114"
       ],
       "kinds": {
-        "picked": 1
+        "picked": 2
       },
-      "last": "2026-11-26"
+      "last": "2026-11-29"
     },
     "Giulia Fanti": {
       "papers": [
@@ -5020,12 +5025,13 @@
     },
     "Jiatao Gu": {
       "papers": [
-        "2611.31605"
+        "2611.31605",
+        "2611.33872"
       ],
       "kinds": {
-        "picked": 1
+        "picked": 2
       },
-      "last": "2026-11-26"
+      "last": "2026-11-29"
     },
     "Lingjie Liu": {
       "papers": [
@@ -5380,12 +5386,13 @@
     },
     "Aviral Kumar": {
       "papers": [
-        "2611.21791"
+        "2611.21791",
+        "2609.07303"
       ],
       "kinds": {
-        "picked": 1
+        "picked": 2
       },
-      "last": "2026-11-26"
+      "last": "2026-11-29"
     },
     "Tong Zhang": {
       "papers": [
@@ -5758,12 +5765,13 @@
     },
     "Mengye Ren": {
       "papers": [
-        "2611.33048"
+        "2611.33048",
+        "2611.17334"
       ],
       "kinds": {
-        "picked": 1
+        "picked": 2
       },
-      "last": "2026-11-26"
+      "last": "2026-11-29"
     },
     "Louis Abraham": {
       "papers": [
@@ -9464,37 +9472,1642 @@
         "picked": 1
       },
       "last": "2026-11-28"
+    },
+    "Hoang-Nhat Nguyen": {
+      "papers": [
+        "2611.34420"
+      ],
+      "kinds": {
+        "trending": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Chen Change Loy": {
+      "papers": [
+        "2611.34420"
+      ],
+      "kinds": {
+        "trending": 1
+      },
+      "last": "2026-11-29"
+    },
+    "LingSante MedGuard Team": {
+      "papers": [
+        "2611.25509"
+      ],
+      "kinds": {
+        "trending": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Fazl Barez": {
+      "papers": [
+        "2611.08438"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Tung-Yu Wu": {
+      "papers": [
+        "2611.08438"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Hunar Batra": {
+      "papers": [
+        "2611.08438"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Gabriele Dominici": {
+      "papers": [
+        "2611.08438"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Florent Draye": {
+      "papers": [
+        "2611.08438"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Yanai Elazar": {
+      "papers": [
+        "2611.08438"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Damiano Fornasiere": {
+      "papers": [
+        "2611.08438"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Antía García": {
+      "papers": [
+        "2611.08438"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Abir Harrasse": {
+      "papers": [
+        "2611.08438"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Riley Harris": {
+      "papers": [
+        "2611.08438"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Sara Hooker": {
+      "papers": [
+        "2611.08438"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Michael Lan": {
+      "papers": [
+        "2611.08438"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Preston Fu": {
+      "papers": [
+        "2609.07303"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Kevin Frans": {
+      "papers": [
+        "2609.07303"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Oleh Rybkin": {
+      "papers": [
+        "2609.07303"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Randall Balestriero": {
+      "papers": [
+        "2610.39302",
+        "2611.24778"
+      ],
+      "kinds": {
+        "picked": 2
+      },
+      "last": "2026-11-29"
+    },
+    "Ellis Brown": {
+      "papers": [
+        "2611.17334"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Chris Hoang": {
+      "papers": [
+        "2611.17334"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Shengyi Qian": {
+      "papers": [
+        "2611.17334"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Shang-Wen Li": {
+      "papers": [
+        "2611.17334"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Mike Lewis": {
+      "papers": [
+        "2611.17334"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Marjan Ghazvininejad": {
+      "papers": [
+        "2611.17334"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Lucas Beyer": {
+      "papers": [
+        "2611.17334"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Jakob Verbeek": {
+      "papers": [
+        "2611.17334"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Hu Xu": {
+      "papers": [
+        "2611.17334"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Kerda Varaku": {
+      "papers": [
+        "2611.24778"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Benhao Huang": {
+      "papers": [
+        "2611.20404"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Chaitanya Dwivedi": {
+      "papers": [
+        "2611.20404"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Xuezhe Ma": {
+      "papers": [
+        "2611.20404",
+        "2611.21003"
+      ],
+      "kinds": {
+        "picked": 2
+      },
+      "last": "2026-11-29"
+    },
+    "Alexander Moreno": {
+      "papers": [
+        "2611.20404",
+        "2611.21003"
+      ],
+      "kinds": {
+        "picked": 2
+      },
+      "last": "2026-11-29"
+    },
+    "Hector Liu": {
+      "papers": [
+        "2611.20404"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Thomas Hikaru Clark": {
+      "papers": [
+        "2610.29162"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Matias B. Martin": {
+      "papers": [
+        "2610.29162"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Kyle Mahowald": {
+      "papers": [
+        "2610.29162"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Swann Bessa": {
+      "papers": [
+        "2611.09501"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Pierre-Emmanuel Mazaré": {
+      "papers": [
+        "2611.09501"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Gergely Szilvasy": {
+      "papers": [
+        "2611.09501"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Hugo Touvron": {
+      "papers": [
+        "2611.09501"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "David Picard": {
+      "papers": [
+        "2611.09501"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Matthijs Douze": {
+      "papers": [
+        "2611.09501"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Hervé Jégou": {
+      "papers": [
+        "2611.09501"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "K2 Team": {
+      "papers": [
+        "2611.21003"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Haonan Li": {
+      "papers": [
+        "2611.21003"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Subham Sekhar Sahoo": {
+      "papers": [
+        "2611.21003"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Rupesh Kumar Srivastava": {
+      "papers": [
+        "2611.21003"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Mikhail Yurochkin": {
+      "papers": [
+        "2611.21003"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Hadi Abdine": {
+      "papers": [
+        "2611.21003"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Yash Akhauri": {
+      "papers": [
+        "2611.21003"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Adharsh Babu": {
+      "papers": [
+        "2611.21003"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "David Bellamy": {
+      "papers": [
+        "2611.21003"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Lingzhi Yuan": {
+      "papers": [
+        "2611.05139"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Yiguang Cai": {
+      "papers": [
+        "2611.05139"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Weize Liu": {
+      "papers": [
+        "2611.05139"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Siqi Yang": {
+      "papers": [
+        "2611.05139"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Feijiang Han": {
+      "papers": [
+        "2611.05139"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Yongkyun Lee": {
+      "papers": [
+        "2611.05139"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Udari Madhushani Sehwag": {
+      "papers": [
+        "2611.05139"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Furong Huang": {
+      "papers": [
+        "2611.05139"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Valen Tagliabue": {
+      "papers": [
+        "2609.16247"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Leonard Dung": {
+      "papers": [
+        "2609.16247"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Cameron Berg": {
+      "papers": [
+        "2609.16247"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Elinor Poole-Dayan": {
+      "papers": [
+        "2406.17737"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Deb Roy": {
+      "papers": [
+        "2406.17737"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Jad Kabbara": {
+      "papers": [
+        "2406.17737"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Arushi Gupta": {
+      "papers": [
+        "2611.33197"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Sheng Liu": {
+      "papers": [
+        "2611.33197"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "James Zou": {
+      "papers": [
+        "2611.33197"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Vilém Zouhar": {
+      "papers": [
+        "2609.04173"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Niyati Bafna": {
+      "papers": [
+        "2609.04173"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Mukund Choudhary": {
+      "papers": [
+        "2609.04173"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Maike Züfle": {
+      "papers": [
+        "2609.04173"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Sara Rajaee": {
+      "papers": [
+        "2609.04173"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Pinzhen Chen": {
+      "papers": [
+        "2609.04173"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Jannis Vamvas": {
+      "papers": [
+        "2609.04173"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Sara Papi": {
+      "papers": [
+        "2609.04173"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Ona de Gibert": {
+      "papers": [
+        "2609.04173"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Bhavitvya Malik": {
+      "papers": [
+        "2609.04173"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Eliya Habba": {
+      "papers": [
+        "2609.04173"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Orfeas Menis Mastromichalakis": {
+      "papers": [
+        "2609.04173"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Kangrui Wang": {
+      "papers": [
+        "2611.12177"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Qineng Wang": {
+      "papers": [
+        "2611.12177"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Changhe Chen": {
+      "papers": [
+        "2611.12177"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Pingyue Zhang": {
+      "papers": [
+        "2611.12177"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Chi Gui": {
+      "papers": [
+        "2611.12177"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Feishi Wang": {
+      "papers": [
+        "2611.12177"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Canyu Chen": {
+      "papers": [
+        "2611.12177"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Wenli Xiao": {
+      "papers": [
+        "2611.12177"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Xiaoyu Huang": {
+      "papers": [
+        "2611.12177"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Tonghe Zhang": {
+      "papers": [
+        "2611.12177"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Zihan Wang": {
+      "papers": [
+        "2611.12177"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Bingran You": {
+      "papers": [
+        "2611.06910"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Wenjun Ke": {
+      "papers": [
+        "2611.06910"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Ria Rosenauer": {
+      "papers": [
+        "2611.06910"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Bo Liu": {
+      "papers": [
+        "2611.06910"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Wenbo Chen": {
+      "papers": [
+        "2611.06910"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Min Chen": {
+      "papers": [
+        "2611.06910"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Shuqi Xu": {
+      "papers": [
+        "2611.06910"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Yue Ma": {
+      "papers": [
+        "2611.06910"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Jiechao Feng": {
+      "papers": [
+        "2611.06910"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Bo Chen": {
+      "papers": [
+        "2611.06910"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Xiangkai Sun": {
+      "papers": [
+        "2611.06910"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Jiarui Liu": {
+      "papers": [
+        "2611.06910"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Charles Arnal": {
+      "papers": [
+        "2611.33165"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Ahmad Rammal": {
+      "papers": [
+        "2611.33165"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Niket Patel": {
+      "papers": [
+        "2611.33165"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Fabian Gloeckle": {
+      "papers": [
+        "2611.33165"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Bartosz Piotrowski": {
+      "papers": [
+        "2611.33165"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Amaury Hayat": {
+      "papers": [
+        "2611.33165"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Julia Kempe": {
+      "papers": [
+        "2611.33165"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Rémi Munos": {
+      "papers": [
+        "2611.33165"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Vivien Cabannes": {
+      "papers": [
+        "2611.33165"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Jiaming Tang": {
+      "papers": [
+        "2611.18562"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Zhuoyang Zhang": {
+      "papers": [
+        "2611.18562"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Junxian Guo": {
+      "papers": [
+        "2611.18562"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Fangzhou Zhao": {
+      "papers": [
+        "2611.18562"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Yilong Zhao": {
+      "papers": [
+        "2611.18562"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Zekai Li": {
+      "papers": [
+        "2611.18562"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Xingyang Li": {
+      "papers": [
+        "2611.18562"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Yuyang Zhao": {
+      "papers": [
+        "2611.18562"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Song Bian": {
+      "papers": [
+        "2611.18562"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Zhijian Liu": {
+      "papers": [
+        "2611.18562"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Peter Belcak": {
+      "papers": [
+        "2611.05306"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Saurav Muralidharan": {
+      "papers": [
+        "2611.05306"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Jindong Jiang": {
+      "papers": [
+        "2611.05306"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Yonggan Fu": {
+      "papers": [
+        "2611.05306"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Wonmin Byeon": {
+      "papers": [
+        "2611.05306"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Hanrong Ye": {
+      "papers": [
+        "2611.05306"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Ryan Angilly": {
+      "papers": [
+        "2611.05306"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Ali Taghibakhshi": {
+      "papers": [
+        "2611.05306"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Shih-Yang Liu": {
+      "papers": [
+        "2611.05306"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Siru Ouyang": {
+      "papers": [
+        "2611.05306"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Greg Heinrich": {
+      "papers": [
+        "2611.05306"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Pavlo Molchanov": {
+      "papers": [
+        "2611.05306"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Jiajun Fan": {
+      "papers": [
+        "2611.21885"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Neil He": {
+      "papers": [
+        "2611.21885"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Changyi Yang": {
+      "papers": [
+        "2611.21885"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Andy Mao": {
+      "papers": [
+        "2611.21885"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Xi Zhu": {
+      "papers": [
+        "2611.21885"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Chaoran Cheng": {
+      "papers": [
+        "2611.21885"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Kaiqu Liang": {
+      "papers": [
+        "2611.21885"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Shuaike Shen": {
+      "papers": [
+        "2611.21885"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Zetian Li": {
+      "papers": [
+        "2611.21885"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Ruihan Guo": {
+      "papers": [
+        "2611.21885"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Ge Liu": {
+      "papers": [
+        "2611.21885"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Yash Mehta": {
+      "papers": [
+        "2611.18114"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Chandan Singh": {
+      "papers": [
+        "2611.18114"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Richard J. Antonello": {
+      "papers": [
+        "2611.18114"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Adeen Flinker": {
+      "papers": [
+        "2611.18114"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Nima Mesgarani": {
+      "papers": [
+        "2611.18114"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Michael F. Bonner": {
+      "papers": [
+        "2611.18114"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Nebojsa Jojic": {
+      "papers": [
+        "2611.18114"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Zijia Li": {
+      "papers": [
+        "2611.33872"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Yong-Hyun Park": {
+      "papers": [
+        "2611.33872"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Shusheng Yang": {
+      "papers": [
+        "2611.33872"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Dmitrii Stoianov": {
+      "papers": [
+        "2611.34341"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Olga Tsymboi": {
+      "papers": [
+        "2611.34341"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Danil Taranets": {
+      "papers": [
+        "2611.34341"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Daniil Strizhakov": {
+      "papers": [
+        "2611.34341"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Ilya Buryak": {
+      "papers": [
+        "2611.34341"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Almaz Dautov": {
+      "papers": [
+        "2611.34341"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Dmitry Fatnev": {
+      "papers": [
+        "2611.34341"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Arthur Babkin": {
+      "papers": [
+        "2611.34341"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Aleksandr Fida": {
+      "papers": [
+        "2611.34341"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Daniil Dryabin": {
+      "papers": [
+        "2611.34341"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Maksim Shilenko": {
+      "papers": [
+        "2611.34341"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Nikita Surnachev": {
+      "papers": [
+        "2611.34341"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Violeta Kastreva": {
+      "papers": [
+        "2611.34938"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Philip Whittington": {
+      "papers": [
+        "2611.34938"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Dennis Komm": {
+      "papers": [
+        "2611.34938"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Tiago Pimentel": {
+      "papers": [
+        "2611.34938"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Zhaoze Wang": {
+      "papers": [
+        "2605.21356"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Genela Morris": {
+      "papers": [
+        "2605.21356"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Dori Derdikman": {
+      "papers": [
+        "2605.21356"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Pratik Chaudhari": {
+      "papers": [
+        "2605.21356"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Vijay Balasubramanian": {
+      "papers": [
+        "2605.21356"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
     }
   },
   "orgs": {
     "Affiliation:": {
       "papers": [
-        "2611.34493",
-        "2611.34627",
-        "2611.34813",
-        "2611.34188",
-        "2611.08977",
-        "2611.34656",
-        "2611.10156",
-        "2611.34635",
-        "2611.33915",
-        "2611.34237",
-        "2611.34941",
-        "2611.33144",
-        "2611.34726",
-        "2611.34785",
-        "2611.34799",
-        "2611.33192",
         "2611.34056",
         "2611.33886",
         "2611.33919",
-        "2611.34105"
+        "2611.34105",
+        "2611.34420",
+        "2609.07303",
+        "2610.39302",
+        "2611.17334",
+        "2611.20404",
+        "2610.29162",
+        "2611.09501",
+        "2611.21003",
+        "2611.33197",
+        "2611.06910",
+        "2611.33165",
+        "2611.18562",
+        "2611.21885",
+        "2611.33872",
+        "2611.34341",
+        "2611.34938"
       ],
       "kinds": {
-        "trending": 1,
-        "picked": 45
+        "trending": 2,
+        "picked": 60
       },
-      "last": "2026-11-28"
+      "last": "2026-11-29"
     },
     "Shanghai Artificial Intelligence Laboratory": {
       "papers": [
@@ -9603,6 +11216,114 @@
         "picked": 1
       },
       "last": "2026-11-28"
+    },
+    "Distance to center": {
+      "papers": [
+        "2611.24778"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Independent Researcher": {
+      "papers": [
+        "2611.24778"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "we plot (top) its distance to the center of the view and (bottom) how far the current turns its": {
+      "papers": [
+        "2611.24778"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Meta2: Precomputing Reusable Knowledge for Online": {
+      "papers": [
+        "2611.05139"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Project: https://meta-square.github.io/": {
+      "papers": [
+        "2611.05139"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "feedback which is usually unavailable at test-time. We introduce Meta2, which moves offline optimization one level up:": {
+      "papers": [
+        "2611.05139"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "horizon benchmarks Terminal-Bench 2.1 and DeepSWE 1.1, Meta2 achieves the highest performance among evaluated": {
+      "papers": [
+        "2611.05139"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "task online. Offline, Meta2 learns a textual Meta-Skill ℳ by contrasting training rollouts of the same task agent under": {
+      "papers": [
+        "2611.05139"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Code: github.com/mll-lab-nu/embodied-first-exam": {
+      "papers": [
+        "2611.12177"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "Trajectory Data: huggingface.co/datasets/MLL-Lab/embodied-exam-data": {
+      "papers": [
+        "2611.12177"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "† † affiliationnotice:": {
+      "papers": [
+        "2611.18562"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
+    },
+    "/gtb github.com/csinva/weight-space-programming-autoresearch": {
+      "papers": [
+        "2611.18114"
+      ],
+      "kinds": {
+        "picked": 1
+      },
+      "last": "2026-11-29"
     }
   }
 }

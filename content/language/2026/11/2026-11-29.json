@@ -1,0 +1,125 @@
+{
+  "schema": "language",
+  "date": "2026-11-29",
+  "items": [
+    {
+      "id": "lang-2026-11-29",
+      "language": "japanese",
+      "title": "Ordering at a café",
+      "theme": "at a café: ordering a drink, hot or iced, for here or to go",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "いらっしゃいませ",
+          "romanization": "irasshaimase",
+          "meaning": "welcome (to the shop)",
+          "note": "Staff say this when you walk in. You don't need to reply. A smile or a small nod is enough."
+        },
+        {
+          "text": "コーヒーをひとつお願いします",
+          "romanization": "kōhī o hitotsu onegai shimasu",
+          "meaning": "one coffee, please",
+          "note": "ひとつ (hitotsu) means one thing. お願いします is the same \"please\" from the last few days."
+        },
+        {
+          "text": "これをください",
+          "romanization": "kore o kudasai",
+          "meaning": "this one, please",
+          "note": "Point at the menu as you say it. It works when you don't know the name."
+        },
+        {
+          "text": "ホットでお願いします",
+          "romanization": "hotto de onegai shimasu",
+          "meaning": "hot, please",
+          "note": "For iced, say アイスで (aisu de)."
+        },
+        {
+          "text": "店内で",
+          "romanization": "tennai de",
+          "meaning": "for here",
+          "note": "Add お願いします (onegai shimasu) to make it softer."
+        },
+        {
+          "text": "持ち帰りで",
+          "romanization": "mochikaeri de",
+          "meaning": "to go, take away",
+          "note": "Staff often say it with a polite お in front: お持ち帰り (o-mochikaeri)."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "いらっしゃいませ。",
+          "romanization": "Irasshaimase.",
+          "meaning": "Welcome.",
+          "note": "Staff"
+        },
+        {
+          "text": "すみません、コーヒーをひとつお願いします。",
+          "romanization": "Sumimasen, kōhī o hitotsu onegai shimasu.",
+          "meaning": "Excuse me, one coffee, please.",
+          "note": "You"
+        },
+        {
+          "text": "ホットとアイス、どちらにしますか。",
+          "romanization": "Hotto to aisu, dochira ni shimasu ka.",
+          "meaning": "Hot or iced?",
+          "note": "Staff"
+        },
+        {
+          "text": "ホットでお願いします。",
+          "romanization": "Hotto de onegai shimasu.",
+          "meaning": "Hot, please.",
+          "note": "You"
+        },
+        {
+          "text": "店内ですか、お持ち帰りですか。",
+          "romanization": "Tennai desu ka, o-mochikaeri desu ka.",
+          "meaning": "For here or to go?",
+          "note": "Staff"
+        },
+        {
+          "text": "店内でお願いします。",
+          "romanization": "Tennai de onegai shimasu.",
+          "meaning": "For here, please.",
+          "note": "You"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you say \"one coffee, please\"?",
+          "answer": "コーヒーをひとつお願いします。(Kōhī o hitotsu onegai shimasu.)"
+        },
+        {
+          "question": "You don't know the name of a drink, so you point at the menu. What do you say?",
+          "answer": "これをください。(Kore o kudasai.)"
+        },
+        {
+          "question": "Respond to: 店内ですか、お持ち帰りですか。(Tennai desu ka, o-mochikaeri desu ka.) You want to take it with you.",
+          "answer": "持ち帰りでお願いします。(Mochikaeri de onegai shimasu.)",
+          "hint": "to go + please"
+        },
+        {
+          "question": "You walk in and staff say いらっしゃいませ (irasshaimase). Do you need to answer?",
+          "answer": "No. A smile or a small nod is enough."
+        }
+      ],
+      "say_aloud": "Say this three times, as if you are at the counter: すみません、コーヒーをひとつお願いします。(Sumimasen, kōhī o hitotsu onegai shimasu.)",
+      "resource": {
+        "title": "Newbie S4 #46: For Here or To Go?",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/newbie-s4-46-for-here-or-to-go",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It orders a drink at a café and covers hot or iced and for here or to go. Listen once, then repeat the customer lines out loud."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-11-29T03:15:52Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Fourth pack. After greetings, self-introduction and asking for help, it moves to a first real task: ordering a drink at a café. It reuses onegai shimasu and sumimasen. The listening link was found by search and opened in this run."
+}

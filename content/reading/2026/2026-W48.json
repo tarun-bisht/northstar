@@ -293,7 +293,92 @@
         "Hokin Deng"
       ],
       "added": "2026-11-28"
+    },
+    {
+      "id": "rl-mechinterp-safety-survey",
+      "title": "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety",
+      "url": "https://arxiv.org/abs/2611.08438",
+      "authors": [
+        "Fazl Barez",
+        "Tung-Yu Wu",
+        "Hunar Batra",
+        "Gabriele Dominici",
+        "Florent Draye",
+        "Yanai Elazar",
+        "Damiano Fornasiere",
+        "Antía García",
+        "Abir Harrasse",
+        "Riley Harris",
+        "Sara Hooker",
+        "Michael Lan",
+        "Belinda Z. Li",
+        "Aaron Maiwald",
+        "Narmeen Fatimah Oozeer",
+        "Naomi Saphra",
+        "Or David Shafran",
+        "Adi Simhi",
+        "Robert Trager",
+        "Shriyash Kaustubh Upadhyay",
+        "Ziyu Yao",
+        "Yu Zhao",
+        "Shay B. Cohen",
+        "Mor Geva",
+        "Yoshua Bengio",
+        "Stella Biderman",
+        "Hassan Sajjad"
+      ],
+      "arxiv_id": "2611.08438",
+      "source": "arxiv",
+      "tags": [
+        "useful for your work",
+        "survey or tutorial",
+        "notable researcher"
+      ],
+      "note": "A survey that asks whether understanding how models work makes them safer.",
+      "kind": "for_you",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "rl-progressive-point-matching",
+      "title": "Long-Horizon Language Model Reinforcement Learning via Progressive Point Matching",
+      "url": "https://arxiv.org/abs/2609.07303",
+      "authors": [
+        "Preston Fu",
+        "Kevin Frans",
+        "Oleh Rybkin",
+        "Sergey Levine",
+        "Aviral Kumar"
+      ],
+      "arxiv_id": "2609.07303",
+      "source": "arxiv",
+      "tags": [
+        "useful for your work",
+        "new method or architecture",
+        "theory"
+      ],
+      "note": "A simple unbiased way to reward partial progress in long reinforcement learning tasks.",
+      "kind": "for_you",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "rl-platonic-jepa",
+      "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+      "url": "https://arxiv.org/abs/2610.39302",
+      "authors": [
+        "Randall Balestriero",
+        "Yann LeCun"
+      ],
+      "arxiv_id": "2610.39302",
+      "source": "arxiv",
+      "tags": [
+        "theory",
+        "strong result",
+        "notable researcher"
+      ],
+      "note": "A theory of when separately trained encoders learn the same representation.",
+      "kind": "for_you",
+      "added": "2026-11-29"
     }
   ],
-  "generated_at": "2026-11-28T03:44:10Z"
+  "generated_at": "2026-11-29T03:26:11Z"
 }

@@ -1,0 +1,264 @@
+{
+  "schema": "discovery",
+  "date": "2026-11-29",
+  "items": [
+    {
+      "id": "disc-2026-11-29-unlearning-2024",
+      "title": "Machine Unlearning in 2024",
+      "type": "article",
+      "category": "machine unlearning",
+      "topic": "machine unlearning",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://ai.stanford.edu/~kzliu/blog/unlearning",
+      "url_verified": true,
+      "description": "Ken Liu's essay on what it means to make a trained model forget something.",
+      "why_recommended": "An older but clear map of the field, useful before reading newer papers.",
+      "what_i_might_get_from_it": "The main reasons to unlearn, the main families of methods, and why showing that something is gone is hard.",
+      "time_required": "30m",
+      "action": "read",
+      "creator": "Ken Ziyu Liu",
+      "overview": true
+    },
+    {
+      "id": "yt-Dzh95P_UQXo",
+      "title": "The Greatest Tricksters of the Flower World | Narrated by David Attenborough",
+      "type": "documentary",
+      "category": "evolutionary biology",
+      "topic": "evolutionary biology",
+      "tier": "exploration",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "url": "https://www.youtube.com/watch?v=Dzh95P_UQXo",
+      "url_verified": true,
+      "description": "A nature film that follows Darwin's research and experiments on orchids.",
+      "why_recommended": "Beautiful free-time viewing that is also a lesson in testing an idea.",
+      "what_i_might_get_from_it": "How orchids trick their pollinators, and how Darwin used them to test his theory of evolution.",
+      "time_required": "1h",
+      "action": "watch",
+      "creator": "Terra Mater",
+      "duration": "53 min",
+      "cross_domain": {
+        "fields": [
+          "evolutionary biology",
+          "experiment design"
+        ],
+        "connection": "Darwin turned a favourite flower into a series of tests for a big theory."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-11-29-acx-mech-interp",
+      "title": "God Help Us, Let's Try To Learn About Mechanistic Interpretability Techniques",
+      "type": "podcast",
+      "category": "interpretability",
+      "topic": "interpretability",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/god-help-us-lets-try-to-learn-about-mechanistic-interpretability/id1295289140?i=1000798602810&uo=4",
+      "url_verified": true,
+      "description": "An audio essay from Astral Codex Ten on the techniques used to look inside language models.",
+      "why_recommended": "A plain-language tour of the methods, good for a slow Sunday listen.",
+      "what_i_might_get_from_it": "How researchers try to read what a network represents, starting from why its raw neurons are hard to interpret.",
+      "time_required": "1h",
+      "action": "listen",
+      "creator": "Astral Codex Ten Podcast",
+      "duration": "35 min",
+      "audio_url": "https://traffic.libsyn.com/secure/sscpodcast/God_Help_Us_Lets_Try_To_Learn_About_Mechanistic_Interpretability_Techniques.mp3?dest-id=586545",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-11-29-dersu-uzala",
+      "title": "Dersu Uzala (1975)",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "world cinema",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://www.criterionchannel.com/dersu-uzala",
+      "url_verified": true,
+      "description": "Akira Kurosawa's film about a surveyor and a hunter in the Siberian wilderness. Subtitled.",
+      "why_recommended": "A slow, large film about friendship and nature for a long evening.",
+      "what_i_might_get_from_it": "A feel for the taiga and for how respect grows between two people with very different knowledge.",
+      "time_required": "half_day",
+      "action": "watch",
+      "creator": "Akira Kurosawa",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-11-29-active-listening",
+      "title": "Active Listening practice",
+      "type": "experience",
+      "category": "active listening",
+      "topic": "active listening",
+      "tier": "growth",
+      "dimensions": [
+        "people"
+      ],
+      "url": "https://ggia.berkeley.edu/practice/active_listening",
+      "url_verified": true,
+      "description": "A short guided practice from Greater Good in Action for one real conversation.",
+      "why_recommended": "Sunday offers easy chances to try it with someone you know.",
+      "what_i_might_get_from_it": "A way to paraphrase, ask and hold back advice so the other person feels understood.",
+      "time_required": "15m",
+      "action": "practise",
+      "creator": "Greater Good Science Center",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-11-29-ishtar",
+      "title": "Ishtar, the Mesopotamian goddess of love, sex and war",
+      "type": "podcast",
+      "category": "ancient history",
+      "topic": "ancient history",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "url": "http://www.bbc.co.uk/programmes/m003339v",
+      "url_verified": true,
+      "description": "Melvyn Bragg and guests discuss a goddess of both fertility and bloody war.",
+      "why_recommended": "Follows well from the Epic of Gilgamesh, one of the oldest surviving stories.",
+      "what_i_might_get_from_it": "Who Ishtar was in Mesopotamian religion, and how one deity could stand for love and war at once.",
+      "time_required": "1h",
+      "action": "listen",
+      "creator": "In Our Time",
+      "duration": "53 min",
+      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0phsnsv.mp3"
+    },
+    {
+      "id": "disc-2026-11-29-quanta-tsp",
+      "title": "A Master of the Traveling Salesperson Problem Finds His Own Path",
+      "type": "podcast",
+      "category": "algorithms",
+      "topic": "algorithms",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "url": "https://play.prx.org/listen?ge=prx_11709_ebeeb217-651f-4e95-815b-f332d4b7c03a&uf=https%3A%2F%2Fquantapodcast.quantamagazine.org%2F",
+      "url_verified": true,
+      "description": "Shayan Oveis Gharan used tools from across mathematics to make algorithms stronger.",
+      "why_recommended": "A short story about research taste and borrowing tools from far away fields.",
+      "what_i_might_get_from_it": "Why the travelling salesperson problem is hard, and how ideas from other parts of maths moved it forward.",
+      "time_required": "30m",
+      "action": "listen",
+      "creator": "The Quanta Podcast",
+      "duration": "24 min",
+      "audio_url": "https://tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/dts.podtrac.com/redirect.mp3/dovetail.prxu.org/11709/ebeeb217-651f-4e95-815b-f332d4b7c03a/Quanta_303_v2.mp3"
+    },
+    {
+      "id": "yt-PjGlt3y-Nco",
+      "title": "How did they crack the Riemann Hypothesis? - Numberphile",
+      "type": "video",
+      "category": "mathematics and AI",
+      "topic": "mathematics and AI",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "url": "https://www.youtube.com/watch?v=PjGlt3y-Nco",
+      "url_verified": true,
+      "description": "Jon Keating of Oxford talks about the announced AI proof of the Riemann Hypothesis.",
+      "why_recommended": "The earlier reactions asked what it means. This one turns to how it was done.",
+      "what_i_might_get_from_it": "A mathematician's view of the ideas behind the announced proof and where they come from.",
+      "time_required": "30m",
+      "action": "watch",
+      "creator": "Numberphile",
+      "duration": "27 min"
+    },
+    {
+      "id": "yt-uG3GBuZrqG0",
+      "title": "The Life and Art of Paul Klee: Art History Explained",
+      "type": "video",
+      "category": "art history",
+      "topic": "art history",
+      "tier": "growth",
+      "dimensions": [
+        "culture",
+        "people"
+      ],
+      "url": "https://www.youtube.com/watch?v=uG3GBuZrqG0",
+      "url_verified": true,
+      "description": "A short life of Paul Klee, who long believed he had no gift for colour.",
+      "why_recommended": "A kind story about slow growth, with strong response for a small channel.",
+      "what_i_might_get_from_it": "How Klee moved from doubting his sense of colour to a style built on it, and what to look for in his paintings.",
+      "time_required": "30m",
+      "action": "watch",
+      "creator": "Art History Explained",
+      "duration": "20 min"
+    },
+    {
+      "id": "disc-2026-11-29-hildegard-feather",
+      "title": "A Feather on the Breath of God",
+      "type": "album",
+      "category": "early music",
+      "topic": "early music",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://music.apple.com/us/album/1697938898",
+      "url_verified": true,
+      "description": "Songs by the twelfth century abbess Hildegard of Bingen, sung by Gothic Voices and Emma Kirkby.",
+      "why_recommended": "Calm and unfamiliar music that goes well with a quiet Sunday.",
+      "what_i_might_get_from_it": "How a single winding vocal line over very little else can hold your attention and slow you down.",
+      "time_required": "1h",
+      "action": "listen",
+      "creator": "Hildegard of Bingen, Gothic Voices"
+    },
+    {
+      "id": "disc-2026-11-29-spore-print",
+      "title": "Make a mushroom spore print",
+      "type": "project",
+      "category": "nature and making",
+      "topic": "nature and making",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity"
+      ],
+      "url": "https://cf.britmycolsoc.org.uk/www/docs/How_to_Make_a_Spore_Print_-_BMS_2024.pdf",
+      "url_verified": true,
+      "description": "A British Mycological Society sheet on leaving a mushroom cap to print its own spores.",
+      "why_recommended": "A tiny experiment with shop or garden mushrooms. Wash hands and do not taste wild ones.",
+      "what_i_might_get_from_it": "You will see the colour and gill pattern a mushroom leaves, a basic clue used to identify fungi.",
+      "time_required": "15m",
+      "action": "try",
+      "creator": "British Mycological Society"
+    },
+    {
+      "id": "disc-2026-11-29-seed-vault-tour",
+      "title": "Svalbard Global Seed Vault virtual tour",
+      "type": "place",
+      "category": "Arctic and food security",
+      "topic": "Arctic and food security",
+      "tier": "exploration",
+      "dimensions": [
+        "world",
+        "curiosity"
+      ],
+      "url": "https://www.nordgen.org/our-work/svalbard-global-seed-vault/virtual-tour/",
+      "url_verified": true,
+      "description": "Click through the Arctic vault that stores backup copies of the world's crop seeds.",
+      "why_recommended": "A rare look inside a place that only technical staff may enter.",
+      "what_i_might_get_from_it": "Why the world keeps spare seeds in an Arctic mountain, and what the inside actually looks like.",
+      "time_required": "15m",
+      "action": "explore",
+      "creator": "NordGen"
+    }
+  ],
+  "generated_at": "2026-11-29T03:15:53Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos are from the fetched candidates. The Gradient Podcast feed was unavailable."
+}

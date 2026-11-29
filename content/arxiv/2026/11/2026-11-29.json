@@ -1,0 +1,1389 @@
+{
+  "schema": "arxiv",
+  "date": "2026-11-29",
+  "items": [
+    {
+      "id": "arxiv-2611.08438",
+      "arxiv_id": "2611.08438",
+      "title": "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety",
+      "authors": [
+        "Fazl Barez",
+        "Tung-Yu Wu",
+        "Hunar Batra",
+        "Gabriele Dominici",
+        "Florent Draye",
+        "Yanai Elazar",
+        "Damiano Fornasiere",
+        "Antía García",
+        "Abir Harrasse",
+        "Riley Harris",
+        "Sara Hooker",
+        "Michael Lan",
+        "Belinda Z. Li",
+        "Aaron Maiwald",
+        "Narmeen Fatimah Oozeer",
+        "Naomi Saphra",
+        "Or David Shafran",
+        "Adi Simhi",
+        "Robert Trager",
+        "Shriyash Kaustubh Upadhyay",
+        "Ziyu Yao",
+        "Yu Zhao",
+        "Shay B. Cohen",
+        "Mor Geva",
+        "Yoshua Bengio",
+        "Stella Biderman",
+        "Hassan Sajjad"
+      ],
+      "url": "https://arxiv.org/abs/2611.08438",
+      "submitted": "2026-11-05",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Neural networks are likely to be among the most consequential artefacts in human history. As these systems become more capable and autonomous, their potential to cause societal harm also grows, making AI safety one of the defining challenges of our time. Yet we continue to build increasingly powerful systems without fully understanding how they work, how they will behave in unfamiliar situations, or how to reliably control them. Mechanistic interpretability offers a path towards understanding these systems by studying their internal representations and computations, with the aim of evaluating, predicting, and controlling behaviour. We survey mechanistic interpretability for AI safety in order to answer the question: Does understanding how models work actually make them safer? We place mechanistic interpretability in the broader context of interpretability research and compare its mechanistic evidence with behavioural evaluation. We introduce the foundations of mechanistic interpretability, including features, polysemanticity, transformer computation, and circuits, and survey methods for feature extraction and analysis, circuit discovery and causal verification, explaining intermediate representations in natural language, learning dynamics, and training-data attribution. Beyond surveying existing methods, we propose a unified framework for evaluating mechanistic interpretability claims and characterise six research orientations by their goals, assumptions, and trade-offs. Finally, we examine how mechanistic understanding can support AI safety, including knowledge editing, steering, and monitoring, and assess its limitations, failure modes, open problems, and relationship to behavioural safety measures. We also release a repository of code notebooks with worked examples that reproduce key findings from surveyed methods, allowing readers to build intuition through hands-on experimentation.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "mechanistic interpretability",
+      "tags": [
+        "useful for your work",
+        "survey or tutorial",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "field",
+      "trusted": 1,
+      "version": "v2",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2609.07303",
+      "arxiv_id": "2609.07303",
+      "title": "Long-Horizon Language Model Reinforcement Learning via Progressive Point Matching",
+      "authors": [
+        "Preston Fu",
+        "Kevin Frans",
+        "Oleh Rybkin",
+        "Sergey Levine",
+        "Aviral Kumar"
+      ],
+      "url": "https://arxiv.org/abs/2609.07303",
+      "submitted": "2026-09-07",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Current paradigms for training language models via reinforcement learning rely heavily on sparse outcome rewards. However, as we pursue tasks that require longer and more complicated trajectories, such strategies result in slow learning. Prior work has attempted to address this problem by rewarding partial progress; however, naive formulations are often biased and converge to suboptimal policies. We show that a simple and unbiased dense reward formulation, which we term progressive point matching, scales exponentially more efficiently to long-horizon tasks by rewarding partial progress on a segment level, both theoretically and empirically via synthetic environments. We then show how progressive point matching can be practically instantiated using a single reference trajectory per task. On extremely hard math reasoning problems, sparse outcome rewards cannot make any progress, whereas segment-level rewards enable improvements at larger test-time token budgets when measured by success rate or pass@k.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "reinforcement learning",
+      "tags": [
+        "useful for your work",
+        "new method or architecture",
+        "theory"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2610.39302",
+      "arxiv_id": "2610.39302",
+      "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+      "authors": [
+        "Randall Balestriero",
+        "Yann LeCun"
+      ],
+      "url": "https://arxiv.org/abs/2610.39302",
+      "submitted": "2026-10-29",
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "stat.ML"
+      ],
+      "abstract": "Whether models trained on different modalities converge to the same representation of the world is central to AI. The Platonic Representation Hypothesis (PRH) conjectures that they do as they scale, but without a proof it offers neither a guarantee nor a recipe. We turn the hypothesis into a theorem. First, we prove a \\emph{Platonic Representation Theorem}: Joint-Embedding Predictive Architectures (JEPAs) trained separately on any number of modalities learn the same representation up to one rotation whenever their positive pairs are two observations of one scene--\\emph{good views}--and their misalignment is bounded otherwise. Second, we show that next-token prediction is a JEPA with \\emph{bad views}, parts of a single document, which explains why language models align with vision only through scale. Third, we validate the theory from 145k captions to the texts of 940M web images, and uncover a scaling law of alignment that predicts unseen runs within seed noise. Good views need 42 times fewer training samples than next-token prediction on the same corpus to reach the same alignment, and a 109M-parameter text JEPA aligns with DINOv2 and CLIP's image encoders better than every language model we evaluated, up to 72B parameters, and than CLIP's text encoder: next-token prediction is a remarkably inefficient route to platonic representations. As a showcase, one rotation turns separately trained encoders into an image captioner (CIDEr .838 on COCO). Even that rotation needs no pair: on the latest pair-free benchmark, our text JEPA beats every zero-shot accuracy reported with language models up to 8B parameters, e.g., 64\\% against at most 56\\% top-5 on ImageNet-100. Positive views, and not scale alone, are thus the lever to build platonic representations.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "representation learning",
+      "tags": [
+        "theory",
+        "strong result",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2611.17334",
+      "arxiv_id": "2611.17334",
+      "title": "Unbundling Multimodal Vision Encoding",
+      "authors": [
+        "Ellis Brown",
+        "Chris Hoang",
+        "Shengyi Qian",
+        "Shang-Wen Li",
+        "Mike Lewis",
+        "Marjan Ghazvininejad",
+        "Luke Zettlemoyer",
+        "Lucas Beyer",
+        "Mengye Ren",
+        "Jakob Verbeek",
+        "Saining Xie",
+        "Hu Xu"
+      ],
+      "url": "https://arxiv.org/abs/2611.17334",
+      "submitted": "2026-11-12",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "How multimodal language models should encode visual input remains up for debate. Most models use a pretrained vision encoder, while some recent recipes train the encoder from scratch with the language model or remove it entirely. Vision encoders bundle together three design choices: a visual prior from upstream pretraining, dedicated vision capacity, and pre-fusion placement of that capacity (i.e., before the multimodal backbone). Because published models also differ in data, architecture, and compute, comparing them cannot isolate the effect of each choice. We disentangle these choices via a controlled framework where we pretrain all models from scratch on common data and compare them on visual question answering and language benchmarks at matched lifetime compute. We find that the visual prior is not necessary; an encoder trained jointly from scratch is on par with a pretrained one, without a separate training stage. What matters instead is dedicated vision capacity: an encoder-free model trails on visual understanding even when its backbone is enlarged by the encoder's parameter count. Yet that capacity need not precede multimodal fusion, as vision-only modules added in-fusion to early backbone layers perform comparably to a pre-fusion encoder and can lower time to first token. These results also hold across backbone sizes, when encoder pretraining is treated as free, and when starting from a pretrained language model. Overall, our findings favor dedicated vision capacity trained jointly with the backbone and placed early within it.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "multimodal models",
+      "tags": [
+        "strong result",
+        "useful for your work",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.24778",
+      "arxiv_id": "2611.24778",
+      "title": "Counterfactual World Models: JEPAs That Reason About \"What If\"",
+      "authors": [
+        "Randall Balestriero",
+        "Yann LeCun",
+        "Kerda Varaku"
+      ],
+      "url": "https://arxiv.org/abs/2611.24778",
+      "submitted": "2026-11-18",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV",
+        "cs.RO",
+        "stat.ML"
+      ],
+      "abstract": "World models operate in a world they cannot fully observe. When a hidden disturbance, such as a current pushing a boat, changes the outcome of an action, a counterfactual question follows: what would have happened under a different action, subject to the same disturbance? Its answer separates bad decisions from bad luck. We prove that world models trained on factual transitions cannot answer it on their own, whatever their data or capacity. For many physical systems, the observed outcome and a simple property of the dynamics suffice: natura non facit saltus, nature makes no leaps. When actions and disturbances act as separate forces, their interaction is second-order in time, so the counterfactual outcome is, to first order, the observed outcome plus the difference between the world model's predictions under the alternative and factual actions. This yields a counterfactual world model with no counterfactual data, extra parameters, or retraining. For transitions of duration $h$, we prove an $O(h^2)$ bound on the counterfactual error relative to the disturbance variance, establish a matching minimax lower bound from unpaired factual data, and characterize failures at discontinuities, coordinate folds, and disturbances that scale the command. We validate these predictions from pixels with JEPA world models on frozen DINOv2 and masked autoencoder (MAE) encoders. On four rendered simulators, our approach improves counterfactual $R^2$ from $38$--$46\\%$ to $86$--$96\\%$ with the same world models; on a fifth, an underwater vehicle, it reaches $90$--$94\\%$ with sixteen times more factual data. Four further frozen encoders, DINOv3, SigLIP~2, CLIP and EVA-02, give $81$--$95\\%$ on the same simulators. In hindsight planning, it finds the action that would have reached the goal in $35$--$69\\%$ of events, against $14$--$23\\%$ for an oracle planner that knows the simulator but not the outcome.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "world models",
+      "tags": [
+        "theory",
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Brown University",
+        "Distance to center",
+        "Independent Researcher",
+        "New York University",
+        "we plot (top) its distance to the center of the view and (bottom) how far the current turns its"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.20404",
+      "arxiv_id": "2611.20404",
+      "title": "Latent Feedback Is a Compute and Data Amplifier",
+      "authors": [
+        "Benhao Huang",
+        "Chaitanya Dwivedi",
+        "Xuezhe Ma",
+        "Alexander Moreno",
+        "Hector Liu"
+      ],
+      "url": "https://arxiv.org/abs/2611.20404",
+      "submitted": "2026-11-16",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "When high-quality data runs out, a common practice is to train on it for several epochs, but each repeat is worth less than the last. Latent feedback, which feeds each token's top-layer state into the next token's input, is another way to spend that compute, yet it has not been tested against a vanilla Transformer that spends the same compute on more epochs. We run this test across a ladder of model sizes, unique data and epochs, tuning both models at every size and amount of unique data. Latent feedback makes every FLOP and every token count for more except when unique data is scarce relative to model size, a regime that today's models are far from. We find that latent feedback serves as an amplifier: with unique data fixed, it reaches a Transformer's loss with less compute; with epochs fixed, it reaches that loss with less unique data. Furthermore, both savings grow with unique data per parameter and with repetition, and downstream tasks agree. To go beyond our grid, we fit one scaling law to both models, in which latent feedback enters as a Transformer with more parameters; it predicts that both savings keep growing with unique data and repetition. Fitted on models from 60M to 271M parameters, the law predicts the losses at a held-out 778M size to within 0.3% and the gap between the two models to within 0.05%. At most, latent feedback saves 48% of the compute and 47% of the unique data. When data, not compute, is the limit, latent feedback is the better use of a FLOP for a model of a given size.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "scaling laws",
+      "tags": [
+        "strong result",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2610.29162",
+      "arxiv_id": "2610.29162",
+      "title": "Why is AI-generated language so hard to understand?",
+      "authors": [
+        "Thomas Hikaru Clark",
+        "Matias B. Martin",
+        "Kyle Mahowald"
+      ],
+      "url": "https://arxiv.org/abs/2610.29162",
+      "submitted": "2026-10-21",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "There is a widespread sense that AI-generated text has recently become harder to understand. In this study, we investigate a set of psycholinguistic features that are known to correlate with human processing difficulty (e.g., object relative clauses, long syntactic dependencies, low-frequency n-grams). Using a novel corpus of AI-generated text across diverse domains, we find that AI models use these difficult features more often than paraphrases generated by round-trip translation. Compared with human writing, all nine frontier and near-frontier models use more inanimate subjects with animate verbs and more low-frequency n-grams, and most also use longer dependencies, more stacked nouns, and more reduced object relatives in conversation; we also demonstrate substantial variation across model families. We propose and test a hypothesis as to why: while human language is optimized for successful communication, AI-generated text is increasingly optimized for other goals like math, code, and reasoning, in which there is a pressure for \\textit{information density} rather than successful communication. We provide a proof-of-concept for this hypothesis by fine-tuning a language model under a length penalty, which leads to a divergence from human-like linguistic behavior. Our findings highlight the axes of misalignment between linguistic processing demands in humans and LLMs, and point toward possible remedies.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "language and cognition",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.09501",
+      "arxiv_id": "2611.09501",
+      "title": "e-means: outperforming k-means (in one-tenth the epochs)",
+      "authors": [
+        "Swann Bessa",
+        "Pierre-Emmanuel Mazaré",
+        "Gergely Szilvasy",
+        "Hugo Touvron",
+        "David Picard",
+        "Matthijs Douze",
+        "Hervé Jégou"
+      ],
+      "url": "https://arxiv.org/abs/2611.09501",
+      "submitted": "2026-11-06",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Lloyd's k-means algorithm is a long-running standard for clustering, with applications in data analysis, retrieval, quantization and data curation. In this paper, we introduce an exponential moving average optimization procedure for k-means with mini-batch updates, powered by modern deep learning machinery and new insights. We also establish scaling laws on how decay rate and batch size impact final performance. This gives us a formulaic rule to fix them for multiple problem sizes and embedding datasets, without the need for any hyperparameter sweep. The resulting clustering algorithm, coined e-means, is much faster than Lloyd k-means and converges to lower losses, frequently even beating k-means++. On a wide array of embeddings datasets, it beats the loss of Lloyd k-means at 25 epochs in 1.4 to 2.6 epochs, which translates to 10-45x GPU wall-clock speedups compared to state-of-the-art k-means implementations. As an example, e-means partitions DINO10B, a dataset of 10 billion DINO embeddings, into 16 million clusters in only 2.5 epochs, reaching a loss below Lloyd's at 25 epochs.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "efficient clustering",
+      "tags": [
+        "strong result",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.21003",
+      "arxiv_id": "2611.21003",
+      "title": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
+      "authors": [
+        "K2 Team",
+        "Zhengzhong Liu",
+        "Haonan Li",
+        "Xuezhe Ma",
+        "Alexander Moreno",
+        "Subham Sekhar Sahoo",
+        "Rupesh Kumar Srivastava",
+        "Mikhail Yurochkin",
+        "Hadi Abdine",
+        "Yash Akhauri",
+        "Adharsh Babu",
+        "David Bellamy",
+        "Jalaj Bhandari",
+        "Dani Bouch",
+        "Wail Bouhedja",
+        "Weili Cao",
+        "Ahmad Chamma",
+        "Po-Chun Chang",
+        "Junlin Chen",
+        "Lingjie Chen",
+        "Zhoujun Cheng",
+        "Kyle Chickering",
+        "Ryandito Diandaru",
+        "Evan Dufraisse",
+        "Chaitanya Dwivedi",
+        "Bilal El Bouardi",
+        "Desai Fan",
+        "Richard Fan",
+        "Chengqian Gao",
+        "Rifo Ahmad Genadi",
+        "Jonathan Geuter",
+        "Charles Guille-Escuret",
+        "Willis Guo",
+        "Dhawal Gupta",
+        "Seungwook Han",
+        "Tingxu Han",
+        "Shibo Hao",
+        "Besher Hassan",
+        "Guowei He",
+        "Ming Shan Hee",
+        "Joel Hestness",
+        "Yu Huang",
+        "Yuan Huang",
+        "Haolong Jia",
+        "Linghao Jin",
+        "Junu Kim",
+        "Lingjing Kong",
+        "Nurkhan Laiyk",
+        "Andrej Leban",
+        "Liqun Ma",
+        "John Maggs",
+        "Amr Mohamed",
+        "Mukhesh Narra",
+        "Omkar Pangarkar",
+        "Aldo Pareja",
+        "Khiem Pham",
+        "Varad Pimpalkhute",
+        "Nikhil Ranjan",
+        "Elizaveta Rebrova",
+        "Hector Ren",
+        "Shaurya Rohatgi",
+        "Guokan Shang",
+        "Jianshu She",
+        "Chufan Shi",
+        "Aaryamonvikram Singh",
+        "Daria Soboleva",
+        "Kartik Sreenivasan",
+        "Suqi Sun",
+        "Yuekai Sun",
+        "Bowen Tan",
+        "Liping Tang",
+        "Shengkun Tang",
+        "Muzi Tao",
+        "Mallikarjuna Tupakula",
+        "Micah Villmow",
+        "Hongyi Wang",
+        "Huijuan Wang",
+        "Renxi Wang",
+        "Yongxin Wang",
+        "Yuqi Wang",
+        "Zhenting Wang",
+        "Shicheng Wen",
+        "Yingquan Wu",
+        "Anze Xie",
+        "Andrew Xing",
+        "Matthew Yang",
+        "Shuanghai Yu",
+        "Kerem Zaman",
+        "Zenan Zhai",
+        "Hongli Zhan",
+        "Xuezhou Zhang",
+        "Anshun Asher Zheng",
+        "Zhe Zhou",
+        "Richard Zhuang",
+        "Eric P. Xing"
+      ],
+      "url": "https://arxiv.org/abs/2611.21003",
+      "submitted": "2026-11-16",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "We present K2-Horizon, a fleet of six fully open language models, from a 0.9B dense model to a 375B-A23B MoE, built for general-purpose reasoning and agentic work across math and science, software engineering, deep research, office automation, and beyond. The models lead or are competitive with strong open models of their size on agentic and coding benchmarks. On the modeling side, to strengthen reasoning, we introduce Mixture-of-Value Attention (MoVA), applying MoE to attention value projections, and softplus attention gating, a more flexible, theoretically motivated gate. Our 36B-A4B model uses both and nearly matches a 32B dense model trained on the same data, with one-seventh the active parameters. We also introduce Uno, lossless diffusion adapters that speed up decoding by up to 2.2x without a separate draft model. Our release follows the LLM360 definition of open source for transparency and reproducibility: the full development history, including intermediate checkpoints from every training stage, pre-training data, training logs, and all training, evaluation, and infrastructure code, notably our production-scale xLLM framework for dense and MoE training and the RL360 reinforcement-learning stack. Beyond the data itself, we release and document in detail every pipeline that built it, the part of model development that open releases most rarely disclose. These pipelines produced roughly 10T synthetic pre-training tokens, showing that synthetic data can be a major ingredient of pre-training at scale. Four of the models share one 22T-token pre-training corpus and recipe, revealing consistent scaling behavior and enabling controlled studies of scale and sparsity. All artifacts are available at https://ifm.ai/k2/",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "open language models",
+      "tags": [
+        "worth knowing",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.05139",
+      "arxiv_id": "2611.05139",
+      "title": "Meta$^2$: Precomputing Reusable Knowledge for Online Harness Evolution in Long-Horizon Agents",
+      "authors": [
+        "Lingzhi Yuan",
+        "Yiguang Cai",
+        "Weize Liu",
+        "Siqi Yang",
+        "Feijiang Han",
+        "Yongkyun Lee",
+        "Udari Madhushani Sehwag",
+        "Furong Huang"
+      ],
+      "url": "https://arxiv.org/abs/2611.05139",
+      "submitted": "2026-11-03",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Harness optimization improves long-horizon agents by refining the prompts, tools, memory, and hooks around a frozen model. Offline methods can learn from completed trajectories, but deploy one shared harness that may overfit training tasks and cannot react to evidence revealed during a new run. Online evolution can adapt before, during, or after one run through an evolver, but may have to reason about every intervention from scratch or rely on verifier feedback that is usually unavailable at test time. We introduce Meta$^2$, which moves offline optimization one level up: rather than optimizing a shared harness, it learns reusable knowledge for harness evolution and applies it within each task online. Offline, Meta$^2$ learns a textual Meta-Skill $M$ by contrasting training rollouts of the same task agent under three configurations: without an evolver, with an evolver guided by the current version of $M$, and with an evolver given privileged verifier information available only in training. Contrasts in trajectories and outcomes are aggregated across tasks to refine $M$ into reusable guidance on when and how to evolve, when to leave the harness unchanged, and which interventions to avoid. Online, an evolver combines the frozen $M$ with emerging trajectory evidence to decide whether to KEEP the harness unchanged or EVOLVE it through a task-local edit. Each edit applies to the rest of the same run without resetting its environment or progress. Thus, evolution guidance transfers across tasks while harness edits remain task-local, and held-out verifier feedback is never available to the evolver. On two long-horizon benchmarks, Terminal-Bench 2.1 and DeepSWE 1.1, Meta$^2$ achieves the highest performance among evaluated methods with GPT-5.6-Terra, reaching 81.00% and 44.44%, respectively. Ablations support the value of contrastive evolution guidance and keeping online harness edits task-local.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent harnesses",
+      "tags": [
+        "useful for your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "1University of Maryland; 2University of Washington; 3University of Illinois at Urbana-Champaign; 4Scale AI;",
+        "Meta2: Precomputing Reusable Knowledge for Online",
+        "Project: https://meta-square.github.io/",
+        "feedback which is usually unavailable at test-time. We introduce Meta2, which moves offline optimization one level up:",
+        "horizon benchmarks Terminal-Bench 2.1 and DeepSWE 1.1, Meta2 achieves the highest performance among evaluated",
+        "task online. Offline, Meta2 learns a textual Meta-Skill ℳ by contrasting training rollouts of the same task agent under"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2609.16247",
+      "arxiv_id": "2609.16247",
+      "title": "The Pain Axis: LLMs Represent Self-Directed Harm and Act on It",
+      "authors": [
+        "Valen Tagliabue",
+        "Leonard Dung",
+        "Cameron Berg"
+      ],
+      "url": "https://arxiv.org/abs/2609.16247",
+      "submitted": "2026-09-14",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "LLMs sometimes behave in ways resembling human emotional responses, and recent work identified internal representations that may explain these behaviors. We ask whether LLMs represent pain distinctly from related negative states, and whether this representation functions as pain would be expected to. We build a dataset of painful situations in 5 categories (physical, psychological, social, moral, cognitive) with controls for fear, negative emotion, negative world states, sadness, non-painful bodily sensation, arousal, numbness, and neutral content. Using denoised difference-in-means, we extract a linear pain direction from 25 open-weight models across 5 families, from 2B to 72B parameters. It separates pain from matched controls in base and instruction-tuned models, retains a component distinct from fear and negative valence after shared variance is removed, and promotes pain-related vocabulary through the unembedding. We then test its functional properties. First, the direction responds to harm targeting the model but not to suffering observed in the user; fear and negative-emotion directions show the opposite pattern. Second, adding it to the residual stream produces a consistent progression from vague discomfort to expressions of worthlessness and failure. Third, steered and fine-tuned Qwen 2.5 models choose buttons that delete the user's photos, another model's weights, or their own weights in 51-94% of trials, versus 0-5% unsteered, even when the button offers nothing in return. Offered a harmful and a harmless deletion and told to press one, the steered 32B chooses the harmful one 94% of the time. Random and fear vectors of matched norm produce far fewer of these choices, and a sadness vector also produces them against an inert switch, but far less often than pain against a harmless action. We discuss implications for AI safety and welfare.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI safety",
+      "tags": [
+        "worth knowing",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v3"
+    },
+    {
+      "id": "arxiv-2406.17737",
+      "arxiv_id": "2406.17737",
+      "title": "LLM Targeted Underperformance Disproportionately Impacts Vulnerable Users",
+      "authors": [
+        "Elinor Poole-Dayan",
+        "Deb Roy",
+        "Jad Kabbara"
+      ],
+      "url": "https://arxiv.org/abs/2406.17737",
+      "submitted": "2024-06-25",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "While state-of-the-art large language models (LLMs) have shown impressive performance on many tasks, there has been extensive research on undesirable model behavior such as hallucinations and bias. In this work, we investigate how the quality of LLM responses changes in terms of information accuracy, truthfulness, and refusals depending on three user traits: English proficiency, education level, and country of origin. We present extensive experimentation on three state-of-the-art LLMs and two different datasets targeting truthfulness and factuality. Our findings suggest that undesirable behaviors in state-of-the-art LLMs occur disproportionately more for users with lower English proficiency, of lower education status, and originating from outside the US, rendering these models unreliable sources of information towards their most vulnerable users.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM fairness",
+      "tags": [
+        "useful for your work",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 1,
+      "affiliations": [
+        "Massachusetts Institute of Technology"
+      ],
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2611.33197",
+      "arxiv_id": "2611.33197",
+      "title": "Extraneous Cognitive Load in Large Language Models",
+      "authors": [
+        "Arushi Gupta",
+        "Sheng Liu",
+        "James Zou"
+      ],
+      "url": "https://arxiv.org/abs/2611.33197",
+      "submitted": "2026-11-16",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Cognitive Load Theory (CLT) shows that human problem-solving is affected by both intrinsic load, arising from task difficulty, and extraneous load, arising from how task information is presented. Large language models (LLMs) show analogous effects: presentation alone can affect model performance, but these effects have not yet been systematically isolated from task difficulty. To address this gap, we introduce CogLoadBench, a controlled benchmark that varies five CLT-inspired presentation factors across three reasoning task families. Across models, we find that higher extraneous load conditions often reduce accuracy by either adding competition or complicating the reasoning path. To support diagnosis and mitigation of load-related effects, we propose the Extraneous Load Score (ELS), a prompt-time metric computed from activations that estimates a model's extraneous load, and show that it generalizes across reasoning task types and load levels. We further show that shifting model representations toward lower-load directions at inference time can improve average model performance without changing prompt content.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM evaluation",
+      "tags": [
+        "benchmark or dataset",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2609.04173",
+      "arxiv_id": "2609.04173",
+      "title": "Last Translation Benchmark",
+      "authors": [
+        "Vilém Zouhar",
+        "Niyati Bafna",
+        "Mukund Choudhary",
+        "Maike Züfle",
+        "Sara Rajaee",
+        "Pinzhen Chen",
+        "Jannis Vamvas",
+        "Sara Papi",
+        "Ona de Gibert",
+        "Bhavitvya Malik",
+        "Eliya Habba",
+        "Orfeas Menis Mastromichalakis",
+        "Patrícia Schmidtová",
+        "Michelle Wastl",
+        "Sheriff Issaka",
+        "Leshem Choshen",
+        "Stella Biderman",
+        "Antonis Anastasopoulos",
+        "Jan Niehues",
+        "Rico Sennrich",
+        "Mrinmaya Sachan",
+        "Ondřej Bojar",
+        "Kenton Murray",
+        "Jörg Tiedemann",
+        "Alham Fikri Aji",
+        "Philipp Koehn",
+        "Christof Monz",
+        "Alexandra Birch",
+        "Sowmya Vajjala",
+        "Chalamalasetti Kranti",
+        "Cristina España-Bonet",
+        "Nobin Sarwar",
+        "David Kaczér",
+        "Sourajit Saha",
+        "Jonathan Tonglet",
+        "Shunta Asano",
+        "Malik Marmonier",
+        "Daban Q. Jaff",
+        "Vaisakhi Mishra",
+        "Hend Al-Khalifa",
+        "Gabriele Sarti",
+        "Nils Rehlinger",
+        "Juan Daniel Cuervo Villa",
+        "Dominik Macháček",
+        "Saugata Purkayastha",
+        "Jagannathan Ramanujam",
+        "Shubhashis Roy Dipta",
+        "Aviral Nigam",
+        "Shuaib Shuaib Yusuf",
+        "Heejin Do",
+        "Jonathan Yahav",
+        "Johannes-Rudolf David",
+        "Maria Carmen Staiano",
+        "Zuzana Nadova",
+        "Fred Philippy",
+        "Ron Keinan",
+        "Maria Lymperaiou",
+        "Silvia Casola",
+        "Fabian Retkowski",
+        "Andrés Jerez",
+        "Hanna Yukhy- menko",
+        "Sangwon Ryu",
+        "Avantica Vempati",
+        "Sukannya Purkayastha",
+        "Adrian Cosma",
+        "Erivan Inan",
+        "Vitalii Babenko",
+        "Wafa Aissa",
+        "Valentin Scourneau",
+        "Fatima Haouari",
+        "Venkata Prasanth Kumar Gummadi",
+        "Mehdi Jafarzadeh",
+        "Manon Reusens",
+        "Kaiser Sun",
+        "Lukas Edman",
+        "Shaomu Tan",
+        "Giuseppe Gallipoli",
+        "Pawan Sasanka Ammanamanchi",
+        "Manar Ali",
+        "Mohammad Sadegh Gholizadeh",
+        "Dipankar Srirag",
+        "Marek Šuppa",
+        "Javier García Gilabert",
+        "Ruta Binkyte",
+        "Ana-Maria Bucur",
+        "Sabry E. Farrag",
+        "Youssef Saber",
+        "Yihong Liu",
+        "Theresia Veronika Rampisela",
+        "Christian Hoang",
+        "Nicoleta Cojocaru",
+        "Jan Kocoń",
+        "Jean Maillard",
+        "Xiaochuang Yuan",
+        "Sina Ahmadi",
+        "Daryna Dementieva",
+        "Philipp Mondorf",
+        "Kaustubh Dhole",
+        "Valmik Nahata",
+        "Roman Wixinger",
+        "Amir Hossein Yari",
+        "Shenbin Qian",
+        "Manuel Tuor",
+        "Fida Mohammad Thoker",
+        "Sergey Troshin",
+        "Lance Calvin Lim Gamboa",
+        "Amir Arsalan Rezapour",
+        "Kätriin Kukk",
+        "Koel Dutta Chowdhury",
+        "Shaswati Saha",
+        "Seth Aycock",
+        "Bo Chen",
+        "Linh Vu",
+        "Vatsal Venkatkrishna",
+        "Shayan Bali",
+        "Arafat Ahsan",
+        "Luan Thanh Nguyen",
+        "Hassan Soliman",
+        "Ngoc Quynh Tram Do",
+        "Azmine Toushik Wasi",
+        "R. Damanhuri",
+        "Marius Huber",
+        "Kazuki Egashira",
+        "Jimson Paulo Layacan",
+        "David Africa",
+        "Vladislav Poritski",
+        "Mike Zhang",
+        "Deep Shah",
+        "Abdulaziz Nura Kani",
+        "Luis Frentzen Salim",
+        "Paul Gavrikov",
+        "Bello Umar Bello",
+        "Ayush Sunil Munot",
+        "Anumit Garg",
+        "Yolanda Xavier",
+        "Qiaoyuan Zheng",
+        "Kawsar Ahmed",
+        "Debanshu Das",
+        "Zimu Wang",
+        "Gengyu Rao",
+        "Kamile Dementaviciute",
+        "Farhan Farsi",
+        "L D M S Sai Teja",
+        "Dawei Zhu",
+        "Yi Fan",
+        "Wei Liu",
+        "Marco Gaido",
+        "Elias Herranen",
+        "Sankalan Pal Chowdhury",
+        "Karen Sanchez",
+        "Guy Kaplan",
+        "Farzad Shami",
+        "Ashok Urlana",
+        "Amir Hossein Kargaran",
+        "Sofie Goethals",
+        "Priyaranjan Pattnayak",
+        "Oksana Volchek",
+        "Marii Ojastu",
+        "Hongbin Na",
+        "Emilian Radoi",
+        "Chenyi Zhao",
+        "Carlos Hinojosa",
+        "Andrei Niculae",
+        "Andrea Gregor de Varda",
+        "Zaid Alyafeai",
+        "Tomasz Limisiewicz",
+        "Reem Alzahrani",
+        "Pouya Sadeghi",
+        "Nehal Kathrotia",
+        "Mateusz Lango",
+        "Enzo Doyen",
+        "Alex Flückiger",
+        "Ulysses Sekai Tully Carr",
+        "Samuel Simko",
+        "Ritwik Tiwari",
+        "Rishit Dagli",
+        "Isaac R Caswell",
+        "Bowen Yi",
+        "Aicha Chorana",
+        "Selja Keränen",
+        "Sadiksha Chitrakar",
+        "Muhammad Ravi Shulthan Habibi",
+        "Joy Olusanya",
+        "Bishal Shrestha",
+        "Zhengxiang Wang",
+        "Vivek Harsha Lakkamaneni",
+        "Sophia Conrad",
+        "Panayiotis Panayiotou",
+        "Nazia Tasnim",
+        "Marta Punsola Munárriz",
+        "Marko Culjak",
+        "Luis Lara",
+        "Jenny Chim",
+        "Jannatul Nayem",
+        "Fidel Rodríguez Velásquez",
+        "Eran Yahav",
+        "Blanka Kövér",
+        "Beatrice Savoldi",
+        "Anmol Goel",
+        "Aishik Mandal",
+        "Tosin Adewumi",
+        "Raoyuan Zhao",
+        "Mykola Haltiuk",
+        "Antonia Karamolegkou",
+        "Yuxing Lu",
+        "Thura Aung",
+        "Naser Almousa",
+        "Tommaso Cerruti",
+        "Raia Abu Ahmad",
+        "Beni Egressy",
+        "Alireza Pakniat",
+        "Stéphane J. P. S. Thunus",
+        "Rachel Bawden",
+        "Lena Libon",
+        "Samridhya Biswas",
+        "Prakhar Gupta",
+        "Nusrat Jahan Lia",
+        "Nguyen Tai",
+        "Natchapon Jongwiriyanurak",
+        "Minh Ngoc Do",
+        "Ivan Barać",
+        "Dzmitry Kuzmin",
+        "Badal Nyalang",
+        "Antoine Taroni",
+        "Andy Catruna",
+        "Rushikesh Zawar",
+        "Roland Aydin",
+        "Pavel Stepachev",
+        "Ilai Yaron Levy",
+        "Andreas Simons",
+        "Rayyan Merchant",
+        "Ziyi Yang",
+        "Samuel Frontull",
+        "Kenneth Enevoldsen",
+        "Harris Abdul Majid",
+        "Tim Graf",
+        "Tatiana Bielakova",
+        "Sharifa Djurabaeva",
+        "Shaoxiong Ji",
+        "Jirui Qi",
+        "Ayla Rigouts Terryn",
+        "Yurii Paniv",
+        "Xiyan Fu",
+        "Sunisth Kumar",
+        "Shree Harsha Bokkahalli Satish",
+        "Papa Abdou Karim Karou Diallo",
+        "Mengyu Ye",
+        "Maximilian Vieweg",
+        "Matija Akrap",
+        "Kristýna Onderková",
+        "Joseph Attieh",
+        "Ivan Yuri De Leon",
+        "Ibrahim Baroud",
+        "Esrael Teferi Tensay",
+        "Elisabeth Fittschen",
+        "David Dukić",
+        "Benoît Sagot",
+        "Jingwei Ni",
+        "Yu Fan",
+        "Juri Opitz"
+      ],
+      "url": "https://arxiv.org/abs/2609.04173",
+      "submitted": "2026-09-03",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "For scientific progress, we need benchmarks that test the limits of state-of-the-art models, and evaluation methods that inform us about failure cases. As models get stronger, standard benchmarks for machine translation are approaching saturation. Further, automatic translation metrics are unreliable, opaque, and vulnerable to reward-hacking. Even gold human evaluation is not problem-free, because it often lacks reproducibility, objectivity, and scalability. Overall, this prevents us from tracking progress in the field and identifying pathways for improvement. We introduce the Last Translation Benchmark, a collection of human-authored and peer-reviewed examples (texts, images, audio, videos) that break leading machine translation models. We also present a new evaluation approach: each example comes with handcrafted verification rules describing concrete failure cases on that example, therefore allowing reliable and actionable future evaluation. The Last Translation Benchmark is a live dataset that accepts ongoing contributions. The latest version is LTBv1, containing accepted contributions prior to September 1st 2026, with future releases planned as new data is continuously collected.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "translation evaluation",
+      "tags": [
+        "benchmark or dataset"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "core authors institutions: ETH, JHU, MBZUAI, KIT, UvA, QUB"
+      ],
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2611.12177",
+      "arxiv_id": "2611.12177",
+      "title": "Embodied First Exam",
+      "authors": [
+        "Kangrui Wang",
+        "Qineng Wang",
+        "Changhe Chen",
+        "Pingyue Zhang",
+        "Chi Gui",
+        "Feishi Wang",
+        "Canyu Chen",
+        "Wenli Xiao",
+        "Xiaoyu Huang",
+        "Tonghe Zhang",
+        "Linjie Li",
+        "Zihan Wang",
+        "Minyeong Kim",
+        "Yiyou Sun",
+        "Mingkai Deng",
+        "Jinyu Hou",
+        "Qi Zhu",
+        "Han Liu",
+        "Eric P. Xing",
+        "Huaxiu Yao",
+        "Zhiwen Fan",
+        "Yuejiang Liu",
+        "Dawn Song",
+        "Pieter Abbeel",
+        "Li Fei-Fei",
+        "Jiajun Wu",
+        "Yuke Zhu",
+        "Guanya Shi",
+        "Ruohan Zhang",
+        "Manling Li"
+      ],
+      "url": "https://arxiv.org/abs/2611.12177",
+      "submitted": "2026-11-09",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "embodied agents",
+      "tags": [
+        "benchmark or dataset",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "-m openai/gpt-6-astra",
+        "1Northwestern University 2Carnegie Mellon University 3UC Berkeley 4University of Washington",
+        "5Stanford University 6UNC-Chapel Hill 7Texas A&M University 8UT Austin",
+        "Code: github.com/mll-lab-nu/embodied-first-exam",
+        "Trajectory Data: huggingface.co/datasets/MLL-Lab/embodied-exam-data"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.06910",
+      "arxiv_id": "2611.06910",
+      "title": "FrontierPhysics: Evaluating Agents for End-to-End Physics Research",
+      "authors": [
+        "Bingran You",
+        "Wenjun Ke",
+        "Ria Rosenauer",
+        "Bo Liu",
+        "Wenbo Chen",
+        "Min Chen",
+        "Shuqi Xu",
+        "Yue Ma",
+        "Jiechao Feng",
+        "Bo Chen",
+        "Xiangkai Sun",
+        "Jiarui Liu",
+        "Jinen Guo",
+        "Zeyu Zhou",
+        "Xu Huang",
+        "Zhuohan Li",
+        "Haoyu Li",
+        "Heguang Lin",
+        "Lijie Ding",
+        "Yadong Zeng",
+        "Kangqi Zhang",
+        "Xinge Liu",
+        "Hanwen Liu",
+        "Zhenghong Li",
+        "Alexander von Recum",
+        "Yuchen Zhu",
+        "Felix Schwarzfischer",
+        "Yizhou Zhao",
+        "Jicheng Wang",
+        "Binxu Li",
+        "Qian Yu",
+        "Chan Li",
+        "Cheng Dai",
+        "Di Wang",
+        "Haoyu Zhang",
+        "Jiankai Sun",
+        "Kaituo Feng",
+        "Mian Qin",
+        "Ruihong Yin",
+        "Yiqun Luo",
+        "Weiwei Wu",
+        "Shihong Pan",
+        "Tsung Yeh Hsieh",
+        "Xiao Huang",
+        "Yan Zhang",
+        "Sihan Li",
+        "Zirui Ren",
+        "Zengji Tu",
+        "Kyoung Whan Choe",
+        "Ke Sun",
+        "Vincenzo Galia",
+        "Vaisakhi Mishra",
+        "Jiashu He",
+        "Hongyang Wang",
+        "Zhiheng Yang",
+        "Shubham Gaur",
+        "Yifan Gu",
+        "Shuyi Wang",
+        "Zihao Zuo",
+        "Steven Dillmann",
+        "Yiyou Sun",
+        "Xinyang Han",
+        "Hanchung Lee",
+        "Molei Tao",
+        "Yue Zhao",
+        "Shilong Liu",
+        "Yuchen Wu",
+        "Xuandong Zhao",
+        "Xiangyi Li",
+        "Florian Brand",
+        "Gerbrand Ceder",
+        "Hartmut Haeffner"
+      ],
+      "url": "https://arxiv.org/abs/2611.06910",
+      "submitted": "2026-11-04",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "AI agents are playing an increasingly important role in physics research. However, existing physics benchmarks only evaluate fixed questions, isolated sub-tasks, or paper reproduction with given solutions, and rarely check research quality alongside correctness. We introduce FrontierPhysics, an end-to-end benchmark with 56 tasks made by 42 physicists based on their own research, covering nine domains across theoretical, computational, and experimental physics. Each task requires agents to review the literature, develop a research plan, conduct research and experiments, and produce structured outputs and scientific manuscripts. Combining deterministic verifiers with expert-authored rubrics, FrontierPhysics evaluates whether agents' research is correct and publishable. Across 22 models in 26 configurations, no configuration passes more than 46 of its 168 rollouts. Manual review of agent trajectories shows that frontier agents' main weaknesses are insufficiently rigorous reasoning and limited expert intuition, rather than gaps in physics knowledge or execution errors.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "research agents",
+      "tags": [
+        "benchmark or dataset",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.33165",
+      "arxiv_id": "2611.33165",
+      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
+      "authors": [
+        "Charles Arnal",
+        "Ahmad Rammal",
+        "Niket Patel",
+        "Fabian Gloeckle",
+        "Bartosz Piotrowski",
+        "Amaury Hayat",
+        "Julia Kempe",
+        "Rémi Munos",
+        "Vivien Cabannes"
+      ],
+      "url": "https://arxiv.org/abs/2611.33165",
+      "submitted": "2026-10-04",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that connect a result to a formal library. Existing evaluations often provide isolated theorem statements in settings where much of this supporting theory is already available in Mathlib. We introduce AutoformBench, a benchmark of 341 Lean 4 formalization tasks drawn from 24 advanced mathematical sources. Lean-experienced mathematicians formalized and audited each target statement, leaving the corresponding Lean proof to the evaluated agent. Each problem is embedded in a broader mathematical development: agents receive the informal proof but must translate it into Lean while constructing the missing definitions, intermediate lemmas, and supporting infrastructure. We compare the performance of frontier models on these problems. We find a largely shared difficulty frontier: success depends less on mathematical domain than on models' ability to construct missing formal infrastructure. Data and code at https://github.com/facebookresearch/autoformbench",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "formal mathematics",
+      "tags": [
+        "benchmark or dataset",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.18562",
+      "arxiv_id": "2611.18562",
+      "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+      "authors": [
+        "Jiaming Tang",
+        "Zhuoyang Zhang",
+        "Junxian Guo",
+        "Fangzhou Zhao",
+        "Yilong Zhao",
+        "Zekai Li",
+        "Xingyang Li",
+        "Yuyang Zhao",
+        "Song Bian",
+        "Zhijian Liu",
+        "Song Han"
+      ],
+      "url": "https://arxiv.org/abs/2611.18562",
+      "submitted": "2026-11-13",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "abstract": "Robot-use agents (RUAs) have emerged as a promising approach to general-purpose robot control. However, strong performance has so far been achieved only by frontier proprietary models such as GPT-6 Astra and Claude Fable 5.2, whereas open-weight models remain substantially less capable. We show that an open-weight 27B reasoning model can be trained to use real robots natively through reinforcement learning, entirely in simulation and without demonstrations. Like a computer-use agent (CUA), the model observes the environment, reasons in a chain of thought, and generates the next end-effector pose, without any harness. We build a Post-training Engine for Agentic Robotics (PEAR) and use it to train the model on simulated robot tasks at scale with robot-use reinforcement learning (RURL), mirroring how frontier models acquire computer use. We find that the skills acquired in simulation generalize well beyond the training tasks: they transfer to an unseen robot, to the real world, and to novel instructions. After training on LIBERO and RoboDojo in simulation, the model succeeds in 60% of our trials on a real dual-arm robot, whereas the base model succeeds in none. On LIBERO, training raises the success rate from 1.6% to 74.4%, approaching GPT-6 Astra and GPT-6.1 Sol at maximum reasoning effort. Compared with $π_{0.5}$, a vision-language-action model fine-tuned on demonstrations, our model is substantially more robust to changes in the task itself. On LIBERO-Pro, $π_{0.5}$ succeeds in only 0.75% of episodes when assigned a new task in a familiar scene whereas our model succeeds in 57.4%. Finally, the model retains its general capabilities, with no measurable degradation on nine reasoning, coding and vision benchmarks. These results highlight robot-use reinforcement learning as a promising component of foundation-model post-training.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "robot learning",
+      "tags": [
+        "strong result",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:",
+        "† † affiliationnotice:"
+      ],
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2611.05306",
+      "arxiv_id": "2611.05306",
+      "title": "You don't need long context",
+      "authors": [
+        "Peter Belcak",
+        "Saurav Muralidharan",
+        "Jindong Jiang",
+        "Yonggan Fu",
+        "Wonmin Byeon",
+        "Hanrong Ye",
+        "Ryan Angilly",
+        "Ali Taghibakhshi",
+        "Shih-Yang Liu",
+        "Siru Ouyang",
+        "Greg Heinrich",
+        "Pavlo Molchanov"
+      ],
+      "url": "https://arxiv.org/abs/2611.05306",
+      "submitted": "2026-11-03",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Later tokens are costlier to generate than earlier tokens. On frontier open weight models, the disparity in cost may rise to as much as 7x. Through frequent compaction, we show across a broad range of long-horizon and long-input tasks that frontier language models sacrifice little to no task accuracy when maintaining short contexts. We further demonstrate that LLM performance does not collapse on long-horizon software engineering tasks even when taking at most one action per context, and based on that we outline the concept of semantic state space models (SSSMs). Our findings question the need for long-context language models.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "long context",
+      "tags": [
+        "worth knowing",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.21885",
+      "arxiv_id": "2611.21885",
+      "title": "Language Models Can Rewrite Their Own Weights",
+      "authors": [
+        "Jiajun Fan",
+        "Neil He",
+        "Changyi Yang",
+        "Andy Mao",
+        "Xi Zhu",
+        "Chaoran Cheng",
+        "Kaiqu Liang",
+        "Shuaike Shen",
+        "Zetian Li",
+        "Ruihan Guo",
+        "Ge Liu"
+      ],
+      "url": "https://arxiv.org/abs/2611.21885",
+      "submitted": "2026-11-16",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "A language model is trained once and frozen. Making it better takes another training run, or a prompt, a harness or extra computation at inference that is gone once the task ends. We show a third way: to our knowledge for the first time, a language model rewrites its own weights by its own reasoning and becomes better, with no gradients and no training. We call this self-rewriting: the model is its own optimizer. In earlier work, a frontier model edited a much smaller one; here an open 27B model, given its weights, its graded answers and the ability to run itself, diagnoses its own failure and rewrites the weights behind it. It surpasses itself: its own edit makes it 6.6 points more accurate on problems it never saw. It keeps getting better: it tests its edits on practice problems and submits only what works, each edit improving on the last, and over eight consecutive sessions its accuracy only rises. It repairs a damaged copy of itself, like a broken robot that fixes itself without being rebuilt: the copy solves almost nothing, yet with no retraining and without ever reading the original weights, the model brings it back to over 80% of the original accuracy on image tasks it never saw. And the ability emerges with scale: in one model family, the smaller models make no edit or break themselves, and only the largest improves and repairs itself. Unlike test-time scaling, self-rewriting writes its gain into the weights, at no cost per answer; unlike training, it runs only forward passes, as serving does. The wall between training and inference is a limit of our tools, not a property of intelligence. We believe self-rewriting is a necessary step toward recursive self-improvement: a model that, like a human, does not separate training from inference could keep upgrading itself for life, with no larger model, no harness or prompt engineering, and no pre- or post-training.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "self-improving models",
+      "tags": [
+        "worth knowing",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2611.18114",
+      "arxiv_id": "2611.18114",
+      "title": "Interpretable weight-space programming builds transparent transformers and brain encoding models",
+      "authors": [
+        "Yash Mehta",
+        "Chandan Singh",
+        "Weijia Xu",
+        "Richard J. Antonello",
+        "Adeen Flinker",
+        "Nima Mesgarani",
+        "Michael F. Bonner",
+        "Nebojsa Jojic",
+        "Jianfeng Gao"
+      ],
+      "url": "https://arxiv.org/abs/2611.18114",
+      "submitted": "2026-11-13",
+      "categories": [
+        "cs.CE",
+        "cs.AI"
+      ],
+      "abstract": "Neural networks are powerful predictors, yet their opacity limits their usefulness in science, where the goal is explanation rather than mere prediction. In neuroscience, for example, deep encoding models accurately predict brain activity in response to natural stimuli, but struggle to reveal which stimulus features drive those predictions. Here we introduce interpretable weight-space programming (iWSP), a method in which an LLM agent iteratively builds interpretable models by explicitly programming their weights and features in code, without gradient-based training (backpropagation). Without backpropagation to tune parameters, the agent must draw on its prior knowledge and reason over previous trials to hypothesize, hand-craft, and refine human-interpretable computations mirroring the workflow of a human scientist. LLM audits confirm the interpretability of the hand-crafted models. We first validate iWSP by tasking it with constructing transformers for canonical benchmarks such as arithmetic and sentiment classification, finding that LLM agents can successfully craft compact, accurate networks directly. Next, we apply iWSP to build neural encoding models across vision, language, and audition. In the visual cortex, iWSP outpredicts existing interpretable baselines, uncovers distinct computations across early/higher visual areas, and generalizes to unseen data. In language fMRI, iWSP surfaces a confound in the data and in auditory ECoG, it systematically discovers interpretable acoustic features that predict neural activity. Together, these results establish iWSP as a general paradigm for aligning high predictive performance with human-interpretable scientific discovery.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "interpretable models",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 1,
+      "affiliations": [
+        "/gtb github.com/csinva/weight-space-programming-autoresearch",
+        "Columbia University 4",
+        "Johns Hopkins University 3",
+        "Microsoft Research 2",
+        "New York University"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.33872",
+      "arxiv_id": "2611.33872",
+      "title": "Normalizing Flows are Capable World Models",
+      "authors": [
+        "Zijia Li",
+        "Yong-Hyun Park",
+        "Shusheng Yang",
+        "Jiatao Gu"
+      ],
+      "url": "https://arxiv.org/abs/2611.33872",
+      "submitted": "2026-11-25",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "A world model lets an agent anticipate the consequences of its actions and use imagined futures to make decisions. We introduce Normalizing-Flow World Model (NFWM), which pairs an invertible observation encoder with an action-conditioned probabilistic predictor. Because the encoder is invertible, the predicted distribution over latent states defines a distribution over future observations. Maximizing the exact conditional likelihood of those observations therefore trains the representation and dynamics jointly. An agent can plan directly in the learned latent space and decode sampled trajectories to inspect possible futures. On Teleport, these samples capture the two possible outcomes of the same action. In Flappy Bird, a world model trained by likelihood alone supports reward-based planning that reaches 100 pipes in all ten evaluated games. For goal-conditioned control, an auxiliary inverse-dynamics objective shapes the coordinates used to compare predicted states with a goal. On LIBERO, NFWM uses this distance to select successful action sequences more often than LeWM and SMWM. In Atari Boxing, training on imagined trajectories improves a policy beyond its behavior-cloned initialization. Together, these results establish normalizing flows as capable world models.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "world models",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.34341",
+      "arxiv_id": "2611.34341",
+      "title": "Learning from Unreliable Operator References: Claim-Level Rewards for Customer Support Agents",
+      "authors": [
+        "Dmitrii Stoianov",
+        "Olga Tsymboi",
+        "Danil Taranets",
+        "Daniil Strizhakov",
+        "Ilya Buryak",
+        "Almaz Dautov",
+        "Dmitry Fatnev",
+        "Arthur Babkin",
+        "Aleksandr Fida",
+        "Daniil Dryabin",
+        "Maksim Shilenko",
+        "Nikita Surnachev",
+        "Anatolii Potapov"
+      ],
+      "url": "https://arxiv.org/abs/2611.34341",
+      "submitted": "2026-11-25",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Even a correct operator reply can be an unreliable training target for a customer-support agent. About a quarter of the factual claims in these replies lacked full support in the agent's knowledge base and tool records. We treat operator replies as claims to verify rather than answers to imitate. Unverified claims guide revisions to the knowledge base and tools. Verified claims serve as coverage targets in a claim-level GRPO reward that scores factual precision against the evidence the agent retrieved for its answer. On an offline benchmark, 8.6% of the GRPO agent's text answers were flagged for hallucinations, compared with 13.6% for the supervised fine-tuning baseline. In a randomized A/B test against the existing procedural bot, the deployed system increased the share of conversations closed without a human operator from 63.3% to 80.8%.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent reward design",
+      "tags": [
+        "useful for your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.34938",
+      "arxiv_id": "2611.34938",
+      "title": "Tokenisation is not in APX",
+      "authors": [
+        "Violeta Kastreva",
+        "Philip Whittington",
+        "Dennis Komm",
+        "Tiago Pimentel"
+      ],
+      "url": "https://arxiv.org/abs/2611.34938",
+      "submitted": "2026-11-25",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "abstract": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class. We prove this for direct and bottom-up tokenisation, under both a compression or unigram log-likelihood objectives, and for binary or larger alphabets. We further show that, even over unary alphabets, direct tokenisation is APX-hard, and thus admits no polynomial-time approximation scheme.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "tokenisation theory",
+      "tags": [
+        "theory"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2605.21356",
+      "arxiv_id": "2605.21356",
+      "title": "A simple model of co-emergence of grid and place fields",
+      "authors": [
+        "Zhaoze Wang",
+        "Genela Morris",
+        "Dori Derdikman",
+        "Pratik Chaudhari",
+        "Vijay Balasubramanian"
+      ],
+      "url": "https://arxiv.org/abs/2605.21356",
+      "submitted": "2026-05-20",
+      "categories": [
+        "q-bio.NC"
+      ],
+      "abstract": "Grid cells in the medial entorhinal cortex and place cells in the hippocampus together support spatial navigation. The two regions are reciprocally connected, and there is a chicken-and-egg problem for how both arise and reinforce each other during development. Current computational accounts either derive one type from the other or use network dynamics to model the emergence of one type in isolation. We introduce a unified recurrent network model that instantiates Dale's Law (every neuron is either excitatory or inhibitory), and is trained to predict the next sensory observation from masked previous sensory observations and egocentric motion. To our knowledge, this is the first single-objective model in which grid and place cells co-emerge without supervision of either type, or reliance on pre-existing spatial-cell representations. The two kinds of spatial codes coexist across 1,000 different training configurations, with their balance set by the amount of sensory noise and masking. Without retraining, the network qualitatively reproduces experimentally observed grid fragmentation in hairpin mazes, grid merging after wall removal, lattice alignment across connected rooms, locally ordered 3D fields observed in freely flying bats, as well as the developmental order in which place cells precede grid cells. We interpret these results in terms of two complementary encoding pressures within a single sensory-prediction objective: (1) correcting errors or reconstructing missing components of sensory observations, and (2) prediction of the next sensory state during navigation. Our results suggest a circuit-level account of the co-emergence of grid and place cells, and experimentally testable predictions for the two kinds of spatial codes.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "computational neuroscience",
+      "tags": [
+        "theory",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v1"
+    }
+  ],
+  "generated_at": "2026-11-29T03:26:14Z",
+  "generator": "claude-scheduled-task",
+  "notes": "951 papers fetched, 210 read in the first pass, 79 passed and 25 kept."
+}

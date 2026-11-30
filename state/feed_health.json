@@ -180,13 +180,13 @@
  },
  "https://indianexpress.com/section/explained/feed/": {
   "checked": "2026-11-30",
-  "fails": 22,
+  "fails": 24,
   "name": "Indian Express Explained",
   "status": "403"
  },
  "https://indianexpress.com/section/india/feed/": {
   "checked": "2026-11-30",
-  "fails": 22,
+  "fails": 24,
   "name": "Indian Express India",
   "status": "403"
  },
@@ -270,14 +270,14 @@
  "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 53,
+  "items": 55,
   "name": "Google News Science (US)",
   "status": "ok"
  },
  "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 68,
+  "items": 70,
   "name": "Google News Technology",
   "status": "ok"
  },
@@ -340,7 +340,7 @@
  "https://news.google.com/rss/search?q=%28%22economic+history%22+OR+%22earth+science%22+OR+%22international+relations%22+OR+%22technology+policy%22+OR+%22demographics+and+migration%22%29+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 36,
+  "items": 38,
   "name": "Google News: interests 6",
   "status": "ok"
  },
@@ -354,49 +354,49 @@
  "https://news.google.com/rss/search?q=%28%22international+development%22+OR+%22science+and+technology+policy%22%29+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 15,
+  "items": 17,
   "name": "Google News: interests 7",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=%28%22international+development%22+OR+%22science+and+technology+policy%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 14,
+  "items": 18,
   "name": "Google News: interests 7 (US)",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=%28%22large+language+models%22+OR+%22evaluation+methodology%22+OR+%22machine+unlearning%22+OR+%22NLP%22+OR+%22AI+systems%22%29+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 24,
+  "items": 57,
   "name": "Google News: interests 1",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=%28%22large+language+models%22+OR+%22evaluation+methodology%22+OR+%22machine+unlearning%22+OR+%22NLP%22+OR+%22AI+systems%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 57,
+  "items": 56,
   "name": "Google News: interests 1 (US)",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=%28%22learning+theory%22+OR+%22representation+learning%22+OR+%22efficient+AI%22+OR+%22generative+models%22+OR+%22multimodal+AI%22%29+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 7,
+  "items": 6,
   "name": "Google News: interests 2",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=%28%22learning+theory%22+OR+%22representation+learning%22+OR+%22efficient+AI%22+OR+%22generative+models%22+OR+%22multimodal+AI%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 7,
+  "items": 6,
   "name": "Google News: interests 2 (US)",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=%28%22named+CEO%22+OR+%22appointed+CEO%22+OR+%22steps+down+as+CEO%22+OR+%22chief+executive+resigns%22%29+%28bank+OR+tech+OR+global+OR+India%29+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 9,
+  "items": 8,
   "name": "Google News: (\"named CEO\" OR \"appointed CEO\" OR \"steps down as CEO\" OR \"chief executive resigns\") (bank OR tech OR global OR India)",
   "status": "ok"
  },
@@ -431,7 +431,7 @@
  "https://news.google.com/rss/search?q=AI+safety+OR+%22AI+security%22+OR+jailbreak+OR+deepfake+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 42,
+  "items": 55,
   "name": "Google News: AI safety OR \"AI security\" OR jailbreak OR deepfake",
   "status": "ok"
  },
@@ -452,14 +452,14 @@
  "https://news.google.com/rss/search?q=ISRO+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 18,
+  "items": 19,
   "name": "Google News: ISRO",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=India+foreign+policy+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 48,
+  "items": 49,
   "name": "Google News: India foreign policy",
   "status": "ok"
  },
@@ -473,7 +473,7 @@
  "https://news.google.com/rss/search?q=Japan+culture+OR+anime+industry+OR+manga+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 38,
+  "items": 24,
   "name": "Google News: Japan culture OR anime industry OR manga",
   "status": "ok"
  },
@@ -515,7 +515,7 @@
  "https://news.google.com/rss/search?q=Sensex+Nifty+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 49,
+  "items": 51,
   "name": "Google News: Sensex Nifty",
   "status": "ok"
  },
@@ -529,14 +529,14 @@
  "https://news.google.com/rss/search?q=archaeology+discovery+OR+%22ancient%22+excavation+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 12,
+  "items": 13,
   "name": "Google News: archaeology discovery OR \"ancient\" excavation",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=artificial+intelligence+policy+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 20,
+  "items": 45,
   "name": "Google News: artificial intelligence policy",
   "status": "ok"
  },
@@ -564,7 +564,7 @@
  "https://news.google.com/rss/search?q=mathematician+OR+%22maths+prize%22+OR+%22proof%22+mathematics+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 37,
+  "items": 36,
   "name": "Google News: mathematician OR \"maths prize\" OR \"proof\" mathematics",
   "status": "ok"
  },
@@ -578,7 +578,7 @@
  "https://news.google.com/rss/search?q=museum+exhibition+OR+art+auction+OR+artist+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 25,
+  "items": 24,
   "name": "Google News: museum exhibition OR art auction OR artist",
   "status": "ok"
  },
@@ -592,21 +592,21 @@
  "https://news.google.com/rss/search?q=physics+discovery+OR+%22particle+physics%22+OR+%22dark+matter%22+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 17,
+  "items": 16,
   "name": "Google News: physics discovery OR \"particle physics\" OR \"dark matter\"",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=quantum+computing+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 83,
+  "items": 88,
   "name": "Google News: quantum computing",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=renewable+energy+OR+oil+prices+OR+emissions+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 41,
+  "items": 30,
   "name": "Google News: renewable energy OR oil prices OR emissions",
   "status": "ok"
  },
@@ -620,7 +620,7 @@
  "https://news.google.com/rss/search?q=semiconductor+chips+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 42,
+  "items": 56,
   "name": "Google News: semiconductor chips",
   "status": "ok"
  },
@@ -641,7 +641,7 @@
  "https://news.google.com/rss/search?q=startup+funding+OR+acquisition+OR+merger+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-11-30",
   "fails": 0,
-  "items": 56,
+  "items": 28,
   "name": "Google News: startup funding OR acquisition OR merger",
   "status": "ok"
  },
@@ -700,7 +700,7 @@
  },
  "https://old.reddit.com/r/worldnews+geopolitics+science+economics/top/.rss?t=day": {
   "checked": "2026-11-30",
-  "fails": 22,
+  "fails": 24,
   "name": "Reddit world and science",
   "status": "ParseError"
  },

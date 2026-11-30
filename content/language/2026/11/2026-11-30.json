@@ -1,0 +1,125 @@
+{
+  "schema": "language",
+  "date": "2026-11-30",
+  "items": [
+    {
+      "id": "lang-2026-11-30",
+      "language": "japanese",
+      "title": "Asking the price and paying",
+      "theme": "shopping: asking how much, paying by card or cash, the receipt",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "これはいくらですか",
+          "romanization": "kore wa ikura desu ka",
+          "meaning": "how much is this?",
+          "note": "Point at the item as you say it. いくらですか (ikura desu ka) alone also works."
+        },
+        {
+          "text": "500円です",
+          "romanization": "gohyaku en desu",
+          "meaning": "it's 500 yen",
+          "note": "円 (en) means yen. Prices come as a number plus en desu. Numbers get their own pack later."
+        },
+        {
+          "text": "カードで払えますか",
+          "romanization": "kādo de haraemasu ka",
+          "meaning": "can I pay by card?",
+          "note": "で (de) means by or with. You saw it yesterday in hotto de."
+        },
+        {
+          "text": "現金でお願いします",
+          "romanization": "genkin de onegai shimasu",
+          "meaning": "in cash, please",
+          "note": "Cash is still common in small shops in Japan."
+        },
+        {
+          "text": "レシートはいりますか",
+          "romanization": "reshīto wa irimasu ka",
+          "meaning": "do you need a receipt?",
+          "note": "Staff may ask this. Say はい、お願いします (hai, onegai shimasu) for yes."
+        },
+        {
+          "text": "いいえ、大丈夫です",
+          "romanization": "iie, daijōbu desu",
+          "meaning": "no, I'm fine, thank you",
+          "note": "A soft, polite way to say no thanks."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "すみません、これはいくらですか。",
+          "romanization": "Sumimasen, kore wa ikura desu ka.",
+          "meaning": "Excuse me, how much is this?",
+          "note": "You"
+        },
+        {
+          "text": "500円です。",
+          "romanization": "Gohyaku en desu.",
+          "meaning": "It's 500 yen.",
+          "note": "Staff"
+        },
+        {
+          "text": "カードで払えますか。",
+          "romanization": "Kādo de haraemasu ka.",
+          "meaning": "Can I pay by card?",
+          "note": "You"
+        },
+        {
+          "text": "はい、大丈夫です。レシートはいりますか。",
+          "romanization": "Hai, daijōbu desu. Reshīto wa irimasu ka.",
+          "meaning": "Yes, that's fine. Do you need a receipt?",
+          "note": "Staff"
+        },
+        {
+          "text": "いいえ、大丈夫です。",
+          "romanization": "Iie, daijōbu desu.",
+          "meaning": "No, I'm fine, thank you.",
+          "note": "You"
+        },
+        {
+          "text": "ありがとうございました。",
+          "romanization": "Arigatō gozaimashita.",
+          "meaning": "Thank you very much.",
+          "note": "Staff. Shops use the past form when you leave."
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask \"How much is this?\"",
+          "answer": "これはいくらですか。(Kore wa ikura desu ka.)"
+        },
+        {
+          "question": "How would you ask if you can pay by card?",
+          "answer": "カードで払えますか。(Kādo de haraemasu ka.)"
+        },
+        {
+          "question": "Respond to: レシートはいりますか。(Reshīto wa irimasu ka.) You don't need one.",
+          "answer": "いいえ、大丈夫です。(Iie, daijōbu desu.)",
+          "hint": "no + I'm fine"
+        },
+        {
+          "question": "The shop doesn't take cards. How do you say \"in cash, please\"?",
+          "answer": "現金でお願いします。(Genkin de onegai shimasu.)"
+        }
+      ],
+      "say_aloud": "Say this three times, as if you are pointing at something in a shop: すみません、これはいくらですか。(Sumimasen, kore wa ikura desu ka.)",
+      "resource": {
+        "title": "Survival Phrases S2 #17: How much?",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/survival-phrases-s2-17-how-much",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It teaches ikura desu ka and kore wa ikura desu ka. It also shows why the intonation matters. Listen once, then repeat the lines out loud."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-11-30T03:15:29Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Fifth pack. After ordering at a café, it moves to the next step: asking the price and paying. It reuses sumimasen, onegai shimasu and the particle de. The listening link was found by search and opened in this run."
+}

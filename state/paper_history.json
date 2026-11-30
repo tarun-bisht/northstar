@@ -41,6 +41,23 @@
         "useful for your work"
       ]
     },
+    "2609.37693": {
+      "date": "2026-11-30",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
+    "2609.37725": {
+      "date": "2026-11-30",
+      "title": "Context Language Models",
+      "tags": [
+        "new method or architecture",
+        "strong result",
+        "notable researcher"
+      ]
+    },
     "2610.04011": {
       "date": "2026-11-27",
       "title": "Exploration-Preserving Policy Optimization",
@@ -109,12 +126,28 @@
         "new method or architecture"
       ]
     },
+    "2611.03998": {
+      "date": "2026-11-30",
+      "title": "Dory1.0-4B: A Looped Normalized-GPT",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
     "2611.05139": {
       "date": "2026-11-29",
       "title": "Meta$^2$: Precomputing Reusable Knowledge for Online Harness Evolution in Long-Horizon Agents",
       "tags": [
         "useful for your work",
         "new method or architecture"
+      ]
+    },
+    "2611.05266": {
+      "date": "2026-11-30",
+      "title": "Stabilizing On-Policy Targeted Guidance in Agentic Reinforcement Learning",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
       ]
     },
     "2611.05306": {
@@ -174,6 +207,22 @@
         "notable researcher"
       ]
     },
+    "2611.14383": {
+      "date": "2026-11-30",
+      "title": "An Energy-Based Perspective on Machine Learning",
+      "tags": [
+        "survey or tutorial",
+        "theory"
+      ]
+    },
+    "2611.14681": {
+      "date": "2026-11-30",
+      "title": "Together Compiler: Continual Compilation for AI Inference",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ]
+    },
     "2611.17287": {
       "date": "2026-11-27",
       "title": "Negative-Only Policy Optimization for One-Sided Verifiable Rewards",
@@ -189,6 +238,15 @@
         "strong result",
         "useful for your work",
         "notable researcher"
+      ]
+    },
+    "2611.17914": {
+      "date": "2026-11-30",
+      "title": "DOCKET: A Pluralistic Benchmark for Evaluating AI-Assisted Policy Feedback in U.S. Rulemaking",
+      "tags": [
+        "benchmark or dataset",
+        "notable researcher",
+        "worth knowing"
       ]
     },
     "2611.18114": {
@@ -207,12 +265,28 @@
         "notable researcher"
       ]
     },
+    "2611.19800": {
+      "date": "2026-11-30",
+      "title": "Multi-Branch Transformer",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
     "2611.20404": {
       "date": "2026-11-29",
       "title": "Latent Feedback Is a Compute and Data Amplifier",
       "tags": [
         "strong result",
         "new method or architecture"
+      ]
+    },
+    "2611.20844": {
+      "date": "2026-11-30",
+      "title": "DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds",
+      "tags": [
+        "benchmark or dataset",
+        "useful for your work"
       ]
     },
     "2611.21003": {
@@ -1105,6 +1179,166 @@
         "strong result",
         "notable researcher"
       ]
+    },
+    "2611.35055": {
+      "date": "2026-11-30",
+      "title": "Triangles Are All You Need: Subcubic Protein Structure Prediction with TriHyena",
+      "tags": [
+        "new method or architecture",
+        "strong result",
+        "notable researcher"
+      ]
+    },
+    "2611.35314": {
+      "date": "2026-11-30",
+      "title": "ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
+    "2611.35347": {
+      "date": "2026-11-30",
+      "title": "Dynamic Duos for Reliable Test-Time Adaptation: Two Models are Better than One",
+      "tags": [
+        "new method or architecture"
+      ]
+    },
+    "2611.35367": {
+      "date": "2026-11-30",
+      "title": "The Scratchpad Complexity of Autoregressive Multiplication with Hard Attention",
+      "tags": [
+        "theory"
+      ]
+    },
+    "2611.35375": {
+      "date": "2026-11-30",
+      "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "tags": [
+        "worth knowing"
+      ]
+    },
+    "2611.35380": {
+      "date": "2026-11-30",
+      "title": "Knowing Without Naming: Availability Without Accessibility in Language Models, and the Tip-of-the-Tongue Talk That Misses It",
+      "tags": [
+        "worth knowing",
+        "benchmark or dataset"
+      ]
+    },
+    "2611.35388": {
+      "date": "2026-11-30",
+      "title": "Token-Level Credit Assignment via In-Context Value Learning",
+      "tags": [
+        "new method or architecture",
+        "notable researcher",
+        "useful for your work"
+      ]
+    },
+    "2611.35392": {
+      "date": "2026-11-30",
+      "title": "Benchmarking Without Teaching: Unlearnable Robotic Demonstrations for Vision-Language-Action Models",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ]
+    },
+    "2611.35400": {
+      "date": "2026-11-30",
+      "title": "Generalization of Sharpness-Aware Minimization with Interpolating Neural Networks",
+      "tags": [
+        "theory",
+        "useful for your work"
+      ]
+    },
+    "2611.35410": {
+      "date": "2026-11-30",
+      "title": "Limits of Per-Group Privacy Gates for Synthetic Tables: Sample-Size Floors, Pooled Masking, and Three Failed Specifications",
+      "tags": [
+        "useful for your work",
+        "worth knowing"
+      ]
+    },
+    "2611.35443": {
+      "date": "2026-11-30",
+      "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+      "tags": [
+        "new method or architecture",
+        "theory"
+      ]
+    },
+    "2611.35455": {
+      "date": "2026-11-30",
+      "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
+    "2611.35456": {
+      "date": "2026-11-30",
+      "title": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
+    "2611.35466": {
+      "date": "2026-11-30",
+      "title": "Translated Summary Conditioning for Multilingual Large Language Model Pretraining",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ]
+    },
+    "2611.35515": {
+      "date": "2026-11-30",
+      "title": "Concept-Based Adversarial Audio: Query-Free Attacks via CLAP Dependencies",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ]
+    },
+    "2611.35517": {
+      "date": "2026-11-30",
+      "title": "Universal scaling law",
+      "tags": [
+        "theory",
+        "notable researcher",
+        "useful for your work"
+      ]
+    },
+    "2611.35529": {
+      "date": "2026-11-30",
+      "title": "Endogenous Forgetting in RL Post-Training",
+      "tags": [
+        "useful for your work",
+        "worth knowing"
+      ]
+    },
+    "2611.35534": {
+      "date": "2026-11-30",
+      "title": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
+    "2611.35551": {
+      "date": "2026-11-30",
+      "title": "Four Tokens to Find Waldo: Steering Deterministic Visual Search in Frozen VLMs",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
+    "2611.35555": {
+      "date": "2026-11-30",
+      "title": "Where, What, and How to Forget: A Causal-Geometric Framework for Selective Capability Unlearning",
+      "tags": [
+        "useful for your work",
+        "new method or architecture"
+      ]
     }
   },
   "seen": {
@@ -1113,7 +1347,9 @@
     "2310.19780": "2026-11-26",
     "2510.22622": "2026-11-26",
     "2603.14133": "2026-11-26",
+    "2605.05736": "2026-11-30",
     "2606.28990": "2026-11-28",
+    "2609.09306": "2026-11-30",
     "2610.02185": "2026-11-26",
     "2610.06647": "2026-11-26",
     "2610.13438": "2026-11-26",
@@ -1125,6 +1361,7 @@
     "2611.01022": "2026-11-26",
     "2611.02245": "2026-11-28",
     "2611.04061": "2026-11-26",
+    "2611.08449": "2026-11-30",
     "2611.10463": "2026-11-26",
     "2611.10987": "2026-11-26",
     "2611.12164": "2026-11-24",
@@ -1146,6 +1383,7 @@
     "2611.21485": "2026-11-24",
     "2611.21607": "2026-11-29",
     "2611.21791": "2026-11-26",
+    "2611.22055": "2026-11-30",
     "2611.22343": "2026-11-24",
     "2611.22479": "2026-11-24",
     "2611.22495": "2026-11-24",
@@ -1162,6 +1400,7 @@
     "2611.24193": "2026-11-24",
     "2611.24249": "2026-11-24",
     "2611.24636": "2026-11-24",
+    "2611.24738": "2026-11-30",
     "2611.24809": "2026-11-24",
     "2611.25005": "2026-11-24",
     "2611.25140": "2026-11-26",
@@ -2945,6 +3184,7 @@
     "2611.31094": "2026-11-24",
     "2611.31095": "2026-11-24",
     "2611.31096": "2026-11-24",
+    "2611.31098": "2026-11-30",
     "2611.31099": "2026-11-24",
     "2611.31101": "2026-11-24",
     "2611.31105": "2026-11-24",
@@ -2969,6 +3209,7 @@
     "2611.31143": "2026-11-24",
     "2611.31149": "2026-11-24",
     "2611.31154": "2026-11-24",
+    "2611.31155": "2026-11-30",
     "2611.31156": "2026-11-24",
     "2611.31160": "2026-11-24",
     "2611.31161": "2026-11-24",
@@ -2985,6 +3226,7 @@
     "2611.31185": "2026-11-24",
     "2611.31190": "2026-11-24",
     "2611.31194": "2026-11-24",
+    "2611.31195": "2026-11-30",
     "2611.31198": "2026-11-24",
     "2611.31201": "2026-11-24",
     "2611.31202": "2026-11-24",
@@ -3532,12 +3774,14 @@
     "2611.33261": "2026-11-26",
     "2611.33263": "2026-11-26",
     "2611.33268": "2026-11-26",
+    "2611.33287": "2026-11-30",
     "2611.33303": "2026-11-26",
     "2611.33304": "2026-11-26",
     "2611.33307": "2026-11-26",
     "2611.33309": "2026-11-26",
     "2611.33314": "2026-11-26",
     "2611.33316": "2026-11-26",
+    "2611.33317": "2026-11-30",
     "2611.33318": "2026-11-26",
     "2611.33322": "2026-11-28",
     "2611.33323": "2026-11-26",
@@ -3547,6 +3791,7 @@
     "2611.33335": "2026-11-26",
     "2611.33336": "2026-11-26",
     "2611.33339": "2026-11-26",
+    "2611.33340": "2026-11-30",
     "2611.33344": "2026-11-26",
     "2611.33346": "2026-11-26",
     "2611.33350": "2026-11-26",
@@ -3602,6 +3847,7 @@
     "2611.33513": "2026-11-26",
     "2611.33515": "2026-11-26",
     "2611.33532": "2026-11-26",
+    "2611.33538": "2026-11-30",
     "2611.33542": "2026-11-26",
     "2611.33549": "2026-11-26",
     "2611.33555": "2026-11-28",
@@ -3721,6 +3967,7 @@
     "2611.33973": "2026-11-27",
     "2611.33981": "2026-11-28",
     "2611.33982": "2026-11-29",
+    "2611.33984": "2026-11-30",
     "2611.33985": "2026-11-29",
     "2611.33990": "2026-11-27",
     "2611.33991": "2026-11-27",
@@ -3753,8 +4000,10 @@
     "2611.34106": "2026-11-27",
     "2611.34112": "2026-11-27",
     "2611.34115": "2026-11-28",
+    "2611.34118": "2026-11-30",
     "2611.34121": "2026-11-27",
     "2611.34122": "2026-11-29",
+    "2611.34124": "2026-11-30",
     "2611.34126": "2026-11-27",
     "2611.34128": "2026-11-29",
     "2611.34130": "2026-11-27",
@@ -3766,6 +4015,7 @@
     "2611.34148": "2026-11-27",
     "2611.34152": "2026-11-27",
     "2611.34163": "2026-11-28",
+    "2611.34172": "2026-11-30",
     "2611.34179": "2026-11-28",
     "2611.34181": "2026-11-27",
     "2611.34183": "2026-11-27",
@@ -3807,6 +4057,7 @@
     "2611.34398": "2026-11-27",
     "2611.34402": "2026-11-27",
     "2611.34403": "2026-11-28",
+    "2611.34405": "2026-11-30",
     "2611.34407": "2026-11-28",
     "2611.34418": "2026-11-29",
     "2611.34419": "2026-11-28",
@@ -3853,10 +4104,12 @@
     "2611.34644": "2026-11-29",
     "2611.34646": "2026-11-27",
     "2611.34657": "2026-11-27",
+    "2611.34664": "2026-11-30",
     "2611.34667": "2026-11-29",
     "2611.34671": "2026-11-27",
     "2611.34675": "2026-11-27",
     "2611.34681": "2026-11-27",
+    "2611.34682": "2026-11-30",
     "2611.34690": "2026-11-29",
     "2611.34693": "2026-11-27",
     "2611.34698": "2026-11-29",
@@ -3873,6 +4126,7 @@
     "2611.34782": "2026-11-27",
     "2611.34795": "2026-11-29",
     "2611.34805": "2026-11-27",
+    "2611.34811": "2026-11-30",
     "2611.34819": "2026-11-28",
     "2611.34823": "2026-11-27",
     "2611.34825": "2026-11-27",
@@ -3880,19 +4134,23 @@
     "2611.34839": "2026-11-27",
     "2611.34840": "2026-11-27",
     "2611.34841": "2026-11-28",
+    "2611.34845": "2026-11-30",
     "2611.34849": "2026-11-27",
     "2611.34852": "2026-11-27",
     "2611.34862": "2026-11-27",
     "2611.34863": "2026-11-28",
+    "2611.34872": "2026-11-30",
     "2611.34876": "2026-11-29",
     "2611.34877": "2026-11-28",
     "2611.34894": "2026-11-28",
     "2611.34899": "2026-11-28",
     "2611.34903": "2026-11-27",
+    "2611.34909": "2026-11-30",
     "2611.34911": "2026-11-27",
     "2611.34912": "2026-11-27",
     "2611.34914": "2026-11-27",
     "2611.34920": "2026-11-27",
+    "2611.34921": "2026-11-30",
     "2611.34924": "2026-11-27",
     "2611.34928": "2026-11-27",
     "2611.34929": "2026-11-28",
@@ -3900,6 +4158,18 @@
     "2611.34931": "2026-11-28",
     "2611.34935": "2026-11-27",
     "2611.34943": "2026-11-27",
-    "2611.34944": "2026-11-29"
+    "2611.34944": "2026-11-29",
+    "2611.35411": "2026-11-30",
+    "2611.35414": "2026-11-30",
+    "2611.35415": "2026-11-30",
+    "2611.35437": "2026-11-30",
+    "2611.35494": "2026-11-30",
+    "2611.35495": "2026-11-30",
+    "2611.35519": "2026-11-30",
+    "2611.35544": "2026-11-30",
+    "2611.35545": "2026-11-30",
+    "2611.35547": "2026-11-30",
+    "2611.35669": "2026-11-30",
+    "2611.35690": "2026-11-30"
   }
 }

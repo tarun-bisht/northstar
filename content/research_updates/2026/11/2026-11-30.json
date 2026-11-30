@@ -1,0 +1,166 @@
+{
+  "schema": "research_updates",
+  "date": "2026-11-30",
+  "items": [
+    {
+      "id": "ru-2026-11-30-swiss-agent-attacks",
+      "priority": "top",
+      "kind": "other",
+      "title": "Switzerland confirms break-ins by AI agents",
+      "what_happened": "Switzerland's cyber agency confirmed five attacks using AI agents, and four broke into systems. Three targeted critical infrastructure, with no major disruption reported.",
+      "why_it_matters": "These are officially confirmed real cases of agents used for intrusion, not a lab test.",
+      "what_to_watch": "A technical write-up showing how autonomous the agents were and how they got in.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+        "type": "news"
+      },
+      "published": "2026-11-27",
+      "research_area": "AI security",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "The report does not say how the breaches happened or who was behind them.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-11-30-theorizer-asta",
+      "priority": "top",
+      "kind": "tool",
+      "title": "Ai2 brings its Theorizer agent to Asta",
+      "what_happened": "Ai2 added Theorizer to Asta. It connects scientific literature to proposed explanations that researchers can examine and test.",
+      "why_it_matters": "It may help turn a pile of papers into testable research ideas.",
+      "what_to_watch": "Whether its proposed explanations are new and hold up when tested.",
+      "source": {
+        "name": "Ai2",
+        "url": "https://allenai.org/blog/theorizer-in-asta",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "AI for research",
+      "dimensions": [
+        "research"
+      ],
+      "overview": true
+    },
+    {
+      "id": "ru-2026-11-30-toyblocks",
+      "priority": "top",
+      "kind": "benchmark",
+      "title": "ToyBlocks: a controlled world for testing robot learning",
+      "what_happened": "Ai2 released ToyBlocks, an open tabletop simulator. It generates block tasks and demonstrations, then tests policies on unseen scenes with automatic success scoring.",
+      "why_it_matters": "Controlled tasks make it easier to find why a robot policy fails.",
+      "what_to_watch": "Whether findings from the simulator carry over to real robots.",
+      "source": {
+        "name": "ToyBlocks README",
+        "url": "https://raw.githubusercontent.com/allenai/ToyBlocks/main/README.md",
+        "type": "github"
+      },
+      "published": "2026-11-30",
+      "research_area": "robot learning and evaluation",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-11-30-neuralgcm-plus",
+      "priority": "top",
+      "kind": "lab_announcement",
+      "title": "Ai2 and Google work on a new climate model",
+      "what_happened": "Ai2 says it is developing NeuralGCM+, with Google.org funding and technical support from Google Research.",
+      "why_it_matters": "It is a notable effort to combine machine learning with climate modelling.",
+      "what_to_watch": "Released code and tests against established climate models.",
+      "source": {
+        "name": "Ai2",
+        "url": "https://allenai.org/blog/google-climate-partnership",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "AI for science",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-11-30-messages-api-rust",
+      "priority": "more",
+      "kind": "resource",
+      "title": "Anthropic describes moving its Messages API to Rust",
+      "what_happened": "Anthropic published an account of how it migrated its Messages API from Python to Rust.",
+      "why_it_matters": "It is a first-hand case study of rewriting a large model serving system.",
+      "what_to_watch": "How much of the gain came from Rust and how much from the redesign.",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-25",
+      "research_area": "AI systems",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-11-30-coding-data-market",
+      "priority": "more",
+      "kind": "resource",
+      "title": "A look at how labs buy coding training data",
+      "what_happened": "Latent Space interviewed G2i's founder about how frontier labs buy training data, including pricing for exclusive versus shared data.",
+      "why_it_matters": "Data supply shapes what coding models learn, and is rarely discussed in the open.",
+      "what_to_watch": "Whether labs or vendors publish more about data quality.",
+      "source": {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+        "type": "podcast"
+      },
+      "published": "2026-11-27",
+      "research_area": "data-centric AI",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "This is one vendor's view."
+    },
+    {
+      "id": "ru-2026-11-30-code-driven-illustrations",
+      "priority": "more",
+      "kind": "researcher_post",
+      "title": "Simon Willison: drawing with code beats image models for editing",
+      "what_happened": "Willison notes that recent language models are much better at visual design. Their code-based images can be edited precisely.",
+      "why_it_matters": "It suggests a practical way to make editable figures and diagrams.",
+      "what_to_watch": "Whether models can check and fix their own visual mistakes.",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "type": "researcher_blog"
+      },
+      "published": "2026-11-28",
+      "research_area": "multimodal AI",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Based on his own informal tries."
+    },
+    {
+      "id": "ru-2026-11-30-geospatial-partnership",
+      "priority": "more",
+      "kind": "lab_announcement",
+      "title": "Ai2 and Taylor Geospatial team up on geospatial AI",
+      "what_happened": "The two groups are partnering to make geospatial AI easier to compare, run and build on.",
+      "why_it_matters": "Shared ways to compare models could make this area more reproducible.",
+      "what_to_watch": "Published benchmarks or tools from the partnership.",
+      "source": {
+        "name": "Ai2",
+        "url": "https://allenai.org/blog/taylor-geospatial-partnership",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "geospatial AI",
+      "dimensions": [
+        "research"
+      ]
+    }
+  ],
+  "generated_at": "2026-11-30T03:15:48Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Ran 5 targeted X and LinkedIn searches and none gave a confirmable post. Items without enough detail to summarise were left out. Hugging Face trending and podcast data were last fetched on 29 November. The Gradient Podcast, LangChain Blog, EleutherAI Blog and two Reddit feeds were unavailable."
+}

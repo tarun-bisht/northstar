@@ -1,0 +1,877 @@
+{
+  "schema": "world",
+  "date": "2026-11-30",
+  "items": [
+    {
+      "id": "world-2026-11-30-delimitation-dmk",
+      "title": "DMK backs delimitation bill as Parliament takes it up",
+      "section": "india",
+      "topic": "politics",
+      "regions": [
+        "India"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The DMK says it has no option but to support the bill. The constitutional amendment is likely to be tabled today.",
+      "confirmed_facts": [
+        "The Hindu says the DMK has 22 Lok Sabha and eight Rajya Sabha members.",
+        "Government sources claim at least 371 votes in favour."
+      ],
+      "why_it_matters": "A large southern party's support makes a two-thirds majority much more likely.",
+      "context": "A similar bill failed in April. The DMK says its aim is to protect Tamil Nadu's seats.",
+      "what_to_watch": "The tabling, the vote count, and what the other opposition parties decide this morning.",
+      "uncertainty": "The 371 figure is the government's own claim. No vote has happened yet.",
+      "lesson": {
+        "concept": "Floor arithmetic",
+        "explanation": "A constitutional amendment usually needs two thirds of members voting. That makes the bar move with attendance. A party that votes against raises the bar more than one that stays away. So whether a party opposes or abstains can decide the result."
+      },
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/india-blocs-outreach-fails-stalin-says-dmk-has-no-option-but-to-support-delimitation-bill/article71757894.ece",
+          "type": "news",
+          "published": "2026-11-29"
+        },
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
+          "type": "news",
+          "published": "2026-11-29"
+        }
+      ],
+      "published": "2026-11-29",
+      "follows_up": "world-2026-11-29-delimitation-president-college"
+    },
+    {
+      "id": "world-2026-11-30-deepwater-oil-blocks",
+      "title": "India eases rules to draw bidders for deepwater oil blocks",
+      "section": "india",
+      "topic": "energy",
+      "regions": [
+        "India"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "India relaxed financial and technical conditions for 18 unsold deepwater and ultra-deepwater oil and gas blocks. The bidding deadline moved to December 17.",
+      "confirmed_facts": [
+        "18 blocks had found no buyer.",
+        "The aim is to attract global firms with deepwater drilling skills."
+      ],
+      "why_it_matters": "More domestic output could slowly reduce India's dependence on imported oil.",
+      "context": "Deepwater drilling is costly and risky, so few companies can do it.",
+      "what_to_watch": "Whether major global companies bid by December 17.",
+      "uncertainty": "Easier rules do not guarantee bids or discoveries.",
+      "lesson": {
+        "concept": "Exploration risk",
+        "explanation": "A company pays to survey and drill before knowing if oil is there. In deep water each well is very expensive. Governments attract bidders by lowering entry conditions or sharing more of the reward. Even a good find can take years to produce."
+      },
+      "sources": [
+        {
+          "name": "Mint Economy",
+          "url": "https://www.livemint.com/economy/india-eases-deepwater-oil-block-bidding-rules-extends-deadline-to-attract-global-energy-majors-11795948161685.html",
+          "type": "news",
+          "published": "2026-11-29"
+        }
+      ],
+      "published": "2026-11-29"
+    },
+    {
+      "id": "world-2026-11-30-markets-fpi-november",
+      "title": "Foreign investors poured a record sum into Indian shares in November",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Foreign portfolio investors put Rs 1.54 lakh crore into Indian equities in November, the Economic Times reports. The Nifty closed Friday at 25,607.2.",
+      "confirmed_facts": [
+        "Earlier months had outflows of more than Rs 1 lakh crore.",
+        "Mint says markets are heading for their best month in six years."
+      ],
+      "why_it_matters": "Big foreign flows lift share prices and support the rupee, but they can reverse quickly.",
+      "context": "The report credits strong company earnings and shifts linked to AI stocks.",
+      "what_to_watch": "Today's growth data and the RBI rate decision this week.",
+      "uncertainty": "The month had one trading day left when this was reported.",
+      "lesson": {
+        "concept": "Hot money",
+        "explanation": "Portfolio investors buy shares and bonds that they can sell in a day. Money coming in raises demand for rupees. Money leaving does the reverse. Factories and other direct investments are much harder to pull out."
+      },
+      "sources": [
+        {
+          "name": "Economic Times  Markets",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms",
+          "type": "news",
+          "published": "2026-11-29"
+        },
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/indian-shares-may-open-higher-as-markets-head-for-best-month-in-six-years-11796005548734.html",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-29"
+    },
+    {
+      "id": "world-2026-11-30-boj-rate-signal",
+      "title": "Japan's central bank chief signals a December rate rise",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "Japan"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Comments by Bank of Japan Governor Kazuo Ueda pointed to a possible rate rise next month. Japan's 10-year bond yield climbed to 2.69%.",
+      "confirmed_facts": [
+        "The 10-year yield rose 5 basis points on Monday.",
+        "The 30-year yield reached 3.890%."
+      ],
+      "why_it_matters": "Japanese money is invested across the world, so higher rates at home can pull some of it back.",
+      "context": "Japan kept interest rates near zero for many years.",
+      "what_to_watch": "The December policy meeting.",
+      "uncertainty": "A signal is not a decision.",
+      "lesson": {
+        "concept": "The carry trade",
+        "explanation": "Investors borrow where rates are low and invest where returns are higher. Japan was long a favourite place to borrow. If Japanese rates rise or the yen strengthens, the trade earns less. Investors may then sell assets elsewhere to repay."
+      },
+      "sources": [
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/japans-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/articleshow/136279207.cms",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-30"
+    },
+    {
+      "id": "world-2026-11-30-spain-right-majority",
+      "title": "Spain's right wins a majority, ending the Sanchez era",
+      "section": "leadership",
+      "topic": "politics",
+      "regions": [
+        "Europe",
+        "Spain"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The conservative People's Party and the far-right Vox won enough seats to form a government. Prime Minister Pedro Sanchez is out after eight years.",
+      "confirmed_facts": [
+        "Sanchez called the vote in October after his housing legislation was torpedoed.",
+        "Alberto Nunez Feijoo leads the People's Party."
+      ],
+      "why_it_matters": "The far right looks set to enter a Spanish government for the first time since the Franco dictatorship.",
+      "context": "Sanchez had framed the election as a choice between progressive and reactionary forces.",
+      "what_to_watch": "Coalition terms between the two parties and the vote to install a prime minister.",
+      "uncertainty": "The government's make-up is not agreed yet.",
+      "lesson": {
+        "concept": "Snap elections",
+        "explanation": "A prime minister may call an early election to seek a stronger mandate. The gamble works only if voters share the leader's framing of the choice. It can also hand rivals their opening sooner. Sanchez's bet did not pay off."
+      },
+      "sources": [
+        {
+          "name": "The Guardian  World",
+          "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+          "type": "news",
+          "published": "2026-11-29"
+        },
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-29",
+      "follows_up": "world-2026-11-29-spain-snap-election"
+    },
+    {
+      "id": "world-2026-11-30-kim-china-visit",
+      "title": "Kim Jong Un to make a state visit to China",
+      "section": "geopolitics",
+      "topic": "international_relations",
+      "regions": [
+        "East Asia",
+        "China",
+        "North Korea"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "State media say North Korea's leader will visit China at Xi Jinping's invitation.",
+      "confirmed_facts": [
+        "It is a state visit.",
+        "The announcement came from state media."
+      ],
+      "why_it_matters": "China is North Korea's main economic partner, so the visit may shape security on the Korean peninsula.",
+      "context": "Xi visited North Korea in June.",
+      "what_to_watch": "What the two sides announce on trade, security and nuclear weapons.",
+      "uncertainty": "The agenda is not known.",
+      "lesson": {
+        "concept": "Buffer states",
+        "explanation": "A large power may support a difficult neighbour because the alternative looks worse. China does not want a collapse or a rival army on its border. This gives the smaller state room to bargain. It can also court a second patron to gain more."
+      },
+      "sources": [
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "The Star",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/06/05/china039s-xi-to-visit-north-korea-in-push-for-deeper-ties",
+          "type": "news",
+          "published": "2026-06-05"
+        }
+      ],
+      "published": "2026-11-30"
+    },
+    {
+      "id": "world-2026-11-30-duterte-icc-trial",
+      "title": "Duterte goes on trial at the International Criminal Court",
+      "section": "geopolitics",
+      "topic": "international_relations",
+      "regions": [
+        "Southeast Asia",
+        "Philippines"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The former Philippine president faces crimes against humanity charges over his war on drugs. The trial opens in The Hague today.",
+      "confirmed_facts": [
+        "The Guardian says he is the first Asian leader to be tried at the court.",
+        "He is 81 and was arrested in Manila last year."
+      ],
+      "why_it_matters": "It tests whether an international court can hold a former head of state to account.",
+      "context": "The anti-drug campaign killed thousands of people. The US has been stepping up pressure on the court.",
+      "what_to_watch": "The opening statements and any dispute about his health.",
+      "uncertainty": "The charges are not proven.",
+      "lesson": {
+        "concept": "Complementarity",
+        "explanation": "The International Criminal Court is meant as a last resort. It acts when a country cannot or will not prosecute serious crimes itself. It has no police of its own. It depends on states to arrest and hand over suspects."
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+          "type": "news",
+          "published": "2026-11-29"
+        },
+        {
+          "name": "ICC",
+          "url": "https://www.icc-cpi.int/news/duterte-case-trial-open-30-november-2026",
+          "type": "news",
+          "published": "2026-05-27"
+        }
+      ],
+      "published": "2026-11-29"
+    },
+    {
+      "id": "world-2026-11-30-hormuz-third-tanker",
+      "title": "Iran says a third tanker has hit a mine near Hormuz",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Middle East"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz.",
+      "confirmed_facts": [
+        "The claim comes from Iran's Revolutionary Guard.",
+        "Shipping traffic remains below prewar levels."
+      ],
+      "why_it_matters": "Each new strike adds risk to a route that carries much of the Gulf's oil, which India relies on.",
+      "context": "Iran's foreign minister says there is nothing new in talks with the US.",
+      "what_to_watch": "Independent confirmation, oil prices and any move in talks.",
+      "uncertainty": "The strikes have not been independently verified here.",
+      "lesson": {
+        "concept": "War-risk insurance",
+        "explanation": "Ships need extra cover to enter dangerous waters. Insurers raise the price or refuse when attacks increase. A route can then be open on paper but too costly to use. That cost reaches buyers through freight and oil prices."
+      },
+      "sources": [
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "Bernama",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RQ0hiUnl0dnhGRWJBVHRyanhfQkxMWlN0d09Uc1ZZVEhvMEJEUGwxS2ZKXzV6MnZiSVJDbERMVFBlSWtwLVZ4dDAzNy0zSVhycTBBV3JNZlU2UkFENUpYa3J3?oc=5",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-30",
+      "follows_up": "world-2026-11-29-hormuz-mine"
+    },
+    {
+      "id": "world-2026-11-30-myanmar-raids-toll",
+      "title": "Death toll from Myanmar air raids rises to at least 70",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Southeast Asia",
+        "Myanmar"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Al Jazeera reports at least 70 civilians, including children, killed in military air raids. Earlier reports put Saturday's toll at 30 or more.",
+      "confirmed_facts": [
+        "A wedding venue and a market were among places hit.",
+        "Nationalists led by monks protested against the UN court's genocide ruling."
+      ],
+      "why_it_matters": "The bombing has mounted in the week after the court found the state had committed genocide.",
+      "context": "Myanmar has been in civil war since the military took power in 2021.",
+      "what_to_watch": "Regional and UN responses.",
+      "uncertainty": "Tolls rest on witnesses and local accounts that are hard to check.",
+      "lesson": {
+        "concept": "Why air power matters in civil wars",
+        "explanation": "An army that controls the sky can strike areas it cannot hold on the ground. Rebel groups usually have little defence against aircraft. Civilians bear much of the harm. Supplies of aircraft and fuel therefore matter a great deal."
+      },
+      "sources": [
+        {
+          "name": "Al  Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa2djNTYtMXRmUUthbEw3cVBudF9ldTVzVDAwOVE0MDZpRHpfMkRQNWtjTGpVNkg1S0NLZTkybmp4Wk5HY1RsempKSnJMRFhyN2FzQzU3bi1WR2gxX3dFdXMxWk45a19FaHczRVJGUzRlaVItRFRhUnBaTUlVUm14MmlBclM2U3ZjdTJhUWdieDBCaTN3dGYyXzdaTWZRUzJYVk1GeTNsYzTSAa4BQVVfeXFMT0VSZFhtQm0zYmdkQmJJdFBuc0cyQTNwRHJYaGt4VFlvM2FYbXp4WUl2RE1qUHRCZ1VfRllMbFQzZDNmaGlrRnY2ZWxyWU44ZndtTFhSb0tncVoxOVFOUnhuYzBOUGlMM210enZEazNDOFEtQ3BsaTl6eWdoM1ZYcEhTcTY5RXlYY0FHQnZ1RUZiN0w0NGJ2THg0blVraWVXenVYaldHcU1wTTB6MDd3?oc=5",
+          "type": "news",
+          "published": "2026-11-29"
+        },
+        {
+          "name": "The Guardian  World",
+          "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+          "type": "news",
+          "published": "2026-11-28"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-29",
+      "follows_up": "world-2026-11-29-myanmar-airstrikes"
+    },
+    {
+      "id": "world-2026-11-30-datacentre-power-bnef",
+      "title": "Data centre power use could almost quadruple by 2035",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "Global",
+        "India"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "A BloombergNEF report forecasts data centres using 2,354 TWh a year by 2035. India's use would rise from 11 TWh in 2025 to 91 TWh.",
+      "confirmed_facts": [
+        "That would be about 7% of world electricity.",
+        "The report expects existing coal plants to supply much of India's extra near-term power."
+      ],
+      "why_it_matters": "The growth of AI is becoming a question of grids and emissions, not only chips.",
+      "context": "Many US projects plan their own gas plants while waiting for grid connections.",
+      "what_to_watch": "Grid policies in India and other fast-growing markets.",
+      "uncertainty": "These are forecasts. Announced projects may never be built.",
+      "lesson": {
+        "concept": "Fossil lock-in",
+        "explanation": "A power plant is built to run for decades. One meant as a stopgap can keep running because it is already paid for. Early choices therefore shape emissions for a long time. Faster grid connections reduce the need for stopgaps."
+      },
+      "sources": [
+        {
+          "name": "Green Building Africa",
+          "url": "https://www.greenbuildingafrica.co.za/data-centre-power-demand-set-to-almost-quadruple-by-2035-raising-emissions-risks/",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-30"
+    },
+    {
+      "id": "world-2026-11-30-college-board-ai-attack",
+      "title": "College Board suspects AI tools were used to attack its accounts",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "United States"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The body that runs the SAT says attackers hit systems for creating accounts and filing a financial aid form. It believes AI tools were used.",
+      "confirmed_facts": [
+        "The CSS Profile form is used by many colleges to award aid.",
+        "The College Board is still investigating."
+      ],
+      "why_it_matters": "It adds to signs that automated tools are being used against services holding personal data.",
+      "context": "Switzerland recently reported attacks that used AI agents.",
+      "what_to_watch": "How many people were affected and how the attackers got in.",
+      "uncertainty": "The method and scale have not been disclosed in the report read.",
+      "lesson": {
+        "concept": "Automated account attacks",
+        "explanation": "Attackers can use software to try many sign-ups or logins at once. AI tools can help them adapt when a defence blocks one approach. Services respond with rate limits and extra checks. Unique passwords limit the damage for users."
+      },
+      "sources": [
+        {
+          "name": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/policy/education/4816974/college-board-investigate-ai-cyberattack/",
+          "type": "news",
+          "published": "2026-11-28"
+        }
+      ],
+      "published": "2026-11-28"
+    },
+    {
+      "id": "world-2026-11-30-dreadd-human-trial",
+      "title": "China tests a drug-switchable gene therapy on the human brain",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "China"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Researchers added a gene to a small brain area so that those neurons respond to the drug clozapine. In three people with epilepsy, seizures fell by 92.6% on average.",
+      "confirmed_facts": [
+        "The results appeared in the New England Journal of Medicine on November 4.",
+        "No serious side effects were seen in the short follow-up."
+      ],
+      "why_it_matters": "A tool long used to study animal brains is now being tried as a treatment.",
+      "context": "The method is called chemogenetics, and its engineered receptors are known as DREADDs.",
+      "what_to_watch": "Larger controlled trials and longer follow-up.",
+      "uncertainty": "Three patients, no control group and about two months of results. Long-term clozapine use carries risks.",
+      "lesson": {
+        "concept": "Chemogenetics",
+        "explanation": "A harmless virus delivers a gene to chosen brain cells. The gene makes a receptor that reacts to a particular drug. Taking the drug then turns those cells' activity up or down. Cells without the receptor are largely not the target."
+      },
+      "sources": [
+        {
+          "name": "ThePrint",
+          "url": "https://theprint.in/feature/china-researchers-use-gene-therapy-to-reduce-epileptic-seizures-by-92-6-in-three-patients/3094051/",
+          "type": "news",
+          "published": "2026-11-09"
+        },
+        {
+          "name": "The Hindu Sci-Tech",
+          "url": "https://www.thehindu.com/sci-tech/science/dreadd-chinese-scientists-have-started-testing-daring-brain-therapy/article71757188.ece",
+          "type": "news",
+          "published": "2026-11-29"
+        }
+      ],
+      "published": "2026-11-09"
+    },
+    {
+      "id": "world-2026-11-30-ebola-6000-deaths",
+      "title": "Ebola deaths in Congo pass 6,000",
+      "section": "health",
+      "topic": "health",
+      "regions": [
+        "Africa",
+        "DR Congo"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Al Jazeera reports more than 6,000 deaths in the country's worst Ebola outbreak.",
+      "confirmed_facts": [
+        "On November 11 the reported toll was 5,387 deaths.",
+        "The case count had passed 12,000 last week."
+      ],
+      "why_it_matters": "Hundreds more people have died within weeks, so the outbreak is not yet under control.",
+      "context": "Fighting has been disrupting care.",
+      "what_to_watch": "Weekly case trends and access for health teams.",
+      "uncertainty": "Counts in conflict areas are likely to be incomplete.",
+      "lesson": {
+        "concept": "Contact tracing",
+        "explanation": "Health workers list everyone who touched a sick person. They check those people daily through the incubation period. Anyone who falls ill is isolated early. The chain breaks only if most contacts are found, which conflict makes hard."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHljMnhuQ0ptNm9DYnUxbGg2Um1jZGFXSkM0SVhsVF9QbjJaMG1DQnkwdEVvdGZXOHFQaGcyNU11Y0psXzVoWXdDRkJFX2tPNGg5RXBVdVVzZ0pCN3RqRWJ2dVdqUGNfOWxMNWFaeXk2STdVbngyMGhtVEtkTWNlSnptVTlrWEp2VHdDeHEwS3M0TV9icTcyazU2TdIBoAFBVV95cUxObU1URjF3Uko3SEpJV1d4OFNqQTJLejJSSjZ4SWtYQWEyNmExQW5SZkVZREUtWXFNRWhlMXg2SDBweXZFNU9jdUQxVEYxck1VOTFsc29PQzd4U2U5aEFLT0owYmtRN1JFbGZUVTVqdnBXMkwtSXNDeHdyaHpVYUlJU1lXblZrNVY3SzlEOGd0TTkwSFNrTGhSZWVWdVJ3UXMx?oc=5",
+          "type": "news",
+          "published": "2026-11-29"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/11/11/ebola-cases-in-dr-congo-pass-11000-with-5387-deaths",
+          "type": "news",
+          "published": "2026-11-11"
+        }
+      ],
+      "published": "2026-11-29",
+      "follows_up": "world-2026-11-27-ebola-12000"
+    },
+    {
+      "id": "world-2026-11-30-peru-ecuador-el-nino",
+      "title": "El Nino floods spread across Peru and Ecuador",
+      "section": "climate_energy",
+      "topic": "disaster",
+      "regions": [
+        "South America",
+        "Peru",
+        "Ecuador"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Rivers overflowed in northern Peru and coastal Ecuador after weeks of downpours, forcing rescues and evacuations.",
+      "confirmed_facts": [
+        "At least 34 people have died in Ecuador.",
+        "Forecasters warn of more rain."
+      ],
+      "why_it_matters": "A strong El Nino shifts rain patterns worldwide, including over India.",
+      "context": "The Guardian describes this El Nino as particularly powerful.",
+      "what_to_watch": "Further rain and the strength of El Nino in coming months.",
+      "uncertainty": "Damage and casualty figures may change.",
+      "lesson": {
+        "concept": "El Nino",
+        "explanation": "Trade winds usually push warm water west across the Pacific. In an El Nino they weaken and the warm water spreads east. Rising warm moist air then brings heavy rain to the coasts of Peru and Ecuador. Other regions can turn drier."
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+          "type": "news",
+          "published": "2026-11-28"
+        }
+      ],
+      "published": "2026-11-28"
+    },
+    {
+      "id": "world-2026-11-30-england-media-literacy",
+      "title": "England plans to teach children to spot misinformation from age five",
+      "section": "society",
+      "topic": "society",
+      "regions": [
+        "Europe",
+        "United Kingdom"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "A curriculum overhaul to be announced today adds media literacy and digital skills. It also gives vocational and creative subjects new priority.",
+      "confirmed_facts": [
+        "Children as young as five will learn to create digital content.",
+        "The government wants parity between academic and technical education."
+      ],
+      "why_it_matters": "Schools are being asked to prepare pupils for a flood of online and AI-made content.",
+      "context": "The plan was previewed before its formal announcement.",
+      "what_to_watch": "The detail of the new curriculum and teacher training.",
+      "uncertainty": "The effect will depend on classroom time and teachers.",
+      "lesson": {
+        "concept": "Lateral reading",
+        "explanation": "Fact checkers do not judge a page only by how it looks. They open other tabs and check who is behind it. They look for what independent sources say. This habit can be taught and practised."
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-30"
+    },
+    {
+      "id": "world-2026-11-30-explainer-ice-loss",
+      "title": "Explainer: why ice will keep melting even at net zero",
+      "section": "explainers",
+      "topic": "climate",
+      "regions": [
+        "Global"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Scientists writing in The Conversation warn that some ice loss may be irreversible as warming overshoots 1.5C.",
+      "confirmed_facts": [
+        "The authors say rapid emissions cuts can still preserve parts of the frozen world.",
+        "Cuts can also limit future sea level rise."
+      ],
+      "why_it_matters": "Glaciers feed rivers, including in South Asia, and ice sheets set sea levels.",
+      "context": "Net zero means adding no more greenhouse gas than is removed.",
+      "what_to_watch": "Emissions trends after COP31 ended without a deal.",
+      "uncertainty": "Timing and size of future ice loss remain uncertain.",
+      "lesson": {
+        "concept": "Slow systems",
+        "explanation": "Ice sheets respond to warming over decades to centuries. Stopping the rise in temperature does not instantly stop the melting. The ice is still adjusting to heat already there. Lower peak warming means less is lost."
+      },
+      "sources": [
+        {
+          "name": "The Conversation  (Australia)",
+          "url": "https://theconversation.com/the-worlds-ice-is-in-real-peril-from-climate-change-and-will-keep-melting-even-if-we-reach-net-zero-297062",
+          "type": "news",
+          "published": "2026-11-27"
+        }
+      ],
+      "published": "2026-11-27",
+      "analysis": "The authors argue that how far and how long warming overshoots still matters a great deal."
+    },
+    {
+      "id": "world-2026-11-30-explainer-gambia-election",
+      "title": "Explainer: what is at stake in The Gambia's election",
+      "section": "explainers",
+      "topic": "politics",
+      "regions": [
+        "Africa",
+        "Gambia"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Gambians vote on December 5. President Adama Barrow seeks a third term against eight other candidates.",
+      "confirmed_facts": [
+        "Ousainu Darboe is widely expected to be the main challenger.",
+        "Power cuts prompted protests in September."
+      ],
+      "why_it_matters": "It is a test of democratic habits in a country that ended long one-man rule through the ballot.",
+      "context": "Barrow promised a new constitution with term limits, but the old one remains.",
+      "what_to_watch": "The campaign until December 3 and the result.",
+      "uncertainty": "The Conversation notes this electoral system has produced surprises.",
+      "lesson": {
+        "concept": "Term limits",
+        "explanation": "A term limit caps how long one person can hold power. It forces regular turnover even when an incumbent is strong. Promises to add one are easy to make before winning. They bind only once written into law."
+      },
+      "sources": [
+        {
+          "name": "The Conversation (Africa)",
+          "url": "https://theconversation.com/the-gambias-presidential-election-whos-running-and-whats-shaping-the-vote-297446",
+          "type": "news",
+          "published": "2026-11-29"
+        },
+        {
+          "name": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/africa/2026-11-16-gambia-clears-barrow-to-run-for-third-presidential-term-approves-eight-other-candidates/",
+          "type": "news",
+          "published": "2026-11-16"
+        }
+      ],
+      "published": "2026-11-29"
+    }
+  ],
+  "generated_at": "2026-11-30T03:40:04Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Indian Express India, Indian Express Explained and Reddit feeds failed, so India coverage is thinner and mostly delimitation. Brazil election headline left out as it could not be confirmed. All 12 categories have an item or brief.",
+  "briefs": [
+    {
+      "title": "India growth seen near 8% again, but inflation may force RBI to raise rates",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTVFuMFBuY0lwMkt0SEhPSTFGT1NhNTVKeG1tbUtXcmpTZTZkUXh3YkdmR0dkOWNJeVhTQUppY0QxWDV4akxtbVlrSUFfRGpoTlNBWjV2Uk1xSVVFVzgwQUROMUt1R3NBVGxtLVYyRVYwV2RtSUZxc0VCcVNOZnBadUdtMm43MVRTQkRBd1BnX2xsb0YxVGhod2o1WTdNTm1MalczalF6TldXR2Y0VjRKcHNScDlySnhzX1lyYmRySjRBUVhuYXd0ZmUtck7SAcwBQVVfeXFMT01RbjBQbmNJcDJLdEhIT0kxRk9TYTU1SnhtbW1LV3JqU2U2ZFF4d2JHZkdHZDljSXlYU0FKaWNEMVg1eGpMbW1Za0lBX0RqaE5TQVo1dlJNcUlVRVc4MEFETjFLdUdzQVRsbS1WMkVWMFdkbUlGcXNFQnFTTmZwWnVHbTJuNzFUU0JEQXdQZ19sbG9GMVRoaHdqNVk3TU5tTGpXM2pRek5XV0dmNFY0SnBzUnA5ckp4c19ZcmJkcko0QVFYbmF3dGZlLXJO?oc=5",
+      "source": "India Today",
+      "section": "economy_markets",
+      "published": "2026-11-30",
+      "line": "Growth data comes ahead of the RBI decision."
+    },
+    {
+      "title": "China's factory activity contracts for a second month in November as economy falters",
+      "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+      "source": "CNBC World Markets",
+      "section": "economy_markets",
+      "published": "2026-11-30",
+      "line": "Weak demand and high costs weigh on Chinese manufacturers."
+    },
+    {
+      "title": "India's forex reserves hit 16-week low: Gold crash accounts for 92% of weekly decline | What's next",
+      "url": "https://www.livemint.com/economy/indias-forex-reserves-hit-16-week-low-gold-crash-accounts-for-92-of-weekly-decline-what-next-11795927659863.html",
+      "source": "Mint  Economy",
+      "section": "economy_markets",
+      "published": "2026-11-29",
+      "line": "A fall in the value of gold reserves drove most of the drop."
+    },
+    {
+      "title": "Dollar hovers near 20-month high on AI rally, bets on tighter Fed policy",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMUQ2aS1uZzFDa3dqbDMxQlFjaFJoYW9qNENSY1BCajhlUDVnRVp4X0x2blo5ZW1YT19XZjZGdGd2N1UzcktRT3I2ZFRVRDk1RktQcmdxa2pySWlsSEJiZmNaU2h3NUxVUGRpa1UxTWlBWG4tQmVUVHF1aWZNQ3FfLUNSaWFhRE1kRjhlbzVzZDZ5aV9yNGQwd0pTQjdOUlpTc2U0MGRONFJOTXNleWJDZjR4T1JtQjA5SDMwWUtQaFFLNENQYkVXMFM3ekd0enFkUVphLQ?oc=5",
+      "source": "Business  Standard",
+      "section": "economy_markets",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "OPEC+ fails to agree on 2027 output targets amid infighting over quotas",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmdPakZVS3VUZXlheU5NMHpkclFBenI3MkJDN0poNDdSX29SS0laaUc1ZHpoYUQ0UjlQOWJCRElXNDlSNERBYlZqZFBIcl96NVJna25YYW9vc1VJZE5OOE9LRTFObTdFNmE5LS1mTXpadUVqZ1BtSDk1UzI0U3Z6RmlOaDM5NjdZck1kbjJZem5qNkh6QWpiR2FreTl4b1Z3QTY4OFA3VHJXeWh3X3c?oc=5",
+      "source": "The Washington Post",
+      "section": "climate_energy",
+      "published": "2026-11-30",
+      "line": "Producers are split over quotas."
+    },
+    {
+      "title": "Tata Steel Board to weigh feedback on APL Apollo offer",
+      "url": "https://www.thehindu.com/business/Industry/tata-steel-board-to-weigh-feedback-on-apl-apollo-offer/article71758641.ece",
+      "source": "The Hindu Business",
+      "section": "business",
+      "published": "2026-11-29"
+    },
+    {
+      "title": "Astrobase raises $75 million in Series A led by Peak XV, ADIA to build reusable rockets in India",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWGhOQUx0LWI3WHJtMnhocDhMOTYzNW5Za0F6bW1XT3pHQmJxQTNMOHFxUHY4UVZBbmcyY0xabXAtVkNvenhGQkhQeVQ0UXB2a192YVFoUEpXOHVNNFJFdFpUYUdhenBYUzBwNVBTZnJsZHpId3FadWlKd2c0N09SdTZnVFV6ZWt5dGJvNWN1UjNEeENRR0VHeHgxX016aE5teGtrUDNfRnJWeGcxSmVXMlhhcWZyUUxFcjJNRWUxWkFySXBveF9tcmowQWNqQU1GNm1QSGVMN3ZEd2tRUGl2Ui1na1hwTFp6TkxSZnpReEE?oc=5",
+      "source": "Moneycontrol.com",
+      "section": "business",
+      "published": "2026-11-30",
+      "line": "An Indian start-up raises money for reusable rockets."
+    },
+    {
+      "title": "India’s economy is good; I'm a big Modi fan: Trump",
+      "url": "https://www.thehindu.com/news/national/indias-economy-is-good-im-a-big-modi-fan-trump/article71758897.ece",
+      "source": "The Hindu National",
+      "section": "geopolitics",
+      "published": "2026-11-29",
+      "line": "The remarks come before a likely Modi visit to the US."
+    },
+    {
+      "title": "Israel approves 'pilot' deployment of Gaza stabilisation force",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy1ldkxGbEdqbnpyakVGSEhJUzBadHpxVkZ0dno0bFdQLVNEMmJxN1Y1SkR5XzZHX3VPNktvbUlqem84U0Z0SlFKM2g4b1JPZDg1YjZyM3lWaGNMelk1Snowb0VhazI2clY2dC1Ed2p0dzVwSXYzWHFQNEE2U0hrd0pHajAyQmlEVlBCWGVIOUl0MzNCZXdVb0VZOFdXcUR5RXhrMjFrWUJuNGc?oc=5",
+      "source": "France 24",
+      "section": "conflict_disaster",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Zelensky rejects US-mediated peace deal with Russia that ‘makes Ukraine pay’",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObWF1X2xqemVHRkxKVERtVUJqdWFkOTJ4UEVtVnVVaTRScklVVUNOWHYxVVZRamFMVndpNERJbHRRaGZJRUhqSkI0V2syU0hwUVZoUUNnN3FuZndvREpIUDh0cUl2N1ExSUN5R0MyZFAwN3ZkUGFmcEk4cXhhek9CaEI2djdnb2vSAYwBQVVfeXFMT2pQOGNCUFRrNWlQNF9HQnZEd3JQQThwbFRqUGY0UG5kOUItSk5nT1hEMjI4Y3pwV3JGbmc1QllmY0M2bmk5MUg5MUVPUzlzRnJNUDJoOTVNUmxpWmJ3dWU4dXpOQ1R3V1FDQXBNTEtOUGdrV0RBYjRtWGRuSUUyTkN0ZHV4VUdPLU9EdGs?oc=5",
+      "source": "The  Hill",
+      "section": "conflict_disaster",
+      "published": "2026-11-29"
+    },
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "conflict_disaster",
+      "published": "2026-11-29"
+    },
+    {
+      "title": "Los Angeles-area aftershocks continue after 5.0 earthquake, officials inspect buildings for damage",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXh5UllpbmlVZDBYX3VCaG1FclJBVjgwR2R6YW1KUHl5X2hNal9vWlFGdFN3VExvYzF4OUZuNHRid19mWDBhY3pZclF5Q2JtYVVJZUFLOGpzZHhjanlpcmptMGx0OG5Ca0VUbVZhZjRVVUlqT25aamIxMHpZLTFscGl6blAxZk15ODlFeEc5SVdYZw?oc=5",
+      "source": "CBS  News",
+      "section": "conflict_disaster",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGpaZkl5enl3ZUpWS2FpbVB2ZXVSVmIyYXduY3ZiUXhuTXVUUUV3SEJNUndreXByTUhMYkkwbnpNT05rS1BOVEJQbTNfdjZlNm1WajhnLU5VOVhBVHhMa1JzN0J5dzVOVVNCNDRTTHhHOE9VZTRfaDJFd1dZU1ZlTkw1OV85TG9sOVFrTVRaa1dvajRSekF1SmNnODJQNjZIUVJuYkhNQUVlQVJsdmVMdW85c9IBuAFBVV95cUxQdmlrWGczazR4UHZSaEkySllTTUs4c2tDN2xlbFBmODFlRFo1N0VUUHVWSktySVNjbXM3dVRiaDlsY1VYOHhyd1h3TGd2ZFNnclhoLU9EV2pxdFlYOVc1aDQ1MmE4RnRzVXJBa3UzNHd2YjhBa3VvWWNiODQ4OVZ0QnRlazdkNUIyT1ZMNkxhdmdUT0w4aU1VWGc0Wk5LNkhpalRad0o4SlpwdnE1cTVqOVQzQTg2cWVo?oc=5",
+      "source": "Al  Jazeera",
+      "section": "geopolitics",
+      "published": "2026-11-29"
+    },
+    {
+      "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+      "source": "The Guardian World",
+      "section": "leadership",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Iran's supreme leader orders Intelligence Ministry overhaul",
+      "url": "https://www.thehindu.com/news/international/irans-supreme-leader-orders-intelligence-ministry-overhaul/article71758455.ece",
+      "source": "The Hindu International",
+      "section": "leadership",
+      "published": "2026-11-29"
+    },
+    {
+      "title": "Two dead, scores hurt in Bangladesh after ex-PM Sheikh Hasina's announcement to end exile",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ1FDcVNNeWMxSkJSOEl0UGdET2V6R1V0dUtlRGllYTBQZzZTcVpibVo3X1VJeDJKOTVkWjJGTlRacDFfSkV4SGpVcTFnUUNyTjA5dTJGTlZUQ3g2ZFJoWXYzMXJfeWowQXZGMHFDQTFFZk15c0JkaEZsYzllckgwYzVCVU05eXBwald0LWl0eDM1Nm9RdmdlOGpQT1M2NXpyU2RFMWo4c1V5WTNvZW9NaGdoYzMxOFNVczNaX3hMcXg2dXA1NjZuc0xZMTlvb2hRcWJkedIB4gFBVV95cUxNV3lGejJ2di0wV3JJek4yRFUyWEtBalNXNUpWTDlfS2hOemVDUGl1cFJiR1Fkdl9KRm5xM3RZZUFJRjhPdHhqaHZuT0U2dk1QUExmelk0emo5TlQzZUVtd3RoRHoxXzBJRnJYdEFyLWVtd0I3clpOc1hYbmk5c2lSc0JTSk80MFdtUG9GenZ6TUdRSmRZblZlLUFEVWJ0cUlxbzdXQ1g4RHRfNmd1VTYxcnZNQ3ZlMThBQ0F4X1ZSVHgtTUNSSlNkbWE0dE1nZEtHbmpPVGdCeFdnWlVLeDlQSl9B?oc=5",
+      "source": "The New Indian Express",
+      "section": "geopolitics",
+      "published": "2026-11-29",
+      "line": "Violence followed the former prime minister's plan to return."
+    },
+    {
+      "title": "29 activists held over attempt to protest against Delimitation Bill in Dadar; Marathi Abhyas Kendra chief injured",
+      "url": "https://www.thehindu.com/news/cities/mumbai/29-activists-held-over-attempt-to-protest-against-delimitation-bill-in-dadar-marathi-abhyas-kendra-chief-injured/article71758525.ece",
+      "source": "The Hindu National",
+      "section": "india",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills",
+      "url": "https://www.thehindu.com/news/national/last-push-before-vote-india-bloc-leaders-to-meet-on-november-30-on-delimitation-bills/article71757971.ece",
+      "source": "The Hindu  National",
+      "section": "india",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
+      "source": "The Guardian",
+      "section": "science_space",
+      "published": "2026-11-29",
+      "line": "How mathematicians are coping with AI solutions."
+    },
+    {
+      "title": "Axiom posts a Lean proof of the extended Riemann hypothesis for some number  fields",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVC1yekgzSGZYREtObm1kTlBGNWkzT2lRbGNYQ0xOU0FQZ1hpNWt6M2doQTJTUXpIbVlvVHRqTmFSTkFzb3c2eWlERWR2MGY5ZklQUk42NGVYXzJvbGY3T043SkpuSExPdFZ1cVdkS3J1dkRzM01Jc0xLRkF2c0Q0cWhUR3RmQkNyYjlLVjFDUXpoNEZMMjVIbk12OERWVnVmbmFJMG53?oc=5",
+      "source": "MLQ.ai",
+      "section": "science_space",
+      "published": "2026-11-29"
+    },
+    {
+      "title": "Amateur astronomers and AI spot a potential dwarf planet",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVEZjWVQ0VGk4UThHNnI2akw3eFNZSFJ6LVhJRXlEWTVhakdPTjkyRjdBMlNIYThyYms4bW1PU08zWjhzS3FxRXAwdkxVMV9RUVJMczhLMWlnTlBVX00zcFd0TF9mQ0JLaTFoRmpRems0N21SSXBOMkxpX1ExYmtOWWx0N21BcmVObC1hWDQ4SDBSNUlwVkJyRnFENENTakp2Nmc?oc=5",
+      "source": "Scientific  American",
+      "section": "science_space",
+      "published": "2026-11-29"
+    },
+    {
+      "title": "A Major Carbon Storage Project Has Been Linked to Magnitude-4 Earthquakes 35 Kilometers  Away",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRHlDTzNmZ0Eyd2c5ZW1OR29vV3NKbnVSMXQ2cGdRUHl1MnFNdlBqdUlGLUNvQUZ4bVRrU2JsdXRMNmZmenotWHp5aXM1N2I4SFAtNko3Y2lscXNuN1JPV1FCVzNoWWVBTnlGbDVaZExySTVocmd2dDl2R0pEdUJBcWNxRFpadXA0V0djSnZTSjE1enBxZkhyX2d2MWlNVnZiRTBZLWh3RFJVMzNscFl2TDdYbElhVU9ycDNYZHp3?oc=5",
+      "source": "ScienceAlert",
+      "section": "climate_energy",
+      "published": "2026-11-29"
+    },
+    {
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "source": "Hacker News front page",
+      "section": "technology",
+      "published": "2026-11-29"
+    },
+    {
+      "title": "Pakistan measles cases rise as WHO warns of vaccination  gaps",
+      "url": "https://www.thehindu.com/news/international/pakistan-measles-cases-rise-as-who-warns-of-vaccination-gaps/article71756980.ece",
+      "source": "The Hindu International",
+      "section": "health",
+      "published": "2026-11-29",
+      "line": "The disease is regaining ground in South Asia."
+    },
+    {
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "section": "society",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "One Nation in Victoria managed a strong primary vote, but few lower house seats to show for it",
+      "url": "https://theconversation.com/one-nation-in-victoria-managed-a-strong-primary-vote-but-few-lower-house-seats-to-show-for-it-296499",
+      "source": "The Conversation (Australia)",
+      "section": "explainers",
+      "published": "2026-11-29",
+      "line": "How a high vote share can win few seats."
+    },
+    {
+      "title": "Is Russia about to launch a nuclear weapon into Earth’s orbit? A space law expert explains the threat",
+      "url": "https://theconversation.com/is-russia-about-to-launch-a-nuclear-weapon-into-earths-orbit-a-space-law-expert-explains-the-threat-297496",
+      "source": "The Conversation (Global)",
+      "section": "explainers",
+      "published": "2026-11-26"
+    }
+  ]
+}

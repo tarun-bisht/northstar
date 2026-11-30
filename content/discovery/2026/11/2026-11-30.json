@@ -1,0 +1,273 @@
+{
+  "schema": "discovery",
+  "date": "2026-11-30",
+  "items": [
+    {
+      "id": "disc-2026-11-30-double-descent",
+      "title": "Deep Double Descent",
+      "type": "article",
+      "category": "generalization and learning dynamics",
+      "topic": "generalization and learning dynamics",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://windowsontheory.org/2019/12/05/deep-double-descent/",
+      "url_verified": true,
+      "description": "A readable account of experiments where test error falls, rises and falls again.",
+      "why_recommended": "A foundation result that still shapes how people argue about model size and training length.",
+      "what_i_might_get_from_it": "Why a bigger model, longer training or more data can sometimes hurt, and where that happens.",
+      "time_required": "30m",
+      "action": "read",
+      "creator": "Windows On Theory",
+      "overview": true
+    },
+    {
+      "id": "yt-1yzXF5zCArM",
+      "title": "Gothic architecture - When cathedrals reached up to the heavens | DW Documentary",
+      "type": "documentary",
+      "category": "architecture",
+      "topic": "architecture",
+      "tier": "exploration",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "url": "https://www.youtube.com/watch?v=1yzXF5zCArM",
+      "url_verified": true,
+      "description": "A film on how Gothic cathedrals rose from 12th century France, and where the building knowledge came from.",
+      "why_recommended": "Art, history and engineering in one calm evening watch.",
+      "what_i_might_get_from_it": "How builders opened stone walls to light, and where the knowledge and technology behind it came from.",
+      "time_required": "1h",
+      "action": "watch",
+      "creator": "DW Documentary",
+      "duration": "44 min",
+      "cross_domain": {
+        "fields": [
+          "architecture",
+          "history of technology"
+        ],
+        "connection": "A change in building technique became a change in how a space feels."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-11-30-rsi-debate",
+      "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "type": "podcast",
+      "category": "AI research and safety",
+      "topic": "AI research and safety",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "world"
+      ],
+      "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+      "url_verified": true,
+      "description": "Daniel Kokotajlo and Ege Erdil on whether AI progress could feed on itself, and what to do about it.",
+      "why_recommended": "Two careful thinkers who disagree on a key point, which is useful for testing your own view.",
+      "what_i_might_get_from_it": "The main arguments for and against an intelligence explosion, and the assumption where the two part ways.",
+      "time_required": "2h",
+      "action": "listen",
+      "audio_url": "https://api.substack.com/feed/podcast/226789196/89485c0543b57f829184d38024dba666.mp3",
+      "creator": "Dwarkesh Podcast",
+      "duration": "96 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-11-30-man-who-planted-trees",
+      "title": "The Man Who Planted Trees (1987)",
+      "type": "film",
+      "category": "animation and visual storytelling",
+      "topic": "animation and visual storytelling",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://en.wikipedia.org/wiki/The_Man_Who_Planted_Trees_(film)",
+      "url_verified": true,
+      "description": "Frédéric Back's 30-minute animation of Jean Giono's story, narrated in English by Christopher Plummer. It is fiction. The link is background, not a stream.",
+      "why_recommended": "A quiet, Oscar-winning short for a Monday night.",
+      "what_i_might_get_from_it": "A feeling for how small, patient work adds up, told through drawings that change with the land.",
+      "time_required": "30m",
+      "action": "watch",
+      "creator": "Frédéric Back",
+      "duration": "30 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-11-30-cloud-chamber",
+      "title": "Build a cloud chamber and see particle tracks",
+      "type": "project",
+      "category": "scientific experiments",
+      "topic": "scientific experiments",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "url": "https://scoollab.web.cern.ch/sites/default/files/documents/20200521_JW_DIYManual_CloudChamber_v7.pdf",
+      "url_verified": true,
+      "description": "CERN's do-it-yourself manual. It needs dry ice and strong isopropanol, so follow its safety notes and air the room.",
+      "why_recommended": "It turns the collider story into something you can see on a table.",
+      "what_i_might_get_from_it": "How to make cosmic ray particles leave visible trails, and how to tell some kinds apart by track shape.",
+      "time_required": "2h",
+      "action": "try",
+      "creator": "CERN S'Cool LAB",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-11-30-error-bars",
+      "title": "A statistical approach to model evaluations",
+      "type": "article",
+      "category": "evaluation methodology",
+      "topic": "evaluation methodology",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://www.anthropic.com/research/statistical-approach-to-model-evals",
+      "url_verified": true,
+      "description": "A short research post on putting error bars on language model evaluations.",
+      "why_recommended": "A practical checklist to hold next to any benchmark table you read this week.",
+      "what_i_might_get_from_it": "How to report confidence intervals, compare two models with paired tests, and tell how many questions an eval needs.",
+      "time_required": "15m",
+      "action": "read",
+      "creator": "Anthropic"
+    },
+    {
+      "id": "yt-mZI2GQlNdJA",
+      "title": "1. Human Behavioral Biology: Introduction by Robert Sapolsky",
+      "type": "lecture",
+      "category": "behavioral biology",
+      "topic": "behavioral biology",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "people"
+      ],
+      "url": "https://www.youtube.com/watch?v=mZI2GQlNdJA",
+      "url_verified": true,
+      "description": "The opening lecture of a Stanford course that studies behaviour through several biological fields at once.",
+      "why_recommended": "A strong teacher on why one discipline is never enough to explain a person.",
+      "what_i_might_get_from_it": "How to question an explanation of behaviour that rests on a single category, such as genes, hormones or neurons alone.",
+      "time_required": "1h",
+      "action": "watch",
+      "creator": "Stanford School of Humanities and Sciences",
+      "duration": "53 min",
+      "cross_domain": {
+        "fields": [
+          "neuroscience",
+          "sociology"
+        ],
+        "connection": "One behaviour is traced through brain, hormones, evolution and social setting."
+      }
+    },
+    {
+      "id": "disc-2026-11-30-quanta-origins-life",
+      "title": "A New Era for the Origins of Life",
+      "type": "podcast",
+      "category": "origins of life",
+      "topic": "origins of life",
+      "tier": "exploration",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "url": "https://play.prx.org/listen?ge=prx_11709_be84315b-8916-4370-9b30-05a871b1a940&uf=https%3A%2F%2Fquantapodcast.quantamagazine.org%2F",
+      "url_verified": true,
+      "description": "The Quanta Podcast on how research into the beginning of life is changing.",
+      "why_recommended": "A big open question in a half hour, far from machine learning.",
+      "what_i_might_get_from_it": "Why researchers argued for decades about where to start, and how they are now approaching the question differently.",
+      "time_required": "30m",
+      "action": "listen",
+      "audio_url": "https://tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/dts.podtrac.com/redirect.mp3/dovetail.prxu.org/11709/be84315b-8916-4370-9b30-05a871b1a940/Quanta_Ep77_FINAL.mp3",
+      "creator": "The Quanta Podcast",
+      "duration": "33 min"
+    },
+    {
+      "id": "yt-8ZyyyshzKw8",
+      "title": "Inside CERN’s Huge Upgrade",
+      "type": "video",
+      "category": "particle physics and engineering",
+      "topic": "particle physics and engineering",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "url": "https://www.youtube.com/watch?v=8ZyyyshzKw8",
+      "url_verified": true,
+      "description": "A visit to the construction work that will make the Large Hadron Collider more powerful.",
+      "why_recommended": "A short look at the engineering that sits under modern physics.",
+      "what_i_might_get_from_it": "What is being rebuilt at the collider, and why more power matters for the physics.",
+      "time_required": "30m",
+      "action": "watch",
+      "creator": "The B1M",
+      "duration": "19 min"
+    },
+    {
+      "id": "disc-2026-11-30-tokens-or-factory",
+      "title": "Buying Tokens vs Building an AI Factory with Sadeepa Wijesekara - #785",
+      "type": "podcast",
+      "category": "AI infrastructure and inference",
+      "topic": "AI infrastructure and inference",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://twimlai.com/podcast/twimlai/buying-tokens-vs-building-ai-factory",
+      "url_verified": true,
+      "description": "TWIML on deciding which model calls to buy and which to run yourself.",
+      "why_recommended": "A systems view of agents, where cost and data rules shape the design.",
+      "what_i_might_get_from_it": "A way to sort agent tasks into frontier model, open-weight model and in-house work.",
+      "time_required": "1h",
+      "action": "listen",
+      "audio_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN1029197842.mp3",
+      "creator": "The TWIML AI Podcast (formerly This Week in Machine Learning & Artificial Intelligence)",
+      "duration": "58 min"
+    },
+    {
+      "id": "disc-2026-11-30-ethiopiques-4",
+      "title": "Éthiopiques 4: Ethio Jazz and Musique Instrumentale",
+      "type": "album",
+      "category": "music",
+      "topic": "music",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://budamusique.com/en/catalogue/view/744/ethiopiques-04-ethio-jazz-musiques-instrumentales/?of=119",
+      "url_verified": true,
+      "description": "Instrumental pieces by Mulatu Astatke, a central figure of Ethiopian jazz. The link is the label's page.",
+      "why_recommended": "Warm, strange and easy to have on while cooking or walking.",
+      "what_i_might_get_from_it": "An ear for Ethiopian jazz. Some of these pieces may be familiar from the film Broken Flowers.",
+      "time_required": "1h",
+      "action": "listen",
+      "creator": "Mulatu Astatke"
+    },
+    {
+      "id": "yt-p5xloHaYmvU",
+      "title": "Was Japan Really Like Medieval Europe?",
+      "type": "video",
+      "category": "Japanese history",
+      "topic": "Japanese history",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "url": "https://www.youtube.com/watch?v=p5xloHaYmvU",
+      "url_verified": true,
+      "description": "An animated history video that tests the common comparison between the two.",
+      "why_recommended": "A short exercise in checking a neat historical analogy.",
+      "what_i_might_get_from_it": "Where the comparison between medieval Japan and Europe may help, and where it may mislead.",
+      "time_required": "30m",
+      "action": "watch",
+      "creator": "Kings and Generals",
+      "duration": "17 min"
+    }
+  ],
+  "generated_at": "2026-11-30T03:15:51Z",
+  "generator": "claude-scheduled-task"
+}

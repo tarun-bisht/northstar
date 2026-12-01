@@ -1,0 +1,13 @@
+{"t": "2026-12-01T00:46:33+00:00", "run": "monthly", "event": "start"}
+{"t": "2026-12-01T00:46:33+00:00", "run": "monthly", "read": "runbook and prompts", "chars": 106494}
+{"t": "2026-12-01T00:46:38+00:00", "run": "monthly", "read": "polls list --open", "chars": 917}
+{"t": "2026-12-01T00:46:48+00:00", "run": "monthly", "read": "polls close --kind", "chars": 925}
+{"t": "2026-12-01T00:46:52+00:00", "run": "monthly", "read": "context monthly --period", "chars": 38038}
+{"t": "2026-12-01T00:52:25+00:00", "run": "monthly", "read": "history rebuild", "chars": 94}
+{"t": "2026-12-01T00:52:34+00:00", "run": "monthly", "read": "reputation suggest", "chars": 1171}
+{"t": "2026-12-01T00:52:38+00:00", "run": "monthly", "read": "candidates arxiv --ids", "chars": 69}
+{"t": "2026-12-01T00:52:42+00:00", "run": "monthly", "read": "candidates arxiv --date", "chars": 141}
+{"t": "2026-12-01T00:52:42+00:00", "run": "monthly", "read": "candidates arxiv --date", "chars": 141}
+{"t": "2026-12-01T00:52:43+00:00", "run": "monthly", "read": "candidates arxiv --date", "chars": 142}
+{"t": "2026-12-01T00:52:57+00:00", "run": "monthly", "read": "reputation add --kind", "chars": 69}
+{"t": "2026-12-01T00:52:57+00:00", "run": "monthly", "event": "end"}

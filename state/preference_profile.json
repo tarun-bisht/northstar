@@ -9,6 +9,11 @@
     "too_easy": {}
   },
   "inferred": {
-    "ignored": {}
+    "ignored": {
+      "concentration inequalities and pac generalization bounds": 1,
+      "explorable explanations and creative coding": 1,
+      "philosophy of mind and consciousness": 1,
+      "quantization and low-precision formats for llms": 1
+    }
   }
 }

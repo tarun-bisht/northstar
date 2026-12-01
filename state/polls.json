@@ -38,8 +38,11 @@
           "topic": "Markov decision processes and policy gradients"
         }
       ],
-      "status": "open",
-      "choices": []
+      "status": "closed",
+      "choices": [
+        "research:World models for agents and robots",
+        "fundamentals:Information theory"
+      ]
     },
     {
       "kind": "weekly",

@@ -695,6 +695,54 @@
       ],
       "status": "suggested"
     },
+    "monthly:m-2026-12-diffusion-in-depth": {
+      "date": "2026-12-01",
+      "title": "Your idea: diffusion and flow models in depth",
+      "category": "user_idea",
+      "dimensions": [
+        "research"
+      ],
+      "status": "planned"
+    },
+    "monthly:m-2026-12-information-theory": {
+      "date": "2026-12-01",
+      "title": "Fundamentals: information theory, derived from scratch",
+      "category": "research_exploration",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "status": "suggested"
+    },
+    "monthly:m-2026-12-mongol-empire": {
+      "date": "2026-12-01",
+      "title": "The Mongol Empire: how a steppe people connected the world",
+      "category": "non_ai_deep_dive",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "status": "suggested"
+    },
+    "monthly:m-2026-12-storytelling": {
+      "date": "2026-12-01",
+      "title": "People and Self: tell a good story out loud",
+      "category": "people",
+      "dimensions": [
+        "people",
+        "culture"
+      ],
+      "status": "suggested"
+    },
+    "monthly:m-2026-12-world-models": {
+      "date": "2026-12-01",
+      "title": "New in AI: world models for agents and robots, from Dreamer to JEPA and Genie",
+      "category": "ai_deep_dive",
+      "dimensions": [
+        "research"
+      ],
+      "status": "suggested"
+    },
     "weekly:w-2026-W49-banach-fixed-point": {
       "date": "2026-11-30",
       "title": "The Banach fixed-point theorem: why contractions always converge",

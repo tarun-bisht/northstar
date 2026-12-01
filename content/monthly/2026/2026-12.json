@@ -1,0 +1,930 @@
+{
+ "schema": "monthly",
+ "month": "2026-12",
+ "generated_at": "2026-12-01T00:53:11Z",
+ "generator": "claude-monthly-run",
+ "load": "normal",
+ "intro": "Five deep dives for December: world models and information theory from your poll, your planned month on diffusion and flow models, the Mongol Empire, and telling a good story out loud. Plus ten hard problems and a plan for each language. The three research dives feed each other: the KL and ELBO from information theory show up in both Dreamer and diffusion. The holidays at the end of the month give extra room. It is a menu, not a plan. Pick what pulls you, and use the light versions freely.",
+ "items": [
+  {
+   "id": "m-2026-12-world-models",
+   "title": "New in AI: world models for agents and robots, from Dreamer to JEPA and Genie",
+   "kind": "ai_deep_dive",
+   "section": "research",
+   "topic": "world models: latent dynamics, JEPA and interactive video world models",
+   "dimensions": [
+    "research"
+   ],
+   "tier": "established",
+   "why": "You picked this in the December poll. World models are where many labs are betting next: agents that imagine before they act, robots that plan in a learned space, and video models you can walk around in. Week 49 gave a one-week map of the field. This month goes from the first paper to a model you train yourself, and ends with the new benchmarks that show where these models still fail.",
+   "objective": "Understand the three main families of world models (latent dynamics for RL, joint-embedding prediction, interactive video generation), train a small one yourself, and judge what a world model must get right to be useful for an agent.",
+   "prerequisites": [
+    "VAEs and the ELBO",
+    "basic RL: policies, returns, value functions",
+    "PyTorch basics"
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "The original idea: a model that dreams",
+     "tasks": [
+      "Read Ha and Schmidhuber, World Models, Sections 1 to 4 and play with the interactive figures",
+      "Draw the three parts (vision VAE, memory RNN, small controller) and write one sentence on what each one learns",
+      "In a notebook, train a small VAE plus RNN on frames from a simple environment such as CartPole pixels or a gridworld, and roll out imagined frames"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "Dreamer: learning to act inside imagination",
+     "tasks": [
+      "Read Dream to Control (Dreamer v1) Sections 2 to 4: the RSSM and actor-critic learning in latent space",
+      "Read DreamerV3 Sections 2 and 3 and list the tricks that make one set of hyperparameters work everywhere: symlog, free bits, return normalisation",
+      "Write out the RSSM training loss and label the reconstruction term and the KL term"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Predict in representation space: JEPA",
+     "tasks": [
+      "Read LeCun, A Path Towards Autonomous Machine Intelligence, the sections on the world model and on JEPA",
+      "Read V-JEPA 2 introduction and method, then the action-conditioned planning section",
+      "Write half a page: what do you lose and what do you gain when you stop predicting pixels?"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Interactive video world models and where they break",
+     "tasks": [
+      "Read the Genie 3 announcement and note what it claims about consistency and memory",
+      "Read Non-penetrating World Models and WorldLeague: Benchmarking Physical Agency, from this month's reading list",
+      "Write one critical question you would test about any world model that claims to understand physics"
+     ]
+    }
+   ],
+   "primary_resource": {
+    "title": "Mastering Diverse Domains through World Models (DreamerV3)",
+    "type": "paper",
+    "creator": "Hafner, Pasukonis, Ba, Lillicrap",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2301.04104",
+    "url_verified": false,
+    "chapters": "Sections 1-3"
+   },
+   "resources": [
+    {
+     "title": "World Models",
+     "type": "paper",
+     "creator": "Ha and Schmidhuber",
+     "year": 2018,
+     "url": "https://ar5iv.labs.arxiv.org/html/1803.10122",
+     "url_verified": false,
+     "chapters": "Sections 1-4"
+    },
+    {
+     "title": "Dream to Control: Learning Behaviors by Latent Imagination",
+     "type": "paper",
+     "creator": "Hafner, Lillicrap, Ba, Norouzi",
+     "year": 2019,
+     "url": "https://arxiv.org/abs/1912.01603v3",
+     "url_verified": false,
+     "chapters": "Sections 2-4"
+    },
+    {
+     "title": "A Path Towards Autonomous Machine Intelligence",
+     "type": "paper",
+     "creator": "Yann LeCun",
+     "year": 2022,
+     "url": "https://cis.temple.edu/tagit/presentations/A%20Path%20Towards%20Autonomous%20Machine%20Intelligence.pdf",
+     "url_verified": false,
+     "chapters": "World model and JEPA sections"
+    },
+    {
+     "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+     "type": "paper",
+     "creator": "FAIR at Meta",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2506.09985",
+     "url_verified": false
+    },
+    {
+     "title": "Genie 3: a new frontier for world models",
+     "type": "blog",
+     "creator": "Google DeepMind",
+     "year": 2025,
+     "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+     "url_verified": false
+    },
+    {
+     "title": "Non-penetrating World Models",
+     "type": "paper",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2611.27963",
+     "url_verified": false
+    },
+    {
+     "title": "WorldLeague: Benchmarking Physical Agency",
+     "type": "paper",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2611.30989",
+     "url_verified": false
+    },
+    {
+     "title": "DreamerV3 code",
+     "type": "tool",
+     "creator": "Danijar Hafner",
+     "url": "https://github.com/danijar/dreamerv3",
+     "url_verified": false
+    }
+   ],
+   "exercises": [
+    "Write the ELBO for a sequence model with latent states z_t, and show where the KL between posterior and prior over z_t comes from",
+    "DreamerV3 uses symlog(x) = sign(x) log(1 + |x|). Why does this help when rewards range from 0.01 to 1000? What is its inverse?",
+    "Free bits clip the KL term below a threshold. What failure does this prevent, and what could it cause?",
+    "Give one task where pixel prediction is wasteful and one where it is necessary"
+   ],
+   "deliverable": "A notebook with a small latent world model trained on a simple environment, a strip of real versus imagined frames, and a one-page comparison of the three families.",
+   "definition_of_done": "The model produces imagined rollouts that stay plausible for at least ten steps, and you can explain to a colleague why Dreamer, V-JEPA 2 and Genie 3 are solving different problems.",
+   "final_synthesis": "Half a page: what would a world model need to show before you trusted a robot to plan with it?",
+   "time_estimate": "3-4 h/week",
+   "light_version": "Week 1 and the reading in week 4 only: the World Models paper, imagined frames from a tiny model, and the two new benchmark papers.",
+   "continuation": "Possible later milestone: model-based RL with a learned world model on a real control task, or a closer look at video world models. Not scheduled.",
+   "modes": [
+    "learn",
+    "practise",
+    "create",
+    "reflect"
+   ],
+   "cross_domain": {
+    "fields": [
+     "AI",
+     "neuroscience"
+    ],
+    "connection": "Predictive processing says the brain is a world model that predicts its senses. Dreamer and JEPA are engineering versions of that idea, so each field can test the other."
+   },
+   "origin": "system",
+   "status": "suggested"
+  },
+  {
+   "id": "m-2026-12-information-theory",
+   "title": "Fundamentals: information theory, derived from scratch",
+   "kind": "research_exploration",
+   "section": "fundamentals",
+   "topic": "entropy, KL divergence, mutual information, channel capacity and rate-distortion",
+   "dimensions": [
+    "research",
+    "knowledge"
+   ],
+   "tier": "established",
+   "why": "You picked this in the December poll. Information theory is the hidden language of ML: cross-entropy loss, the KL in every ELBO, mutual information in representation learning, and rate-distortion behind compression and VAEs. This month it shows up in both other research deep dives, so the derivations pay off three times.",
+   "objective": "Derive entropy, KL divergence and mutual information and their key inequalities, prove the source coding bound, compute a channel capacity, and connect rate-distortion to VAEs and world models.",
+   "prerequisites": [
+    "probability: expectations, conditional distributions",
+    "Jensen's inequality",
+    "basic calculus"
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Entropy and compression",
+     "tasks": [
+      "Read MacKay Ch. 1 and Ch. 4 (the source coding theorem), and watch MacKay's lectures 1 and 2",
+      "Read Cover and Thomas Ch. 5, Sec. 5.1 to 5.4: Kraft's inequality and optimal codes",
+      "Implement a Huffman coder and compare its average length with the entropy of a text file"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "KL divergence and cross-entropy",
+     "tasks": [
+      "Read Cover and Thomas Ch. 2, Sec. 2.1 to 2.6",
+      "Prove Gibbs' inequality, KL(p||q) >= 0, using Jensen's inequality",
+      "Show that cross-entropy loss equals H(p) plus KL(p||q), and explain why minimising it is maximum likelihood"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Mutual information and noisy channels",
+     "tasks": [
+      "Read MacKay Ch. 8 to 9, or Cover and Thomas Ch. 7, Sec. 7.1 to 7.3",
+      "Derive the capacity of the binary symmetric channel, C = 1 - H(p)",
+      "Simulate a repetition code over a noisy channel and plot error rate against rate"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Rate-distortion and machine learning",
+     "tasks": [
+      "Read Cover and Thomas Ch. 10, Sec. 10.1 to 10.3",
+      "Derive R(D) = 1/2 log(sigma^2 / D) for a Gaussian source",
+      "Write the beta-VAE objective as a rate term plus a distortion term, and find the same split in the Dreamer loss from the world models deep dive"
+     ]
+    }
+   ],
+   "primary_resource": {
+    "title": "Information Theory, Inference, and Learning Algorithms",
+    "type": "book",
+    "creator": "David MacKay",
+    "year": 2003,
+    "url": "https://www.cambridge.org/0521642981",
+    "url_verified": false,
+    "chapters": "Ch. 1, 2, 4, 8-9",
+    "note": "The full book is free to read on the author's site"
+   },
+   "resources": [
+    {
+     "title": "Elements of Information Theory",
+     "type": "book",
+     "creator": "Cover and Thomas",
+     "chapters": "Ch. 2, 5, 7, 10"
+    },
+    {
+     "title": "Course on Information Theory, Pattern Recognition, and Neural Networks",
+     "type": "lecture",
+     "creator": "David MacKay",
+     "year": 2012,
+     "url": "https://videolectures.net/events/course_information_theory_pattern_recognition",
+     "url_verified": false,
+     "chapters": "Lectures 1-6"
+    },
+    {
+     "title": "A Mathematical Theory of Communication",
+     "type": "paper",
+     "creator": "Claude Shannon",
+     "year": 1948,
+     "url": "https://people.csail.mit.edu/dmoshkov/courses/codes/shannon1948.pdf",
+     "url_verified": false,
+     "chapters": "Parts I and II"
+    }
+   ],
+   "exercises": [
+    "Prove H(X) <= log |X|, with equality only for the uniform distribution",
+    "Prove the data processing inequality: if X -> Y -> Z is a Markov chain, then I(X;Z) <= I(X;Y)",
+    "Show that for jointly Gaussian X and Y with correlation rho, I(X;Y) = -1/2 log(1 - rho^2)",
+    "Twelve balls, one odd, three weighings: use counting in bits to show why three weighings can be enough and two cannot (MacKay Exercise 4.1)"
+   ],
+   "deliverable": "A notebook with a Huffman coder measured against entropy, a noisy-channel simulation, and a short page of your own derivations of Gibbs' inequality and the BSC capacity.",
+   "definition_of_done": "You can derive, without notes, why cross-entropy is KL plus entropy and why the BSC capacity is 1 - H(p).",
+   "final_synthesis": "Half a page: where in your own research does a KL term or a mutual information quietly appear, and what does the information view tell you about it?",
+   "time_estimate": "3 h/week",
+   "light_version": "Weeks 1 and 2 only: entropy, Huffman coding, and the proof that KL is never negative.",
+   "continuation": "Possible later milestone: information-theoretic generalization bounds, which build on November's concentration inequalities. Not scheduled.",
+   "modes": [
+    "learn",
+    "practise",
+    "create"
+   ],
+   "cross_domain": {
+    "fields": [
+     "information theory",
+     "physics",
+     "machine learning"
+    ],
+    "connection": "Shannon's entropy has the same form as Boltzmann's. The ELBO in VAEs is a free energy, and rate-distortion is the trade-off every learned compressor makes."
+   },
+   "origin": "system",
+   "status": "suggested"
+  },
+  {
+   "id": "m-2026-12-diffusion-in-depth",
+   "title": "Your idea: diffusion and flow models in depth",
+   "kind": "user_idea",
+   "section": "research",
+   "topic": "diffusion, score-based SDEs, flow matching and consistency models",
+   "dimensions": [
+    "research"
+   ],
+   "tier": "established",
+   "why": "You planned this for December. Diffusion and flow matching power most image, video and many world models today. Deriving them yourself, then building the two models from scratch, turns a familiar buzzword into something you can reason about. The KL and ELBO from the information theory deep dive appear directly in the DDPM loss.",
+   "objective": "Derive the DDPM objective, the score and SDE view and flow matching, implement a small DDPM and a flow-matching model from scratch on 2D data, and understand guidance and few-step sampling.",
+   "prerequisites": [
+    "Gaussian distributions and the ELBO",
+    "basic ODEs",
+    "PyTorch basics"
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "DDPM from the ground up",
+     "tasks": [
+      "Read Step-by-Step Diffusion: An Elementary Tutorial, Sections 1 and 2",
+      "Read DDPM Sections 2 and 3 and derive why predicting the noise is a reweighted ELBO",
+      "Train a tiny DDPM on 2D toy data such as two moons or a Swiss roll and plot samples every 100 steps of sampling"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "The score and SDE view",
+     "tasks": [
+      "Read Song et al., Score-Based Generative Modeling through SDEs, Sections 2 to 4",
+      "Read the MIT 6.S184 lecture notes on SDEs and the reverse process",
+      "Write down the reverse-time SDE and the probability flow ODE, and use the ODE to sample from your week 1 model deterministically, as DDIM does"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Flow matching and rectified flow",
+     "tasks": [
+      "Read Flow Matching for Generative Modeling, Sections 2 to 4",
+      "Implement conditional flow matching with straight-line paths on the same 2D data",
+      "Compare sample quality of DDPM and flow matching at 10, 50 and 200 steps"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Guidance and few-step sampling",
+     "tasks": [
+      "Read Classifier-Free Diffusion Guidance and add guidance to a class-conditional version of your toy model",
+      "Read Consistency Models Sections 3 and 4",
+      "Skim the latent diffusion paper and write three sentences on why diffusing in a latent space made large models practical"
+     ]
+    }
+   ],
+   "primary_resource": {
+    "title": "Introduction to Flow Matching and Diffusion Models (MIT 6.S184)",
+    "type": "course",
+    "creator": "Holderrieth and Erives",
+    "year": 2026,
+    "url": "https://diffusion.csail.mit.edu/2026/",
+    "url_verified": false,
+    "chapters": "Lecture notes and lectures 1-4"
+   },
+   "resources": [
+    {
+     "title": "Step-by-Step Diffusion: An Elementary Tutorial",
+     "type": "paper",
+     "creator": "Nakkiran, Bradley, Zhou, Advani",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2406.08929v1",
+     "url_verified": false,
+     "chapters": "Sections 1-2"
+    },
+    {
+     "title": "Denoising Diffusion Probabilistic Models",
+     "type": "paper",
+     "creator": "Ho, Jain, Abbeel",
+     "year": 2020,
+     "url": "https://arxiv.org/abs/2006.11239",
+     "url_verified": false,
+     "chapters": "Sections 2-3"
+    },
+    {
+     "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+     "type": "paper",
+     "creator": "Song et al.",
+     "year": 2021,
+     "url": "https://arxiv.org/pdf/2011.13456",
+     "url_verified": false,
+     "chapters": "Sections 2-4"
+    },
+    {
+     "title": "Flow Matching for Generative Modeling",
+     "type": "paper",
+     "creator": "Lipman et al.",
+     "year": 2022,
+     "url": "https://arxiv.org/abs/2210.02747",
+     "url_verified": false,
+     "chapters": "Sections 2-4"
+    },
+    {
+     "title": "Consistency Models",
+     "type": "paper",
+     "creator": "Song, Dhariwal, Chen, Sutskever",
+     "year": 2023,
+     "url": "https://arxiv.org/abs/2303.01469",
+     "url_verified": false,
+     "chapters": "Sections 3-4"
+    },
+    {
+     "title": "What are Diffusion Models?",
+     "type": "blog",
+     "creator": "Lilian Weng",
+     "year": 2021,
+     "url": "https://lilianweng.github.io/posts/2021-07-11-diffusion-models",
+     "url_verified": false
+    },
+    {
+     "title": "Classifier-Free Diffusion Guidance",
+     "type": "paper",
+     "creator": "Ho and Salimans",
+     "year": 2022
+    },
+    {
+     "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+     "type": "paper",
+     "creator": "Rombach et al.",
+     "year": 2022
+    }
+   ],
+   "exercises": [
+    "Show that q(x_t | x_0) is Gaussian with mean sqrt(alpha_bar_t) x_0 and variance 1 - alpha_bar_t",
+    "Show that predicting the noise and predicting the score differ only by a known scale factor",
+    "For straight-line flow matching between noise x_0 and data x_1, show that the target velocity is x_1 - x_0",
+    "Explain why classifier-free guidance with weight w > 1 trades diversity for fidelity"
+   ],
+   "deliverable": "Two from-scratch notebooks, a DDPM and a flow-matching model on 2D data, with a side-by-side figure of samples at different step counts and a page of your own derivations.",
+   "definition_of_done": "Both models produce clean samples of the 2D target, and you can derive the DDPM loss and the flow matching target on a whiteboard.",
+   "final_synthesis": "Half a page: diffusion, score SDEs and flow matching are often called the same thing. Where are they truly the same, and where do the differences matter in practice?",
+   "time_estimate": "3-4 h/week",
+   "light_version": "Weeks 1 and 3 only: a tiny DDPM and a flow-matching model on 2D data.",
+   "continuation": "Possible later milestone: train a small latent diffusion model on images, or study video diffusion as a world model. Not scheduled.",
+   "modes": [
+    "learn",
+    "practise",
+    "create"
+   ],
+   "origin": "user_idea",
+   "idea_id": "idea-diffusion-models-in-depth",
+   "status": "planned"
+  },
+  {
+   "id": "m-2026-12-mongol-empire",
+   "title": "The Mongol Empire: how a steppe people connected the world",
+   "kind": "non_ai_deep_dive",
+   "section": "knowledge",
+   "subject": "history",
+   "topic": "the Mongol Empire, the steppe and the first connected Eurasia",
+   "dimensions": [
+    "knowledge",
+    "world"
+   ],
+   "tier": "growth",
+   "why": "In two generations a few hundred thousand herders built the largest land empire in history. Then their trade, post relays and religious tolerance tied China, Persia, Russia and Europe together for the first time. It is a story of organisation, information and chance, and it explains a lot about Asia and Europe today. History also teaches research taste: how historians weigh thin and biased sources is a lesson in judging evidence.",
+   "objective": "Understand how the Mongols rose, why they won, how the empire worked as a trading and communication network, and why it split, using a primary source alongside two modern historians.",
+   "prerequisites": [
+    "none"
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "The steppe and the rise of Temujin",
+     "tasks": [
+      "Read the opening sections of The Secret History of the Mongols, up to Temujin becoming Chinggis Khan in 1206",
+      "Read Weatherford, Genghis Khan and the Making of the Modern World, Part I",
+      "Write five sentences: what about steppe life made a decimal army and loyalty by merit possible?"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "Conquest: how a small army beat great empires",
+     "tasks": [
+      "Read Weatherford Part II, the campaigns against the Jin and Khwarazm",
+      "Watch the first lectures of The Great Courses series The Mongol Empire",
+      "List three military or organisational ideas the Mongols used, and three they borrowed from the people they conquered"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Pax Mongolica: trade, roads and relays",
+     "tasks": [
+      "Read Favereau, The Horde, the introduction and first chapters on the Golden Horde",
+      "Listen to the New Books Network interview with Marie Favereau",
+      "Sketch the yam relay system as a network: stations, distance, speed. How fast could news cross the empire?"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Limits and legacy",
+     "tasks": [
+      "Read about three turning points: the battle of Ain Jalut in 1260, the failed invasions of Japan in 1274 and 1281, and the split into four khanates",
+      "Compare how Weatherford and Favereau judge the Mongol legacy, and note where they disagree",
+      "Draw a map of the empire in 1206, 1260 and 1294 with six annotated turning points"
+     ]
+    }
+   ],
+   "primary_resource": {
+    "title": "Genghis Khan and the Making of the Modern World",
+    "type": "book",
+    "creator": "Jack Weatherford",
+    "year": 2004,
+    "chapters": "Parts I-III"
+   },
+   "resources": [
+    {
+     "title": "The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century",
+     "type": "book",
+     "creator": "translated by Igor de Rachewiltz",
+     "url": "https://cedar.wwu.edu/cedarbooks/4",
+     "url_verified": false,
+     "note": "Shortened open-access edition"
+    },
+    {
+     "title": "The Horde: How the Mongols Changed the World",
+     "type": "book",
+     "creator": "Marie Favereau",
+     "year": 2021,
+     "chapters": "Introduction and Ch. 1-3"
+    },
+    {
+     "title": "Marie Favereau, The Horde: How the Mongols Changed the World (interview)",
+     "type": "podcast",
+     "creator": "New Books Network",
+     "url": "https://newbooksnetwork.com/marie-favereau-the-horde-how-the-mongols-changed-the-world-harvard-up-2021",
+     "url_verified": false
+    },
+    {
+     "title": "The Mongol Empire",
+     "type": "course",
+     "creator": "The Great Courses",
+     "url": "https://thegreatcoursesplus.com/the-mongol-empire",
+     "url_verified": false,
+     "chapters": "Lectures 1-6"
+    }
+   ],
+   "exercises": [
+    "The Secret History was written for Mongol readers soon after Chinggis died. Name two ways that shapes what it tells and what it leaves out",
+    "Estimate how long a message took to travel 4,000 km by yam relay, if riders changed horses every 30 to 40 km and covered about 200 km a day",
+    "Make the best case for the claim that the Mongols helped spread the Black Death, then the best case against it"
+   ],
+   "deliverable": "A map of the empire at three dates with six annotated turning points, and a one-page essay: why did the Mongols win, and why did the empire split?",
+   "definition_of_done": "You can tell the story of the empire from 1206 to 1294 in five minutes, and name one thing each historian sees that the other does not.",
+   "final_synthesis": "Half a page: was the Mongol Empire mainly a story of violence, of connection, or of both, and what evidence moved you?",
+   "time_estimate": "2-3 h/week",
+   "light_version": "The New Books Network interview and Weatherford Part I, then the map with three turning points.",
+   "continuation": "Possible later milestone: the Yuan dynasty in China, or the Silk Road before and after the Mongols. Not scheduled.",
+   "modes": [
+    "learn",
+    "create",
+    "reflect"
+   ],
+   "cross_domain": {
+    "fields": [
+     "history",
+     "information theory",
+     "network science"
+    ],
+    "connection": "The yam relay was a communication network with stations, bandwidth and latency. Seeing an empire as an information system links this month's history to Shannon."
+   },
+   "origin": "system",
+   "status": "suggested"
+  },
+  {
+   "id": "m-2026-12-storytelling",
+   "title": "People and Self: tell a good story out loud",
+   "kind": "people",
+   "section": "exploration",
+   "topic": "storytelling in conversation and in explaining research",
+   "dimensions": [
+    "people",
+    "culture"
+   ],
+   "tier": "growth",
+   "why": "A good short story is the most useful tool in conversation. It makes people feel close, it makes ideas stick, and it is a learnable craft. This month moves from noticing stories, to shaping one, to telling it to real people, and ends with telling the story of a research idea. Last month was about making something, so this month turns to people.",
+   "objective": "Shape and tell two short true stories, one personal and one about a research idea, to real listeners, using a simple structure.",
+   "prerequisites": [
+    "none"
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Notice your stories",
+     "tasks": [
+      "Read Storyworthy by Matthew Dicks, the chapters on Homework for Life and finding your stories",
+      "Try Homework for Life for one week, only if it feels good: each evening, note the one moment from the day worth telling. Keep it in your own notes",
+      "Pick one moment that changed how you saw something"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "Give it a shape",
+     "tasks": [
+      "Watch Ira Glass on Storytelling, all four short parts",
+      "Read or listen to the NPR Life Kit episode on how to tell a good story, with tips from The Moth",
+      "Draft a 3-minute version of your story: start close to the change, cut the background, end on what you understood"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Tell it out loud",
+     "tasks": [
+      "Tell the story to one friend or at a meal, without notes",
+      "Notice where the listener leaned in and where they drifted",
+      "Tell it a second time to someone else with one change"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Tell the story of an idea",
+     "tasks": [
+      "Pick one paper or idea you know well and shape it as a story: the problem, the failed attempt, the surprise, what changed",
+      "Tell it in 2 minutes to someone outside AI",
+      "Ask them to repeat the idea back in one sentence, and see what survived"
+     ]
+    }
+   ],
+   "primary_resource": {
+    "title": "Storyworthy",
+    "type": "book",
+    "creator": "Matthew Dicks",
+    "year": 2018,
+    "chapters": "Homework for Life and the chapters on story structure"
+   },
+   "resources": [
+    {
+     "title": "Ira Glass on Storytelling",
+     "type": "video",
+     "creator": "Ira Glass",
+     "url": "https://www.thisamericanlife.org/extras/ira-glass-on-storytelling",
+     "url_verified": false,
+     "chapters": "Parts 1-4"
+    },
+    {
+     "title": "How to tell a captivating story, from a wedding toast to a job interview",
+     "type": "podcast",
+     "creator": "NPR Life Kit",
+     "year": 2022,
+     "url": "https://www.npr.org/2022/04/26/1094947453/how-to-tell-a-good-story",
+     "url_verified": false
+    }
+   ],
+   "exercises": [
+    "Find the five-second moment in your story: the instant something changed. Can you start ten seconds before it?",
+    "Cut your story from three minutes to ninety seconds. What did you keep, and why?",
+    "In one conversation, answer a question with a short story instead of an opinion"
+   ],
+   "deliverable": "Two short stories told out loud to real listeners: one from your own life and one about a research idea.",
+   "definition_of_done": "You have told each story at least once to a real person, and you know which part made them lean in.",
+   "final_synthesis": "A few lines for yourself: what made a story land, and what will you try in your next conversation?",
+   "time_estimate": "1-2 h/week",
+   "light_version": "Watch Ira Glass on Storytelling and tell one 2-minute story to one person.",
+   "continuation": "Possible later step: a short talk at a meetup or a storytelling open mic. Not scheduled.",
+   "modes": [
+    "learn",
+    "practise",
+    "experience",
+    "reflect"
+   ],
+   "origin": "system",
+   "status": "suggested"
+  }
+ ],
+ "reflection_prompts": [
+  "Which of these pulled at me, and why?",
+  "Where did one deep dive help me understand another?"
+ ],
+ "notes": "The December poll picks were R3 (world models) and F3 (information theory), read from a reply in the polls channel. The diffusion deep dive is the idea you scheduled for December, so this month has five items instead of four. The year-end holidays make the month a little freer. Resource URLs come from web search results in this run and were not fetched. Benchmark papers in the world models dive come from this week's reading list.",
+ "language": {
+  "plans": [
+   {
+    "language": "japanese",
+    "goal": "Get through a simple day out: ask prices and pay, ask where something is, and ask what time something opens.",
+    "weeks": [
+     {
+      "week": 1,
+      "focus": "Numbers and prices",
+      "tasks": [
+       "Daily packs",
+       "Learn numbers to 10,000 and practise prices: いくらですか (ikura desu ka, how much is it?), 三百円です (sanbyaku en desu, it is 300 yen), 千円 (sen en, 1,000 yen)",
+       "Say ten prices aloud from a real receipt or menu"
+      ]
+     },
+     {
+      "week": 2,
+      "focus": "Where is it?",
+      "tasks": [
+       "Learn ～はどこですか (... wa doko desu ka, where is ...?) with 駅 (eki, station), トイレ (toire, toilet) and コンビニ (konbini, convenience store)",
+       "Learn the answers 右 (migi, right), 左 (hidari, left) and まっすぐ (massugu, straight ahead)",
+       "Role-play asking the way with Claude three times"
+      ]
+     },
+     {
+      "week": 3,
+      "focus": "Time",
+      "tasks": [
+       "Learn 今何時ですか (ima nanji desu ka, what time is it now?) and 何時に開きますか (nanji ni akimasu ka, what time does it open?)",
+       "Practise the hours, and the tricky ones: 四時 (yoji, 4 o'clock), 七時 (shichiji, 7 o'clock), 九時 (kuji, 9 o'clock)",
+       "Listen to the NHK Easy Japanese lessons on time and shopping and shadow them"
+      ]
+     },
+     {
+      "week": 4,
+      "focus": "Put it together",
+      "tasks": [
+       "Do one 5-minute role-play with Claude: buy a train ticket, ask the way to a café, and order",
+       "Record yourself once and listen back"
+      ]
+     }
+    ],
+    "resources": [
+     {
+      "title": "Easy Japanese: Conversation Lessons (NHK World-Japan)",
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/podcast/id1482221142",
+      "url_verified": false,
+      "chapters": "Lessons 5-12"
+     },
+     {
+      "title": "Genki I: An Integrated Course in Elementary Japanese",
+      "type": "book",
+      "chapters": "Lessons 2-3"
+     }
+    ]
+   },
+   {
+    "language": "telugu",
+    "goal": "Talk about family and food: say who is in your family, what you like to eat, and ask the same back.",
+    "weeks": [
+     {
+      "week": 1,
+      "focus": "Family words",
+      "tasks": [
+       "Learn అమ్మ (amma, mother), నాన్న (nānna, father), అన్న (anna, elder brother), అక్క (akka, elder sister), తమ్ముడు (tammuḍu, younger brother) and చెల్లి (chelli, younger sister)",
+       "Say who is in your family out loud each morning"
+      ]
+     },
+     {
+      "week": 2,
+      "focus": "Talking about family",
+      "tasks": [
+       "Learn మీ కుటుంబంలో ఎంత మంది ఉన్నారు? (mī kuṭumbaṁlō enta mandi unnāru?, how many people are in your family?)",
+       "Practise నాకు ఒక అక్క ఉంది (nāku oka akka undi, I have an elder sister) with your own family",
+       "Role-play the question and answer with Claude"
+      ]
+     },
+     {
+      "week": 3,
+      "focus": "Food you like",
+      "tasks": [
+       "Learn నాకు ... ఇష్టం (nāku ... iṣṭaṁ, I like ...) and మీకు ఏమి ఇష్టం? (mīku ēmi iṣṭaṁ?, what do you like?)",
+       "Learn అన్నం (annaṁ, rice) and పప్పు (pappu, dal), and the friendly question భోజనం చేశారా? (bhōjanaṁ chēśārā?, have you eaten?) with the reply చేశాను (chēśānu, I have eaten)",
+       "Watch the food and family lessons of Spoken Telugu Through English and shadow them"
+      ]
+     },
+     {
+      "week": 4,
+      "focus": "Put it together",
+      "tasks": [
+       "Hold a 2-minute conversation with Claude: greet, ask about family, ask what they like to eat, and say goodbye",
+       "Record it once and listen back"
+      ]
+     }
+    ],
+    "resources": [
+     {
+      "title": "Spoken Telugu Through English (YouTube series)",
+      "type": "course",
+      "url": "https://classcentral.com/course/youtube-spoken-telugu-through-english-53731",
+      "url_verified": false,
+      "chapters": "Lessons 5-10"
+     },
+     {
+      "title": "Basic Telugu: An Introductory Language Course",
+      "type": "book",
+      "chapters": "Units 3-4"
+     }
+    ]
+   }
+  ]
+ },
+ "challenges": [
+  {
+   "id": "c-2026-12-imo-1995-p2",
+   "subject": "maths",
+   "title": "A symmetric inequality with abc = 1",
+   "question": "Let a, b, c be positive real numbers with abc = 1. Prove that 1/(a^3(b+c)) + 1/(b^3(c+a)) + 1/(c^3(a+b)) >= 3/2.",
+   "source": "IMO 1995, Problem 2",
+   "level": "olympiad",
+   "tests": "substitution, Cauchy-Schwarz, AM-GM",
+   "hints": [
+    "Try the substitution x = 1/a, y = 1/b, z = 1/c. Then xyz = 1.",
+    "Show the first term becomes x^2/(y + z).",
+    "Use the Cauchy-Schwarz form sum x^2/u >= (sum x)^2 / (sum u)."
+   ],
+   "solution": "Put x = 1/a, y = 1/b, z = 1/c, so xyz = 1. Then 1/(a^3(b+c)) = x^3 / (1/y + 1/z) = x^3 yz/(y+z) = x^2/(y+z), since xyz = 1. By Cauchy-Schwarz, the sum of x^2/(y+z) is at least (x+y+z)^2 / (2(x+y+z)) = (x+y+z)/2. By AM-GM, x+y+z >= 3 (xyz)^(1/3) = 3. So the sum is at least 3/2, with equality at a = b = c = 1."
+  },
+  {
+   "id": "c-2026-12-buffon-needle",
+   "subject": "probability",
+   "title": "Buffon's needle, and a bent noodle",
+   "question": "A floor has parallel lines a distance d apart. A needle of length l <= d is dropped at random. (a) Find the probability that it crosses a line. (b) Now drop a rigid bent wire of total length L, any shape. Find the expected number of crossings.",
+   "source": "Buffon, Essai d'arithmetique morale (1777). Part (b) is Barbier's theorem (1860).",
+   "level": "classic",
+   "tests": "geometric probability, linearity of expectation",
+   "hints": [
+    "Describe the needle by the distance x from its centre to the nearest line and its angle theta to the lines.",
+    "It crosses when x <= (l/2) sin theta. Integrate over the uniform x and theta.",
+    "For (b), split the wire into many tiny straight pieces and use linearity of expectation."
+   ],
+   "solution": "(a) Take x uniform on [0, d/2] and theta uniform on [0, pi/2]. The needle crosses if x <= (l/2) sin theta. The probability is the integral of (l/2) sin theta over theta, divided by (d/2)(pi/2). That is (l/2) / (pi d/4) = 2l/(pi d). (b) For a short straight needle, the expected number of crossings equals the crossing probability, 2l/(pi d), which is linear in l. Expectation adds over pieces even when they are dependent. So any wire of length L has expected crossings 2L/(pi d)."
+  },
+  {
+   "id": "c-2026-12-galileo-giants",
+   "subject": "physics",
+   "title": "Why giants cannot exist",
+   "question": "Scale an animal up by a factor k in every length, keeping the same materials. (a) How does the stress in its leg bones change? (b) How does its terminal falling speed change, if air drag goes as area times speed squared? (c) Use this to explain why a mouse survives a fall down a mine shaft but a horse does not.",
+   "source": "Galileo, Dialogues Concerning Two New Sciences (1638), Second Day. Also J. B. S. Haldane, On Being the Right Size (1926).",
+   "level": "classic",
+   "tests": "scaling laws, dimensional reasoning",
+   "hints": [
+    "Weight scales with volume, so as k^3. Bone strength scales with cross-sectional area.",
+    "At terminal speed, weight equals drag.",
+    "Set k^3 proportional to k^2 v^2 and solve for v."
+   ],
+   "solution": "(a) Weight goes as k^3 and bone area as k^2, so stress goes as k. A giant ten times taller has bones under ten times the stress, so bones must thicken out of proportion or break. (b) At terminal speed, weight = drag, so k^3 is proportional to k^2 v^2, giving v proportional to sqrt(k). (c) A horse is roughly 10 to 15 times longer than a mouse, so it falls about 3 to 4 times faster and hits with far more energy per unit of bone area. The mouse reaches a gentle terminal speed and walks away."
+  },
+  {
+   "id": "c-2026-12-fall-into-sun",
+   "subject": "physics",
+   "title": "If the Earth stopped, how long until it hits the Sun?",
+   "question": "Suppose the Earth suddenly stopped moving in its orbit and fell straight toward the Sun. Treat the Sun as a point mass. Without solving a differential equation, find how long the fall takes, in days.",
+   "source": "Northstar original",
+   "level": "university",
+   "tests": "Kepler's third law, degenerate orbits",
+   "hints": [
+    "A straight-line fall is the limit of a very thin ellipse.",
+    "That ellipse has the Sun at one end and the Earth's start point at the other. What is its semi-major axis?",
+    "Use Kepler's third law to get its period, then take the right fraction of it."
+   ],
+   "solution": "The fall is a degenerate ellipse with major axis R, so semi-major axis R/2. By Kepler's third law its period is T (1/2)^(3/2) = T / (2 sqrt 2), where T is one year. The fall from aphelion to the Sun is half of that period: T / (4 sqrt 2) = 365.25 / 5.657, about 64.6 days."
+  },
+  {
+   "id": "c-2026-12-twelve-balls",
+   "subject": "computer_science",
+   "title": "Twelve balls, one odd, three weighings",
+   "question": "You have 12 balls that look the same. One is heavier or lighter than the rest, and you do not know which. With a balance scale and only three weighings, find the odd ball and say whether it is heavy or light. Also explain, by counting, why two weighings can never be enough.",
+   "source": "MacKay, Information Theory, Inference, and Learning Algorithms, Exercise 4.1 (a classic puzzle)",
+   "level": "classic",
+   "tests": "information as counting outcomes, adaptive search design",
+   "hints": [
+    "Count the possibilities: 12 balls times heavy or light. Count the outcomes of three weighings.",
+    "Each weighing should split the remaining possibilities into three groups that are as equal as possible.",
+    "Start with 4 against 4."
+   ],
+   "solution": "There are 24 possibilities and each weighing has 3 outcomes, so two weighings give only 9 outcomes, too few. Three give 27. Weigh 1234 against 5678. If they balance, the odd ball is in 9 to 12: weigh 9,10,11 against 1,2,3. If that balances, 12 is odd and one more weighing against ball 1 says heavy or light. If 9,10,11 is heavy, weigh 9 against 10: the heavier is odd, or 11 if they balance. Light is the same. If 1234 is heavier, then one of 1 to 4 is heavy or one of 5 to 8 is light. Weigh 1,2,5 against 3,6,9. Balance: the answer is 4 heavy, 7 light or 8 light, so weigh 7 against 8 (the lighter is odd, or 4 is heavy if they balance). Left heavy: 1 heavy, 2 heavy or 6 light, so weigh 1 against 2 (the heavier is odd, or 6 is light). Right heavy: 3 heavy or 5 light, so weigh 3 against a good ball. If 5678 was heavier, swap the roles."
+  },
+  {
+   "id": "c-2026-12-ph-dilute-acid",
+   "subject": "chemistry",
+   "title": "The pH of very dilute acid",
+   "question": "A student says the pH of 1.0 x 10^-8 M HCl in water at 25 C is 8. Explain why this cannot be right, then find the correct pH to two decimal places.",
+   "source": "Northstar original",
+   "level": "university",
+   "tests": "charge balance, water autoionisation",
+   "hints": [
+    "An acid cannot make water basic. What other source of H+ is there?",
+    "Write the charge balance: [H+] = [Cl-] + [OH-].",
+    "Use [OH-] = Kw / [H+] with Kw = 1.0 x 10^-14 and solve the quadratic."
+   ],
+   "solution": "Water itself gives about 10^-7 M H+, which dwarfs the acid. Charge balance gives [H+] = 10^-8 + 10^-14/[H+], so [H+]^2 - 10^-8 [H+] - 10^-14 = 0. Then [H+] = (10^-8 + sqrt(10^-16 + 4 x 10^-14)) / 2 = (10^-8 + 2.0025 x 10^-7)/2, about 1.05 x 10^-7 M. So the pH is about 6.98, slightly acidic as it must be."
+  },
+  {
+   "id": "c-2026-12-kelvin-age-earth",
+   "subject": "earth_science",
+   "title": "Kelvin's age of the Earth",
+   "question": "Kelvin modelled the Earth as a half-space that started at a uniform hot temperature T0 and has been cooling by conduction. The surface temperature gradient after time t is then G = T0 / sqrt(pi kappa t). Using T0 = 4000 K, G = 30 K per km and thermal diffusivity kappa = 1 x 10^-6 m^2/s, estimate the age of the Earth. Then name two things Kelvin's model missed.",
+   "source": "William Thomson (Lord Kelvin), On the Secular Cooling of the Earth (1862)",
+   "level": "university",
+   "tests": "heat diffusion, order-of-magnitude estimates, history of science",
+   "hints": [
+    "Rearrange for t: t = T0^2 / (pi kappa G^2).",
+    "Convert G to kelvin per metre first.",
+    "One missing heat source was discovered in 1896. The other is about how heat moves inside the mantle."
+   ],
+   "solution": "t = T0^2 / (pi kappa G^2) = (1.6 x 10^7) / (pi x 10^-6 x 9 x 10^-4), about 5.7 x 10^15 s, or roughly 180 million years. Kelvin got 20 to 400 million years. The true age is about 4.5 billion years. He missed radioactive heating inside the Earth and, more importantly as later work showed, convection in the mantle, which keeps the deep interior hot and the surface gradient steep for far longer."
+  },
+  {
+   "id": "c-2026-12-shannon-english-entropy",
+   "subject": "linguistics",
+   "title": "How many bits per letter is English?",
+   "question": "English uses 26 letters plus a space. (a) What is the entropy per character if all 27 were equally likely? (b) Shannon's guessing experiments suggested about 1 bit per character for long contexts. What redundancy does that imply? (c) Describe how you would estimate the entropy of English today with a language model, and why that gives an upper bound.",
+   "source": "Claude Shannon, Prediction and Entropy of Printed English (Bell System Technical Journal, 1951)",
+   "level": "university",
+   "tests": "entropy, redundancy, cross-entropy as an upper bound",
+   "hints": [
+    "Uniform over 27 symbols gives log2 27 bits.",
+    "Redundancy is 1 minus the actual entropy divided by the maximum.",
+    "A model's average code length on real text is a cross-entropy, and cross-entropy is entropy plus a KL term."
+   ],
+   "solution": "(a) log2 27 is about 4.75 bits. (b) Redundancy is about 1 - 1/4.75, roughly 79 percent, so most letters are predictable from context. (c) Measure the model's average negative log2 probability per character on held-out text. That is the cross-entropy H(p) + KL(p||q), which is at least the true entropy H(p). Better models give tighter upper bounds."
+  },
+  {
+   "id": "c-2026-12-kimura-neutral-rate",
+   "subject": "biology",
+   "title": "Why neutral evolution ticks like a clock",
+   "question": "In a diploid population of constant size N, neutral mutations arise at rate mu per gene copy per generation. (a) What is the probability that a single new neutral mutation eventually spreads to the whole population? (b) Show that the rate at which neutral substitutions accumulate does not depend on N. (c) Why does this make neutral DNA useful as a molecular clock?",
+   "source": "Motoo Kimura, Evolutionary Rate at the Molecular Level (Nature, 1968)",
+   "level": "university",
+   "tests": "population genetics, genetic drift",
+   "hints": [
+    "There are 2N gene copies. Under drift with no selection, every copy is equally likely to be the ancestor of all future copies.",
+    "How many new mutations appear each generation?",
+    "Multiply the two."
+   ],
+   "solution": "(a) 1/(2N), since each of the 2N copies is equally likely to take over by drift. (b) Each generation 2N mu new mutations appear, and each fixes with probability 1/(2N), so substitutions accumulate at 2N mu x 1/(2N) = mu per generation. N cancels. (c) The rate equals the mutation rate, which is roughly constant, so the number of neutral differences between two species grows steadily with the time since they split."
+  },
+  {
+   "id": "c-2026-12-akerlof-lemons",
+   "subject": "economics",
+   "title": "The market for lemons",
+   "question": "Used cars have quality q spread uniformly on [0, 1]. Sellers know q and value a car at q. Buyers only know the distribution and value a car at 1.5 q. At any price p, which cars are offered? Show that no price p > 0 can clear the market, even though every trade would make both sides better off.",
+   "source": "George Akerlof, The Market for 'Lemons' (Quarterly Journal of Economics, 1970)",
+   "level": "university",
+   "tests": "asymmetric information, adverse selection",
+   "hints": [
+    "A seller sells only if p >= q.",
+    "What is the average quality of cars on offer at price p?",
+    "Compare what buyers would pay for that average with p."
+   ],
+   "solution": "At price p only cars with q <= p are offered, so the average quality on offer is p/2. Buyers value that at 1.5 x p/2 = 0.75 p, which is less than p. So buyers refuse at every positive price, and the market unravels. Yet each car is worth 1.5 q to a buyer and only q to its seller. Hidden information destroys trades that would help everyone. Warranties, inspections and reputation exist to fix this."
+  }
+ ]
+}

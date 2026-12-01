@@ -36,13 +36,13 @@
  },
  "https://blog.langchain.com/rss/": {
   "checked": "2026-12-01",
-  "fails": 6,
+  "fails": 7,
   "name": "LangChain Blog",
   "status": "ParseError"
  },
  "https://blog.langchain.dev/rss/": {
   "checked": "2026-12-01",
-  "fails": 7,
+  "fails": 8,
   "name": "LangChain Blog",
   "status": "ParseError"
  },
@@ -69,17 +69,17 @@
  },
  "https://deepmind.google/blog/feed": {
   "checked": "2026-12-01",
-  "fails": 1,
+  "fails": 2,
   "items": 100,
   "name": "Google DeepMind Blog",
   "status": "ParseError"
  },
  "https://deepmind.google/blog/rss.xml": {
   "checked": "2026-12-01",
-  "fails": 2,
+  "fails": 0,
   "items": 100,
   "name": "Google DeepMind Blog",
-  "status": "ParseError"
+  "status": "ok"
  },
  "https://developer.nvidia.com/blog/feed": {
   "checked": "2026-12-01",
@@ -174,9 +174,10 @@
  },
  "https://importai.substack.com/feed": {
   "checked": "2026-12-01",
-  "fails": 7,
+  "fails": 0,
+  "items": 20,
   "name": "Import AI (Jack Clark)",
-  "status": "403"
+  "status": "ok"
  },
  "https://indianexpress.com/section/explained/feed/": {
   "checked": "2026-12-01",
@@ -305,7 +306,7 @@
  "https://news.google.com/rss/search?q=%22Meta%20AI%22%20%28model%20OR%20research%20OR%20release%20OR%20Llama%29%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-12-01",
   "fails": 0,
-  "items": 37,
+  "items": 36,
   "name": "Google News: Meta AI",
   "status": "ok"
  },
@@ -445,7 +446,7 @@
  "https://news.google.com/rss/search?q=DeepSeek%20%28model%20OR%20release%20OR%20paper%29%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-12-01",
   "fails": 0,
-  "items": 48,
+  "items": 29,
   "name": "Google News: DeepSeek",
   "status": "ok"
  },
@@ -501,7 +502,7 @@
  "https://news.google.com/rss/search?q=Qwen%20%28model%20OR%20release%29%20Alibaba%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-12-01",
   "fails": 0,
-  "items": 12,
+  "items": 17,
   "name": "Google News: Qwen",
   "status": "ok"
  },
@@ -662,7 +663,7 @@
  "https://news.google.com/rss/search?q=xAI%20%28Grok%20OR%20model%20OR%20release%29%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-12-01",
   "fails": 0,
-  "items": 28,
+  "items": 32,
   "name": "Google News: xAI",
   "status": "ok"
  },
@@ -682,7 +683,7 @@
  },
  "https://old.reddit.com/r/MachineLearning+LocalLLaMA+LocalLLM+computervision+LanguageTechnology+reinforcementlearning+deeplearning+StableDiffusion/top/.rss?t=day": {
   "checked": "2026-12-01",
-  "fails": 7,
+  "fails": 8,
   "name": "Reddit ML research",
   "status": "ParseError"
  },
@@ -694,7 +695,7 @@
  },
  "https://old.reddit.com/r/artificial+singularity+OpenAI+ClaudeAI+GoogleGeminiAI/top/.rss?t=day": {
   "checked": "2026-12-01",
-  "fails": 7,
+  "fails": 8,
   "name": "Reddit AI community",
   "status": "ParseError"
  },

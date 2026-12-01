@@ -11,3 +11,9 @@
 {"t": "2026-12-01T00:52:43+00:00", "run": "monthly", "read": "candidates arxiv --date", "chars": 142}
 {"t": "2026-12-01T00:52:57+00:00", "run": "monthly", "read": "reputation add --kind", "chars": 69}
 {"t": "2026-12-01T00:52:57+00:00", "run": "monthly", "event": "end"}
+{"t": "2026-12-01T02:44:20+00:00", "run": "daily", "event": "start"}
+{"t": "2026-12-01T02:44:20+00:00", "run": "daily", "read": "runbook and prompts", "chars": 78475}
+{"t": "2026-12-01T03:14:41+00:00", "run": "daily", "read": "papers stage1 batches (Haiku)", "chars": 1068700}
+{"t": "2026-12-01T03:14:41+00:00", "run": "daily", "read": "papers stage1 --date", "chars": 2868}
+{"t": "2026-12-01T03:33:29+00:00", "run": "daily", "read": "papers merge --date", "chars": 2965}
+{"t": "2026-12-01T03:47:56+00:00", "run": "daily", "event": "end"}

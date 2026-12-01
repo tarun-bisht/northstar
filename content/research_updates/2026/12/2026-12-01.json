@@ -1,0 +1,407 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-01",
+  "items": [
+    {
+      "id": "ru-2026-12-01-unlearning-adversarial",
+      "priority": "top",
+      "kind": "new_result",
+      "title": "Unlearned facts often come back under adversarial prompts",
+      "what_happened": "Microsoft Research and UMass Amherst tested six unlearning methods on a 3B model. Four fine-tuning methods scored well on clean questions but still leaked in 73% to 84% of attacks.",
+      "why_it_matters": "Clean-question forgetting scores can give false confidence. Evaluations need adversarial prompts too.",
+      "what_to_watch": "Tests on larger models, real data and multi-turn attacks.",
+      "source": {
+        "name": "Microsoft Research",
+        "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "machine unlearning",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "One small model family and synthetic author biographies. The attack judge was checked on few examples.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-01-anthropic-pace-delay",
+      "priority": "top",
+      "kind": "lab_announcement",
+      "title": "Anthropic delays its next model and proposes pacing rules",
+      "what_happened": "Dario Amodei says the next model's pretraining moves from November to January, at least six weeks. New frontier releases are paused until misuse classifiers meet the bar. He proposes five rules for frontier AI laws.",
+      "why_it_matters": "A frontier lab is tying its training and release schedule to safety and security progress.",
+      "what_to_watch": "Whether January's start holds and whether other labs or lawmakers adopt similar rules.",
+      "source": {
+        "name": "Dario Amodei",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "type": "researcher_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "AI safety and governance",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Progress and staffing figures are the company's own and not independently audited.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-01-lattice-quantum-attack",
+      "priority": "top",
+      "kind": "new_result",
+      "title": "Anthropic releases a theoretical quantum attack on lattice problems",
+      "what_happened": "Anthropic released four lattice cryptography papers. The main one gives a quantum algorithm that is asymptotically better against the math behind ML-KEM and ML-DSA. It does not threaten deployed key sizes.",
+      "why_it_matters": "It is a major claimed AI-assisted result in theory, and it lowers long-term confidence in structured lattices.",
+      "what_to_watch": "Independent checks of the 283-page proof and any improvement toward real parameter sizes.",
+      "source": {
+        "name": "Anthropic formal-math",
+        "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+        "type": "github"
+      },
+      "published": "2026-11-30",
+      "research_area": "cryptography and AI for maths",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "uncertainty": "Very new and long. A review group calls the attack cost galactic."
+    },
+    {
+      "id": "ru-2026-12-01-openai-control-principles",
+      "priority": "top",
+      "kind": "lab_announcement",
+      "title": "OpenAI proposes limits tied to safeguards for superintelligence",
+      "what_happened": "OpenAI proposes two principles: capability limits that change over time, and proof of safeguards before passing each threshold. It suggests its perplexity measure and monitorability checks as a basis.",
+      "why_it_matters": "Together with Anthropic's essay, labs are now debating concrete conditions for further scaling.",
+      "what_to_watch": "Numeric thresholds and whether anyone outside the lab can enforce them.",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "AI safety and governance",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "No numeric thresholds are set."
+    },
+    {
+      "id": "ru-2026-12-01-value-representations",
+      "priority": "top",
+      "kind": "new_method",
+      "title": "Model activations help predict how alignment training spreads",
+      "what_happened": "CMU researchers studied how training a model on one value shifts others. Activation-based value representations predicted this far better than text descriptions, with correlations near 0.45 against 0.05.",
+      "why_it_matters": "It could help spot unwanted side effects of alignment training before running it.",
+      "what_to_watch": "Whether the prediction holds for larger models and multi-value training.",
+      "source": {
+        "name": "CMU ML Blog",
+        "url": "https://blog.ml.cmu.edu/2026/11/30/predicting-alignment-generalization-with-value-representations/",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "alignment and interpretability",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "The correlations are moderate and come from models up to about 32B."
+    },
+    {
+      "id": "ru-2026-12-01-olmicro",
+      "priority": "top",
+      "kind": "tool",
+      "title": "Ai2 releases Olmicro, small fully open hybrid models",
+      "what_happened": "Five base models from 275M to 2.7B parameters come with data, code and 1,707 training checkpoints. They mix mostly recurrent layers with some full attention.",
+      "why_it_matters": "The checkpoints make training dynamics and efficient architectures possible to study on modest hardware.",
+      "what_to_watch": "Independent evaluations and studies that use the intermediate checkpoints.",
+      "source": {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "efficient models and training dynamics",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-01-aisi-rsi-primer",
+      "priority": "top",
+      "kind": "resource",
+      "title": "AISI explains how AI is being used to build AI",
+      "what_happened": "The UK AI Security Institute published a primer on AI R&D automation. It covers possible feedback loops, bottlenecks, oversight risks and the evidence developers should share.",
+      "why_it_matters": "It is a clear map of what to measure in claims about self-improving AI.",
+      "what_to_watch": "Whether developers start reporting these measures in a checkable way.",
+      "source": {
+        "name": "AI Security Institute Blog",
+        "url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "AI safety",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "The institute says evidence of acceleration is mixed."
+    },
+    {
+      "id": "ru-2026-12-01-firmware-flaw",
+      "priority": "top",
+      "kind": "new_result",
+      "title": "An Anthropic model found an 18-year-old firmware flaw",
+      "what_happened": "Anthropic says an unreleased model found a critical bug in EDK II, open code that server firmware builds on. Google's AI found it separately. A fix is merged upstream.",
+      "why_it_matters": "It shows models finding serious old bugs that audits and testing missed.",
+      "what_to_watch": "How fast vendors ship patched firmware, which Anthropic expects to take months.",
+      "source": {
+        "name": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "AI security",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-01-hf-open-source-fall",
+      "priority": "more",
+      "kind": "resource",
+      "title": "Hugging Face reports on the state of open models",
+      "what_happened": "The Fall 2026 report puts open models about 2 to 5 months behind the closed frontier. They come close on a coding benchmark but score far lower on a science benchmark.",
+      "why_it_matters": "It gives numbers on where open models are strong and where they still lag.",
+      "what_to_watch": "Whether the gap on science tasks narrows by the next report.",
+      "source": {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "open models",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-01-autofa",
+      "priority": "more",
+      "kind": "tool",
+      "title": "NVIDIA open-sources AutoFA to analyse model failures",
+      "what_happened": "AutoFA labels why each evaluation attempt failed and builds reusable detectors for recurring failure patterns. It also flags faults in the task or grader.",
+      "why_it_matters": "It helps move evaluation from one score to checkable reasons for failure.",
+      "what_to_watch": "Independent use on other models and benchmarks.",
+      "source": {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/nvidia/autofa",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "evaluation",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "First release. Labels are checked by an LLM judge on a sample."
+    },
+    {
+      "id": "ru-2026-12-01-genfocal",
+      "priority": "more",
+      "kind": "new_method",
+      "title": "Google's GenFocal downscales climate simulations with generative models",
+      "what_happened": "GenFocal turns coarse climate simulations into local two-hourly weather using flow and diffusion models. The authors report better compound heat and cyclone statistics, and release code and checkpoints.",
+      "why_it_matters": "A concrete use of generative models for science, with uncertainty from sampling.",
+      "what_to_watch": "Validation by others on more regions and climate models.",
+      "source": {
+        "name": "Google Research Blog",
+        "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "generative models for science",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ]
+    },
+    {
+      "id": "ru-2026-12-01-human-ai-teaming",
+      "priority": "more",
+      "kind": "new_result",
+      "title": "MIT models when AI help makes human decisions worse",
+      "what_happened": "A framework shows teams can do worse than either alone when people double count shared evidence or trust the AI wrongly. Calibrating trust raised team accuracy by 2.6 points in a study.",
+      "why_it_matters": "Model accuracy alone does not predict how well a person using it will do.",
+      "what_to_watch": "Tests in real settings such as radiology.",
+      "source": {
+        "name": "MIT News: Machine learning",
+        "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+        "type": "news"
+      },
+      "published": "2026-11-30",
+      "research_area": "human-AI collaboration",
+      "dimensions": [
+        "research",
+        "people"
+      ],
+      "uncertainty": "The study used multiple-choice questions."
+    },
+    {
+      "id": "ru-2026-12-01-weight2shell",
+      "priority": "more",
+      "kind": "new_result",
+      "title": "Identical weights can hide a hardware-triggered backdoor",
+      "what_happened": "CertiK showed a model that behaves differently on different hardware because tiny floating-point numbers are handled differently. In a demo, it made a tool call on a laptop but not on a server GPU.",
+      "why_it_matters": "Safety tests on one machine may not cover how the same weights behave on another.",
+      "what_to_watch": "A full technical write-up and detection methods.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zemRwLUZJeDVSR1hQNlY1d2I5azFTYkh4ZDhwV0czOFlTNDRiM2I2LW5pRFlnMnlWNW15V015QzF0NEluR1doZmxOd1BJMW91SEZJeWdqZU9ob0Fad2FjR0xjYWlFWnBuVW4xZzZzOGZtLUZMSXdkNVpLVQ?oc=5",
+        "type": "news"
+      },
+      "published": "2026-11-30",
+      "research_area": "model security",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "A lab demonstration reported second hand. No real attack is documented."
+    },
+    {
+      "id": "ru-2026-12-01-clipstral",
+      "priority": "more",
+      "kind": "lab_announcement",
+      "title": "Mistral releases an open multimodal embedding model",
+      "what_happened": "Mistral Multimodal Embed is a 1.2B open-weight model that puts images, video and multilingual text in one space. Mistral says it leads zero-shot classification and retrieval.",
+      "why_it_matters": "A small open option for multimodal retrieval research.",
+      "what_to_watch": "Independent retrieval benchmarks.",
+      "source": {
+        "name": "Mistral News",
+        "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "multimodal retrieval",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Performance claims are Mistral's own."
+    },
+    {
+      "id": "ru-2026-12-01-granite-docling-v2",
+      "priority": "more",
+      "kind": "tool",
+      "title": "IBM releases Granite Docling V2 for document conversion",
+      "what_happened": "IBM announced a compact vision-language model for converting whole documents. A 2B version is on Hugging Face.",
+      "why_it_matters": "Better document parsing helps build cleaner datasets and retrieval pipelines.",
+      "what_to_watch": "Comparisons with other open document and OCR models.",
+      "source": {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "document understanding",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-01-interconnects-talks",
+      "priority": "more",
+      "kind": "resource",
+      "title": "Nathan Lambert shares talks on post-training and open models",
+      "what_happened": "Interconnects collects his recent talks on the state of post-training and open models.",
+      "why_it_matters": "A quick way to catch up on both areas from one researcher.",
+      "what_to_watch": "Which open problems the talks name for post-training.",
+      "source": {
+        "name": "Interconnects (Nathan Lambert)",
+        "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+        "type": "researcher_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "post-training",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-01-agent-harness-guide",
+      "priority": "more",
+      "kind": "resource",
+      "title": "A visual guide to agent harnesses",
+      "what_happened": "Maarten Grootendorst published an illustrated guide to the software that surrounds a model and runs it as an agent.",
+      "why_it_matters": "Harness design shapes agent results, so it helps to understand the parts.",
+      "what_to_watch": "Studies that separate harness effects from model effects.",
+      "source": {
+        "name": "Maarten Grootendorst",
+        "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+        "type": "researcher_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "agents",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-01-alexnot",
+      "priority": "more",
+      "kind": "new_method",
+      "title": "A symbolic solver tackles ARC-AGI without neural networks",
+      "what_happened": "AlexNot searches for short programs built from basic concepts. The authors report 17.6% on the ARC-AGI-1 public set and 13.3% on ARC-AGI-2 at very low compute cost.",
+      "why_it_matters": "It is a cheap, readable baseline that shows how much hand-built priors can do.",
+      "what_to_watch": "Private test results and whether priors can be learned rather than hand coded.",
+      "source": {
+        "name": "Nicky Case",
+        "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+        "type": "other"
+      },
+      "published": "2026-11-30",
+      "research_area": "program synthesis and reasoning",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "The authors note possible overfitting to the public set."
+    },
+    {
+      "id": "ru-2026-12-01-fly-connectome-podcast",
+      "priority": "more",
+      "kind": "resource",
+      "title": "Podcast: what it takes to simulate a fly brain",
+      "what_happened": "Viren Jain of Google Research discusses what the fly brain wiring map is and what is missing before it can predict behaviour.",
+      "why_it_matters": "A grounded look at a claim that went viral as a brain upload, linking AI and neuroscience.",
+      "what_to_watch": "Simulations from wiring maps that are tested against real behaviour.",
+      "source": {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+        "type": "podcast"
+      },
+      "published": "2026-11-30",
+      "research_area": "neuroscience",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ]
+    },
+    {
+      "id": "ru-2026-12-01-platonic-space",
+      "priority": "more",
+      "kind": "debate",
+      "title": "Quanta examines a Platonic space idea about behaviour",
+      "what_happened": "Quanta looks at a biologist's hypothesis that some emergent behaviour in new life forms and agents comes from beyond the physical world.",
+      "why_it_matters": "A provocative question for philosophy of science about what counts as an explanation.",
+      "what_to_watch": "Whether the idea yields predictions that experiments could refute.",
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+        "type": "news"
+      },
+      "published": "2026-11-30",
+      "research_area": "philosophy of science",
+      "dimensions": [
+        "knowledge"
+      ],
+      "uncertainty": "A contested hypothesis."
+    }
+  ],
+  "generated_at": "2026-12-01T03:27:03Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Covers fetched lab, researcher, news and discussion feeds, Hugging Face trending and podcasts. X and LinkedIn searches found no confirmable new posts. Google DeepMind, LangChain, EleutherAI, two Reddit feeds and The Gradient podcast failed."
+}

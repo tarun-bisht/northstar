@@ -1,0 +1,315 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-01",
+  "items": [
+    {
+      "id": "disc-2026-12-01-research-stochastic",
+      "title": "Research as a Stochastic Decision Process",
+      "type": "article",
+      "category": "research skills",
+      "topic": "ordering research tasks",
+      "url": "https://cs.stanford.edu/~jsteinhardt/ResearchasaStochasticDecisionProcess.html",
+      "url_verified": true,
+      "description": "Jacob Steinhardt shows how to order project tasks so that you learn soonest whether an idea can work.",
+      "why_recommended": "Treats planning research as a decision problem, with small worked examples.",
+      "what_i_might_get_from_it": "You will be able to pick the next experiment by how fast it removes uncertainty, not by how easy it is.",
+      "action": "read",
+      "time_required": "30m",
+      "tier": "growth",
+      "dimensions": [
+        "research"
+      ],
+      "creator": "Jacob Steinhardt",
+      "cross_domain": {
+        "fields": [
+          "probability",
+          "research methodology"
+        ],
+        "connection": "A simple failure-rate model from probability decides which research task to try first."
+      },
+      "overview": true
+    },
+    {
+      "id": "yt-nRrt7AczYV4",
+      "title": "Max Tegmark - Neural network interpretability: symmetry, geometry and formal verification",
+      "type": "lecture",
+      "category": "interpretability",
+      "topic": "symmetry and geometry in networks",
+      "url": "https://www.youtube.com/watch?v=nRrt7AczYV4",
+      "url_verified": true,
+      "description": "Max Tegmark surveys interpretability through symmetry, geometry and formal verification at an IPAM workshop.",
+      "why_recommended": "A maths-minded view of interpretability from a recent research workshop.",
+      "what_i_might_get_from_it": "You will see how symmetry and geometry can expose structure in a network, and what verification would add.",
+      "action": "watch",
+      "time_required": "1h",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "creator": "Institute for Pure & Applied Mathematics (IPAM)",
+      "duration": "52 min",
+      "difficulty": "advanced",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-01-yeelen",
+      "title": "Yeelen (1987)",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "Malian cinema",
+      "url": "https://en.wikipedia.org/wiki/Yeelen",
+      "url_verified": true,
+      "description": "Souleymane Cissé's tale of a young man with magical powers pursued by his father. In Bambara and Fula, so find subtitles.",
+      "why_recommended": "A landmark of African cinema and the first African film to win a prize at Cannes.",
+      "what_i_might_get_from_it": "You may come away with a feel for myth told through landscape, ritual and patience.",
+      "action": "watch",
+      "time_required": "2h",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "creator": "Souleymane Cissé",
+      "duration": "105 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-01-fitzharris-holmes",
+      "title": "374 | Lindsey Fitzharris on Forensic Pathology, Reconstructive Surgery, and Sherlock Holmes",
+      "type": "podcast",
+      "category": "history of science",
+      "topic": "forensic medicine and Sherlock Holmes",
+      "url": "https://preposterousuniverse.com/podcast/2026/11/16/374-lindsey-fitzharris-on-forensic-pathology-reconstructive-surgery-and-sherlock-holmes/",
+      "url_verified": true,
+      "description": "Lindsey Fitzharris tells how surgeon Joseph Bell helped inspire Sherlock Holmes, and about early reconstructive surgery.",
+      "why_recommended": "Careful observation as a method, told through two strong stories from medical history.",
+      "what_i_might_get_from_it": "You will learn how a surgeon's habits of observation fed both forensic work and detective fiction.",
+      "action": "listen",
+      "time_required": "1h",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "creator": "Mindscape",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/1d1ac211-8392-45fe-82db-99fa7f77076e/lindsey_fitzharris.mp3?dest-id=5264190",
+      "duration": "72 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-01-marbling",
+      "title": "Try suminagashi, Japanese paper marbling",
+      "type": "project",
+      "category": "making",
+      "topic": "ink on water",
+      "url": "https://carlemuseum.org/blogs/making-art/paper-marbling-adults",
+      "url_verified": true,
+      "description": "A museum guide to three marbling methods. The third, suminagashi, floats ink on water and lifts it onto paper.",
+      "why_recommended": "A calm, screen-free experiment with water, soap and ink.",
+      "what_i_might_get_from_it": "You will make patterned paper and see how soap changes the way ink spreads on water.",
+      "action": "try",
+      "time_required": "1h",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity",
+        "culture"
+      ],
+      "creator": "Eric Carle Museum",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-01-training-data-market",
+      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "type": "podcast",
+      "category": "data-centric AI",
+      "topic": "training data supply",
+      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+      "url_verified": true,
+      "description": "A data supplier explains how AI labs buy training data, price exclusivity and grow small pilot orders into large ones.",
+      "why_recommended": "Data quality shapes models, and this side of it is rarely discussed. Treat it as one vendor's view.",
+      "what_i_might_get_from_it": "You will understand how training data is commissioned and why exclusive data costs more.",
+      "action": "listen",
+      "time_required": "1h",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "creator": "Latent Space",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a21efa-24c7-769b-afbe-cd7e135e4e85/01a21efa-28a3-7145-a228-ed763afc8f37.mp3",
+      "duration": "32 min"
+    },
+    {
+      "id": "disc-2026-12-01-safety-research-uplift",
+      "title": "\"Where is all the AI safety research uplift?\" by Buck",
+      "type": "podcast",
+      "category": "AI safety",
+      "topic": "AI speed-up of safety research",
+      "url": "https://podcasts.apple.com/us/podcast/where-is-all-the-ai-safety-research-uplift-by-buck/id1630783021?i=1000801050521&uo=4",
+      "url_verified": true,
+      "description": "A short narrated post asking why AI tools have not visibly sped up safety research as much as capability work.",
+      "why_recommended": "A six minute argument about how to measure research speed-up, worth testing for yourself.",
+      "what_i_might_get_from_it": "You will be able to question claims about how much AI accelerates different kinds of research.",
+      "action": "listen",
+      "time_required": "15m",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "creator": "LessWrong (Curated & Popular)",
+      "audio_url": "https://www.buzzsprout.com/2037297/episodes/20104529-where-is-all-the-ai-safety-research-uplift-by-buck.mp3",
+      "duration": "6 min"
+    },
+    {
+      "id": "yt-915YVSiRbew",
+      "title": "Britain After Rome - The Irish Invasion // History Archaeology Documentary",
+      "type": "documentary",
+      "category": "early medieval history",
+      "topic": "Irish settlement in post-Roman Wales",
+      "url": "https://www.youtube.com/watch?v=915YVSiRbew",
+      "url_verified": true,
+      "description": "A history and archaeology documentary on Irish newcomers in western Britain as Roman rule faded.",
+      "why_recommended": "The Anglo-Saxon arrival is well known. This parallel movement is not.",
+      "what_i_might_get_from_it": "You will understand who moved into western Wales after Rome and what evidence they left.",
+      "action": "watch",
+      "time_required": "2h",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "creator": "History Time",
+      "duration": "86 min"
+    },
+    {
+      "id": "yt-g6mOO3D9Mkc",
+      "title": "Hollow Core: Breakthrough Optical Fiber",
+      "type": "video",
+      "category": "engineering and physics",
+      "topic": "hollow core optical fibre",
+      "url": "https://www.youtube.com/watch?v=g6mOO3D9Mkc",
+      "url_verified": true,
+      "description": "Asianometry explains optical fibre that carries light through a hollow centre instead of solid glass.",
+      "why_recommended": "A surprising piece of physics that sits under the networks computing relies on.",
+      "what_i_might_get_from_it": "You will understand why guiding light through a hollow core can help, and why it is hard to make.",
+      "action": "watch",
+      "time_required": "30m",
+      "tier": "exploration",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "creator": "Asianometry",
+      "duration": "22 min"
+    },
+    {
+      "id": "disc-2026-12-01-charts-by-ear",
+      "title": "Charts You Can Navigate by Ear",
+      "type": "podcast",
+      "category": "information design",
+      "topic": "accessible data visualisation",
+      "url": "https://dataskeptic.com/blog/episodes/2026/Charts-you-can-navigate-by-ear",
+      "url_verified": true,
+      "description": "Jonathan Zong on making charts that blind and low-vision readers can explore on their own with screen readers.",
+      "why_recommended": "Asks what a chart is once you cannot see it.",
+      "what_i_might_get_from_it": "You will be able to describe how a chart can be structured for exploring by ear, not just captioned.",
+      "action": "listen",
+      "time_required": "1h",
+      "tier": "exploration",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "creator": "Data Skeptic",
+      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/35/traffic.libsyn.com/secure/dataskeptic/Jonathan_No_ads_V2.mp3?dest-id=201630",
+      "duration": "47 min"
+    },
+    {
+      "id": "disc-2026-12-01-minard-map",
+      "title": "Minard's map of Napoleon's march on Moscow",
+      "type": "website",
+      "category": "maps and visualisation",
+      "topic": "Minard flow map",
+      "url": "https://homes.cs.washington.edu/~jheer/files/zoo/ex/maps/napoleon.html",
+      "url_verified": true,
+      "description": "A web redrawing of Charles Minard's famous flow map of the 1812 Russian campaign.",
+      "why_recommended": "Pairs well with the episode on charts by ear: one picture carrying a lot of history.",
+      "what_i_might_get_from_it": "You will see how line width, place and temperature can tell the story of an army shrinking.",
+      "action": "explore",
+      "time_required": "15m",
+      "tier": "exploration",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "cross_domain": {
+        "fields": [
+          "history",
+          "information design"
+        ],
+        "connection": "A military disaster becomes readable by encoding army size and route in one drawing."
+      }
+    },
+    {
+      "id": "disc-2026-12-01-immense-world",
+      "title": "An Immense World",
+      "type": "book",
+      "category": "biology",
+      "topic": "animal senses",
+      "url": "https://en.wikipedia.org/wiki/An_Immense_World",
+      "url_verified": true,
+      "description": "Ed Yong's book on how animals sense the world, each living in its own perceptual bubble.",
+      "why_recommended": "A fresh route into perception and consciousness through biology. One chapter is enough to start.",
+      "what_i_might_get_from_it": "You will understand the idea of an umwelt: why another animal's world differs from yours in the same place.",
+      "action": "read",
+      "time_required": "multi-session",
+      "tier": "exploration",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "creator": "Ed Yong"
+    },
+    {
+      "id": "disc-2026-12-01-mande-variations",
+      "title": "The Mandé Variations (2008)",
+      "type": "album",
+      "category": "music",
+      "topic": "solo kora",
+      "url": "https://en.wikipedia.org/wiki/The_Mand%C3%A9_Variations",
+      "url_verified": true,
+      "description": "Toumani Diabaté plays solo kora, the West African harp-lute, across eight long pieces.",
+      "why_recommended": "A quiet companion to Yeelen from the same country.",
+      "what_i_might_get_from_it": "You can learn to hear bass line, accompaniment and melody coming from one player.",
+      "action": "listen",
+      "time_required": "1h",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "creator": "Toumani Diabaté",
+      "duration": "58 min"
+    },
+    {
+      "id": "disc-2026-12-01-i-statement",
+      "title": "The I-statement, in four steps",
+      "type": "article",
+      "category": "people skills",
+      "topic": "raising a disagreement",
+      "url": "https://scu.edu/ombuds/toolkit/i-statement",
+      "url_verified": true,
+      "description": "A short guide from a university ombuds office: name the feeling, the behaviour, the reason and the request.",
+      "why_recommended": "A small tool you can try in your head before a hard conversation.",
+      "what_i_might_get_from_it": "You will be able to raise a problem by describing behaviour and asking clearly, without labelling the person.",
+      "action": "practise",
+      "time_required": "5m",
+      "tier": "growth",
+      "dimensions": [
+        "people"
+      ],
+      "creator": "Santa Clara University"
+    }
+  ],
+  "generated_at": "2026-12-01T03:16:18Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos come from the candidate files fetched on 30 November."
+}

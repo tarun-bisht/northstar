@@ -343,7 +343,21 @@
       ],
       "note": "Learns value functions in context to give credit token by token in long RL tasks.",
       "added": "2026-11-30"
+    },
+    {
+      "id": "rl-can-llms-truly-forget",
+      "title": "Can LLMs Truly Forget? Revealing Unlearning Gaps Through Adversarial Evaluation",
+      "url": "https://arxiv.org/pdf/2608.21606",
+      "arxiv_id": "2608.21606",
+      "source": "arxiv",
+      "tags": [
+        "useful for your work",
+        "benchmark or dataset"
+      ],
+      "note": "Stress tests unlearning methods with adversarial prompts.",
+      "kind": "for_you",
+      "added": "2026-12-01"
     }
   ],
-  "generated_at": "2026-11-30T03:45:30Z"
+  "generated_at": "2026-12-01T03:27:03Z"
 }

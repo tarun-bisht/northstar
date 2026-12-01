@@ -1,0 +1,780 @@
+{
+  "schema": "world",
+  "date": "2026-12-01",
+  "items": [
+    {
+      "id": "world-2026-12-01-delimitation-vote",
+      "title": "Lok Sabha set to vote on the delimitation bills today",
+      "section": "india",
+      "topic": "politics",
+      "regions": [
+        "India"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The Lok Sabha is expected to vote at 4 pm today on the 132nd Constitution Amendment Bill. The opposition is reaching out to individual MPs.",
+      "confirmed_facts": [
+        "14 hours were allotted for discussion on the bills.",
+        "The revised bill would add seats in Parliament and redraw the electoral map."
+      ],
+      "why_it_matters": "The result could reshape how many seats exist and where their boundaries run for decades.",
+      "context": "A similar bill failed in April. The new one keeps each state's share of Lok Sabha seats until 2051.",
+      "what_to_watch": "The vote count at 4 pm and whether any party abstains.",
+      "uncertainty": "No result yet when this was written.",
+      "lesson": {
+        "concept": "Delimitation",
+        "explanation": "Delimitation means redrawing constituency boundaries so each seat represents a similar number of people. It can also change how many seats each state gets. States whose population grew slowly fear losing weight, which is why the formula is so contested."
+      },
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
+          "type": "news",
+          "published": "2026-12-01"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-12-01",
+      "follows_up": "world-2026-11-30-delimitation-dmk"
+    },
+    {
+      "id": "world-2026-12-01-vande-mataram-sc",
+      "title": "Supreme Court declines to pause the six-stanza Vande Mataram order",
+      "section": "india",
+      "topic": "policy",
+      "regions": [
+        "India"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The Supreme Court refused interim relief against a Centre notification on singing all six stanzas of Vande Mataram. It wants an early full hearing.",
+      "confirmed_facts": [
+        "The bench was Justices Joymalya Bagchi and V Mohana.",
+        "Petitioners also challenge a 2026 law change that penalises disrupting the national song."
+      ],
+      "why_it_matters": "The case tests how far the state can go on national symbols when citizens object on grounds of secularism and conscience.",
+      "context": "Challengers argue the last four stanzas breach the secular character of the nation. The court said the notification had earlier been read in line with Supreme Court law.",
+      "what_to_watch": "The government's written reply and the hearing date.",
+      "uncertainty": "The court has not ruled on whether any right is violated.",
+      "lesson": {
+        "concept": "Interim relief",
+        "explanation": "A court can pause a measure while a case is still being heard. This is called interim relief. Refusing it does not decide who is right. It only means the measure stays in place until the court hears the arguments fully."
+      },
+      "sources": [
+        {
+          "name": "Verdictum",
+          "url": "https://www.verdictum.in/amp/supreme-court/supreme-court-refuses-to-stay-centres-notification-on-singing-six-stanzas-of-vande-mataram-1626741",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbnpoa1hUemVUUDA0eFFOekpPeFpHUDhEa2dnZzRpS3JTeGdoQjBtM3NTTm0xNlg0enM1dm5Ea2tiVHNIM2YtOEFaZXI0Sjl2TUZNdFVqT09SMzhoOUJWWklyajdoZllHanFpeXZhamw5NkRPUTZNNWNXR1VUdWd0N1VyM3VSMk9leHgxV3BaUDN3QWlacDU4WmpTbEVKM3Rpc1FzWkhNZDNRR3lnMFJtU0cwOVdlU2hILU9qVVJDZUhkYUhod2tGRWhUckZIVFFZdkZxelBEcFc4bk5RT1E?oc=5",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-30"
+    },
+    {
+      "id": "world-2026-12-01-gdp-q2",
+      "title": "India grows 7.9% in July to September, ahead of the RBI decision",
+      "section": "economy_markets",
+      "topic": "economics",
+      "regions": [
+        "India"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Real GDP grew 7.9% in July to September, above the 7.6% median forecast in a Reuters poll. Manufacturing grew 9.3% and fixed investment 10.4%.",
+      "confirmed_facts": [
+        "The RBI had projected 7.2% for the quarter.",
+        "Agriculture grew 2.1% and mining shrank 5.2%.",
+        "Retail inflation was 6.09% in October, above the 6% upper limit."
+      ],
+      "why_it_matters": "Strong growth with high inflation gives the RBI more room to raise rates this week.",
+      "context": "The repo rate is 5.50% after a rise in October. The rate committee announces its next decision on December 4.",
+      "what_to_watch": "Whether the RBI raises by 25 or 50 basis points on Friday.",
+      "uncertainty": "Economists differ on the size of the rise. Quarterly estimates can be revised.",
+      "lesson": {
+        "concept": "Real and nominal GDP",
+        "explanation": "Nominal GDP counts output at today's prices. Real GDP removes price rises, so it shows how much more was actually produced. This quarter nominal growth was 12.5% and real growth 7.9%. The gap is a rough guide to price increases across the economy."
+      },
+      "sources": [
+        {
+          "name": "Marketcalls",
+          "url": "https://www.marketcalls.in/economy/india-q2-gdp-growth-hits-7-9-four-days-before-the-rbi-decision.html",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "Mint Economy",
+          "url": "https://www.livemint.com/economy/indias-gdp-grows-7-9-in-q2-fy27-manufacturing-and-services-remain-strong-11796036185417.html",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-30",
+      "follows_up": "world-2026-11-29-week-ahead-rbi-gdp"
+    },
+    {
+      "id": "world-2026-12-01-markets-november",
+      "title": "Sensex jumps 1,682 points to end its best November in 21 years",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India",
+        "Global"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "On November 30 the Sensex rose 2.02% to 85,021 and the Nifty 2.12% to 26,151. The rupee rose to 92.29. Brent crude was $90.66 early today as Gulf attacks continued.",
+      "confirmed_facts": [
+        "Both indices gained about 12% in November.",
+        "US crude had its biggest monthly loss since March 2020."
+      ],
+      "why_it_matters": "Cheaper oil over the month and heavy foreign buying helped both shares and the rupee, which lowers import cost pressure.",
+      "context": "Foreign investors put over $16 billion into Indian shares in November as money rotated out of AI-heavy markets.",
+      "what_to_watch": "The RBI decision on Friday and whether crude stays contained.",
+      "uncertainty": "Early signals pointed to a muted opening today.",
+      "lesson": {
+        "concept": "Rotation",
+        "explanation": "Big investors often move money from one market or theme to another without leaving shares altogether. When AI-linked stocks fell, some money went to markets with less AI exposure, such as India. Such flows can reverse quickly."
+      },
+      "sources": [
+        {
+          "name": "IANS",
+          "url": "https://ianslive.in/sensex-nifty-hit-11-month-highs-log-strongest-nov-in-21-years--20261130160108",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms",
+          "type": "news",
+          "published": "2026-12-01"
+        },
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-30",
+      "follows_up": "world-2026-11-30-markets-fpi-november"
+    },
+    {
+      "id": "world-2026-12-01-uk-dwp-ai-attack",
+      "title": "UK says a cyberattack on its pensions department was AI-enabled",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "United Kingdom"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The Department for Work and Pensions took many public systems offline after detecting an attack. Prime Minister Andy Burnham said AI tools likely enabled it.",
+      "confirmed_facts": [
+        "Regular payments continue but new claims are disrupted.",
+        "The government says it has no evidence yet that personal data was stolen."
+      ],
+      "why_it_matters": "It shows AI tools may be making attacks on essential public services faster.",
+      "context": "The UK cyber agency had recently warned that such tools can quickly exploit basic flaws like weak passwords.",
+      "what_to_watch": "A forensic account of the way in and when new claims restart.",
+      "uncertainty": "The AI link rests on the attack's speed and style, not a published forensic finding.",
+      "lesson": {
+        "concept": "Attribution",
+        "explanation": "Working out who attacked and how is slow. Early signs such as speed can suggest automation but do not prove it. Treat first claims as provisional until investigators publish evidence."
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWZ4Mjk5bVJ3aXRoSm41UUVWaUJveVBDU0hQTks3Znl2LU9ZclFsRm1INkFuSVhxVEhTek1UaUJ1MzNZaGpJWDFfUWExbE5menpDZFNsVkM1RWxSUlEzZ19FTzVXS2xwazZmYzhBUkdoODBkYzl5eDdxa3NGcV8tdVhfRTNlRzFRWFpaYkl6VzBMUnJSU0kzeHR0cFRUeThacjZTNkI0UjdXWDVhWWZJMEQ5aFZMbWxy?oc=5",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-30"
+    },
+    {
+      "id": "world-2026-12-01-ai-stocks-slide",
+      "title": "Wall Street falls for a third month as the AI trade unravels",
+      "section": "technology",
+      "topic": "finance",
+      "regions": [
+        "United States",
+        "Global"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Wall Street lost ground for a third straight month as the AI trade unravelled. Copper, partly lifted by AI demand hopes, had its worst month since September 2011.",
+      "confirmed_facts": [
+        "Copper had its biggest monthly fall since September 2011.",
+        "A stronger dollar added pressure on copper."
+      ],
+      "why_it_matters": "Falling valuations can make it harder to fund the data centres and chips that AI growth depends on.",
+      "context": "Heavy spending on AI infrastructure had drawn investors into related stocks and into metals such as copper.",
+      "what_to_watch": "Company spending plans and the coming US jobs data.",
+      "uncertainty": "One month's fall does not show how long the retreat will last.",
+      "lesson": {
+        "concept": "Crowded trades",
+        "explanation": "When many investors buy the same story, prices can run ahead of earnings. If doubts appear, many try to sell at once. The fall can then spread to things only loosely linked to the story, such as raw materials."
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMml6U0RhN2pxY3lnQnVUQk54T0JWTk83Q3pVWWtOU083N0hEenlaRHFjSzZFZDAza0NaZEQ3YUk5cUg1eTZwSTk5YkdwbDJBX3VpS2xKcXduMUtDektGV0xCVTBoWV9naVZnc2trSGpRSTd1bzFkdFNITFA5LUE?oc=5",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/copper-posts-worst-month-since-2011-as-dollar-adds-to-pressure-11796064827820.html",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-30",
+      "follows_up": "world-2026-11-26-ai-stock-rout-anthropic"
+    },
+    {
+      "id": "world-2026-12-01-tata-sons-listing",
+      "title": "Tata Sons board backs a listing plan over Noel Tata's dissent",
+      "section": "business",
+      "topic": "business",
+      "regions": [
+        "India"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The board backed a plan to list Tata Sons, using chairman N Chandrasekaran's casting vote. It rejected Noel Tata's plan to restructure and stay private.",
+      "confirmed_facts": [
+        "The RBI wants a compliance roadmap by December 11.",
+        "SP Group owns 18.37% and the board will explore ways to give it cash."
+      ],
+      "why_it_matters": "A listing would open India's best known group holding company to public shareholders and new scrutiny.",
+      "context": "The RBI rejected the company's bid to give up its registration and told it to follow listing rules for large non-bank lenders. Noel Tata argues listing could disrupt governance.",
+      "what_to_watch": "The December 11 filing and any legal challenge.",
+      "uncertainty": "Court challenges on related governance questions are still pending.",
+      "lesson": {
+        "concept": "Holding company",
+        "explanation": "A holding company mainly owns shares in other firms and steers them. Tata Sons holds stakes across the Tata group and charitable trusts own much of it. Listing would add outside owners who can question how it uses money."
+      },
+      "sources": [
+        {
+          "name": "National Herald",
+          "url": "https://www.nationalheraldindia.com/business/tata-sons-listing-noel-tata-opposition-sp-group-liquidity",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/tata-sons-board-clears-listing-plan-rejects-noel-tatas-restructuring-proposal/article71761925.ece",
+          "type": "news",
+          "published": "2026-12-01"
+        },
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/Industry/sp-group-asks-tata-sons-for-25000-crore-buyback/article71758327.ece",
+          "type": "news",
+          "published": "2026-12-01"
+        }
+      ],
+      "published": "2026-11-30"
+    },
+    {
+      "id": "world-2026-12-01-aleutian-quake",
+      "title": "Magnitude 7.4 quake off Alaska's Aleutians triggers a brief tsunami warning",
+      "section": "conflict_disaster",
+      "topic": "disaster",
+      "regions": [
+        "United States"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "A magnitude 7.4 earthquake struck west of Adak on Sunday evening local time. A tsunami warning was cancelled in under two hours.",
+      "confirmed_facts": [
+        "No damage or injuries were reported.",
+        "About 50 aftershocks had been recorded by Monday morning."
+      ],
+      "why_it_matters": "The quick warning and all-clear show how coastal alert systems work in a very active seismic zone.",
+      "context": "Here the Pacific plate slides beneath the North American plate along a long fault called a megathrust.",
+      "what_to_watch": "Further aftershocks.",
+      "uncertainty": "Early reports can change as data is reviewed.",
+      "lesson": {
+        "concept": "Subduction and tsunamis",
+        "explanation": "Where one plate dives under another, the two can stick and store strain. When they slip, the seafloor can jump up or down and push the water above it. That is why large quakes here prompt tsunami warnings at once."
+      },
+      "sources": [
+        {
+          "name": "Alaska Public Media",
+          "url": "https://alaskapublic.org/news/public-safety/2026-11-30/tsunami-alert-canceled-for-western-aleutians-after-m7-4-earthquake",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "Alaska Earthquake Center",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlBRR1JtMmNnTDgzZXFmWkUxeVlFRXEwUkoyR1RBWkgwSWJxVnQ5cnk0Y29NV0wzVVdTUEYxYkMyamRONVUwVVBENkJsYTNHOE9KTDlfaXZiUWJseHpqd2lmN3U5NGxUUlVyVFJjMXd2YnRaS0FtY2FGME54THNBMlYtYlFDUS1NVW9NMU94TkFtZkFrT2doLUc2TmhCY09DMDgtZmQwaDQ3YUpY?oc=5",
+          "type": "news",
+          "published": "2026-12-01"
+        }
+      ],
+      "published": "2026-11-30"
+    },
+    {
+      "id": "world-2026-12-01-saudi-houthi-strikes",
+      "title": "Saudi coalition and Houthis trade strikes as a peace proposal goes to Oman",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Middle East"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The Houthis said they targeted Jeddah port and gas and military sites. The Saudi-led coalition said it struck the Houthi-held port of Ras Isa. The Houthis also say they sent a peace proposal to Oman.",
+      "confirmed_facts": [
+        "Strikes followed evacuation warnings.",
+        "Oil rose slightly as attacks on Saudi energy sites added supply worries."
+      ],
+      "why_it_matters": "Fighting that reaches energy sites and ports can raise oil prices, which matters for importers such as India.",
+      "context": "The war has escalated in recent weeks, with threats against Saudi Red Sea ports.",
+      "what_to_watch": "Whether Oman's mediation gets a Saudi response.",
+      "uncertainty": "Each side's claims about targets are not independently confirmed.",
+      "lesson": {
+        "concept": "Risk premium",
+        "explanation": "Oil traders add an extra amount to the price when supply might be disrupted. This can happen before a single barrel is lost. The premium fades if the threat recedes."
+      },
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings/article71758870.ece",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT05LVXRuUHJTZ2J2T0F3VlFBd2RwdWZvTTVqVGxWc1pZZDZ3TFhVdXF5UDNQaFJCOTNiNEZXUzNGbnNTWXQzSlZ1NGRWNDJQSmotWXJPNnNxNzNfdWtlYUEwSEQwLVFtUnpWZ0RsU3M0b1BKOGFWZ2VjcWZCRFpKN0ZiUUF0UVRPVkJ0Sy1sWUpRT1BQWVFTM1VSbTB2MFpfdVF6MjY2RnIxOTDSAbABQVVfeXFMTXdQRXA4cGxPMUJ2V0JtLW9ObXVtai1fczV4c25RWmg2MEY0Q1VuRDhqNWNRVFVUdEtwRHJTcGdyMFBMWTdVUmh0QldHVDlPeC1ueklaLVhicmJjLTZWWWNxdWMxeXFibTdDZFV1RmFmOVE0WU1Tckk2dHhFZW1UYTBuUzlCR1BVYlVubThPQTZiSnFRbGZ4UFI5N01iVEJIemVOVlhGUDRMZTNuQ0Jfc2o?oc=5",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms",
+          "type": "news",
+          "published": "2026-12-01"
+        }
+      ],
+      "published": "2026-11-30",
+      "follows_up": "world-2026-11-26-yemen-saudi-escalation"
+    },
+    {
+      "id": "world-2026-12-01-isro-methane-test",
+      "title": "ISRO runs a 200-second test for its new methane engine",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "India"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "ISRO ran a 200-second test of the gas generator for a high-thrust liquid oxygen and methane engine. It was done on November 14 and announced on November 28.",
+      "confirmed_facts": [
+        "The test ran at about 60% thrust conditions.",
+        "The engine is for the Next Generation Launch Vehicle."
+      ],
+      "why_it_matters": "A working methane engine is a key step for India's next, larger rocket.",
+      "context": "This is a test of one subsystem, not of a full engine.",
+      "what_to_watch": "Tests at other operating conditions and of the full engine.",
+      "uncertainty": "A flight date is not given in the report.",
+      "lesson": {
+        "concept": "Gas generator",
+        "explanation": "A rocket engine needs powerful pumps to push fuel into the combustion chamber. A gas generator burns a little fuel to spin a turbine that drives those pumps. Methane burns cleaner than kerosene, which helps if engines are to be reused."
+      },
+      "sources": [
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/isro-successfully-tests-gas-generator-for-high-thrust-lox-methane-engine-2008882",
+          "type": "news",
+          "published": "2026-11-28"
+        },
+        {
+          "name": "PravdaReport",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWVFDc2xUMEMxYUpNLWotZUtVcnlOVkMtRlRveWRkX3RZNlRqQV9CX1ZscHAzb2pObzRnZkRXZEc5eHY0UVNJN3Q0bC1VRGIwTUdyWDAyLXVWaFA3OFNJS3hLajZNaVVON0dERll1eGhjbE0tek1iZVJkSFFhYml6bVdn?oc=5",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-28"
+    },
+    {
+      "id": "world-2026-12-01-explainer-icc-us",
+      "title": "Explainer: how the rest of the world could answer US pressure on the ICC",
+      "section": "explainers",
+      "topic": "international_relations",
+      "regions": [
+        "Global"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Law professor Donald Rothwell argues the US is trying to undermine the International Criminal Court. Its 125 member states are meeting in The Hague.",
+      "confirmed_facts": [
+        "US sanctions announced in October take effect in April 2027.",
+        "Chad, Venezuela and Tajikistan have announced withdrawals after US pressure."
+      ],
+      "why_it_matters": "The court's survival affects whether leaders can be tried for the gravest crimes.",
+      "context": "The US is not a member. The meeting moved from New York over visa concerns and will elect six judges.",
+      "what_to_watch": "What middle powers commit to at the meeting.",
+      "uncertainty": "The article offers few concrete measures.",
+      "lesson": {
+        "concept": "Jurisdiction without membership",
+        "explanation": "The ICC can try crimes committed on a member state's territory, even by nationals of a non-member. That is one reason non-members sometimes object to it. It has no police and depends on states to arrest suspects."
+      },
+      "sources": [
+        {
+          "name": "The Conversation",
+          "url": "https://theconversation.com/trump-is-trying-to-dismantle-the-international-criminal-court-what-can-the-rest-of-the-world-do-297739",
+          "type": "news",
+          "published": "2026-12-01"
+        },
+        {
+          "name": "National Tribune (republished)",
+          "url": "https://www.nationaltribune.com.au/trump-is-trying-to-dismantle-the-international-criminal-court-what-can-the-rest-of-the-world-do",
+          "type": "news",
+          "published": "2026-12-01"
+        }
+      ],
+      "published": "2026-12-01",
+      "follows_up": "world-2026-11-30-duterte-icc-trial",
+      "analysis": "The author's view is that states backing a rules-based order must defend the court firmly."
+    },
+    {
+      "id": "world-2026-12-01-explainer-congo-fires",
+      "title": "Explainer: how the Congo Basin forests can avoid the Amazon's fire problem",
+      "section": "explainers",
+      "topic": "environment",
+      "regions": [
+        "Africa"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "A Conversation article argues the Congo Basin can still prepare before fires become a routine problem, as they have in the Amazon.",
+      "confirmed_facts": [
+        "Its central peatlands store about 30 billion tonnes of carbon.",
+        "Nearly 80 million people depend on the forests."
+      ],
+      "why_it_matters": "This is the strongest remaining tropical carbon sink, so large fires there would matter for the global climate.",
+      "context": "Hotter weather, farm expansion and less reliable rains are turning clearing fires into a wildfire risk.",
+      "what_to_watch": "Whether pledged forest money reaches village fire brigades and better satellite monitoring.",
+      "uncertainty": "Cloud and dense canopy make fires hard to detect.",
+      "lesson": {
+        "concept": "Tipping point",
+        "explanation": "A rainforest usually stays too damp to burn widely. Drought and clearing dry it out, and each fire opens the canopy and makes the next one easier. Past a point this loop can sustain itself."
+      },
+      "sources": [
+        {
+          "name": "The Conversation (US)",
+          "url": "https://theconversation.com/how-to-save-the-congo-basins-tropical-forests-from-the-wildfire-fate-of-the-amazon-297532",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "Impactful Ninja (summary)",
+          "url": "https://impactful.ninja/congo-basin-avoid-amazon-wildfire-fate/",
+          "type": "news",
+          "published": "2026-11-30"
+        }
+      ],
+      "published": "2026-11-30",
+      "analysis": "The authors favour community-led fire management and acting early."
+    },
+    {
+      "id": "world-2026-12-01-explainer-space-drugs",
+      "title": "Explainer: why companies are trying to make medicines in orbit",
+      "section": "explainers",
+      "topic": "science",
+      "regions": [
+        "Global"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Firms such as Varda are sending drug processing capsules to space and bringing them back. The reason is that some crystals can grow larger and more evenly there.",
+      "confirmed_facts": [
+        "Varda launched its W-7 capsule on October 20.",
+        "Research on the space station helped Merck turn a long drug infusion into a short injection."
+      ],
+      "why_it_matters": "Better crystals could change how some medicines are designed or delivered.",
+      "context": "Capsules re-enter at about 29,000 km/h. Companies in Britain and Germany are building their own return craft.",
+      "what_to_watch": "The W-7 landing in Australia and its crystal results.",
+      "uncertainty": "No results from this mission have been reported yet.",
+      "lesson": {
+        "concept": "Microgravity crystals",
+        "explanation": "On Earth, warmer and lighter liquid rises and heavier material sinks. This stirring can disturb a growing crystal. In orbit these effects nearly vanish, so molecules can settle into place more slowly and neatly."
+      },
+      "sources": [
+        {
+          "name": "The Conversation",
+          "url": "https://theconversation.com/companies-are-manufacturing-medicines-in-space-and-returning-them-to-earth-at-29-000-km-h-296936",
+          "type": "news",
+          "published": "2026-11-30"
+        },
+        {
+          "name": "National Tribune (republished)",
+          "url": "https://www.nationaltribune.com.au/companies-are-manufacturing-medicines-in-space-and-returning-them-to-earth-at-29-000-km-h",
+          "type": "news",
+          "published": "2026-12-01"
+        }
+      ],
+      "published": "2026-11-30",
+      "analysis": "The author sees orbit as a place to make seed material that is then processed on Earth."
+    }
+  ],
+  "generated_at": "2026-12-01T03:33:05Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Indian Express India, Indian Express Explained and Reddit feeds failed, so India coverage is thinner. Israel election certification was left out because search results date it to early November. All 12 categories have an item or brief.",
+  "briefs": [
+    {
+      "title": "NCP (SP) sees first resignation over support for the delimitation bill",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEpvLTBxUjRoTEtoaFhFbHhIMHZmMHVFd2xnakRYTzJNYjBkYzg5SjI3YkJiMzdCWmVTRVN6bkxRTVJkanVFRWF5Sl8tbzcxVUxTNzhlSE5zVFQwZG9KSzhzdnpUX3JBeHY4ZFNURlBpVndsUG1QTzFCNXl0eWJsTlNyRF9XbnpZcDdzNTVrc0FwdWVhN3NXN3laX1VrbDR4c3d4V0o3RUJ3ZXlrNW9tSdIBtwFBVV95cUxQSGV5M1lZT2pMLUxpcDUwa1MxZGkyOTNaWDFzNkd0cmU4S0RZV3gzaElYNmNaaUV5RERTcTZLT0Z6TkM3T013V1NlaXJvZzhfVUVmVVV5b2VXSFlqRmdaWkF2Zy1FbWFlbkdOZW5wQ1NoWVpmSTJxNUs4T29fOGRjMmJvZGQ4UmhmbnRtcGxCb3pLRUJkeDhHcTJtRWtsOC1mYzNiM3Y1Umk4WnR6ZmI1WWo4bjlCWTQ?oc=5",
+      "source": "The Indian Express",
+      "section": "india",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "India and Philippines explore joint defence research and production",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNUxVTWZOTHh1cUt6RzIzdlNaM0VEZjlMem5nYnVTY01tVHVBX1FwakZXdC1wYVhhWHJZVXFfNEZLdzgxVUhNdzctV1FkYzIxQ0YzX3hqQ3lXNGw3TUZSX184a2tmT1VkWXVMV0hxODE0Y0tXdE5JMkp1WjVTV3FHQnc0eVNnZnp3cXlVUXNJejd6b092SjlfNGhjY3FuejNNWkhfenQxMU5YU3RQU2ZHRHF6WERPRFpOU1FqUnpFONIBxAFBVV95cUxOREpvR1d6WmNMUUkzUnpBbDYtSEpickVSWjhXa2dKeEhIOU8tMjIxMTF5QmFpeTlnVHJsUzk0T3J1blZZd0czRGhoNlk0eXp1eW9zQWFVZWkzLVVPdnlXbHdrVzFBaHpJYnhkb0k3R1FfNU1xcHhUUGRWdzNnQ2NVdWdkVXBlX3hJVHFES0xQS0dtMk52Q0M4VWc4ODMtd0NGanpZNG1mTWNjb0thM1U1ZU1lR1dldnZKbjF0X084MFNmN2Vx?oc=5",
+      "source": "ThePrint",
+      "section": "india",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Kim Jong Un heads to China for a state visit",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+      "source": "NPR World",
+      "section": "geopolitics",
+      "published": "2026-12-01",
+      "line": "Observers expected his train in Beijing today."
+    },
+    {
+      "title": "Estonia shuts its border with Russia",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTNUVEpuVUZOTUp0bkplLUxIMlFiUVUyWDVQeFBlci1JTjN0UW1RWFFDMzd0N2xYRzduTXQ4N0poOEplajRsZ1lYOHp1MktRQ2JacWxydDhtV2FNQUdqejlfRHNBeHREOE5IZDNUTGtqLXNSNnYxTWpnaTBaVG5Od0hPY3FsMWxKalJSWmQwTFliYVlB0gGaAUFVX3lxTFBUd1djRWN6TEtsd1c4ME1tbnpheHhWdnVYNHJMZVluTXBLdFVfMXFuT3BpU1lvcDdDSkp2RXF3T2RxNUpTQ0I1YVdpdUcyczVOTXhNYUlOTl9TNEIycElKN2ZpMHVaQUhxaDFKZjdfMHd0NXE3NmtNREZ4Wk1pdGdubDNLS2FTNllHSDVzYXR3RS15cElaRG5sMEE?oc=5",
+      "source": "Al Jazeera",
+      "section": "geopolitics",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "Spain's Sanchez resigns as Socialist Party leader after election loss",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOVprLXU0ZVhSRVVFMzNmZ1ZpZ3ZKVjg4dXlCRFJUMTZMTG05NDNBNWp5ckljZDFNaXRLLV91Sk5iNmp1ODhzNEJnRHd4NmFGaW1RVTVzanZZczBMbWpabEVVZ3E1QnlTMFUtd3E3OHVKNzkyNW5tM3BvUmhhR2FPdUdRNFRXX0RCY1RZd3RXVG5hLUkya2QyU01GNXpMQWlMbUhXYUppYlB6Tlh4ODluT3Zpdm92bFBzRGVLTjlQa0dIclV5UUNWQ1k3aE5Ld2V1Z2hFOXhmTFBSZlJIc3FjTDdsTHpHRmxydk1pN1VfamdMRXUxdGtrQ0M5bU00UkpQLU1qSlBGWEV6WHc?oc=5",
+      "source": "Columbia Missourian",
+      "section": "leadership",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "Kristersson re-elected as Swedish prime minister despite election loss",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNazk4RmFVTXJyeXpuakJFcVAzVWR2enBGaDBxSFBLQ2NsNUNMcEI2NGk2TUgyMzNXaGdTQ2VFdlpfV0MyTDNlWDlOb0Zjdm9qQnZiRkhqS3FpNllxMFVOMDJLMnlZdUZpT2JzU1lVUVVJbFBaMFRUVlJXV29IWHhOMkFEa3c4QUlETDRpZjlzQnJHdDNVRXhfTkRfSlNkOGpCc2VCOFZmTUsyS0xkMXlpUGZR0gG3AUFVX3lxTFA0dDdldVZnSDd4N0hhUmJBRmdlcUdLcEtHa1hSTnh2ZnVMZFVBMkJlRVJ4M0xKbDVieGREcGtnRFNHRzM1bnZ1TXJidnRSQmJ3d1hSdmFhWWNUSmhqOGc4NHl4VXFWVnBMb3lMemhlVWJydG1pZksyZmJ5cXlFVU5SM3c0b3lGZnNRb1BtUkpQWmJoRmpyckJ5UGRnYWVMQ1NsS3ZFWEtveFNUUV95V1BmdURBcGxHWQ?oc=5",
+      "source": "upi",
+      "section": "leadership",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Sara Brenner named acting head of the US drug regulator",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
+      "source": "The Guardian World",
+      "section": "leadership",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "B L Verma resigns from the Union Council of Ministers",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLVdOb1BjTUpISDQwN0h1N2lqd0xlRU1GWWdjeVRoNWstWWliYWtPZ0d6YkhBekFUdWtfM0htMmg3WGYyRFh0YnVvVlJxUy02eDNORlhfcy12VGZQbHJEaDEwLTJKSTBWamtRN3JWU2cySF9IcWFQNWd4aG1Kem9jcVkyS3JiMFdfZ1VReXNEVGoxQm1sdnNLc3ozZ05nX2RIbzc2X3RBbmR5SmRKcDVzMjBOVXRidTQzYTdrVkxCMGc4YWpiVm53ajJqV0hXRllHMEdydlln0gHbAUFVX3lxTFBWOXNsV214eE1FVlc2SUJWR3FKLWlFRmNmUXFtZGh3d2dhYmhFLXo1QVBXdm9rZEN3eVViRU5ibENSRlBGSzNod3dWMEFIWG5nYmhsRzNOVWNBWEF2T243eFhJb3FBLUJSZmU4eUZpT0Jtd0Qwa3Z5eU5HMmVtVkZKc1ZuTGNjYTZTdnUtTWFrMjI5cEl0bzBhM3Raa280Y3E3WF9DSzVId3hvbGV5UVpUdFhyQmtSQjJxcE1hQjY2YW1qRVo4VHZYaElRVm9maHhuaUVyX1B6bUVUQQ?oc=5",
+      "source": "Moneycontrol.com",
+      "section": "leadership",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Russia proposes local ceasefire to repair power line to Zaporizhzhia nuclear plant",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5",
+      "source": "Reuters",
+      "section": "conflict_disaster",
+      "published": "2026-11-30",
+      "line": "It would start on December 5."
+    },
+    {
+      "title": "Magnitude 6.8 earthquake strikes Mexico",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRURvUmo5NzAxNWc5VngtQnQ0bFJhUjZncGZ1elFSVkpVSEFWalZtZlg0SEUzS0k3dnljZnhERjdNdzhyaTZpVDRpUllYTXMzLXdqVWlSSmdZdjBndkNIYTdNdTdqRi1hNGw1ODhOakZseUtyTXFXZUlxQmVDei1qb3FjekxsVWhBOUJtbGxVeGhPTXJxdE5qRk5TT2NrZGx4SFBpWnhNSDY?oc=5",
+      "source": "USA Today",
+      "section": "conflict_disaster",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Wildfire in South Korea's Gangneung forces hundreds to flee",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVhrTnhQUDhDZXlDcTRkV25pNUpRWGkxQ3dRNVpLM043dmN0RHhKQ18xLWJGVUZyb2RmdlNveEt5RVk0a0RMQjBtejJuTTdsRUhpT2YxaW81SEVKTTRMTmZucTRXcjVqYW84NFZxeEp0TmdYNm9yR2pPRkVFTTFGSWZGMlVhUkU5anp6QzRRZjlmaDFiamVv?oc=5",
+      "source": "Korea JoongAng Daily",
+      "section": "conflict_disaster",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "Investigation reports civilians killed in covert UAE and US strikes in Somalia",
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "source": "The Guardian World",
+      "section": "conflict_disaster",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "US strike on boat in Caribbean kills six",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
+      "source": "The Guardian World",
+      "section": "conflict_disaster",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "Banks raise lending rates before the RBI decision",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXo1TFlUSHk0M1dKS2d6VGhPNFg4czVNZWEzOTRaUXFWcjBfdmxLUFBxelBLanZmd1lmcG1OaVVaZ1ZUemFqbmtCb00zYWpMRDNJeWVnNFktLUtJaGdmMDduRkNLV25tZzMydTlkbkQ1M19VMzRWcDBHRWpLXzFFc2lMQjZialpHZXotM2s4QlI2Z0RxVHV5LWQ2TUtleFFuOWxBNnlUbWFINzl6T1luWmhNOFExUjlrUnhUYW9xWGFnVGvSAcgBQVVfeXFMTkxzcG5VdVVyel93LVlzRm1BRlNsU2loQmp3YURoWjlfTVJydHNPLU8tZ21vNy1FRVRsT2VrUVJ2M05HTlQ1aENIbGRicXBuWFUzamtTeXBUUEN6ZDRqYXZfdHRLVVZfWHpPTEk4elJUNDZ1Q3BPaDFrUVRUcF9McnJFUVMzck42QU02OUVVQUo0dTV4ZjRuaWMzQVBESXkwUUUwdTVwMXE2cEV1ZzZ2QnAzZ2M5SGhFSUIxY2ZtRHJqTWZwaHFLR2Y?oc=5",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "section": "economy_markets",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "Government cuts windfall tax on diesel and jet fuel exports",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOS1hOTm9WZmFVNFB2MFJGdkNGNm5lMWFIYWtybUQteHgyeWVPS1RwMUMxaDYyQ1VpTTlub0NKblBqWmZNd2MzOG9QNmU2b1BsMVhxTEVITVVUNk9EMUo2NU9Lb01xcVIySG1aOXFTeFV6QTRKQk5kSTVhcnlOeFY3VlVzZWNfUjZXVTBzdi04dEVialhTU0xnUEhMTUJzMVp0VHNrOFdFVS1CM0JvQjAzU3NjaVFtV08tQmJXUUsxdHdLVTAzYlVYOXMzMkFVY0JiT1N1QS1BWldtbUtCajlqeHJtSG9pTE5sSlNZRUdkcjTSAfYBQVVfeXFMT29xN3dHbWd1U2QtTHdYemluMzgyR1VscE9WM2xLU0o5cXkyWnBJU1lxczR2T181dDh5RGlndzFyZXRxUzIzTXlkVFU2ZEdDQkI2TlA0RmRtRS1XS1I1M0gzSzBLak5JR201LVBYV0FVY3d5TGdBUmRDdmg1dkptQ3h4STNGdkJxcU9rekpZUzBvd05NXzRqZ1d4NmhRQUhQSXJ0eS1ScHBlSlF3MGlRazY1RzBfOGJPc0tJOGZfLW83b2ktUFY2WE1DWHFXZFg5TkZpczZaTkh0LXFrZFd1elhXdWFnREhzVW1OQXU4ZVNnM0JWTjNR?oc=5",
+      "source": "The Economic Times",
+      "section": "economy_markets",
+      "published": "2026-11-30",
+      "line": "New rates apply from December 1."
+    },
+    {
+      "title": "Nine nations sign charter for a global defence bank",
+      "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "economy_markets",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Zydus Life to buy Swiss drugmaker Sintetica for $227 million",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZjhESklKMFM1dlVLV1hDMkpiVjM1NFBIcDdFS2hmVzdtTkVTOGg1Q3BlRjVncklmdHpDYzNZWU9CWldJbDhJUDB1R1UyZkRPcnZtUlpSS0JfcjhHTGwwUFBaZ2ROOS1tY0RubWlITW5RYUd3Y1BueGtLTVk3VkNyQTFFanZfWGVLM2ZidnVtTWZNTUhUUHJuOU1MODhtVWlERzRjM2pKdnU4QjQxNTh0cnJxSWEzNDhlWEM0aVY5eTU?oc=5",
+      "source": "Reuters",
+      "section": "business",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Tata Sons to put Rs 11,500 crore into Air India",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEJHNjZHQXFvSVZYaGpRc2VnMDM3V1FMbkZCaGxfWkdWNkptLWNzMG1iSDhvbmNyQ2pzTllhUWFfemF5Z1lpakV6MzJTaUlfNXh1dUY2Y21KVF9yTHNySHFoZzdPZkFGY0dPRElEUDc5dWpmOTkzRGF4T0ttMmxKUmY0bWh4S0MtREdHS3Q5RUVNNzRDYXRhdTd5UUhwSk9TUUhLUC11b05relNNMENsNTh1bjBPT01jbHfSAb8BQVVfeXFMT1BOaWpiTFJsQm5DWUlWbVNSTUVtSVhZd0s1R0dmM2Q4YldZS0pmUFhrNW9BenVZeW1Wbm9BMXVidGQ2bUVoNUFrWmc2RFJvUjl3R0prMkk1b1NDZlhfR01ZN1N6STRTY0lYTGtkMnVKcFF5VzBNRmFiaGNBdUZZOEJkclp2eVR6Um42bzFveG1kT0xwUGlzMXZMblBBamVRaTUtSkRNejZ6MklvWmhlcjk5dnF5WE5tUHZoM0JBRDg?oc=5",
+      "source": "Moneycontrol.com",
+      "section": "business",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Google DeepMind chief says AI models now help build better AI",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQjBLdnpYNEtlRV82QldneWR1V3h0RERadXpwYU9Jc0J4eExtOHFBNWVDd1R1VEJGeXh4aUxoUFNVbXU2QW9VbHVnZ3Q0NENIaExVWmdwNF9adFdraXlVRDFET3hRU3ZPc1VURTRsTnhEa0FmWjM4bjI5Nm4yejUtVGxHdjFMZTJaVTktX1FrWjRNWXRpTThFdlZxVjk0UjFwcFZpU3ZJUTgycXRKVDY5NDhxQThQT2Rod25rR2l2N2Jsa1BsVy1GMER3b2xNck0wY05PdW1sdWV4VGlGRTBfbl9UQ2dWaURRU1dlQnJlT2FiRzTSAfMBQVVfeXFMUEIwS3Z6WDRLZUVfNkJXZ3lkdVd4dEREWnV6cGFPSXNCeHhMbThxQTVlQ3dUdVRCRnl4eGlMaFBTVW11NkFvVWx1Z2d0NDRDSGhMVVpncDRfWnRXa2l5VUQxRE94UVN2T3NVVEU0bE54RGtBZlozOG4yOTZuMno1LVRsR3YxTGUyWlU5LV9Ra1o0TVl0aU04RXZWcVY5NFIxcHBWaVN2SVE4MnF0SlQ2OTQ4cUE4UE9kaHdua0dpdjdibGtQbFctRjBEd29sTXJNMGNOT3VtbHVleFRpRkUwX25fVENnVmlEUVNXZUJyZU9hYkc0?oc=5",
+      "source": "Business Standard",
+      "section": "technology",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Nvidia chief Jensen Huang to face US House questioning over China chip affair",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzh1cTRMLTh0ckpNcklyRGROazhZR2dQU2JDSFpqUU1mLU9KZVBLVVhlZEVhMWFtVmpKd28zeFBWOWR2MmdfLXN5M29QTjFZX1JlMUtvem9MV3VJUW9oeW1YQmprQ2lPZ2hmTmN6cFBzQWpHT2duYWMycUgwRkZfcDJSb0ItU1ppaWxV?oc=5",
+      "source": "The Guardian",
+      "section": "technology",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "EU urges US not to move to restrict chip sales",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRENnbTNrQmEwbXotMG5xQ1J1Y3g5SE9yVWlhVlBZTm9GZUNQdjZsTHlhUkhrb3JRY0FhNFMyem11M0Y2ZTFBeVF2NlNDMG9LdjNGNjMyekNkR2JEcUpDWlRxejlXNE9MbjN0MWtDVEZyazZxbjBCWEhZMVB3akI3U0x2dFJHM3o1cDl3M0N1d3hCRW8?oc=5",
+      "source": "The Straits Times",
+      "section": "technology",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "Anthropic and OpenAI call for limits on AI development over safety concerns",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWhOOEJJeTdmWjJKdTFtYjI0NWxRcGtDQ2ItRXRiYnRybGdiX18yTDFpcGlJR0R4Z1M2VXdCU05rOXJDNkJycnlZR3ZBb1c1OXoxV241X1hMUlN6ZmQtSG1Rd3NrczFTdVM3UjNFemhVYjBaM3l0TjdQUm45X1hVdmQ1ZkRLcEpHdms2MThSaV9mTDVtR3ozd3RUM1pvblNoMEowQmV2TXMxMGxoVW5CaGtpck8tUEdn?oc=5",
+      "source": "Marketing-Interactive",
+      "section": "technology",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "Astronomers report a very young Jupiter-sized planet, Elias 2-24 b",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb3ljbTBaU2t6dm5OOTllOHVSelV1dExpVVhmNk9UVXVPN3o1NlR5RFgxcDZQaFdzMGVleUd0YzRQX2JhbXFObXpfU2VCd0VKSGxHYVVGeVBiOUxVcnM1SXFIaGFGN2YwTFFpLXN4TWRMR2RMYk5IWWJJNXZpT1pkaFI5bkJqb1FRaV9fbHJR?oc=5",
+      "source": "News On AIR",
+      "section": "science_space",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Scientists connect a digital fruit fly brain to a body and make it walk",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVzZlRHlBOGNDM3h0b0NYNFk4Qk9iV1J3UEJEYzlaTWNsSHRFdXRXTG5CMnpYcmVzOUlsU0hmWlZVejZFMTZTQl9SRWNDU0hTbUdCcTNFMGtKbEtCVGEzd25NQ1I2R2c3UVhTX0VLV1o2U1dLaUZaNHcwVEoyTFdSeHBSWGQ0SkV2R0thYjRSU2pacmR1WnM0bVk0eE5lalNDZ0hKVzJmZzlzcGVRdU1yX0UxVWk?oc=5",
+      "source": "SingularityHub",
+      "section": "science_space",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "NIMHANS study finds safety gaps in many mental health chatbots",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPS29tU3d2Ry1zNWxwd0Vjc195c3dJN0diMU13TDJUMVV6SFpwaS1abURvb3B6aFJSZGIwcWhBTEZtNjFpMjJlanVMeTQ0bHE4T2lqUlZPT0E5Vk5hYzlRY3pDcHhDNVRVQ2ZCY2t6S2lvUDVseHdfRXBiQUVHRERYSTNjemhmZjIzZkxxcEcxTFNZQkVPRG1VN29vSk1VdHlYSmFrSDFDcFcwWFZBOUI0Z0xZMjMxQ1FPQ3d6NHhLZmN4MW1fMHd3eVlsWGFNMjNUaTZtZnNwbHpLdks1TWFVTjdteGs4UdIB5gFBVV95cUxPS29tU3d2Ry1zNWxwd0Vjc195c3dJN0diMU13TDJUMVV6SFpwaS1abURvb3B6aFJSZGIwcWhBTEZtNjFpMjJlanVMeTQ0bHE4T2lqUlZPT0E5Vk5hYzlRY3pDcHhDNVRVQ2ZCY2t6S2lvUDVseHdfRXBiQUVHRERYSTNjemhmZjIzZkxxcEcxTFNZQkVPRG1VN29vSk1VdHlYSmFrSDFDcFcwWFZBOUI0Z0xZMjMxQ1FPQ3d6NHhLZmN4MW1fMHd3eVlsWGFNMjNUaTZtZnNwbHpLdks1TWFVTjdteGs4UQ?oc=5",
+      "source": "The Hindu",
+      "section": "health",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "Measles deaths hit a historic low but vaccine gaps remain",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ0FoRW9CcGlKSVhLVk1vTEFZYUlxeUgzRmxmRTdBelRqNzJPS2Nqb2NhX0xpUXYzY2d2bGpEb2F0ZlhMTmhvUll3c2hNOXdMWGl4d0VGVTZXZTZWZFU0UlB5UTdRUlJxUDdabmNKd085SlN3eXcwNnVYMG05RGVMQUVyT0psSHE1azJHLWE0MWVwaFVJcV9JbWNmYXY5ald2TXRkMzVn?oc=5",
+      "source": "Pan American Health Organization (PAHO)",
+      "section": "health",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Europe scales back climate goals to ease the energy shock from the Iran war",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeXBSeEh4NmUwYU8tY1pYWjdKc3dXSWpqVTZmVTRQUzBaaVFXV1ZjNU4wZG8xWk9uaW9YUXZ5V1pwSmNHOWFCWjliMVdBWDJXbUtTcUxZVThiVkxxZVZ3U2FNcHphOXdrWjJGb2VTNklReS1LUkVSbzhBWU5nOFphQmJDV3J2blRMSUVwcVJnUjF6LWhhcUktNzFDazdjM2N3b2c?oc=5",
+      "source": "EnergyNow.com",
+      "section": "climate_energy",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Why large grid batteries can explode and burn",
+      "url": "https://theconversation.com/why-grid-scale-battery-storage-locations-explode-and-burn-295696",
+      "source": "The Conversation (US)",
+      "section": "climate_energy",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "England's proposed new school curriculum gives speaking skills a bigger place",
+      "url": "https://theconversation.com/new-national-curriculum-for-englands-schools-experts-on-the-changes-to-expect-297887",
+      "source": "The Conversation (UK)",
+      "section": "society",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Can AI be trusted with medical records?",
+      "url": "https://theconversation.com/can-ai-be-trusted-with-peoples-medical-records-296233",
+      "source": "The Conversation (UK)",
+      "section": "explainers",
+      "published": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema": "language",
+  "date": "2026-12-01",
+  "items": [
+    {
+      "id": "lang-2026-12-01",
+      "language": "japanese",
+      "title": "Asking the way",
+      "theme": "directions: where is the station or the toilet, straight, right, left, is it close",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "駅はどこですか",
+          "romanization": "eki wa doko desu ka",
+          "meaning": "where is the station?",
+          "note": "どこ (doko) means where. Swap 駅 (eki) for any place."
+        },
+        {
+          "text": "トイレはどこですか",
+          "romanization": "toire wa doko desu ka",
+          "meaning": "where is the toilet?",
+          "note": "The same pattern. Start with すみません (sumimasen) to be polite."
+        },
+        {
+          "text": "まっすぐ行ってください",
+          "romanization": "massugu itte kudasai",
+          "meaning": "please go straight",
+          "note": "You will mostly hear this one, not say it."
+        },
+        {
+          "text": "右に曲がってください",
+          "romanization": "migi ni magatte kudasai",
+          "meaning": "please turn right",
+          "note": "右 (migi) is right."
+        },
+        {
+          "text": "左に曲がってください",
+          "romanization": "hidari ni magatte kudasai",
+          "meaning": "please turn left",
+          "note": "左 (hidari) is left."
+        },
+        {
+          "text": "近いですか",
+          "romanization": "chikai desu ka",
+          "meaning": "is it close?",
+          "note": "近い (chikai) means near."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "すみません、駅はどこですか。",
+          "romanization": "Sumimasen, eki wa doko desu ka.",
+          "meaning": "Excuse me, where is the station?",
+          "note": "You"
+        },
+        {
+          "text": "まっすぐ行って、右に曲がってください。",
+          "romanization": "Massugu itte, migi ni magatte kudasai.",
+          "meaning": "Go straight, then please turn right.",
+          "note": "Local"
+        },
+        {
+          "text": "近いですか。",
+          "romanization": "Chikai desu ka.",
+          "meaning": "Is it close?",
+          "note": "You"
+        },
+        {
+          "text": "はい、歩いて5分です。",
+          "romanization": "Hai, aruite go-fun desu.",
+          "meaning": "Yes, it's five minutes on foot.",
+          "note": "Local. 分 (fun) means minutes."
+        },
+        {
+          "text": "ありがとうございます。",
+          "romanization": "Arigatō gozaimasu.",
+          "meaning": "Thank you very much.",
+          "note": "You"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask \"Excuse me, where is the toilet?\"",
+          "answer": "すみません、トイレはどこですか。(Sumimasen, toire wa doko desu ka.)"
+        },
+        {
+          "question": "Someone says 左に曲がってください。(Hidari ni magatte kudasai.) Which way do you go?",
+          "answer": "Turn left. 左 (hidari) means left.",
+          "hint": "migi is right"
+        },
+        {
+          "question": "How would you ask if the station is close?",
+          "answer": "駅は近いですか。(Eki wa chikai desu ka.)"
+        },
+        {
+          "question": "If you didn't catch the directions, how do you ask them to say it again? You learned this on 28 November.",
+          "answer": "もう一度お願いします。(Mō ichido onegai shimasu.)"
+        }
+      ],
+      "say_aloud": "Say this three times, as if you just stopped someone on the street: すみません、駅はどこですか。(Sumimasen, eki wa doko desu ka.)",
+      "resource": {
+        "title": "3-Minute Japanese #16: Asking Directions",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/3minute-japanese-16-asking-directions?lp=22",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It teaches eki wa doko desu ka, massugu, and turning right or left. Listen once, then repeat each line out loud."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-01T03:16:03Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Sixth pack. After shopping, it moves to getting around: asking where a place is and understanding simple directions. It reuses sumimasen and the 28 November phrase for asking again. The listening link was found by search and opened in this run."
+}

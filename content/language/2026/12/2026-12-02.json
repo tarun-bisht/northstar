@@ -1,0 +1,119 @@
+{
+  "schema": "language",
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": "lang-2026-12-02",
+      "language": "japanese",
+      "title": "What time is it?",
+      "theme": "numbers and time: asking the time, o'clock and half past, what time something opens",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "今、何時ですか",
+          "romanization": "ima, nanji desu ka",
+          "meaning": "what time is it now?",
+          "note": "何時 (nanji) means what time. 今 (ima) means now."
+        },
+        {
+          "text": "3時です",
+          "romanization": "sanji desu",
+          "meaning": "it's three o'clock",
+          "note": "Put 時 (ji) after any number to say o'clock."
+        },
+        {
+          "text": "3時半です",
+          "romanization": "sanji han desu",
+          "meaning": "it's half past three",
+          "note": "半 (han) means half."
+        },
+        {
+          "text": "4時、7時、9時",
+          "romanization": "yoji, shichiji, kuji",
+          "meaning": "four, seven and nine o'clock",
+          "note": "These three are the tricky ones. Learn them by sound."
+        },
+        {
+          "text": "何時からですか",
+          "romanization": "nanji kara desu ka",
+          "meaning": "from what time? (when does it start or open?)",
+          "note": "から (kara) means from."
+        },
+        {
+          "text": "10時からです",
+          "romanization": "jūji kara desu",
+          "meaning": "it starts at ten",
+          "note": "You will hear this as the answer."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "すみません、今、何時ですか。",
+          "romanization": "Sumimasen, ima, nanji desu ka.",
+          "meaning": "Excuse me, what time is it now?",
+          "note": "You"
+        },
+        {
+          "text": "9時半です。",
+          "romanization": "Kuji han desu.",
+          "meaning": "It's half past nine.",
+          "note": "Passer-by"
+        },
+        {
+          "text": "ありがとうございます。あの、お店は何時からですか。",
+          "romanization": "Arigatō gozaimasu. Ano, omise wa nanji kara desu ka.",
+          "meaning": "Thank you. Um, what time does the shop open?",
+          "note": "You. あの (ano) is a soft \"um\"."
+        },
+        {
+          "text": "10時からですよ。",
+          "romanization": "Jūji kara desu yo.",
+          "meaning": "It opens at ten.",
+          "note": "Passer-by. よ (yo) adds a friendly \"you know\"."
+        },
+        {
+          "text": "わかりました。どうも。",
+          "romanization": "Wakarimashita. Dōmo.",
+          "meaning": "I see. Thanks.",
+          "note": "You"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask \"What time is it now?\"",
+          "answer": "今、何時ですか。(Ima, nanji desu ka.)"
+        },
+        {
+          "question": "How would you say \"It's half past seven\"?",
+          "answer": "7時半です。(Shichiji han desu.)",
+          "hint": "seven o'clock is one of the tricky ones"
+        },
+        {
+          "question": "Someone says 4時からです。(Yoji kara desu.) What does it mean?",
+          "answer": "It starts (or opens) at four o'clock."
+        },
+        {
+          "question": "Ask where the station is, then ask what time it is. You learned the first part yesterday.",
+          "answer": "駅はどこですか。今、何時ですか。(Eki wa doko desu ka. Ima, nanji desu ka.)"
+        }
+      ],
+      "say_aloud": "Look at a clock and say the time out loud three times today, for example: 今、3時です。(Ima, sanji desu.)",
+      "resource": {
+        "title": "Top 25 Japanese Questions You Need to Know #17: What time is it?",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/top-25-japanese-questions-you-need-to-know-17-what-time-is-it-in-japanese?lp=694",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It breaks nanji desu ka into parts and practises answers like jūji desu. Listen once, then repeat each line out loud."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-02T02:57:37Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Seventh pack. After directions, it moves to numbers and time: asking the time, o'clock and half past, and when a place opens. It reuses sumimasen and yesterday's eki wa doko desu ka. The listening link was found by search and opened in this run."
+}

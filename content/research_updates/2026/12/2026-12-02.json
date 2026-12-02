@@ -1,0 +1,100 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": "ru-2026-12-02-aisi-zero-energy",
+      "priority": "top",
+      "kind": "benchmark",
+      "title": "AISI: GPT-6 Astra models solve its hardest cyber range",
+      "what_happened": "AISI says GPT-6.2 Astra solved its Zero Energy range in all 12 runs. GPT-6 Astra solved it in 11. GPT-5.6 Sol failed every run. Safeguards were off.",
+      "why_it_matters": "It is the first range with no planted attack path that models have cleared. AISI saw original security research from the models.",
+      "what_to_watch": "Whether results hold on defended networks and how labs respond.",
+      "source": {
+        "name": "AI Security Institute",
+        "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-01",
+      "research_area": "AI evaluation and cyber capabilities",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "The network is simulated. A set-up error gave models extra starting access.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-02-cellgemma",
+      "priority": "top",
+      "kind": "new_method",
+      "title": "DeepMind releases CellGemma to predict how cells react to drugs",
+      "what_happened": "CellGemma is an open model built on Gemma 4. It takes a drug or gene change and a cell's top genes. It ranks which genes go up or down. The licence is Apache 2.0.",
+      "why_it_matters": "Small open models could let labs run virtual drug screens on one GPU before lab work.",
+      "what_to_watch": "Independent tests against new experiments, since predictions need lab validation.",
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "type": "lab_blog"
+      },
+      "additional_sources": [
+        {
+          "name": "Hugging Face model card",
+          "url": "https://huggingface.co/google/cellgemma-e4b",
+          "type": "other"
+        }
+      ],
+      "published": "2026-12-01",
+      "research_area": "AI for biology",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "uncertainty": "The card says it must not be used for clinical decisions.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-02-dr-tulu-2",
+      "priority": "more",
+      "kind": "new_method",
+      "title": "Ai2 releases DR Tulu 2, an open deep research agent",
+      "what_happened": "Ai2 trained DR Tulu 2 in diverse simulated environments instead of live web search. Press reports call it a small 4B model trained cheaply.",
+      "why_it_matters": "Simulated training could make research agents cheaper to build and easier to reproduce.",
+      "what_to_watch": "Independent results against closed deep research tools.",
+      "source": {
+        "name": "Hugging Face Blog (Ai2)",
+        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-01",
+      "research_area": "research agents",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Size and cost come from press summaries, not checked against the paper."
+    },
+    {
+      "id": "ru-2026-12-02-cirg-lattice-statement",
+      "priority": "more",
+      "kind": "debate",
+      "title": "Cryptographers publish an initial assessment of Anthropic's lattice results",
+      "what_happened": "A cryptography group, CIRG, released a statement on Anthropic's four lattice papers. It drew 790 points on Hacker News. Outlets say existing encryption remains safe for now.",
+      "why_it_matters": "It is the first outside view on a claim that moved markets.",
+      "what_to_watch": "Whether independent teams confirm the attack and its quantum requirements.",
+      "source": {
+        "name": "CIRG",
+        "url": "https://cirg.org/statements/1/",
+        "type": "other"
+      },
+      "published": "2026-11-30",
+      "research_area": "cryptography",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "uncertainty": "I did not read the statement text. Only its title and discussion were seen."
+    }
+  ],
+  "generated_at": "2026-12-02T02:57:53Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Covers fetched lab, researcher, news and discussion feeds, Hugging Face trending and podcasts. Most big stories were already published on earlier days. X and LinkedIn searches found no confirmable new posts. No source errors were checked beyond the files."
+}

@@ -1,0 +1,977 @@
+{
+  "schema": "youtube_shorts",
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": "yt-ZR5yPrOZEzg",
+      "video_id": "ZR5yPrOZEzg",
+      "title": "Episode 6 : What Is Machine Learning? Explained in 60 Seconds",
+      "channel": {
+        "name": "AI in 60s",
+        "id": "UClRNZU8sAUvyLHNxayCQ2zA"
+      },
+      "url": "https://www.youtube.com/shorts/ZR5yPrOZEzg",
+      "embed_url": "https://www.youtube.com/embed/ZR5yPrOZEzg",
+      "thumbnail": "https://i.ytimg.com/vi/ZR5yPrOZEzg/hqdefault.jpg",
+      "duration_seconds": 46,
+      "published": "2026-11-08",
+      "topic": "Machine learning basics",
+      "category": "AI",
+      "dimensions": [
+        "research"
+      ],
+      "why_it_matches": "A plain one minute view of how models learn from examples.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "established"
+    },
+    {
+      "id": "yt-0ER5O5SA_OE",
+      "video_id": "0ER5O5SA_OE",
+      "title": "How To Learn Machine Learning In 30 Days (for beginners)",
+      "channel": {
+        "name": "Erik Cupsa",
+        "id": "UCgKFOz_KrMbmypWrawtzDQg"
+      },
+      "url": "https://www.youtube.com/shorts/0ER5O5SA_OE",
+      "embed_url": "https://www.youtube.com/embed/0ER5O5SA_OE",
+      "thumbnail": "https://i.ytimg.com/vi/0ER5O5SA_OE/hqdefault.jpg",
+      "duration_seconds": 57,
+      "published": "2026-11-07",
+      "topic": "Learning machine learning",
+      "category": "AI",
+      "dimensions": [
+        "research"
+      ],
+      "why_it_matches": "A simple free path into machine learning, matching your AI focus.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "established"
+    },
+    {
+      "id": "yt-sdXamPhXE40",
+      "video_id": "sdXamPhXE40",
+      "title": "Limits Explained Intuitively in 2 Minutes: Holes, One-Sided & Infinity #Shorts",
+      "channel": {
+        "name": "SAJAL GHOSH",
+        "id": "UCUv8l381JSspYAQ4j7rsh-A"
+      },
+      "url": "https://www.youtube.com/shorts/sdXamPhXE40",
+      "embed_url": "https://www.youtube.com/embed/sdXamPhXE40",
+      "thumbnail": "https://i.ytimg.com/vi/sdXamPhXE40/hqdefault.jpg",
+      "duration_seconds": 141,
+      "published": "2026-12-01",
+      "topic": "Limits and calculus",
+      "category": "mathematics",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "why_it_matches": "Builds the idea of a limit step by step, a base for ML maths.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "established"
+    },
+    {
+      "id": "yt-SPALbyv4yIY",
+      "video_id": "SPALbyv4yIY",
+      "title": "Why Does Laplace Transform Turn d/dt Into ×s? (3D)",
+      "channel": {
+        "name": "Real Math",
+        "id": "UCCsjeQCv9TeN6-JBmV_YxYg"
+      },
+      "url": "https://www.youtube.com/shorts/SPALbyv4yIY",
+      "embed_url": "https://www.youtube.com/embed/SPALbyv4yIY",
+      "thumbnail": "https://i.ytimg.com/vi/SPALbyv4yIY/hqdefault.jpg",
+      "duration_seconds": 56,
+      "published": "2026-11-22",
+      "topic": "Laplace transform",
+      "category": "mathematics",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "why_it_matches": "A 3D picture of why derivatives become multiplication.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "established"
+    },
+    {
+      "id": "yt-HO2H4Z5JcO8",
+      "video_id": "HO2H4Z5JcO8",
+      "title": "Weierstrass Approximation Theorem Visualized (Bernstein Polynomials)",
+      "channel": {
+        "name": "Nimbo",
+        "id": "UCHEC4OVvCtq1FSHl-xrXmHQ"
+      },
+      "url": "https://www.youtube.com/shorts/HO2H4Z5JcO8",
+      "embed_url": "https://www.youtube.com/embed/HO2H4Z5JcO8",
+      "thumbnail": "https://i.ytimg.com/vi/HO2H4Z5JcO8/hqdefault.jpg",
+      "duration_seconds": 18,
+      "published": "2026-10-27",
+      "topic": "Weierstrass approximation",
+      "category": "mathematics",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "why_it_matches": "A visual proof idea from real analysis, linked to function approximation.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "established"
+    },
+    {
+      "id": "yt-k_78TWmfUgc",
+      "video_id": "k_78TWmfUgc",
+      "title": "Why 23 People Break Your Intuition: The Birthday Paradox Explained | Probability & GRE Math",
+      "channel": {
+        "name": "Nimbo",
+        "id": "UCHEC4OVvCtq1FSHl-xrXmHQ"
+      },
+      "url": "https://www.youtube.com/shorts/k_78TWmfUgc",
+      "embed_url": "https://www.youtube.com/embed/k_78TWmfUgc",
+      "thumbnail": "https://i.ytimg.com/vi/k_78TWmfUgc/hqdefault.jpg",
+      "duration_seconds": 31,
+      "published": "2026-11-18",
+      "topic": "Birthday paradox",
+      "category": "probability",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "why_it_matches": "Probability intuition that helps when reading ML papers.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "established"
+    },
+    {
+      "id": "yt-T6rerQpnXVM",
+      "video_id": "T6rerQpnXVM",
+      "title": "How a 7-Year-Old Outsmarted His Math Teacher in Seconds #shorts #3blue1brown #math",
+      "channel": {
+        "name": "The Intuition Lab",
+        "id": "UCoEXA8ktE-t_hVMAHDOfXaw"
+      },
+      "url": "https://www.youtube.com/shorts/T6rerQpnXVM",
+      "embed_url": "https://www.youtube.com/embed/T6rerQpnXVM",
+      "thumbnail": "https://i.ytimg.com/vi/T6rerQpnXVM/hqdefault.jpg",
+      "duration_seconds": 86,
+      "published": "2026-11-28",
+      "topic": "Gauss and series sums",
+      "category": "mathematics",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "A classic maths story that shows the value of seeing structure.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "established"
+    },
+    {
+      "id": "yt-i6Z7-MXoGpU",
+      "video_id": "i6Z7-MXoGpU",
+      "title": "Why Does a Negative Times a Negative Give a Positive? | Ep 2/100",
+      "channel": {
+        "name": "1Blue3Brown",
+        "id": "UC-c5CUkFYsLnwDOiO83OJSQ"
+      },
+      "url": "https://www.youtube.com/shorts/i6Z7-MXoGpU",
+      "embed_url": "https://www.youtube.com/embed/i6Z7-MXoGpU",
+      "thumbnail": "https://i.ytimg.com/vi/i6Z7-MXoGpU/hqdefault.jpg",
+      "duration_seconds": 39,
+      "published": "2026-12-01",
+      "topic": "Negative numbers",
+      "category": "mathematics",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "A short, clear reason behind a rule most of us just memorise.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "established"
+    },
+    {
+      "id": "yt-BK2LymqGNPw",
+      "video_id": "BK2LymqGNPw",
+      "title": "Your fingers never really touch your phone…#QuantumPhysics #QuantumMechanics #Physics #Science #Mbbs",
+      "channel": {
+        "name": "Explaining Medicals ",
+        "id": "UCHQXDMHfkjzUIFNPW9ZKxKA"
+      },
+      "url": "https://www.youtube.com/shorts/BK2LymqGNPw",
+      "embed_url": "https://www.youtube.com/embed/BK2LymqGNPw",
+      "thumbnail": "https://i.ytimg.com/vi/BK2LymqGNPw/hqdefault.jpg",
+      "duration_seconds": 31,
+      "published": "2026-10-10",
+      "topic": "Quantum physics and touch",
+      "category": "physics",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "A short look at why solid objects feel solid.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "established"
+    },
+    {
+      "id": "yt-1cCLzTEP4lU",
+      "video_id": "1cCLzTEP4lU",
+      "title": "What Is Optogenetics? The 2026 Nobel Prize #psychology #neuroscience #nobelprize",
+      "channel": {
+        "name": "The Infinite Room",
+        "id": "UCnfysRYag6syZlyLcmNyNWA"
+      },
+      "url": "https://www.youtube.com/shorts/1cCLzTEP4lU",
+      "embed_url": "https://www.youtube.com/embed/1cCLzTEP4lU",
+      "thumbnail": "https://i.ytimg.com/vi/1cCLzTEP4lU/hqdefault.jpg",
+      "duration_seconds": 79,
+      "published": "2026-10-10",
+      "topic": "Optogenetics",
+      "category": "neuroscience",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "Explains a recent Nobel topic in the brain sciences.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt-Y8Tvex4YROs",
+      "video_id": "Y8Tvex4YROs",
+      "title": "Can You Really Not Tickle Yourself? | Unmyth #shorts #neuroscience #brain #unmyth",
+      "channel": {
+        "name": "unmythit",
+        "id": "UCVVQA2EYIY4VPg5QHg4_KlQ"
+      },
+      "url": "https://www.youtube.com/shorts/Y8Tvex4YROs",
+      "embed_url": "https://www.youtube.com/embed/Y8Tvex4YROs",
+      "thumbnail": "https://i.ytimg.com/vi/Y8Tvex4YROs/hqdefault.jpg",
+      "duration_seconds": 66,
+      "published": "2026-11-09",
+      "topic": "Why we cannot tickle ourselves",
+      "category": "neuroscience",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "Cites the original papers and shows how the brain predicts itself.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt-siOT4lL4J1M",
+      "video_id": "siOT4lL4J1M",
+      "title": "Your Brain Deletes Reality Short! #scienceexplained #animation #neuroscience  #psychology",
+      "channel": {
+        "name": "curioso",
+        "id": "UCBQOnNaBS_SkRLJQFgQ4Rdw"
+      },
+      "url": "https://www.youtube.com/shorts/siOT4lL4J1M",
+      "embed_url": "https://www.youtube.com/embed/siOT4lL4J1M",
+      "thumbnail": "https://i.ytimg.com/vi/siOT4lL4J1M/hqdefault.jpg",
+      "duration_seconds": 70,
+      "published": "2026-11-27",
+      "topic": "Visual illusions and perception",
+      "category": "neuroscience",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "Hands-on illusions about how the brain builds what we see.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt-x3uzVM1-tVo",
+      "video_id": "x3uzVM1-tVo",
+      "title": "BIG BANG EXPLAINED 💥 #bigbang  #universe  #science  #cosmology  #pixelart  #shorts",
+      "channel": {
+        "name": "Wreff Tale",
+        "id": "UCZVogzsgFneLus_W_-Mi16Q"
+      },
+      "url": "https://www.youtube.com/shorts/x3uzVM1-tVo",
+      "embed_url": "https://www.youtube.com/embed/x3uzVM1-tVo",
+      "thumbnail": "https://i.ytimg.com/vi/x3uzVM1-tVo/hqdefault.jpg",
+      "duration_seconds": 64,
+      "published": "2026-12-01",
+      "topic": "The Big Bang",
+      "category": "cosmology",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "Corrects the idea that it was an explosion in space.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt-JCyKCGHVZbE",
+      "video_id": "JCyKCGHVZbE",
+      "title": "The Place in the Universe Where Almost Nothing Exists",
+      "channel": {
+        "name": "Beyond Earth",
+        "id": "UCHApHRwamenKgu7HOn7uLxw"
+      },
+      "url": "https://www.youtube.com/shorts/JCyKCGHVZbE",
+      "embed_url": "https://www.youtube.com/embed/JCyKCGHVZbE",
+      "thumbnail": "https://i.ytimg.com/vi/JCyKCGHVZbE/hqdefault.jpg",
+      "duration_seconds": 5,
+      "published": "2026-10-05",
+      "topic": "The Boötes Void",
+      "category": "cosmology",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "A short look at a huge empty region of the universe.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt-PWYjDETI6Q8",
+      "video_id": "PWYjDETI6Q8",
+      "title": "Greek Statues Used to Be Painted Like Cartoons",
+      "channel": {
+        "name": "Sids Clips",
+        "id": "UCYk279thLEIAFrjZIc_hyCw"
+      },
+      "url": "https://www.youtube.com/shorts/PWYjDETI6Q8",
+      "embed_url": "https://www.youtube.com/embed/PWYjDETI6Q8",
+      "thumbnail": "https://i.ytimg.com/vi/PWYjDETI6Q8/hqdefault.jpg",
+      "duration_seconds": 44,
+      "published": "2026-11-30",
+      "topic": "Painted Greek statues",
+      "category": "art history",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "why_it_matches": "Shows how our idea of white marble came from lost paint.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt-9X5XgXu56DU",
+      "video_id": "9X5XgXu56DU",
+      "title": "You've been lied to about Napoleon's height #history #art #painting",
+      "channel": {
+        "name": "Deepigma",
+        "id": "UCC_UFbcBpX7ZNUZKBBVz66w"
+      },
+      "url": "https://www.youtube.com/shorts/9X5XgXu56DU",
+      "embed_url": "https://www.youtube.com/embed/9X5XgXu56DU",
+      "thumbnail": "https://i.ytimg.com/vi/9X5XgXu56DU/hqdefault.jpg",
+      "duration_seconds": 23,
+      "published": "2026-11-29",
+      "topic": "Napoleon height myth",
+      "category": "history",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "A short myth-busting history item with a clear explanation.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt-MsXQQA2CMAA",
+      "video_id": "MsXQQA2CMAA",
+      "title": "The Ramayana in 60 Seconds #shorts",
+      "channel": {
+        "name": "Historywithady ",
+        "id": "UCCPTidAKpP3ySFdpOfR7vXg"
+      },
+      "url": "https://www.youtube.com/shorts/MsXQQA2CMAA",
+      "embed_url": "https://www.youtube.com/embed/MsXQQA2CMAA",
+      "thumbnail": "https://i.ytimg.com/vi/MsXQQA2CMAA/hqdefault.jpg",
+      "duration_seconds": 59,
+      "published": "2026-11-07",
+      "topic": "The Ramayana",
+      "category": "history and culture",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "why_it_matches": "A quick outline of a major epic, good as a first map.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt-F7ZiLiMHAzI",
+      "video_id": "F7ZiLiMHAzI",
+      "title": "True sign of high emotional intelligence",
+      "channel": {
+        "name": "Anna Ekblom",
+        "id": "UCN9yDunMirFcdUbxeeFu65w"
+      },
+      "url": "https://www.youtube.com/shorts/F7ZiLiMHAzI",
+      "embed_url": "https://www.youtube.com/embed/F7ZiLiMHAzI",
+      "thumbnail": "https://i.ytimg.com/vi/F7ZiLiMHAzI/hqdefault.jpg",
+      "duration_seconds": 76,
+      "published": "2026-11-24",
+      "topic": "Apologies and emotional intelligence",
+      "category": "people skills",
+      "dimensions": [
+        "people"
+      ],
+      "why_it_matches": "A thoughtful point about when an explanation sounds like an excuse.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt-qWrHU9b3eKk",
+      "video_id": "qWrHU9b3eKk",
+      "title": "God vs morality explained by Socrates #philosophy #socrates #philosopher #god #goodvsevil #morality",
+      "channel": {
+        "name": "Shivam Himself ",
+        "id": "UCFVgoLr2h2L4KUBgt6jixhQ"
+      },
+      "url": "https://www.youtube.com/shorts/qWrHU9b3eKk",
+      "embed_url": "https://www.youtube.com/embed/qWrHU9b3eKk",
+      "thumbnail": "https://i.ytimg.com/vi/qWrHU9b3eKk/hqdefault.jpg",
+      "duration_seconds": 79,
+      "published": "2026-10-11",
+      "topic": "Socrates on morality",
+      "category": "philosophy",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "why_it_matches": "A short entry into the Euthyphro question.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt-Y-sgxjhr9_8",
+      "video_id": "Y-sgxjhr9_8",
+      "title": "“Can I have some water?” in Japanese #japan #japanese #learnjapanese",
+      "channel": {
+        "name": " Keins Japanese",
+        "id": "UCmkWN-6DQmzZ7a3tsSfHoQw"
+      },
+      "url": "https://www.youtube.com/shorts/Y-sgxjhr9_8",
+      "embed_url": "https://www.youtube.com/embed/Y-sgxjhr9_8",
+      "thumbnail": "https://i.ytimg.com/vi/Y-sgxjhr9_8/hqdefault.jpg",
+      "duration_seconds": 17,
+      "published": "2026-11-10",
+      "topic": "Japanese phrase: asking for water",
+      "category": "language learning",
+      "dimensions": [
+        "culture"
+      ],
+      "why_it_matches": "Beginner Japanese taught in English, a useful travel phrase.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt-csD3grXhbP0",
+      "video_id": "csD3grXhbP0",
+      "title": "Learn 5 Japanese Family Words 🇯🇵 | Japanese Vocabulary for Beginners | Day 01 #Shorts",
+      "channel": {
+        "name": "Kotoba Tales",
+        "id": "UC1i_9DzxGKiEx7A6JrufN7A"
+      },
+      "url": "https://www.youtube.com/shorts/csD3grXhbP0",
+      "embed_url": "https://www.youtube.com/embed/csD3grXhbP0",
+      "thumbnail": "https://i.ytimg.com/vi/csD3grXhbP0/hqdefault.jpg",
+      "duration_seconds": 11,
+      "published": "2026-11-28",
+      "topic": "Japanese family words",
+      "category": "language learning",
+      "dimensions": [
+        "culture"
+      ],
+      "why_it_matches": "Beginner Japanese vocabulary with simple pronunciation help.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt--qoU6TrWJ6Y",
+      "video_id": "-qoU6TrWJ6Y",
+      "title": "Learn ALL Hiragana in Japanese! #shorts #learnjapanese",
+      "channel": {
+        "name": "Learn Japanese with JapanesePod101.com",
+        "id": "UC0ox9NuTHYeRys63yZpBFuA"
+      },
+      "url": "https://www.youtube.com/shorts/-qoU6TrWJ6Y",
+      "embed_url": "https://www.youtube.com/embed/-qoU6TrWJ6Y",
+      "thumbnail": "https://i.ytimg.com/vi/-qoU6TrWJ6Y/hqdefault.jpg",
+      "duration_seconds": 10,
+      "published": "2026-10-15",
+      "topic": "Japanese hiragana",
+      "category": "language learning",
+      "dimensions": [
+        "culture"
+      ],
+      "why_it_matches": "A hiragana chart from a beginner course taught in English.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt-R5NbwSYDO-4",
+      "video_id": "R5NbwSYDO-4",
+      "title": "Telugu People Say \"Aa\" for Everything | Learn Telugu Through English | Spoken Telugu for Beginners",
+      "channel": {
+        "name": "Aswani Kopparapu - Conversational Telugu Teacher",
+        "id": "UCE7eQjN3xEi-lO5tzaGQ-jw"
+      },
+      "url": "https://www.youtube.com/shorts/R5NbwSYDO-4",
+      "embed_url": "https://www.youtube.com/embed/R5NbwSYDO-4",
+      "thumbnail": "https://i.ytimg.com/vi/R5NbwSYDO-4/hqdefault.jpg",
+      "duration_seconds": 37,
+      "published": "2026-11-26",
+      "topic": "Telugu reactions with the sound aa",
+      "category": "language learning",
+      "dimensions": [
+        "culture"
+      ],
+      "why_it_matches": "Beginner Telugu explained in English with real everyday sounds.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "growth"
+    },
+    {
+      "id": "yt-3MnV2vXCDyk",
+      "video_id": "3MnV2vXCDyk",
+      "title": "3.7V Battery Full Charge Indicator Circuit | DIY Electronics Project ⚡ #shorts",
+      "channel": {
+        "name": "RJ EDIT ALL",
+        "id": "UCa9e3Kyg208MDGEcRuSVEUg"
+      },
+      "url": "https://www.youtube.com/shorts/3MnV2vXCDyk",
+      "embed_url": "https://www.youtube.com/embed/3MnV2vXCDyk",
+      "thumbnail": "https://i.ytimg.com/vi/3MnV2vXCDyk/hqdefault.jpg",
+      "duration_seconds": 10,
+      "published": "2026-10-25",
+      "topic": "Battery indicator circuit",
+      "category": "electronics",
+      "dimensions": [
+        "curiosity"
+      ],
+      "why_it_matches": "A small circuit idea you could build yourself.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-zMaBpWmNTOk",
+      "video_id": "zMaBpWmNTOk",
+      "title": "MINOR chords are 😃😃 #musictheory #musiceducation #classicalmusic #musicteacher #harmony",
+      "channel": {
+        "name": "Seth David",
+        "id": "UCCOfrDpRdgO-nKoFZDkKOAA"
+      },
+      "url": "https://www.youtube.com/shorts/zMaBpWmNTOk",
+      "embed_url": "https://www.youtube.com/embed/zMaBpWmNTOk",
+      "thumbnail": "https://i.ytimg.com/vi/zMaBpWmNTOk/hqdefault.jpg",
+      "duration_seconds": 20,
+      "published": "2026-11-08",
+      "topic": "Minor chords",
+      "category": "music theory",
+      "dimensions": [
+        "culture"
+      ],
+      "why_it_matches": "A quick ear-training idea from a classical teacher.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-eNPg1PJXtrY",
+      "video_id": "eNPg1PJXtrY",
+      "title": "It’s the LITTLE things in music that make it work #classicalmusic #musictheory #musiceducation",
+      "channel": {
+        "name": "Seth David",
+        "id": "UCCOfrDpRdgO-nKoFZDkKOAA"
+      },
+      "url": "https://www.youtube.com/shorts/eNPg1PJXtrY",
+      "embed_url": "https://www.youtube.com/embed/eNPg1PJXtrY",
+      "thumbnail": "https://i.ytimg.com/vi/eNPg1PJXtrY/hqdefault.jpg",
+      "duration_seconds": 15,
+      "published": "2026-10-17",
+      "topic": "Small details in music",
+      "category": "music theory",
+      "dimensions": [
+        "culture"
+      ],
+      "why_it_matches": "A short note on what makes music feel right.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-D_gNjbjSZ1s",
+      "video_id": "D_gNjbjSZ1s",
+      "title": "Why Does the Government Borrow Trillions? (Explained Simply)",
+      "channel": {
+        "name": "EconDecoded",
+        "id": "UC1iMKkkiXMTtF77c3fbM3HQ"
+      },
+      "url": "https://www.youtube.com/shorts/D_gNjbjSZ1s",
+      "embed_url": "https://www.youtube.com/embed/D_gNjbjSZ1s",
+      "thumbnail": "https://i.ytimg.com/vi/D_gNjbjSZ1s/hqdefault.jpg",
+      "duration_seconds": 92,
+      "published": "2026-12-01",
+      "topic": "Government borrowing",
+      "category": "economics",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "why_it_matches": "A clear explainer of how national debt works.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-MKyyyN8-0Es",
+      "video_id": "MKyyyN8-0Es",
+      "title": "How Do Different Building Designs React to Earthquakes? | Earthquake Engineering Explained",
+      "channel": {
+        "name": "Myclass24live",
+        "id": "UCVQiSgt6QXsC1I0oh92ST7Q"
+      },
+      "url": "https://www.youtube.com/shorts/MKyyyN8-0Es",
+      "embed_url": "https://www.youtube.com/embed/MKyyyN8-0Es",
+      "thumbnail": "https://i.ytimg.com/vi/MKyyyN8-0Es/hqdefault.jpg",
+      "duration_seconds": 30,
+      "published": "2026-11-12",
+      "topic": "Earthquake engineering",
+      "category": "engineering",
+      "dimensions": [
+        "curiosity"
+      ],
+      "why_it_matches": "A model demo of how building shape changes the shaking.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-1Ay-pQ-YPgI",
+      "video_id": "1Ay-pQ-YPgI",
+      "title": "Why the World Has NO 911 💀 (Geopolitics Explained)",
+      "channel": {
+        "name": "Geopolitickle",
+        "id": "UCB8gW92W9yAb61VSiYqrghQ"
+      },
+      "url": "https://www.youtube.com/shorts/1Ay-pQ-YPgI",
+      "embed_url": "https://www.youtube.com/embed/1Ay-pQ-YPgI",
+      "thumbnail": "https://i.ytimg.com/vi/1Ay-pQ-YPgI/hqdefault.jpg",
+      "duration_seconds": 74,
+      "published": "2026-11-10",
+      "topic": "Why the world has no global police",
+      "category": "geopolitics",
+      "dimensions": [
+        "world"
+      ],
+      "why_it_matches": "A simple frame for how states act without a world government.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-r8VZXMJhj8c",
+      "video_id": "r8VZXMJhj8c",
+      "title": "How The Microphone Was Invented... #shorts #microphone #invention #history",
+      "channel": {
+        "name": "HistorSplained",
+        "id": "UCl6CyX1GDAhAp3AlnRFjd4A"
+      },
+      "url": "https://www.youtube.com/shorts/r8VZXMJhj8c",
+      "embed_url": "https://www.youtube.com/embed/r8VZXMJhj8c",
+      "thumbnail": "https://i.ytimg.com/vi/r8VZXMJhj8c/hqdefault.jpg",
+      "duration_seconds": 38,
+      "published": "2026-12-01",
+      "topic": "History of the microphone",
+      "category": "inventions",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "why_it_matches": "A short invention story with a clear path from past to now.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-S9y7ngxlE4k",
+      "video_id": "S9y7ngxlE4k",
+      "title": "Why Ancient Civilizations Built Towers Just To Collect Bird Poop For 2,000 Years...",
+      "channel": {
+        "name": "PusongReggae",
+        "id": "UCS7ifFBUGHQxxXe_Q4S_7nw"
+      },
+      "url": "https://www.youtube.com/shorts/S9y7ngxlE4k",
+      "embed_url": "https://www.youtube.com/embed/S9y7ngxlE4k",
+      "thumbnail": "https://i.ytimg.com/vi/S9y7ngxlE4k/hqdefault.jpg",
+      "duration_seconds": 27,
+      "published": "2026-11-25",
+      "topic": "Pigeon towers",
+      "category": "ancient civilizations",
+      "dimensions": [
+        "curiosity",
+        "culture"
+      ],
+      "why_it_matches": "An unusual story of farming and design from the ancient world.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-M4XvQ_Wh0BA",
+      "video_id": "M4XvQ_Wh0BA",
+      "title": "POV: You Just Walked Into an Ancient City Lost in the Jungle 🇬🇹🌿 | Tikal, Guatemala 4K #shorts",
+      "channel": {
+        "name": "Walking Into Wonder",
+        "id": "UCHEPQY5rVgR_LquX6YIiMYA"
+      },
+      "url": "https://www.youtube.com/shorts/M4XvQ_Wh0BA",
+      "embed_url": "https://www.youtube.com/embed/M4XvQ_Wh0BA",
+      "thumbnail": "https://i.ytimg.com/vi/M4XvQ_Wh0BA/hqdefault.jpg",
+      "duration_seconds": 10,
+      "published": "2026-11-30",
+      "topic": "Tikal, Guatemala",
+      "category": "places",
+      "dimensions": [
+        "culture"
+      ],
+      "why_it_matches": "A quick look at a Maya city for your places interest.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-94D9hYvubGE",
+      "video_id": "94D9hYvubGE",
+      "title": "Fashion and architecture share the same brain.",
+      "channel": {
+        "name": "EASTERN BLUE DESIGN STUDIO",
+        "id": "UCaIEtEYCYxxBgqI-8BK-sJw"
+      },
+      "url": "https://www.youtube.com/shorts/94D9hYvubGE",
+      "embed_url": "https://www.youtube.com/embed/94D9hYvubGE",
+      "thumbnail": "https://i.ytimg.com/vi/94D9hYvubGE/hqdefault.jpg",
+      "duration_seconds": 72,
+      "published": "2026-11-10",
+      "topic": "Fashion and architecture",
+      "category": "architecture",
+      "dimensions": [
+        "culture"
+      ],
+      "why_it_matches": "A design idea that links two fields.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "language": "en",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-01T19:56:45Z"
+      },
+      "tier": "exploration"
+    }
+  ],
+  "generated_at": "2026-12-02T02:57:52Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Selected 32 from 250 prefiltered candidates. Fewer than the target because many candidates were clickbait, reposts, exam prep or not in English. Language lessons are beginner Japanese and Telugu taught in English.",
+  "candidates_considered": 250
+}

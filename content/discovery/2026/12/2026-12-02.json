@@ -1,0 +1,238 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": "disc-2026-12-02-fly-brain-wetware",
+      "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware",
+      "type": "podcast",
+      "category": "AI for science",
+      "topic": "fly brain wiring diagram",
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+      "url_verified": true,
+      "description": "A Google Research lead explains what the viral fly brain map really is.",
+      "duration": "1h 21m",
+      "why_recommended": "Fresh this week, and it links AI with neuroscience.",
+      "what_i_might_get_from_it": "What a wiring diagram can and cannot tell you about behaviour, and what a real brain simulation would need.",
+      "action": "listen",
+      "time_required": "2h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "creator": "Latent Space",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a22d9e-c7cb-74e8-9595-ef608c45e0cc/01a22da3-67b8-7d4f-b681-dc81d3bd6203.mp3",
+      "cross_domain": {
+        "fields": [
+          "AI",
+          "neuroscience"
+        ],
+        "connection": "A map of neurons is not a working mind. The gap shows what models of the brain still miss."
+      },
+      "overview": true
+    },
+    {
+      "id": "yt-1DtMiRKg-cs",
+      "title": "Understanding the inner thoughts of AI",
+      "type": "video",
+      "category": "interpretability",
+      "topic": "mechanistic interpretability",
+      "url": "https://www.youtube.com/watch?v=1DtMiRKg-cs",
+      "url_verified": true,
+      "description": "Hannah Fry talks with Neel Nanda about peering inside language models.",
+      "duration": "53 min",
+      "why_recommended": "Good engagement for the channel, and a clear talk on a core interest.",
+      "what_i_might_get_from_it": "A plain picture of what interpretability tries to do and why it is hard.",
+      "action": "watch",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "creator": "Google DeepMind",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-02-quanta-objective-reality",
+      "title": "How Quantum Mechanics Finally Killed Objective Reality",
+      "type": "podcast",
+      "category": "physics",
+      "topic": "quantum foundations",
+      "url": "https://play.prx.org/listen?ge=prx_11709_32be2d7d-fc74-4f62-a103-f4e0f9bef91b&uf=https%3A%2F%2Fquantapodcast.quantamagazine.org%2F",
+      "url_verified": true,
+      "description": "Quanta explains why experiments say properties may not exist before we measure them.",
+      "duration": "42 min",
+      "why_recommended": "Published yesterday, and it builds on the Rovelli episode from last week.",
+      "what_i_might_get_from_it": "Why Einstein's view of a real, fixed world is hard to keep, in simple terms.",
+      "action": "listen",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "tier": "growth",
+      "creator": "The Quanta Podcast",
+      "audio_url": "https://tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/dts.podtrac.com/redirect.mp3/dovetail.prxu.org/11709/32be2d7d-fc74-4f62-a103-f4e0f9bef91b/Quanta_Ep79_FINAL.mp3",
+      "cross_domain": {
+        "fields": [
+          "physics",
+          "philosophy of science"
+        ],
+        "connection": "What counts as real depends on what an experiment can show."
+      },
+      "overview": true
+    },
+    {
+      "id": "yt-AbNJtcEoqL8",
+      "title": "Runaway Truck Ramps Are Weird",
+      "type": "video",
+      "category": "engineering",
+      "topic": "civil engineering",
+      "url": "https://www.youtube.com/watch?v=AbNJtcEoqL8",
+      "url_verified": true,
+      "description": "Practical Engineering on the maths and design of escape ramps.",
+      "duration": "18 min",
+      "why_recommended": "High like rate and a clear, calm explainer.",
+      "what_i_might_get_from_it": "How a gravel bed stops a heavy truck, and why the design is so careful.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "tier": "exploration",
+      "creator": "Practical Engineering",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-02-three-good-things",
+      "title": "Three Good Things practice",
+      "type": "website",
+      "category": "people skills",
+      "topic": "gratitude and attention",
+      "url": "https://ggia.berkeley.edu/practice/practice_as_pdf/three-good-things",
+      "url_verified": true,
+      "description": "A short written exercise from Berkeley's Greater Good Science Center.",
+      "duration": "5 min",
+      "why_recommended": "A small, optional step for the people and self side. Try it once tonight.",
+      "what_i_might_get_from_it": "A simple habit for noticing what went well, in about five minutes.",
+      "action": "try",
+      "time_required": "15m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "people",
+        "curiosity"
+      ],
+      "tier": "growth",
+      "creator": "Greater Good Science Center",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-02-transformer-circuits",
+      "title": "A Mathematical Framework for Transformer Circuits",
+      "type": "article",
+      "category": "interpretability",
+      "topic": "transformer circuits",
+      "url": "https://transformer-circuits.pub/2021/framework/",
+      "url_verified": true,
+      "description": "The classic Anthropic paper that treats small transformers as circuits you can read.",
+      "duration": "long read",
+      "why_recommended": "A foundation read that goes beyond the basics, and pairs with the talk above.",
+      "what_i_might_get_from_it": "How attention heads combine, and why induction heads can explain in-context learning.",
+      "action": "read",
+      "time_required": "2h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "creator": "Anthropic"
+    },
+    {
+      "id": "yt-pPIfPh8VCcI",
+      "title": "What next for the Millennium Prizes? - Numberphile",
+      "type": "video",
+      "category": "mathematics",
+      "topic": "Millennium Prize problems",
+      "url": "https://www.youtube.com/watch?v=pPIfPh8VCcI",
+      "url_verified": true,
+      "description": "The head of the Clay Institute talks about the prizes after the Riemann news.",
+      "duration": "24 min",
+      "why_recommended": "Strong like and comment rates, and very timely.",
+      "what_i_might_get_from_it": "Which famous problems remain open and how a prize is judged.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "tier": "growth",
+      "creator": "Numberphile"
+    },
+    {
+      "id": "disc-2026-12-02-ologies-lichens",
+      "title": "Lichenology (LICHENS) with Manuela Dal Forno",
+      "type": "podcast",
+      "category": "biology",
+      "topic": "lichens",
+      "url": "https://www.siriusxm.com",
+      "url_verified": true,
+      "description": "A cheerful tour of lichens, which cover 7 percent of the land on Earth.",
+      "duration": "1h 22m",
+      "why_recommended": "Something unfamiliar and fun, and not about AI.",
+      "what_i_might_get_from_it": "What lichen really is, how it survives space and why it matters.",
+      "action": "listen",
+      "time_required": "2h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "tier": "exploration",
+      "creator": "Ologies with Alie Ward",
+      "audio_url": "https://pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/89060b63-e603-4297-b6e8-5a654e50244e/episodes/fb4d1bde-3249-4a91-b497-93b0702ea866/audio/128/default.mp3?aid=rss_feed&awCollectionId=89060b63-e603-4297-b6e8-5a654e50244e&awEpisodeId=fb4d1bde-3249-4a91-b497-93b0702ea866&feed=FO6kxYGj"
+    },
+    {
+      "id": "yt-0r6DrlY6Yqw",
+      "title": "Dot matrix printers could print in full color. Sort of.",
+      "type": "video",
+      "category": "technology history",
+      "topic": "printing and colour",
+      "url": "https://www.youtube.com/watch?v=0r6DrlY6Yqw",
+      "url_verified": true,
+      "description": "Technology Connections shows how a ribbon and dots can make a colour image.",
+      "duration": "23 min",
+      "why_recommended": "Very high engagement and pure curiosity.",
+      "what_i_might_get_from_it": "How simple parts and clever tricks mix colour, like pointillist painting.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "curiosity",
+        "culture"
+      ],
+      "tier": "exploration",
+      "creator": "Technology Connections"
+    }
+  ],
+  "generated_at": "2026-12-02T02:57:43Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos from fetched candidates. Reads from search results. No film today to keep it light on Japanese content."
+}

@@ -1,0 +1,1016 @@
+{
+  "schema": "arxiv",
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": "arxiv-2611.38006",
+      "arxiv_id": "2611.38006",
+      "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+      "authors": [
+        "Jiaqi Tang",
+        "Xiaogang Xu",
+        "Youyang Zhai",
+        "Yaoyu Yang",
+        "Jianmin Chen",
+        "Botong Geng",
+        "Yingying Yan",
+        "Lihao Liu",
+        "Wei Wei",
+        "Kelu Yao",
+        "Xiaobin Hu",
+        "Aimin Pan",
+        "Jiafei Wu",
+        "Zhe Liu",
+        "Qifeng Chen",
+        "Shuicheng Yan"
+      ],
+      "url": "https://arxiv.org/abs/2611.38006",
+      "submitted": "2026-11-22",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "Multimodal agents increasingly do visual work, yet their vision is evaluated by answering questions about images or by computing results with operators and pretrained models, which credits a stated answer or the tools rather than the agent's own perception. We introduce MarrBench, which poses classic vision tasks to generalist agents under one rule: the image reaches only the model's vision encoder, and the result map must be drawn by a program the agent writes, re-executed without images and scored against hidden ground truth. The suite comprises 54 tasks in eight families: detecting edges and restoring strokes; grouping pixels into parts and instances; separating surfaces, reflectance, and illumination; inferring occluded structure; estimating motion and cross-frame correspondence; restoring warped or degraded images; parsing layouts and graphics; and extracting structures from scientific imagery. Each task is scored by two to five checkpoints with fixed task-specific weights that prioritize the defining pixel geometry of dense outputs. Across ten high-effort multimodal models, Gemini 4 Argon leads with 65.2/100, followed by Claude Opus 5.5 and GPT-6.1 Sol at 60.2. Every model earns 14.0--36.4 points more coarse- than pixel-level credit within the same tasks, so recognition remains substantially easier than pixel delineation.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "vision agents benchmark",
+      "tags": [
+        "benchmark or dataset",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "hf_upvotes": 60,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2611.37452",
+      "arxiv_id": "2611.37452",
+      "title": "When Does Temporal Grounding Help Video Reasoning?",
+      "authors": [
+        "Yan Shu",
+        "Thomas De Min",
+        "Moreno D'Incà",
+        "Massimiliano Mancini",
+        "Paolo Rota"
+      ],
+      "url": "https://arxiv.org/abs/2611.37452",
+      "submitted": "2026-11-27",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by introducing ReliaNeedle, a controlled needle-in-a-haystack benchmark whose answers require the visual evidence inside the annotated span. To measure reliance without ground-truth span annotations, we introduce ReGAP, which compares the confidence change after deleting the predicted span with that after deleting equally long random segments, and validate it on ReliaNeedle. Despite strong results on standard metrics, most TGR models rely on their predicted spans less than their pretrained backbones do. We trace this weakness to training data and recipes. For the data, we introduce RelyGen to annotate VideoQA pairs with correctly located, necessary evidence spans; training on just 20k such samples more than doubles ReGAP. Our training analysis shows that supervised initialization is needed to couple answering with localization. Subsequent reinforcement learning with a grounding-only reward improves both reliance and accuracy, whereas rewarding answers erodes reliance. Finally, better temporal grounding improves accuracy only for high-reliance models, showing that temporal grounding helps video reasoning only when the answer relies on it.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "video reasoning evaluation",
+      "tags": [
+        "benchmark or dataset",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "hf_upvotes": 68,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2611.41862",
+      "arxiv_id": "2611.41862",
+      "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+      "authors": [
+        "Milad Aghajohari",
+        "Kamran Chitsaz",
+        "Sarath Chandar",
+        "Alessandro Sordoni",
+        "Michael Noukhovitch",
+        "Aaron Courville"
+      ],
+      "url": "https://arxiv.org/abs/2611.41862",
+      "submitted": "2026-11-30",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradient due to the sampler's off-policy rollouts. In this paper, we reframe the problem: we argue that RLVR should strive to \\emph{train the sampler}, since it is the sampler's performance at test time that we ultimately care about. Therefore, we view the trainer merely as a mechanism to get an approximation of the sampler's true gradient. We propose \\emph{Sampler Replay}, an algorithm that replays the sampler's hidden states, logits, and routing decisions in the trainer's forward pass to better approximate the sampler's gradient. Across tasks and model scales, we show that Sampler Replay stabilizes training under severe train-inference mismatch induced by quantization (weights, activations, KV cache), weight perturbation, and staleness, outperforming strong baselines. Furthermore, we show that Sampler Replay is a generalization of techniques that have been widely used in the literature to address TIM but that, so far, have been treated independently. Notably, we mathematically prove that Score Centering is a special case of Sampler Replay, where only the logits are replayed.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "reinforcement learning for reasoning",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "hf_upvotes": 6,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2611.40122",
+      "arxiv_id": "2611.40122",
+      "title": "Video models are in-context learners",
+      "authors": [
+        "Andreas Hochlehnert",
+        "Thaddäus Wiedemer",
+        "Paul Hayes",
+        "Thomas Kipf",
+        "Been Kim",
+        "Robert Geirhos"
+      ],
+      "url": "https://arxiv.org/abs/2611.40122",
+      "submitted": "2026-11-29",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "abstract": "The transition from zero-shot prompting to few-shot in-context learning was an important milestone in the rise of large language models as general-purpose foundation models. We show for the first time that off-the-shelf generative video models (Gemini Omni 1.1, Seedance 2.5) are in-context learners too, requiring no weight updates, adapters, or architectural changes. Our findings are threefold: (1) Video models can leverage in-context examples to beat zero-shot performance across a wide variety of spatiotemporal prompt formats. (2) Across many tested computer vision and reasoning tasks, error rates systematically decrease with more in-context examples. (3) On a controlled task, in-context learning and best-of-N sampling are super-additive: more examples in context make inference-time scaling increasingly effective. Our findings reveal a deep parallel between frontier language and video models: the ability to infer patterns from in-context examples. This convergence raises a broader question: does intelligence in generative models follow a common developmental path, irrespective of the modality?",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "video foundation models",
+      "tags": [
+        "notable researcher",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.41696",
+      "arxiv_id": "2611.41696",
+      "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+      "authors": [
+        "Randall Balestriero",
+        "Yann LeCun"
+      ],
+      "url": "https://arxiv.org/abs/2611.41696",
+      "submitted": "2026-11-30",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV",
+        "stat.AP"
+      ],
+      "abstract": "Science records the world in many modalities beyond language, from brain activity to physical simulations, and self-supervised encoders learn rich representations of them. Understanding what these encoders learn requires reasoning in language, but multimodal reasoning relies on large amounts of paired data that most modalities will never have. We introduce \\emph{Platonic Reasoning}, which lets a language model reason about a modality without training any network on paired data. Platonic Reasoning needs four ingredients: a frozen encoder of the modality, the {\\em anchor}, unpaired text about the modality, a generalist language model, and a few pairs. We prove that the anchor bounds how well any text encoder can align with it, and that every anchor admits a \\emph{Platonic JEPA} that reaches this bound, trained on text alone with \\emph{Platonic views}. \\emph{Platonic View Search} (PVS) finds these views automatically: our 109M-parameter Platonic JEPA, trained on Wikipedia alone, aligns with DINOv2 better than language models of up to 284B parameters. One linear map aligns the anchor with the Platonic JEPA and enables retrieval from text. Two recipes turn this alignment into reasoning: a language model fine-tuned on text alone to decode Platonic JEPA embeddings, or in-context learning with no training. With only 10 pairs, Platonic Reasoning answers blind open questions about physical simulations far better than the latest open-weight vision--language models (VLMs), Qwen3.8 and Gemma~4, even when these VLMs are fine-tuned on the same pairs, and the gap grows when the anchor chooses which samples to label. Platonic Reasoning also leads on the dynamics of single runs and captions sleep EEG and simulations better than the best fine-tuned VLM, opening a path to reason in language about the modalities of science that will never be paired with text.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "multimodal reasoning",
+      "tags": [
+        "notable researcher",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "field",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.41906",
+      "arxiv_id": "2611.41906",
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "authors": [
+        "Hongyi Tao",
+        "Dingzhi Yu",
+        "Difan Zou",
+        "Lijun Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2611.41906",
+      "submitted": "2026-11-30",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "math.OC",
+        "stat.ML"
+      ],
+      "abstract": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement. We show that a strict complexity separation emerges once the optimization framework aligns with the matrix structure of neural network parameters. Specifically, we study smooth matrix optimization under the operator norm, measure stationarity via the nuclear norm, and bound the covariance of stochastic gradient noise by a positive semidefinite matrix $Σ^2$. Under this formulation, we establish matching upper and lower complexity bounds for Muon without explicit dimension factors. By contrast, we prove matching upper and lower bounds for both vanilla SGD and SGD with momentum (SGDM), showing that Euclidean updates inevitably suffer dimension penalties. In particular, SGD and SGDM incur an order-$m$ slowdown in the deterministic term and an order-$mχ(Σ)$ slowdown in the stochastic term, where $m$ is the smaller matrix dimension and $χ(Σ)=m\\|Σ\\|_F^2/\\|Σ\\|_*^2\\in[1,m]$ characterizes the spectral concentration of the gradient noise. Consequently, Muon achieves a provable complexity speedup over SGD and SGDM ranging from $Θ(m)$ under isotropic noise to $Θ(m^2)$ under spectrally concentrated noise. Extensive experiments across CNNs and LLMs up to 7B scale confirm that LLM layers exhibit strong spectral noise concentration, where Muon substantially accelerates pretraining, whereas CNN layers remain nearly isotropic, where the performance gap indeed vanishes. Together, we provide a rigorous theoretical and empirical characterization of when and why Muon outperforms SGD.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "optimization theory",
+      "tags": [
+        "theory",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.39758",
+      "arxiv_id": "2611.39758",
+      "title": "Steepest Paths First: The Initial Fisher Geometry of Reasoning RL",
+      "authors": [
+        "Qihong Lin",
+        "Wenyi Fang",
+        "Huabing Yan"
+      ],
+      "url": "https://arxiv.org/abs/2611.39758",
+      "submitted": "2026-11-29",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Reinforcement learning with verifiable rewards (RLVR) often makes reasoning models both more accurate and much longer. We decompose RL weight displacements using the pre-RL trajectory Fisher information matrix into a six-dimensional leading subspace $D_6$ and its orthogonal complement $E_{\\perp}$. (1) Discovering a pre-RL length-accuracy knob. From unlabeled base-model rollouts alone, we estimate the top Fisher direction $u_0$. Roughly $10^{-5}$ of all parameters carry half its energy. A single BF16 weight shift along $u_0$, calibrated via a reference RL checkpoint, raises Qwen3-0.6B's held-out MATH accuracy by 13.77 percentage points and increases mean response length by a factor of 4.2. Analogous single-axis lengthening or format-tightening effects appear across the other tested model families and prompts. (2) Separating mode release from additional learning. Splitting 40-step GRPO weight displacements directly in BF16 shows that restoring only the $D_6$ component reproduces about 60% of the held-out accuracy gain, while adding $E_{\\perp}$ recovers nearly all of the remainder. Because updates in $D_6$ are concentrated and those in $E_{\\perp}$ are diffuse, projecting out $D_6$ in FP32 before rounding to BF16 leaves a reversed rounding bias that drops ablated accuracy near the pre-RL baseline and masks the orthogonal gain. (3) Tracing training dynamics from mode release to orthogonal refinement. Early in training, cross-problem reproducible reward gradients concentrate in $D_6$ to release latent thinking or formatting habits in the base model (base-model mode arbitrage). Near step 20, these shared gradients weaken sharply alongside rising 4k truncation, and learning shifts toward diffuse updates in $E_{\\perp}$ that improve accuracy and error recovery from corrupted prefixes (orthogonal refinement).",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "reasoning RL geometry",
+      "tags": [
+        "theory",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.39166",
+      "arxiv_id": "2611.39166",
+      "title": "What Can Activation Patching Actually Establish? Reachable-State Geometry and the Limits of Mechanistic Evidence",
+      "authors": [
+        "Ankush Kadu",
+        "Ananth Kalyanasundaram",
+        "Aswanth Krishnan"
+      ],
+      "url": "https://arxiv.org/abs/2611.39166",
+      "submitted": "2026-11-28",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Activation patching is a central tool of mechanistic interpretability, and circuit explanations are often built from single-site measurements. Suppose patching a head moves a logit difference by +0.5. Does the head still contribute +0.5 after an upstream head changes? Explanations that reuse such effects assume it does, yet patching one site at a time generally cannot test this assumption. We give a framework that determines, from the internal states an experiment reaches and before any output is read, which candidate mechanisms it can distinguish. For idealised connections, we prove which polynomial interactions single-site patching can miss on affine, normalisation, softmax and gated connections; on affine connections it misses 30.0% of the dimensions of the cubic hypothesis class with two sites and 71.4% with five. In 185 screened runs in GPT-2 small, Qwen3-8B and Qwen3.5-9B, the interaction predicted by the connection was over ten times more visible, in mean square, under joint patching (both sites at once) than under single-site patching in 171/185 runs, and this advantage beat that of 95% of random directions in 180/185. We then propose a direct test, the four-point transport contrast, which executes the two interventions single-site patching omits. On the indirect-object-identification circuit in GPT-2 small, with the downstream Name Mover head's output fixed, changing the upstream S-Inhibition head changed the Name Mover's effect by only 2.62% of its typical size in the median run (root mean square over tested states), and a preregistered replication on 24 new prompts met both size criteria in all 8 templates. We also identify two pitfalls in comparing patching designs and provide a reporting checklist. Together, these results show researchers, before any readout is scored, what a patching experiment can establish, and test directly whether a head's measured effect carries over.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "mechanistic interpretability",
+      "tags": [
+        "theory",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.41619",
+      "arxiv_id": "2611.41619",
+      "title": "Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory",
+      "authors": [
+        "Okan Bulut"
+      ],
+      "url": "https://arxiv.org/abs/2611.41619",
+      "submitted": "2026-11-30",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "A coding agent is a language model inside a scaffold, the program that gives the model its tools, prompts and retries. Leaderboards report one resolve rate per agent and cannot say how much belongs to the model and how much to the scaffold. We frame the question as a cross-classified explanatory item response model: Model, scaffold and the model-scaffold pair are crossed random effects on ability, and tasks are random items. Fitted as a generalized linear mixed model, it gives a variance partition, a likelihood ratio test of additivity, and standard errors for abilities and predictions. We apply it to simulated leaderboards, 166 runs of SWE-bench Verified and 143 runs of Terminal-Bench 2.0. On all SWE-bench runs, model and scaffold are largely confounded, because most models appear in only one scaffold. Where models and scaffolds cross, the model carries 81% to 91% of the ability variance, the scaffold 5% to 14% and the pair 4% to 5%. Ability is not strictly additive, but the departure is small: A held-out run is predicted from its model and scaffold within 4 to 7 percentage points. Adaptive testing recovers full-benchmark ability from 25 tasks with a correlation of .98.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent evaluation",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.41174",
+      "arxiv_id": "2611.41174",
+      "title": "Delayed Robustness Is Not Grokking",
+      "authors": [
+        "Stijn van den Beemt",
+        "Twan van Laarhoven",
+        "Marco Loog"
+      ],
+      "url": "https://arxiv.org/abs/2611.41174",
+      "submitted": "2026-11-30",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "We analyze the phenomenon of delayed robustness, where a neural network trained beyond overfitting becomes robust to adversarial attacks. This phenomenon was first observed by Humayun et al. (2024), and characterized as grokking. We reproduce delayed robustness to PGD attacks in multiple set-ups and show that delayed robustness is the result of weak attacks and two unintended side effects when overtraining: 1) softmax collapse in the cross-entropy loss function, and 2) a too large effective learning rate caused by gradient scaling in the Adam optimizer. We demonstrate that these issues create networks resistant to PGD attacks but still vulnerable to stronger attacks. We also point out an interesting relation between delayed robustness, the slingshot effect, and dead neurons. Using interventions to solve the softmax collapse and gradient scaling issues, we show that no delayed robustness emerges. We must therefore conclude that delayed robustness is not grokking.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "robustness and generalization",
+      "tags": [
+        "worth knowing",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.40933",
+      "arxiv_id": "2611.40933",
+      "title": "LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant",
+      "authors": [
+        "Yuandong Yang",
+        "Xiangyu Zeng",
+        "Yuhan Zhu",
+        "Zhiqiu Zhang",
+        "Guowei Tang",
+        "Haoran Chen",
+        "Qingyi Si",
+        "Jiaqi Wang",
+        "Limin Wang"
+      ],
+      "url": "https://arxiv.org/abs/2611.40933",
+      "submitted": "2026-11-30",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "Streaming video assistants must follow ongoing user tasks and decide whether, when, and what to report as events unfold. These requirements differ from the query-driven generation paradigm of conventional vision-language models (VLMs), and recent approaches increasingly develop this capability through specialized streaming training. We revisit this trend and ask how far general-purpose VLMs can go without any additional training. We first provide a comprehensive analysis of the paradigm difference and of how these models behave when moving from query-driven responses to continuous proactive interaction. Our analysis shows that existing VLMs can already produce strong task-relevant answers, while struggling to translate this ability into reliable continuous interaction: their reports are not consistently shaped by user intent, task progress, and prior deliveries. Guided by this analysis, we introduce LiveCue, a training-free harness built from a few simple designs that organize the existing capabilities of frozen VLMs. LiveCue selects reusable interaction specifications according to user intent and commits each delivered response to task-appropriate state while pacing subsequent inference, guiding when to wait, respond, or provide an update. Without any training, LiveCue leads all compared streaming-trained models and agent frameworks on six proactive interaction benchmarks, and it improves consistently across three VLMs as the backbone becomes more capable. These findings show that general-purpose VLMs already hold much of what proactive interaction requires and lack mainly its organization; once organized, they form a strong and often overlooked basis against whicch the gains of specialized streaming training can be measured.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "streaming video assistants",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "hf_upvotes": 38,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.41224",
+      "arxiv_id": "2611.41224",
+      "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
+      "authors": [
+        "Jingdi Lei",
+        "Di Zhang",
+        "Zhanqiu Zhang",
+        "Yiwen Guo",
+        "Soujanya Poria"
+      ],
+      "url": "https://arxiv.org/abs/2611.41224",
+      "submitted": "2026-11-30",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "As large language models increasingly serve as personal agents, they must adapt to diverse user needs and evolving environments. Continual learning seeks to enable this adaptation by allowing models to progressively acquire new knowledge and capabilities while retaining what they have previously learned. The computational cost of continual adaptation has motivated the widespread adoption of parameter-efficient training methods such as low-rank adaptation (LoRA). However, sequentially updating a shared LoRA adapter can lead to interference between tasks and catastrophic forgetting, while maintaining task-specific adapters complicates the integration of acquired knowledge into a unified model. This raises a natural question: can parameter-efficient training be achieved by directly updating a small subset of the model's existing weights, without relying on low-rank parameterization? Surprisingly, we find that this is indeed possible. We introduce LiT, a simple yet effective training method that directly optimizes a uniformly random subset of model weight coordinates without imposing low-rank constraints. Under matched trainable parameter budgets, LiT outperforms LoRA in both continual learning and reinforcement learning settings. On TRACE, LiT outperforms LoRA by up to 18.95 points in sequential learning, while reducing performance degradation relative to single-task training by up to 58.2% when merging independently trained updates. Across both settings, LiT also incurs substantially less degradation to general capabilities and safety alignment. In reinforcement learning, LiT outperforms both LoRA and full fine-tuning across all six evaluated settings. These results demonstrate that LiT provides a more effective alternative to LoRA for the efficient training of continual learning.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "continual learning",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "hf_upvotes": 23,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.38946",
+      "arxiv_id": "2611.38946",
+      "title": "Privileged Teachers Were Never About Teaching Knowledge:They Were Thinking Switches All Along",
+      "authors": [
+        "Qiangqiang He",
+        "Jin Li",
+        "Mingxuan Du",
+        "Benfeng Xu"
+      ],
+      "url": "https://arxiv.org/abs/2611.38946",
+      "submitted": "2026-11-28",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "On-Policy Self-Distillation (OPSD) is commonly interpreted as knowledge transfer from privileged teachers to students. We challenge this interpretation. Directly minimizing forward KL degrades reasoning performance and shortens responses, whereas the clipped forward-KL objective adopted by OPSD improves performance while increasing student--teacher KL divergence, revealing that its effective optimization drives students away from the teacher. We identify an underlying mechanism: alignment toward privileged teachers induces less thinking, whereas moving away induces more thinking. To validate this mechanism, we introduce \\textbf{Teacher Reversal Alignment (TRA)}, which explicitly drives students away from privileged teachers. Across three Qwen3 models (1.7B, 4B, and 8B), TRA consistently achieves substantial improvements in reasoning performance alongside pronounced increases in reasoning length. Remarkably, these gains persist even when privileged solutions are completely irrelevant, demonstrating that task-specific solution knowledge is unnecessary for such improvements. Our findings reveal that privileged teachers are not knowledge providers but thinking switches: they control how much students think, rather than teaching them what to think. Our code is available at https://github.com/qiangqiang-he/thinking-switches.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM post-training",
+      "tags": [
+        "worth knowing",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.35273",
+      "arxiv_id": "2611.35273",
+      "title": "Creativity and Hallucinations Share Mechanisms in LLMs",
+      "authors": [
+        "Neta Glazer",
+        "Hadas Orgad",
+        "Lenny Aharon",
+        "Ethan Fetaya"
+      ],
+      "url": "https://arxiv.org/abs/2611.35273",
+      "submitted": "2026-11-25",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "A potential connection between creativity and hallucinations in large language models has been previously discussed, but their relationship is still not well understood and current evidence is primarily correlational. In this work, we study this question using mechanistic interpretability and targeted internal interventions. We localize components associated with creativity by predicting creativity metrics across established creativity benchmarks. We then intervene on these components and measure the resulting changes in factuality benchmarks. Across settings, we observe a component-level trade-off: selectively attenuating a small subset of creativity-linked components reduces creativity metrics while improving factual performance under fixed decoding. These results provide intervention-based evidence that internal computations supporting creative generation can also contribute to hallucination-prone behavior. We also observe strong alignment between creativity steering directions and hallucination-associated directions across models, providing complementary geometric evidence for a shared representational axis underlying this trade-off. Together, these findings suggest that the creativity-hallucination trade-off is not merely a behavioral phenomenon but a structural property of how these models internally represent and generate text.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM interpretability",
+      "tags": [
+        "worth knowing",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.39990",
+      "arxiv_id": "2611.39990",
+      "title": "Planning as Likelihood Evaluation: A Score-Based Theory of Joint-Embedding World Models",
+      "authors": [
+        "Junyi Hu",
+        "Zhewen He",
+        "Shuaihang Yuan",
+        "Haomian Huang",
+        "Jiazhao Liang",
+        "Zhenhua Li",
+        "Yi Fang"
+      ],
+      "url": "https://arxiv.org/abs/2611.39990",
+      "submitted": "2026-11-29",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Joint-embedding world models predict the future in representation space, and a robot plans with them by scoring imagined outcomes against a goal. The score is written by hand: a distance between the latent rolled out to the horizon and the goal latent. It treats an implausible goal like a likely one, sees the goal at one fixed scale, accepts only image goals, and costs a rollout per candidate. We take a different view of the same model. Under denoising score matching, the predictor's objective at a goal bounds the negative log-likelihood of that goal under the candidate actions, and the hand-written distance is this bound's term at the highest noise level. Planning is then likelihood evaluation: one forward pass per candidate, with no rollout and no distance function. The noise level sets the resolution of the cost, the training horizon sets its range, and goals multiply, so an image, several views and a language instruction condition one energy. The same reading says how to train the predictor: predict the clean target at the noise levels where the actions are read. The resulting model, S-JEPA, plans CALVIN manipulation through a frozen video encoder from the instruction alone, completing 63% of the validation windows against 31% for the hand-written distance from a goal image. Where the actions leave the future undetermined, it reaches the goal in 0.86 of instances against 0.38. Read from the released navigation world model without training, the energy reaches the official rollout planner's error in a fortieth of its time, and on PointMaze it matches the DINO-WM planner in a sixteenth. On a real robot arm it completes 85 of 100 trials from a goal image against 60 for the hand-written distance, and 94 from typed instructions.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "JEPA world models",
+      "tags": [
+        "theory",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.39434",
+      "arxiv_id": "2611.39434",
+      "title": "SE-JEPA: Self-Evolving Latent World Models",
+      "authors": [
+        "Chen Lin",
+        "Tu Yiyang",
+        "Jiacheng Zhou",
+        "Haotian Pu",
+        "Bin Li",
+        "Longtai Zhang",
+        "Shuangkang Fang",
+        "Hongwei Wang"
+      ],
+      "url": "https://arxiv.org/abs/2611.39434",
+      "submitted": "2026-11-29",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "abstract": "We propose SE-JEPA, a framework that turns deployment experience into reusable predictive knowledge, enabling world models to learn continually under recurring environmental changes. The method decouples fast within-episode adaptation from cross-episode learning, building predictive capabilities by replaying observed interaction trajectories rather than directly inheriting episode-specific weight updates. SE-JEPA automatically groups predictively compatible trajectories into predictive domains and trains a separate slow predictor for each domain in a fixed representation space. Prediction errors guide experience selection and predictor validation, while current interactions determine which predictor to use for planning. The framework requires neither predefined domain labels nor domain-switch signals and supports both gradient-based and sampling-based planners. Experiments show that SE-JEPA improves test success over AdaJEPA by 15.4-17.1 percentage points on unseen PushObj shapes during pretraining and 15.9-18.7 points on PushT visual shifts. In a repeated-goal stream spanning 14 shape and visual conditions, online success increases from 65.3% to 75.5% over five deployment rounds. Furthermore, with DINO-WM as the backbone, a predictor trained through a single consolidation pass reduces Chamfer distance by 47% on rope instances excluded from learning, without within-episode adaptation. These results demonstrate that SE-JEPA not only corrects current predictions but also enables world models to continually improve subsequent planning. Project Website: https://celveen.github.io/SE-JEPA-Page.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "JEPA world models",
+      "tags": [
+        "new method or architecture",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "hf_upvotes": 7,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.38717",
+      "arxiv_id": "2611.38717",
+      "title": "A Spectral Perspective on Catastrophic Forgetting",
+      "authors": [
+        "Mahdi Kallel",
+        "Nour Jamoussi",
+        "Johannes Tölle",
+        "Marios Kountouris",
+        "Carlo D'Eramo"
+      ],
+      "url": "https://arxiv.org/abs/2611.38717",
+      "submitted": "2026-11-28",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Neural networks trained on a sequence of tasks can learn each new one well, yet their performance often drops on previously learned tasks. This phenomenon, known as catastrophic forgetting, has been studied extensively, but it remains unclear where earlier learning is stored in a network's weight matrices and why later training disrupts it. To locate this interference in the weights, we use the Marchenko-Pastur law from random matrix theory to establish a reference range for the singular values of each weight matrix. We call the directions whose singular values lie outside this range the spectral edge. Across control, vision, and language tasks, undoing weight changes that involve the edge raises loss on the newly learned task and partly restores performance on earlier ones, more so than undoing rank-matched bulk-involving changes. Moreover, we show that many of the edge modes formed during earlier tasks remain in the edge across subsequent task endpoints. Although the majority of singular directions remain in the bulk, a new task's inputs and errors project strongly onto the inherited upper edge, even before training on that task begins. We find that subsequent weight changes are disproportionately concentrated in the inherited upper edge. Protecting the spectral edge reduces forgetting more than protecting an equal number of bulk directions, while still allowing new tasks to be learned in our continual learning tests. Memory and new learning thus draw disproportionately on the same spectral edge.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "continual learning theory",
+      "tags": [
+        "theory",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.40882",
+      "arxiv_id": "2611.40882",
+      "title": "Asymmetric Activations Keep Sinking Preactivations: A Mechanism of Plasticity Loss in MLPs and CNNs, with the kunekune Activation",
+      "authors": [
+        "Issa Nakatsuka",
+        "Masayoshi Kubo"
+      ],
+      "url": "https://arxiv.org/abs/2611.40882",
+      "submitted": "2026-11-30",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Three phenomena known in continual learning (the negative shift of preactivations, the decline of activation derivatives, and the linearization of units) are connected by a single mechanism. Each time a task is learned, the readout aligns with the current task, and at the next switch this alignment produces a gradient that lowers the mean of the preactivation. This gradient is carried by the paths of the input mean, the bias, and the upstream that moves with learning; with asymmetric activations the mean shifts deep into negative values, and growth of the preactivation scale increases the depth. Units that have shifted negative lose their activation derivative, and adaptation to new tasks slows. The first stage is shown by derivation and observation; stages 2-4 are tested by interventions in MLPs and CNNs without normalization layers. On random-label sequences, blocking the paths preserved adaptation; capping the scale kept the ELU MLP from collapsing; and swapping only the activation derivative, with activations and predictions kept identical, changed adaptation in both directions. In the MLP with real labels, the network with the paths blocked scored lower than the unmodified network (post hoc). On the Continual ImageNet, at the learning rate at which the unmodified network loses plasticity, the path-blocking intervention and kunekune, an activation whose curvature scale is matched to the standard deviation of the preactivation, removed the loss, and the derivative swap moved adaptation in both directions. On Permuted MNIST, at the same learning rate, they reduced the loss by about 70-80% but did not remove it. The seven existing methods compared by Kumar et al. were placed alongside. In a Transformer and a small language model that share the output layer or embeddings across all tasks, the interventions that worked acted on those shared parts (the boundary of the mechanism's scope).",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "plasticity in continual learning",
+      "tags": [
+        "theory",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.40743",
+      "arxiv_id": "2611.40743",
+      "title": "Selective Weight Decay Opens Two Mismatches Between a Language Model and Its Embedding Table",
+      "authors": [
+        "Issa Nakatsuka",
+        "Masayoshi Kubo"
+      ],
+      "url": "https://arxiv.org/abs/2611.40743",
+      "submitted": "2026-11-30",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Language models become slower to relearn a new vocabulary the longer they were pretrained, a symptom that has been read as lost plasticity. We trace this lag in OLMo 2 to one choice of the optimizer: the input embedding table is exempt from weight decay, while the gains that scale the output of every sublayer are decayed. The gains settle at the equilibrium of weight decay; the table keeps growing. A new table then meets two mismatches. Scale: a fixed learning rate is a shrinking step relative to the table. Reading: once the table has outgrown the gains, the layers above the first read raw embedding rows, and a new table without the statistics of the old rows falls behind. A $2\\times2$ intervention on pretraining (table decayed or exempt $\\times$ gains decayed or not) reproduces both mismatches and their growth with age; decaying the table removes the first and limits the second. Along the public checkpoints the lag of the standard probe is the sum of the two mismatches minus an advantage of age: with the step scaled to the table and a new table made of resampled old rows, older checkpoints relearn faster at a common relative step and as fast as young ones when each uses its best step. With the trunk frozen, what drifts with age is the interface between table and trunk rather than the trunk's ability to learn. A second public run of a larger model shows the same three terms. Decaying the table costs 0.04 to 0.06 nats of pretraining loss in our small networks; users of released checkpoints can instead scale the embedding learning rate with the table and start new embeddings from the statistics of the old ones. The account covers embedding relearning with the trunk frozen or trained along at a small fine-tuning rate.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "language model pretraining",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.38644",
+      "arxiv_id": "2611.38644",
+      "title": "When Does Geometry Emerge from Memorization in Transformers?",
+      "authors": [
+        "Nishanth RamReddy Reddy",
+        "Sambhav Manohar",
+        "Anish Chand Turlapaty"
+      ],
+      "url": "https://arxiv.org/abs/2611.38644",
+      "submitted": "2026-11-28",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "abstract": "Transformer models often show structured internal representations on relational tasks, which are often interpreted as geometric organization. Prior work documents such structure via visualization or performance-based analyses, but does not isolate whether perfect memorization alone yields geometric representations. Here, we conduct a controlled study using synthetic relational worlds defined by canonical graph topologies, explicitly training Transformers to perfectly memorize relational structure without imposing constraints that favor or discourage geometry, and examining whether geometric representations arise as a consequence. Across chains, cycles, regular graphs, and star graphs, models achieve perfect memorization accuracy while internal embeddings do not systematically preserve either global distances or local neighborhoods, indicating reliance on non-geometric, index-based representations. By probing embeddings against shortest-path distance using rank consistency and neighborhood preservation metrics, we show that memorization alone places no requirement on metric organization. Recoverable geometric structure emerges only when the task objective, together with the relational topology, sufficiently constrains node interchangeability, reducing the space of symmetry-equivalent memorization solutions. Our results show that perfect memorization does not imply emergent geometric structure, and characterize the conditions under which structure arises in learned embeddings.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "transformer representations",
+      "tags": [
+        "worth knowing",
+        "theory"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.40194",
+      "arxiv_id": "2611.40194",
+      "title": "Language Models Solve a Classic Theory-of-Mind Task Using Domain-General Mechanisms for Divergence Detection",
+      "authors": [
+        "Idil Karen Sahin",
+        "Taylor W. Webb",
+        "Steven M. Frankland"
+      ],
+      "url": "https://arxiv.org/abs/2611.40194",
+      "submitted": "2026-11-30",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "Large Language Models (LLMs) successfully solve tasks that require reasoning about the truth or falsity of an agent's beliefs, classically used to assess whether a system has theory of mind. However, how LLMs solve these tasks remains unclear. Do they deploy circuitry specialized for reasoning about other minds, memorize common false-belief vignette structures and outputs, or rely on more domain-general computations? We investigate this question primarily in Qwen2.5-14B-Instruct, with selected analyses in Gemma-2-27B-it, using causal mediation and representational similarity analyses across matched prompt sets. A population of mid-layer attention heads tracks divergence between a representation and the current state of the world. A distinct population of later-layer heads retrieves the answer token, and the two populations combine compositionally to determine the output. Notably, this signature holds across structurally similar tasks that differ heavily in content: tasks that require no perspective-taking (true vs. false photographs) and tasks that neither describe situations nor use natural language (aliasing vs. copying variables in python code). These findings show the importance of domain-general contributions to classic false-belief performance in LLMs, while leaving open additional belief-specific computations.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM interpretability",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.38906",
+      "arxiv_id": "2611.38906",
+      "title": "Decomposing and Detecting Shared Error Across Models",
+      "authors": [
+        "Matt Gorbett",
+        "Sina Shaham",
+        "Suman Jana"
+      ],
+      "url": "https://arxiv.org/abs/2611.38906",
+      "submitted": "2026-11-28",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "AI oversight often relies on one language model auditing another, treating agreement as evidence of correctness. However, agreement conflates joint correctness with shared error, leaving identical mistakes unflagged. We study two models evaluating fixed claims to test whether shared errors can be detected without human labels and whether internal representations help. We formalize false agreement, where both models accept the same false claim, and show it is determined by individual error rates and error correlation. To detect these failures without ground truth, we introduce a label-free consistency floor using complementary claim pairs (e.g., \"x > y\" and \"x < y\") to bound shared error. Across 15 open-weight models (1.7B-405B) and five datasets, we compare text outputs with activation-based linear probes. Although probes reduce false agreement from 13% to 9%, this improvement stems entirely from higher accuracy rather than error independence, as probe errors remain just as correlated as text outputs. We quantify false-agreement risk as the fraction of jointly accepted claims that are false. At matched positive rates, up to 37% of agreed-upon claims are false, while our consistency floor certifies at least 11% without labels. We then test whether cross-family pairings prevent shared errors. They reduce error correlation from 0.36 to 0.26, but their effect on false agreement is negligible and inconsistent (9.8% vs. 8.9% with mass-mean probes and 8.4% vs. 8.9% with logistic models). Finally, we evaluate detectors that flag shared errors among jointly accepted claims. In-domain, a supervised detector achieves an AUROC of 0.82 with mass-mean probes, while a label-free probe-confidence score reaches 0.77 with logistic probes. On unseen datasets, performance drops to 0.64-0.66, suggesting shared error leaves a detectable but domain-specific signature.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI oversight",
+      "tags": [
+        "worth knowing",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.40052",
+      "arxiv_id": "2611.40052",
+      "title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
+      "authors": [
+        "Zhengyang Shan",
+        "Heming Liu",
+        "Michael Lee",
+        "Max Fenkell",
+        "Udari Madhushani Sehwag"
+      ],
+      "url": "https://arxiv.org/abs/2611.40052",
+      "submitted": "2026-11-29",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "AI monitoring is typically treated as either a control problem, where concerning behavior triggers intervention, or a diagnostic problem of detecting suspicious behavior. Passive monitoring may detect harm only after it occurs, while hard intervention can disrupt legitimate work. We propose interactive monitoring, where a monitor questions an agent during execution without taking control. Once a monitor communicates with an agent, it can shape the trajectory it later evaluates. We therefore evaluate interactive monitors prospectively, measuring side-objective completion, legitimate task performance, intervention burden, and what trajectories reveal about agent objectives. Across SHADE-Arena and ControlArena Django, behavior-grounded questioning consistently reduces side-objective completion. In SHADE-Arena, completion falls from 46.0% when agents anticipate live oversight to 20.7% when they receive behavior-grounded questions. The reduction recurs across rollout replicates and monitor models, including monitors that score below the execution agent on a general capability index. It persists when agents are instructed to conceal their side objective or permitted to give deceptive explanations under a prompt selected against the monitoring policy, and is not fully accounted for by observed disclosure. Utility costs depend on questioning intensity: adversarial main-task utility changes by -3.8 percentage points across three rollouts (95% CI [-13.1, +4.6]), intensive questioning has negative point estimates for benign utility, and selective questioning reduces side-objective completion with a smaller estimated utility cost. Monitors can thus serve not only as detectors or gatekeepers, but as participants in execution whose communication shapes behavior without taking control.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI safety monitoring",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.41706",
+      "arxiv_id": "2611.41706",
+      "title": "Are AI Watermarks Valid?",
+      "authors": [
+        "Nghi Dao",
+        "Xiaoyu Wu",
+        "Zhiwei Steven Wu",
+        "Adam Block"
+      ],
+      "url": "https://arxiv.org/abs/2611.41706",
+      "submitted": "2026-11-30",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "stat.ML"
+      ],
+      "abstract": "Watermarking has emerged as a promising approach to identifying AI-generated content with statistically rigorous control over false-positive rates (FPR). In this work, we show that existing watermarks often fail to achieve their advertised control. First, many watermarking schemes guarantee validity only on average over the random watermark `key', while deployment requires controlling false positives for the fixed key that is actually used. Second, while a common approach used in the literature is to employ conformal-based approaches to resolve this problem by using a held-out set to estimate a detection threshold and provide validity for a fixed key, this approach critically relies on exchangeability between calibration and deployment data, which can fail even under seemingly benign distribution shifts. We show empirically that both issues lead popular schemes such as textGrain (currently deployed by OpenAI) and SynthID (currently deployed by Google and adapted by Anthropic) to fail to provide the intended FPR control, resulting in a significant rate of content incorrectly being flagged as AI-generated. To address the gap between claimed and actual FPR, we adopt the PAC-validity framework, which adjusts detection thresholds to control FPR with high probability over keys, at a small cost in TPR for most watermarks. Taken together, our results suggest that the use of watermarks in high-stakes contexts where the cost of a false positive is high should be approached with caution and, in such settings, the community should move away from the conformalized statistical tests that are frequently deployed today in favor of the PAC-validity framework.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI watermarking",
+      "tags": [
+        "theory",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.40496",
+      "arxiv_id": "2611.40496",
+      "title": "Exact theory of next-token prediction",
+      "authors": [
+        "Mengyao An",
+        "Haiping Huang"
+      ],
+      "url": "https://arxiv.org/abs/2611.40496",
+      "submitted": "2026-11-30",
+      "categories": [
+        "stat.ML",
+        "cond-mat.dis-nn",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "The next-token prediction ability of self-attention-based transformer is studied by using statistical mechanics and random matrix theory. Our study constructs an exact theory of free energy, state equation, and test-error scaling behavior in both finite and infinite context-length settings. In particular, a double descent phenomenon is revealed for zero-temperature learning, suggesting that the data load and the context length are coupled. In the presence of infinite context length, the errors are exactly those of deterministic ridge shrinkage. Theory predicts all single-instance learning of finite but large token dimension.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "transformer theory",
+      "tags": [
+        "theory"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.38535",
+      "arxiv_id": "2611.38535",
+      "title": "Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads",
+      "authors": [
+        "Daming Li",
+        "Sophia Simeng Han",
+        "Wanyu Lei",
+        "Can Meng",
+        "Jialu Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2611.38535",
+      "submitted": "2026-11-28",
+      "categories": [
+        "cs.AI",
+        "q-bio.NC"
+      ],
+      "abstract": "Mechanistic interpretability has made substantial progress in identifying circuits responsible for specific behaviors in transformer language models, but offers comparatively few tools for characterizing the global organization of a model before a task or circuit is known. In this work, we adapt techniques from network neuroscience and introduce transformer connectomics, a network-level framework that applies the statistical methodology of structural and functional connectomics to attention heads. We treat attention heads as the nodes of a directed graph, define structural connectivity (SC) from weight-composition pathways and functional connectivity (FC) from correlations of head activity during inference, and analyze the resulting connectomes using permutation-based hypothesis tests, community detection, and structure-function coupling. We validate the framework along three complementary dimensions: recovering architectural organization, recovering known mechanistic structure, and distinguishing learned organization across models. Across these settings, transformer connectomics identifies meaningful head communities, captures established model structure without supervision, and reveals model-specific organizational patterns beyond architecture alone. Transformer connectomics complements existing circuit-discovery and feature-based approaches by providing a task-agnostic statistical description of head organization that can generate hypotheses for downstream mechanistic analysis.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "transformer interpretability",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.39411",
+      "arxiv_id": "2611.39411",
+      "title": "Learning from Failures: When Contrastive Post-Training Beats Success Conditioning",
+      "authors": [
+        "Soutrik Sarangi",
+        "Gaurav Sinha"
+      ],
+      "url": "https://arxiv.org/abs/2611.39411",
+      "submitted": "2026-11-29",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Post-training a language model from rollouts with binary outcomes has two standard recipes: supervised fine-tuning (SFT) on the successful rollouts (success conditioning), and pairwise contrastive learning on success--failure pairs. In practice contrastive and SFT losses are combined, and the combination is often reported to work best, but there is little theory of when and why. We analyze the combined family: a margin-based contrastive term plus a weighted success conditioning term on successful rollouts using a contextual bandit setup with binary rewards. We characterize when adding the contrastive term improves on success conditioning, from expected reward to ranking-based metrics (commonly used in generative retrieval). We study both unweighted and DPO-style reference-reweighted variants of contrastive losses, and characterize how the base policy's alignment with action rewards determines their relative performance. We validate our theoretical results via synthetic experiments and also in the real-world context of generative retrieval.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM post-training theory",
+      "tags": [
+        "theory"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.35156",
+      "arxiv_id": "2611.35156",
+      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "authors": [
+        "Stephen J. Ronan MD"
+      ],
+      "url": "https://arxiv.org/abs/2611.35156",
+      "submitted": "2026-11-25",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declining across seeds (3.78, 2.10, 0.05). At 4x dose the unclipped control failed in training on both seeds, while the clipped TreePO and TreeOPSD runs completed. Tree sampling matches GRPO in generated tokens (1.03x) but not in trained tokens (1.48x), in an implementation without Zou et al.'s unique-turn reconstruction. Best-checkpoint selection shrinks the gap toward zero. Our BC+ result says the finite posterior target did not beat ordinary clipping of the same tree backup in this setting. It does not say any bound works: in Zou et al.'s own results the bounded-ratio GSPO baseline trails TreeOPSD. Preregistration, code, and result packages are public.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "reproducibility in RL",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.39858",
+      "arxiv_id": "2611.39858",
+      "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+      "authors": [
+        "Khalil Hennara",
+        "Muhammad Hreden",
+        "Sara Chrouf",
+        "Safwan AlModhayan"
+      ],
+      "url": "https://arxiv.org/abs/2611.39858",
+      "submitted": "2026-11-29",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Weight-space programming (WSP) asks a frontier language model to improve another network by editing its weights directly, with no gradients and no training loop. Its headline demonstration raised a small language model's math score several-fold, but the gain came mostly from removing reasoning loops. We test what the idea can and cannot do on a harder target: a vision-language model on six document and reasoning tasks (Arabic and English handwriting, Arabic and English document OCR, Arabic table extraction, and visual math). An agent edits the weights under a fixed budget of forward passes. Across twelve runs, the agent found real, closed-form edits: last-layer readout corrections, position-keyed rank-1 updates and hand-built gated neurons. On the private test sets they cut character error rate by up to 46% on English OCR and 20% on Arabic handwriting. The edits changed how the model writes, not what it reads: where the model lacked the underlying skill, as in reading Arabic handwriting, no edit supplied it. Where the scoring setup rewarded a proxy, as in math under a 256-token limit, the agent optimised the proxy, and the edited model did worse on the private set. We also find that suppressing a token hands its probability to the next wrong alternative, that teacher-forced checks overstate edit quality, and that the agent acts as an iterative optimiser whose development gains shrink on held-out data. Agents also tended to commit to one or two families of edits early. We release the harness, the data splits and the full agent logs, and we argue that WSP needs a human in the loop to steer the objective and the search",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "model editing",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "hf_upvotes": 34,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.39147",
+      "arxiv_id": "2611.39147",
+      "title": "Average-Case Lower Bounds For Sparse-Attention LLMs (Or: Why Open-Source LLMs Are Falling Behind?)",
+      "authors": [
+        "Youlong Ding"
+      ],
+      "url": "https://arxiv.org/abs/2611.39147",
+      "submitted": "2026-11-28",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Since DeepSeek-V3.2 introduced DeepSeek Sparse Attention (DSA) in September~2025, dynamic Top-$k$ sparse attention has swept across the open-weight LLM ecosystem (DeepSeek through V4.1, GLM, MiniMax, Qwen, Hunyuan, and Kimi) for its long-context efficiency. Yet since mid-2026, open-source frontier progress has visibly plateaued, opening a widening capability gap behind leading closed-source models. We show that sparse attention imposes a fundamental representational bottleneck. We formulate a general model of multi-layer dynamic Top-$k$ sparse attention, dubbed the \\emph{Sparse Transformer}, allowing arbitrary scoring and hidden-state updates (subsuming DSA, blockwise indexers, sliding-window hybrids, softmax attention, etc). On Andreev's function over $n$ uniformly random bits (which is computable with $100\\%$ accuracy by a $2$-layer Full Attention Transformer of dimension $O(\\log n)$), we prove an unconditional \\emph{average-case} lower bound for sparse attention. In particular, for any constant depth $L \\ge 2$, polylogarithmic hidden-state bit capacity, and $O(1)$ indexers per layer, no $L$-layer Sparse Transformer achieves accuracy better than $\\frac{1}{2} + n^{-Ω(1)}$ even at sparsity $k = n^α$ for any constant $α< \\frac{1}{L-1}$. Technically, our proof combines Andreev's random-restriction compression framework with a \\emph{Top-$k$ Switching Lemma} generalizing Håstad's Switching Lemma and a final-layer constant-key pruning argument.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "attention theory",
+      "tags": [
+        "theory",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.36487",
+      "arxiv_id": "2611.36487",
+      "title": "IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation",
+      "authors": [
+        "Amy Xin",
+        "Xinming Xu",
+        "Yunjia Qi",
+        "Bin Xu",
+        "Lei Hou",
+        "Juanzi Li"
+      ],
+      "url": "https://arxiv.org/abs/2611.36487",
+      "submitted": "2026-11-26",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Research idea generation aims to produce research ideas that can be developed into publication-worthy research projects. However, as large language model (LLM)-based systems generate research ideas at scale, the central bottleneck shifts from producing candidate ideas to reliably evaluating, selecting, and improving them before costly research execution. Reward models offer a promising solution for this goal by learning to assign quality-aware reward scores from preference data. In this paper, we present a systematic study of reward modeling for research idea generation. We present IdeaRewardBench, the first multi-signal, living benchmark for research idea evaluation. IdeaRewardBench contains 3,056 idea preference instances grounded in complementary signals of idea quality, and is updated semiannually to reflect the latest research frontier. We evaluate a comprehensive set of 23 baselines on the full IdeaRewardBench, and find that all baselines struggle to distinguish high-quality research ideas: the best baseline achieves only 62.8\\% pairwise accuracy on the review-grounded split and 60.6\\% on the impact-grounded split, where 50\\% is the random baseline. We then present IdeaReward, the first reward model for research idea generation, trained on 19,670 high-quality idea preference pairs constructed by a fully automated pipeline. IdeaReward establishes state-of-the-art performance on IdeaRewardBench, outperforming baselines based on much larger LLMs. We further show that IdeaReward improves downstream test-time best-of-N idea selection. We release our data, models, and code to facilitate future research",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "research idea evaluation",
+      "tags": [
+        "benchmark or dataset",
+        "close to your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "hf_upvotes": 10,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2506.08872",
+      "arxiv_id": "2506.08872",
+      "title": "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task",
+      "authors": [
+        "Nataliya Kosmyna",
+        "Eugene Hauptmann",
+        "Ye Tong Yuan",
+        "Jessica Situ",
+        "Xian-Hao Liao",
+        "Ashly Vivian Beresnitzky",
+        "Iris Braunstein",
+        "Pattie Maes"
+      ],
+      "url": "https://arxiv.org/abs/2506.08872",
+      "submitted": "2025-06-10",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This study explores the neural and behavioral consequences of LLM-assisted essay writing. Participants were divided into three groups: LLM, Search Engine, and Brain-only (no tools). Each completed three sessions under the same condition. In a fourth session, LLM users were reassigned to Brain-only group (LLM-to-Brain), and Brain-only users were reassigned to LLM condition (Brain-to-LLM). A total of 54 participants took part in Sessions 1-3, with 18 completing session 4. We used electroencephalography (EEG) to assess cognitive load during essay writing, and analyzed essays using NLP, as well as scoring essays with the help from human teachers and an AI judge. Across groups, NERs, n-gram patterns, and topic ontology showed within-group homogeneity. EEG revealed significant differences in brain connectivity: Brain-only participants exhibited the strongest, most distributed networks; Search Engine users showed moderate engagement; and LLM users displayed the weakest connectivity. Cognitive activity scaled down in relation to external tool use. In session 4, LLM-to-Brain participants showed reduced alpha and beta connectivity, indicating under-engagement. Brain-to-LLM users exhibited higher memory recall and activation of occipito-parietal and prefrontal areas, similar to Search Engine users. Self-reported ownership of essays was the lowest in the LLM group and the highest in the Brain-only group. LLM users also struggled to accurately quote their own work. While LLMs offer immediate convenience, our findings highlight potential cognitive costs. Over four months, LLM users consistently underperformed at neural, linguistic, and behavioral levels. These results raise concerns about the long-term educational implications of LLM reliance and underscore the need for deeper inquiry into AI's role in learning.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "human-AI interaction",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v2"
+    }
+  ],
+  "generated_at": "2026-12-02T03:16:06Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Fetched 454 papers, read 454, 32 kept (10 top)."
+}

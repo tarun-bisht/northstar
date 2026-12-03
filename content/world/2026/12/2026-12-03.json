@@ -1,0 +1,990 @@
+{
+  "schema": "world",
+  "date": "2026-12-03",
+  "items": [
+    {
+      "id": "world-2026-12-03-delimitation-rajya-sabha",
+      "title": "Delimitation bills reach a heated Rajya Sabha",
+      "section": "india",
+      "topic": "politics",
+      "regions": [
+        "India"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The Rajya Sabha took up the delimitation bills after the Lok Sabha passed them. Congress, the Samajwadi Party and Left parties led the opposition attack.",
+      "confirmed_facts": [
+        "The Upper House debated the bills on December 2.",
+        "NPR reports concern that expansion could shift influence to populous northern states."
+      ],
+      "why_it_matters": "The bills would enlarge Parliament and redraw seats, which affects how much weight each region's voters carry.",
+      "what_to_watch": "The Rajya Sabha vote.",
+      "context": "The Guardian reports the package would raise the number of MPs by 50%.",
+      "lesson": {
+        "concept": "Delimitation",
+        "explanation": "Delimitation means redrawing constituency boundaries after population changes. The aim is for each MP to represent a similar number of people. The difficulty is that states which grew faster would then gain relative weight."
+      },
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/delimitation-bills-special-session-parliament-rajya-sabha-proceedings-december-2-2026/article71768079.ece",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi",
+          "type": "news",
+          "published": "2026-12-01"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02",
+      "uncertainty": "The fetched reports do not give a Rajya Sabha result.",
+      "follows_up": "world-2026-12-02-delimitation-passes"
+    },
+    {
+      "id": "world-2026-12-03-markets-sensex-crude-rupee",
+      "title": "Sensex drops 852 points as oil climbs and the rupee weakens",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Indian shares fell for a second day. The Sensex lost 852 points. The rupee dropped 55 paise to close at 92.97 per dollar.",
+      "confirmed_facts": [
+        "Business Standard puts the Nifty close at 25,670.",
+        "The Hindu links the rupee fall to costlier crude and eased forex curbs for state oil refiners.",
+        "OilPrice reports Brent above $96."
+      ],
+      "why_it_matters": "Costlier oil raises India's import bill and adds to inflation just before an interest rate decision.",
+      "what_to_watch": "The RBI decision on Friday and the oil price.",
+      "context": "Iran has reported more tanker mine strikes near Hormuz, a key route for oil.",
+      "lesson": {
+        "concept": "The risk premium in oil prices",
+        "explanation": "Oil traders price in what might happen, not only what has happened. If a major shipping route looks unsafe, buyers pay more now to secure supply. Shipping insurance also costs more. So prices can jump before any real shortage appears."
+      },
+      "sources": [
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/rupee-drops-55-paise-to-settle-at-9297-against-us-dollar/article71768820.ece",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVjNZcUJ4TmRPUUk5MDFrOS1TT3JhLWxiZmQ1M0hGMjNUbDZFRVRhM3g1WnRzQTNjMXZzT1JPS0NKZS1Ua0VncGxfbnhkVGFnRVVueldxYVhiVlRYalUyZGhVMWlsVEQ2QnN2bmlhbGpSaGNORVo2VlFLR0pzeEpPd0p3ZmRGU2xzdDBMd2s1d0FhM1ZOTHVQZzA3MmRCUXFfVS1fMDMyOXVXN1ZGaG9LT2RUMkwxRWdYVE52TmVOaUszOVRZbmc4RWxyMmdndGNhRlVzWk9RWnZybkZjYlkzUXN0X1ZGOFNVenFxZXFXNVRiSFpobWfSAfsBQVVfeXFMT2xuWDNiNmZKTWFJeGFsVVVESDZwNFQyWDgxNXgyUnU2WHNiVHZtcXBhbW42aE9zOHpIQ0JhSE45OUdpRnQyVEhpandCdUQtMUhHbVpwY203R3AtdHdKaTVtY3paaVRPZjVlb056VTB6elZBT1EwR2NCOUZJN2x2T0RlWkxIaW5kSkczX2ZPOUNqaWJxMFZ4VnlRMWRWMzJxSE9ReDZlaFNEVjhJVXpfcWtXUmw5cDBpVk5DZW5TNTl6bHVZcFl1VWlocTZ2c19fMENoSG12V2o1WlMzMGprQ1Y0SmdYX1pwOFNWUG51RXZ6WGppNlRJN3dmQ1k?oc=5",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "Crude Oil Prices Today | OilPrice.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVdmazVSM2t4X0ljSE5XMWhPSU02YTNkdF9MRjBDTk5oaFlkNGdtMnVINGFqMUFsUGdhV3JFRU1yVXhYczVQSWVURXNFY0NJejQzcmVCT0NGS25IT0JLMXJMS0U0VEY3bDU3RTdIUEVWcVhrU192NmRONnBvVXFXVWphZURSUkZYS2twdkxRQWZYdjl2bUt2TTBYWTR1d0hpdzRLRlpHTzlKN1MwMGpILTZqS1_SAboBQVVfeXFMTnR5dV91Z3lwdFVBTlhWRlAwQ0pjV3VOTnIzcG12YWtHWE9VUU9TT2pOcE5veXppSk5HSUdUWkVDT185WlAwek1GZ28yRTZOTWNteVZVNEZ4YzZPdTRqRUMwLU0taUg2RWNqMlZlc2hCX2dLQkg2N2k0NmFOdC0yOWRadnllUzkwUWdiT3F6aUdWMmUxVzQzVUhmN2VzWHVaMWwxWkgtTlVzOUFDV1kyZmFCUXdCZ2ZFLUpn?oc=5",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02",
+      "follows_up": "world-2026-12-02-markets-rupee-crude"
+    },
+    {
+      "id": "world-2026-12-03-rbi-hike-size",
+      "title": "RBI weighs a 25 or 50 point rate rise",
+      "section": "economy_markets",
+      "topic": "economics",
+      "regions": [
+        "India"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The RBI's rate committee began a three day meeting. Markets are debating whether it will raise rates by a quarter point or a half point.",
+      "confirmed_facts": [
+        "The decision is expected on Friday, December 4, at 10 am IST.",
+        "Mint says growth has surprised on the upside while inflation is above the RBI's comfort zone."
+      ],
+      "why_it_matters": "The repo rate feeds into loan costs for homes and businesses.",
+      "what_to_watch": "The size of any move and the RBI's inflation forecast.",
+      "context": "India reported 7.9% growth for July to September earlier this week.",
+      "lesson": {
+        "concept": "How rate rises cool inflation",
+        "explanation": "The repo rate is what banks pay to borrow from the RBI. When it rises, loans tend to cost more, so people and firms spend less. Weaker demand slows price rises, but with a delay of many months. A higher rate cannot produce more food or oil."
+      },
+      "sources": [
+        {
+          "name": "Mint Economy",
+          "url": "https://www.livemint.com/economy/rbi-mpc-repo-rate-hike-interest-rate-hike-inflation-india-gdp-growth-11796196893134.html",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-begins-today-will-gov-sanjay-malhotra-deliver-another-25bps-rate-hike-check-date-time-and-expectation-11796209795262.html",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02",
+      "uncertainty": "Forecasts differ and nothing is decided.",
+      "follows_up": "world-2026-12-02-rbi-liquidity-before-hike"
+    },
+    {
+      "id": "world-2026-12-03-huang-testimony",
+      "title": "Nvidia's Huang tells senators chips were diverted to China",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "United States",
+        "China"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Jensen Huang testified at a US Senate hearing. Bloomberg reports he said Nvidia chips were diverted to China, reversing earlier denials. He faces more questions.",
+      "confirmed_facts": [
+        "BBC says he is set to be questioned again on Thursday.",
+        "India Today reports he was also asked to testify before a House intelligence panel."
+      ],
+      "why_it_matters": "It tests whether US limits on AI chip sales actually work.",
+      "what_to_watch": "Further testimony and any enforcement action.",
+      "context": "A lawmaker accused Huang of 'willful blindness', CNBC reports.",
+      "lesson": {
+        "concept": "How export controls work",
+        "explanation": "Export controls require a licence to sell certain goods to certain buyers. The rules follow the product, even when it is resold. Enforcement is hard because chips are small and can pass through middlemen in other countries. Makers are expected to check who their customers are.",
+        "learn_more": {
+          "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
+          "url": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357"
+        }
+      },
+      "sources": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdXVRNHBpc0RvcldhS1ZkaW0yWl9yUk9JWTBlMnhHWWZuaUI2a24yZHFHWlVDTlBXQ19KNXl0cWIxdzI0Q1FpbFhUVHdDRlR2QzJHRVlYMTVTWmJCYXFTU0wxbmlaOFhpZ2c0MDZVNXM4YW9leDgwRWlUNE9xZ2U0V0FkZmNERm1ybW9DVV95WWl4Q2RlUVdMa1dqaE0?oc=5",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU21YWldsU192WWgxNXFxZGU4c1ZjT0RSTWpCSk5lbXJ5Z05wQVl4dHcxdnM5OGdYV2JCMVJ4V0NlcGlxZGZIam1ySDhwTzVaTWZyZ3k0MUdqdU0xb1ZKTXFtWkY3OERCTlJLaVhoYTM1X0lDNXBfSnFXTjd1Qk5VLWh6R19OQ3NoZUw3TkYtdGQ5T2dnQmpnMXYzbjZhYVZOUnI4TzRQMmhBUGJhZmx3U1M4dmNnTTMwV2FFZndhYk1rSlVZTC1r0gHHAUFVX3lxTE5TbVhaV2xTX3ZZaDE1cXFkZThzVmNPRFJNakJKTmVtcnlnTnBBWXh0dzF2czk4Z1hXYkIxUnhXQ2VwaXFkZkhqbXJIOHBPNVpNZnJneTQxR2p1TTFvVkpNcW1aRjc4REJOUktpWGhhMzVfSUM1cF9KcVdON3VCTlUtaHpHX05Dc2hlTDdORi10ZDlPZ2dCamcxdjNuNmFhVk5ScjhPNFAyaEFQYmFmbHdTUzh2Y2dNMzBXYUVmd2FiTWtKVVlMLWs?oc=5",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02",
+      "uncertainty": "His exact words come from press reports, not a transcript seen here.",
+      "follows_up": "world-2026-12-02-nvidia-huang-china-chips"
+    },
+    {
+      "id": "world-2026-12-03-anthropic-cryptography",
+      "title": "AI finds new weak points in next-generation encryption",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "Global"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Reports say Anthropic's AI has found new attacks relevant to cryptography designed to resist quantum computers. Experts say the risk is theoretical for now.",
+      "confirmed_facts": [
+        "The Conversation says the risks are entirely theoretical for now.",
+        "CNBC says the news came from a leak at Anthropic."
+      ],
+      "why_it_matters": "Banks, governments and websites plan to rely on these new standards for years.",
+      "what_to_watch": "Peer review of the findings and any change to the standards.",
+      "context": "Axios reports the NSA has called for immediate encryption upgrades after warnings from AI companies.",
+      "lesson": {
+        "concept": "Post-quantum cryptography",
+        "explanation": "Much of today's online security rests on maths problems that ordinary computers cannot solve quickly. A large quantum computer could solve some of them. New schemes use different problems. Trust in them comes from years of experts trying and failing to break them.",
+        "learn_more": {
+          "title": "Anthropic’s AI has poked new holes in global cyber security. How worried should we be?",
+          "url": "https://theconversation.com/anthropics-ai-has-poked-new-holes-in-global-cyber-security-how-worried-should-we-be-298001"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Conversation (Australia)",
+          "url": "https://theconversation.com/anthropics-ai-has-poked-new-holes-in-global-cyber-security-how-worried-should-we-be-298001",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02",
+      "uncertainty": "Details come from a leak and have not been fully checked."
+    },
+    {
+      "id": "world-2026-12-03-china-robot-controls",
+      "title": "China limits exports of its most capable humanoid robots",
+      "section": "technology",
+      "topic": "trade",
+      "regions": [
+        "China"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "China announced export controls on its most powerful humanoid robots and the technology behind them.",
+      "confirmed_facts": [
+        "The controls focus on the most powerful robots.",
+        "CNBC calls it China's latest step to stop technology going overseas."
+      ],
+      "why_it_matters": "Technology controls now run both ways between China and its rivals.",
+      "what_to_watch": "Which models and parts the rules cover in practice.",
+      "context": "The US already restricts sales of advanced AI chips to China.",
+      "lesson": {
+        "concept": "Dual-use technology",
+        "explanation": "Some technology can serve both civilian and military ends. A walking robot can work in a warehouse or support soldiers. Governments often control such items to keep an edge. The cost is that their own firms lose some foreign sales."
+      },
+      "sources": [
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02"
+    },
+    {
+      "id": "world-2026-12-03-gaia-data-release",
+      "title": "Gaia releases a vast new map of the Milky Way",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "Europe",
+        "Global"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The European Space Agency released a huge set of observations from Gaia, its Milky Way mapping spacecraft, covering billions of stars.",
+      "confirmed_facts": [
+        "Al Jazeera says it is half of the observations gathered over 11 years."
+      ],
+      "why_it_matters": "Astronomers everywhere can use it to study how our galaxy formed and how it moves.",
+      "what_to_watch": "First research papers built on the new data.",
+      "context": "Gaia measured star positions and motions again and again over many years.",
+      "lesson": {
+        "concept": "Parallax",
+        "explanation": "Hold a finger up and close one eye, then the other. The finger seems to jump against the background. Gaia does the same as it circles the Sun, and the size of a star's shift gives its distance. Nearer stars shift more."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/billions-of-stars-found-in-new-map-of-the-milky-way-and-beyond?traffic_source=rss",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02"
+    },
+    {
+      "id": "world-2026-12-03-china-space-weapon",
+      "title": "Pentagon says China tested a new weapon in space",
+      "section": "science_space",
+      "topic": "international_relations",
+      "regions": [
+        "China",
+        "United States"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The US says China tested a new space-based weapon. The Hindu reports the test took place in orbit in October.",
+      "confirmed_facts": [
+        "BBC notes the US has also tested weapons in space.",
+        "The US says China is developing weapons that threaten its security interests."
+      ],
+      "why_it_matters": "Satellites carry navigation, communications and warnings that civilians and militaries depend on.",
+      "what_to_watch": "China's response and any independent tracking data.",
+      "context": "This is a US claim about a rival's capability.",
+      "lesson": {
+        "concept": "Why space debris matters",
+        "explanation": "Objects in low orbit move at several kilometres per second. If a satellite is smashed, thousands of fragments keep circling. Each can destroy other satellites. That is why weapons tests in space worry everyone, not just the target."
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02",
+      "uncertainty": "The claim is from the US and has not been independently confirmed."
+    },
+    {
+      "id": "world-2026-12-03-us-measles-outbreak",
+      "title": "Pennsylvania passes 1,700 measles cases in worst US outbreak in decades",
+      "section": "health",
+      "topic": "health",
+      "regions": [
+        "United States"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Pennsylvania reported 1,771 measles cases this year, 64 more than two days earlier.",
+      "confirmed_facts": [
+        "The state reports 370 hospitalisations and nine associated deaths.",
+        "Cases span 46 of 67 counties.",
+        "Most cases were in people not fully vaccinated."
+      ],
+      "why_it_matters": "Measles spreading widely shows gaps in vaccine coverage, a risk India is also working to close.",
+      "what_to_watch": "Whether weekly case growth slows.",
+      "context": "India is itself likely to miss its 2026 measles and rubella goal.",
+      "lesson": {
+        "concept": "Herd immunity",
+        "explanation": "Measles is among the most contagious diseases known. One case can infect many people who lack protection. Roughly 95% of a community needs immunity to stop chains of spread. Even a small drop in vaccination leaves room for outbreaks."
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/pennsylvania-measles-outbreak",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02"
+    },
+    {
+      "id": "world-2026-12-03-amoc-wargame",
+      "title": "Wargame finds Europe and the US unready for an Atlantic current collapse",
+      "section": "climate_energy",
+      "topic": "climate",
+      "regions": [
+        "Europe",
+        "United States"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Officials, defence experts and aid workers rehearsed a weakening of a major Atlantic current. The exercises found institutions poorly prepared.",
+      "confirmed_facts": [
+        "Exercises ran in four European capitals and Washington in September and October.",
+        "The scenario assumed a 30% weakening by 2050 and an extreme cold snap in 2030-31."
+      ],
+      "why_it_matters": "A weaker current could disrupt weather, harvests and transport far from the ocean.",
+      "what_to_watch": "Whether governments add the risk to their emergency planning.",
+      "context": "This was a planning scenario, not a forecast.",
+      "lesson": {
+        "concept": "The Atlantic overturning circulation",
+        "explanation": "Warm surface water flows north in the Atlantic, releases heat, cools and sinks. It then returns south at depth. Fresh meltwater makes the surface less dense, so it sinks less readily. That can slow the whole loop and cool northwest Europe."
+      },
+      "sources": [
+        {
+          "name": "The Guardian Science",
+          "url": "https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02",
+      "uncertainty": "How fast the current may weaken is still debated."
+    },
+    {
+      "id": "world-2026-12-03-us-renewables-permitting",
+      "title": "Trump team signals it will stop blocking renewables if permitting reform passes",
+      "section": "climate_energy",
+      "topic": "energy",
+      "regions": [
+        "United States"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "The Trump administration signalled it will stop blocking renewable energy projects after Congress passes permitting reform.",
+      "confirmed_facts": [
+        "CNBC says Trump has sought to block renewables, particularly wind.",
+        "He has also expanded oil and gas production."
+      ],
+      "why_it_matters": "It could unlock stalled wind and solar projects in a large power market.",
+      "what_to_watch": "Whether Congress passes the bill and what it contains.",
+      "context": "Data centres are pushing up expected demand for electricity.",
+      "lesson": {
+        "concept": "Why permits slow clean energy",
+        "explanation": "A power project needs approvals for land, environmental impact and grid connection. Long transmission lines cross many jurisdictions. Each step can be delayed or challenged in court. So building can take far less time than getting permission."
+      },
+      "sources": [
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02",
+      "uncertainty": "This is a signal tied to a bill that has not passed."
+    },
+    {
+      "id": "world-2026-12-03-ukraine-war-spread-warning",
+      "title": "Rubio warns the Ukraine war could spread, after deadly Russian strikes",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Europe",
+        "Russia",
+        "United States"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "US Secretary of State Marco Rubio warned of a growing risk that the war spreads to other countries. Officials say Russian attacks across Ukraine killed 25.",
+      "confirmed_facts": [
+        "BBC reports Germany's embassy in Kyiv was damaged.",
+        "The Financial Times reports Russia accused NATO member Albania of aiding a Ukrainian warship attack."
+      ],
+      "why_it_matters": "A wider war would pull in more countries and further disturb trade and energy.",
+      "what_to_watch": "NATO talks and Russia's next steps.",
+      "context": "Russia also mounted a major daytime attack on Kyiv on Tuesday.",
+      "lesson": {
+        "concept": "NATO's Article 5",
+        "explanation": "NATO members agree that an armed attack on one is treated as an attack on all. This is meant to deter attacks in the first place. It does not force one fixed response, since each member decides what help to give."
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHBZdVlsWV9DMTZELWZvakdENVZURldDRnh6eUYzaWV3N0M4MG1qMHZDWHRNS1FRSXI2MUtPazJ5RmZxX3JUUTdiS2ZRZEI3MndicmNWRnVSZjVXdkxzbWlYSjRaV2M0WEwzV0QwLU5XMzNoM0FSelh5QWlMc2hxVHRKM0toYjY2dG0xSkRGSzZUQQ?oc=5",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOUXVBcVRDcmdtN182Z0p1dkg0cktVWEctQ2JCUTJVWWM4dmlEOVVyb1N4cVp4eXRJMmExR193aXh5dkJVSGw3NW5HYUdfc1E4UGJxUi1zMjJ4Q0hJbTdfTkVDNmFDWXlsaHZBb05wWlYxR2xTNDZUd1B3dzIxVlY1aFpEcmtrVzVwVU5OX1o5NEpaTFM1TEE2cmRYRWlNMEFHQy16ag?oc=5",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNXzBoXzA5dS1FNVRQUFJGQ0FLVHJySFZpYm82aUpwcDVmMG8wRGM5N2tlODhCd1NrcVBHOHVzT2dfeDNRNGE5ZU5OeGg3ZEdmZlNVaHptR0t5YW4zTkhjaEVNZ3pQbVM1VzBXV3UtTXRhNVpLckt2Zk9GbUtKc3RaY1NHNkU?oc=5",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02",
+      "follows_up": "world-2026-12-02-kyiv-daytime-strikes"
+    },
+    {
+      "id": "world-2026-12-03-papua-unrest",
+      "title": "At least 17 killed in unrest in Indonesia's Papua",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Indonesia",
+        "Southeast Asia"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Violence swept Indonesia's Papua region around an independence anniversary. At least 17 people were killed.",
+      "confirmed_facts": [
+        "Al Jazeera reports tensions over the anniversary."
+      ],
+      "why_it_matters": "It is a long running conflict in a large democracy that gets little outside attention.",
+      "what_to_watch": "Casualty updates and the government's response.",
+      "context": "Some Papuans mark December 1 as the anniversary of a claim to independence.",
+      "lesson": {
+        "concept": "Self-determination and territorial integrity",
+        "explanation": "International law speaks of a people's right to decide their future. States also have a strong claim to keep their borders. The two often clash. Outside governments usually side with borders, so such disputes can last for decades."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_violence-erupts-amid-indonesias-papua-independence-021226?traffic_source=rss",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02",
+      "uncertainty": "Only a short report was available. Who did the killing is not clear from it."
+    },
+    {
+      "id": "world-2026-12-03-iran-blockade",
+      "title": "Iran vows to break the US naval blockade as it braces for protests",
+      "section": "geopolitics",
+      "topic": "international_relations",
+      "regions": [
+        "Iran",
+        "Middle East",
+        "United States"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Iran's leaders vowed to break the US blockade of its oil exports. The government is also preparing for protests around the anniversary of January's deadly unrest.",
+      "confirmed_facts": [
+        "The Guardian reports runaway inflation and a 'no war, no peace' stalemate.",
+        "Speaker Ghalibaf said Iran would raise costs for the US if its demands are not met."
+      ],
+      "why_it_matters": "The standoff sits on a vital oil route, and India feels it through fuel prices.",
+      "what_to_watch": "Incidents near Hormuz and any talks.",
+      "context": "Iran has reported several tankers hitting mines near the strait this week.",
+      "lesson": {
+        "concept": "How a blockade works",
+        "explanation": "A blockade uses naval force to stop ships reaching or leaving a country's ports. It can cut export earnings without any land invasion. Under the law of war it is a serious act. The target may respond by making nearby waters risky for everyone."
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02",
+      "follows_up": "world-2026-11-30-hormuz-third-tanker"
+    },
+    {
+      "id": "world-2026-12-03-israel-coalition",
+      "title": "Eisenkot's bid to replace Netanyahu may turn on ultra-Orthodox rabbis",
+      "section": "geopolitics",
+      "topic": "politics",
+      "regions": [
+        "Israel",
+        "Middle East"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Gadi Eisenkot is seeking to form a government that would remove Benjamin Netanyahu. The New York Times reports two elderly rabbis may decide the outcome.",
+      "confirmed_facts": [
+        "France 24 reports political tensions are soaring."
+      ],
+      "why_it_matters": "A change of government could shift Israel's approach to its wars and to Iran.",
+      "what_to_watch": "Whether the ultra-Orthodox parties join Eisenkot.",
+      "context": "Israeli governments need the backing of a majority in the 120 seat Knesset.",
+      "lesson": {
+        "concept": "Kingmakers in coalition politics",
+        "explanation": "When no party wins a majority, parties must combine. A small party that either side needs can then ask for a lot. Ultra-Orthodox parties follow guidance from senior rabbis, so a few people can shape who governs."
+      },
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcWh5c1FGbXlISzI0cC03X3BRY1R6dmJKNGM4TUtPaXFTSnZ1eXRwX0txcWxHZUJvSEU1RFNNQ1F0TmNXWC1MNGMwN3g4R0VxX01CanVLUldIXzQtTUhDVTlkZGVUZTZ5WjVHcmEtNl9yZkYxc3hIWlZMTUVQUFBTdkU5ODVYWGQ2RXZNc0RHZ3pQd09iUllzVlhhQ0toVjhFdUkybVAxYURNeGpOUmtaM1p0dUhqUEZ1dzZNbW9WQUFpT1czbFM2VWpFZjYxZDNrRTl1NGVBVQ?oc=5",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSl9GazM0V1BXbWhDQm1TVVBwLTBzam9qRUJZY21mc2hvWHhCVnJhbVpCMVBVU3Jyc2xfTGZUMVQ1R2tyQlcxSjRXNXphNGtvbHU5aDNSMHQ4SVUzQzhqWHJ2QVhrbWJnTkk1aGVTWGFqcUhvQ25kQ3Q5eXl4WXJHUWNKWHpWdDBUbllQZG9KSmtxMFFPaUNFNUNYd1pONEZtZEE3VF93?oc=5",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02",
+      "uncertainty": "Based on headlines. No coalition has been agreed."
+    },
+    {
+      "id": "world-2026-12-03-buffett-dies",
+      "title": "Warren Buffett dies at 96",
+      "section": "leadership",
+      "topic": "business",
+      "regions": [
+        "United States"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "Warren Buffett, the investor who built Berkshire Hathaway, has died at 96. AP reports no big changes are expected there right away.",
+      "confirmed_facts": [
+        "The Hindu says Berkshire grew from a struggling textile maker into a firm worth more than $1 trillion.",
+        "It owns close to 200 businesses."
+      ],
+      "why_it_matters": "He shaped how millions think about investing, and Berkshire is one of the world's largest companies.",
+      "what_to_watch": "How the new leadership uses Berkshire's money.",
+      "context": "The Conversation says he had given much of his fortune to charity.",
+      "lesson": {
+        "concept": "Value investing and compounding",
+        "explanation": "Value investing means buying a good business for less than it is worth and holding it. Profits that are reinvested then earn further profits. Over decades this compounding matters more than any single clever trade.",
+        "learn_more": {
+          "title": "Warren Buffett’s enormous charitable gifts reflected the ‘inner scorecard’ that guided his life",
+          "url": "https://theconversation.com/warren-buffetts-enormous-charitable-gifts-reflected-the-inner-scorecard-that-guided-his-life-297119"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcy1qMWUyZmxCaXVfYVNFemdidkJEV0d4UzJxNUhuNVlmZFhQTnpORFNsQkJMSUw2ZHo1TF84amNtREY0VnhUS21ZS0Rlc3RlcUxmSnVnaC0tbGQtTm9hWnBuaFE3Ump0c253Ym9tRFZteUxfckhISk9DOTVwbkJfaER6SGI1YWRjZlkxbm9RZWFQWHR3ckhZTjFMQ1FIdzFoVEpQdDh2NU9aZUo5MWs4c1hsWQ?oc=5",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "The Conversation (US)",
+          "url": "https://theconversation.com/warren-buffetts-enormous-charitable-gifts-reflected-the-inner-scorecard-that-guided-his-life-297119",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-02"
+    },
+    {
+      "id": "world-2026-12-03-explainer-urban-flooding",
+      "title": "Explainer: why cities flood away from where the rain falls",
+      "section": "explainers",
+      "topic": "environment",
+      "regions": [
+        "United States",
+        "Global"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "A Conversation article explains that the heaviest rain and worst flooding can be miles apart, using extreme downpours around Los Angeles.",
+      "confirmed_facts": [
+        "A storm this week brought more than 10 inches of rain to parts of the region."
+      ],
+      "why_it_matters": "The same logic applies to flood planning in Indian cities.",
+      "what_to_watch": "Flood maps that account for how water travels.",
+      "context": "BBC reports at least one person is presumed dead in the southern California storm.",
+      "lesson": {
+        "concept": "Watersheds and runoff",
+        "explanation": "Water runs downhill across a whole drainage area, called a watershed. Concrete and asphalt stop it soaking in, so it moves faster. It collects in low places and narrow channels. A neighbourhood can flood from rain that fell on distant hills.",
+        "learn_more": {
+          "title": "Where cities flood isn’t always where the rain falls",
+          "url": "https://theconversation.com/where-cities-flood-isnt-always-where-the-rain-falls-297145"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Conversation (US)",
+          "url": "https://theconversation.com/where-cities-flood-isnt-always-where-the-rain-falls-297145",
+          "type": "news",
+          "published": "2026-12-01"
+        },
+        {
+          "name": "The Guardian Environment",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage",
+          "type": "news",
+          "published": "2026-12-02"
+        },
+        {
+          "name": "BBC Science and Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-02"
+        }
+      ],
+      "published": "2026-12-01",
+      "analysis": "The author's point: flood risk depends on where water flows, not only on where it rains."
+    },
+    {
+      "id": "world-2026-12-03-explainer-saudi-houthis",
+      "title": "Explainer: why costly weapons have not protected Saudi Arabia from the Houthis",
+      "section": "explainers",
+      "topic": "conflict",
+      "regions": [
+        "Saudi Arabia",
+        "Yemen",
+        "Middle East"
+      ],
+      "dimensions": [
+        "world"
+      ],
+      "what_happened": "A Conversation article asks why Saudi Arabia, despite billions spent on weapons, is still struggling against Houthi attacks.",
+      "confirmed_facts": [
+        "Arab News reports Saudi air defences intercepted missiles aimed at the Riyadh and Jazan regions."
+      ],
+      "why_it_matters": "Attacks on Saudi cities and ports can move oil prices.",
+      "what_to_watch": "The peace proposal and further strikes.",
+      "context": "The Houthis are an armed movement that controls much of northern Yemen.",
+      "lesson": {
+        "concept": "Asymmetric warfare",
+        "explanation": "A weaker side avoids matching its enemy's strengths. It uses cheap drones and missiles against costly targets. Each interceptor can cost far more than the weapon it stops. The defender must succeed every time, while the attacker needs only a few hits.",
+        "learn_more": {
+          "title": "Saudi Arabia has spent billions on weapons but is still vulnerable to Houthi attacks",
+          "url": "https://theconversation.com/saudi-arabia-has-spent-billions-on-weapons-but-is-still-vulnerable-to-houthi-attacks-296285"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Conversation (UK)",
+          "url": "https://theconversation.com/saudi-arabia-has-spent-billions-on-weapons-but-is-still-vulnerable-to-houthi-attacks-296285",
+          "type": "news",
+          "published": "2026-12-01"
+        },
+        {
+          "name": "Arab News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWZUNW95dmZwZW4xY0czMjJ2bXdjQTM3UDR6TlRGRE94QW9NSk12ZmJQR1JmMjlCVHJiRmNsbXlRbWprUWlrZ08tZk12N1cyR3Q2TkRTeFNyMU1LVjNPZEZkMElXN2JFTWsyNVdnRmYyUGx0ZFcwWlBUR05JeXZsTmxXcTROWmhiOFZFaHExQXZjdnN5bThZRDE0bDlyQU40WFdOelhELXNtVDEwNjBBUVlkMGx1VFFpdGN5c2RR?oc=5",
+          "type": "news",
+          "published": "2026-12-01"
+        }
+      ],
+      "published": "2026-12-01",
+      "follows_up": "world-2026-12-02-houthi-saudi-border-strike"
+    }
+  ],
+  "generated_at": "2026-12-03T02:57:57Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Started from the shortlist. Indian Express India, Indian Express Explained and Reddit feeds failed, so India coverage is thin. Many rows had no summary, so some items rest on headlines and say so. A cabinet FDI rules row was left out because search suggests it is an older March decision. All 12 categories have an item or brief.",
+  "briefs": [
+    {
+      "title": "Who is Jagannath Nayak, the Odisha-born scientist appointed as DRDO chairman?",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ2xsUlFQSExHNVp5TkZ0NTVIcWdhLXVpXy04LS1FcHN2dFhUbnRyanZuQWRMY0h4bUZPaDhERzh0MFhkVUs3bnVLZ3NsdHVzaWNyMWpkUld0LU9aaWJRRUNSdkdTV3pFdjNURnR2ZTB5R0NnQUdfU3ZBek1teEllbDUwY2l0Q1FDZDMzT2gtLTd3X0xjMHNrZ1g1eUZFRWd3WExxTlc1TngtRUFMX3VxeU5hbmVvUGpvQVRXMm1iS2I1Ym0xVlpV0gHOAUFVX3lxTE5uamlJZXBlVUVWWXQyNmNJZWlaRU5meXFSRVkyWnV3dVVHS0pyVk9sSEIxNjUycDRMeFU0OWtDX2pJWWdESGdVcXhIbmphSzluVGR2Mm1UbTJsOW9BWkIwdFZUSXNxdlpoQ2Zkb2VleUN6c2JxNG1ZSEpwTkpEMXVsWExBMTBOODd1UXp1cmtqampnV3p1NkdaMzRUcWlzQW5rUTB1eEs1Mk5pb3E1WXBxTTFIbXFxdkFRRXVheGNHWWxzNDBiaXJOMkh5QUZB?oc=5",
+      "source": "The Financial Express",
+      "section": "india",
+      "published": "2026-12-02",
+      "line": "DRDO gets a new chairman, Jagannath Nayak."
+    },
+    {
+      "title": "RBI proposes doubling cut-off for wilful defaults",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaVlZQTEyQnItbkszTWRXbTdkaXBMaEp6TFl3VC0zTkdadzVteGFsS0xyaHZKX2RMT3E0RElMU1dKdmdhNnF4UjdMZWVQazRNY0dvRTF3X2ZJQWFnbm90TUw1UkpfcjFMQzZEU3FBbS02UWlFWHRMV0xBQS14QTJiZGhZT1JhakhUUktQeTNHOGdIQkJkWi10ai12NV9OQk05N2x4MFhRMWpWbVQxcndyZkx2cTJLNGtmekx4SmZiUlQtOEZ5Q3V4YjJVZXF6QV9O0gHWAUFVX3lxTE9uS0c3RGxldGZfaWhBaHZEbW5oTWZFSFlncktERkF4Y0J1M21mQTd6dVFpQUd2S014N2hQMjZOVm1MdVVLbi1SQmlzUzdmd2t5U25IZG1QeFIwaVg0UnQyVmlGOE1OY3kxNDh3Sk1PcFBVcW5NQl8tdUNjck9NUHRYSXQ5Zk1IVmVnN2RZejRubHRoNXhQMFozb0ViMG9zU3pFNjZ4Sy1yMFBKWXJoUHY1a0VpSEluSkdVQUZia2RVTVBSNXdHTGxaVDg1cENKbXUza0t0N0E?oc=5",
+      "source": "The Times of India",
+      "section": "economy_markets",
+      "published": "2026-12-02",
+      "line": "The proposal would raise the threshold for classing a wilful default."
+    },
+    {
+      "title": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
+      "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+      "source": "CNBC World Markets",
+      "section": "economy_markets",
+      "published": "2026-12-02",
+      "line": "The US 10-year yield stayed above 5% before jobs data."
+    },
+    {
+      "title": "Private companies added 76,000 jobs in November, close to expectations",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "source": "CNBC World Markets",
+      "section": "economy_markets",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "source": "CNBC World Markets",
+      "section": "business",
+      "published": "2026-12-02",
+      "line": "A weak forecast hit the software firm's shares."
+    },
+    {
+      "title": "Jio, Accenture join hands for $480-mn AI venture",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOW1fRnh1cWdqVTJXc2RJc3JNNGEwY2FRaU0xdWIwdWhXQVlleXdyanNBaXdvUjl0aE9nbGNmUHJ1OHBFQ2VJVWpZYV9waWtOWVlpZlJaRk91dkdrNWJjbUl1ZjBCR1BSaG5JY1ZpTWpRdklVa1RrVkxoTFAwVmpGTDVFcTFIS01XQkpBU0NhbXl6aDRMcmgyZzVHMDFVQk8yZU9BZlZoYi1vMTZEOUIzVtIBsAFBVV95cUxQOW1fRnh1cWdqVTJXc2RJc3JNNGEwY2FRaU0xdWIwdWhXQVlleXdyanNBaXdvUjl0aE9nbGNmUHJ1OHBFQ2VJVWpZYV9waWtOWVlpZlJaRk91dkdrNWJjbUl1ZjBCR1BSaG5JY1ZpTWpRdklVa1RrVkxoTFAwVmpGTDVFcTFIS01XQkpBU0NhbXl6aDRMcmgyZzVHMDFVQk8yZU9BZlZoYi1vMTZEOUIzVg?oc=5",
+      "source": "The Hans India",
+      "section": "business",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+      "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+      "source": "The Guardian Business",
+      "section": "business",
+      "published": "2026-12-02",
+      "line": "AI is cutting traffic to news sites."
+    },
+    {
+      "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdzRveWZab1ZNYlpTcVViMDd0OXNVMDBSVC1wMnktNEp4bWhXMDRwTEx0aWxlSlEzVjFTcHFINzl5QmxBc19SdlJBRFozTnFmUTlEeDJ0bmtUTzFWN2U2OFgyVUxGaWxDb3lQUnhJTnNBNVN6MGFGVjZnVG9CZGhHc29Ea3ZnNkZ6S3dfWmVVT1k0eWM1TFJCaldR?oc=5",
+      "source": "Yahoo Finance",
+      "section": "technology",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Google to invest $17 billion in new Georgia data center campus",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEpVNE40SnAxRFRNX2wteUR1S2ozQVp6aFBzSXd3d2d4ckdleWlrVFRQZ3Z6NVhwaTFFd2I1QTE0UDJOa2l6SW5DTElZdmdZeVc0MmowMERxNk9PUmtfM01Za2JDVTFJaXBaamdCZ1ZLRGJsbEZQOEI3ZXdXWVZaLVpkcmlnUElza2lBY0RvaHI4dE5oMDBZYWRJUVVWclU3RFU1QQ?oc=5",
+      "source": "Reuters",
+      "section": "technology",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Google will assemble rack-scale AI systems in Visakhapatnam, India",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLUh1eWEtX2plVlNVaWR4bzM1bTRlR012bmYwVkhRNlNkc2YzeWRxeFc1MkhxbGhWQ3FhSkNjaEVPRTYzQ2M2NUpRNnE0VC14S2RzZlJVMDRRQWdSbmRhQUZJMkRDSzJJdS1mYjEtU1d1SWd4WTBBTWpWQ2tNNnNrWkRkUHNFNmllLTlVU3NqUQ?oc=5",
+      "source": "MLQ.ai",
+      "section": "technology",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "EU ban on sexualised AI deepfakes takes effect",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRWxpV2d2TVAzNW1CN3VZRXRXV0JFbEh2ZGJCV0RJRDFkTXpxSElqTkNBTDY1ZFhLUDdqdjd3bjM2a1diSVFMajdnVGtrb0p6d3JyOExjWkFKRWhYa2NvLTYxTmxLYXBydWpuS3E5anF1OHQ1WTRueWVUOEw4OTRsbm5iSVlBTHhYdVNiQmNaaw?oc=5",
+      "source": "Euronews.com",
+      "section": "technology",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Precision timing race: China now has 2 of the world’s 3 working nuclear clocks",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcWx6S2RfQkx0aVhyNUZrYXdhNUJUQ09vc3ozZWFDMDRlam9McXNzbEMyVERrT0V5VkxzY2NlNFh5SHZUYk5PVXZmend2SV85Vko2X1dXYUNfY1dBbGF1RUhaZmIwX0JfQmc1eTItQ1g5aV85a0pzNW9VVHRaQWF2cnlJS2hTM1NqR1lTNDlpdWRmY3MydUF4T1ROZHN5cnZpQzVTdEk0Zi1vek42TWFvRUd6TWpmMmdmOUV2eVJCZFBwSVXSAcMBQVVfeXFMT1hkZjRuNTNOYktOZHkxLUx6MzlmMXFZYVF1LWdkd2drNWhJbGJoZk1hZVZVb2JlNXFJczdpMWUxRFM0eG1fdlhORENDNXhMd193Ulc2Vjc5SXlxcFVlMTFpbXRxd21rOFoxaGR3RzRBV0RQTllPOVBwX1Z3NUYzblJUTkFjSWxRa3U5Qmd1Ylp4Nl9IM0luMzBBV05sNWxJcHQzUHRwMGR3dzhpSXk2TXRpZFF3SU9CNlNTb05JQmgwQnBv?oc=5",
+      "source": "South China Morning Post",
+      "section": "science_space",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "India's First Industry-Built PSLV: L&T-HAL Target First Launch In Q1 2027 | ISRO Chief",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMVROTXdVWkJqMEQycVE3ekZHMVZab1pxWHFFTXlqcnd2d0l0OGJhYk1md2k0SkJGZ1dPMGRCUzdSRkJ2amVqMEpiSmdtc0xXc1Q4VkFUMGpDWTlRQWlJTV9sbl9RZ0ZDYXliM0k4R28wVWJvNThmazB2RDM0SG9GV19XWEQ5SlB0eWI1ZkU4ZGVoTDByQk5FU0NnQThRaGkzbDlyeFptNmg3Tkw4YWwwRkc1MUpkZEJ1cmVzRzlnQVRyMDZfSDctU1lPWWlzNDU2OWp3OGlZQ0hTRzhmaTZrRUl2anhHZ3JUQnFHdg?oc=5",
+      "source": "Business Today",
+      "section": "science_space",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "NASA retires Terra satellite after 27 years — 4x beyond planned lifespan",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPai04bGNwRzRBM2pnQ1RTY25pY2FWdy1tcTlER3p1bUltYS1ZWVpKNjNMMUpZamVPUHJOS0JkaWdLSkZhMzFFaWEwdXEzRnZjUXBvWjZQZWRzUHh0Q2ZCWngzRGRIeXRZZGt3M3Znbm1EcXdJVFpFTjIwekk3ZFBVZF9xbUVjU1FyZ3hINnZqZDB5SlJ5OVllZ0tiT1VXQ2R6QUItV2ZnZDA5V3MxeGFXR2kzZGTSAboBQVVfeXFMT2Jyd3czeDd6TlBXUzNWWGZERzNNMFBwck1IY3lETFUwY1R6a2g1MzVXeUZPbkNTS0Y4MjlkNkhRb1R4S2hNRVZuWTZoeHJwaDdxYzFkZlBvdU9zM1FaeGNCMXZjaldnZndFaVZZTEVSLTkyV3R1bGVRelFnbmZIWW1pakhsbEtnQ18ySkNiNEZuLWtsaUUtZ200V0ZWcTl1RHYyT04yY3FYX3FIcWtZX1VGZlBXWmc5UHZB?oc=5",
+      "source": "CNBC TV18",
+      "section": "science_space",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZC1iaEM0VVczbk1XdmlCQS1kck5uTno4aG9OSURZNW56SzI2a1h3clVQRTRRdlZaVF9RcDljNzdCTERuNXZ0NlFzUVo4dFdZUWROSURudVJQNTUyX0tMNWpheS12TGZUZlJUUjFwbHFNZjRxVWNTY1BnUzR3dzFndzBhaDlHLXhwMHV6VFlPWVIyV3lYVEcxNkVqRTVEVVBibGl2OVVvZmd5LWY3MGZ5d0ZwQUQwYzhNWWk4alYxdXEzeUM5SE1oLQ?oc=5",
+      "source": "The Conversation",
+      "section": "science_space",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "‘We are very scared right now’ — super El Niño linked to mass animal die-offs",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FaDJqRHNmbWFtVmFRWUJTMmtPblFBcnhvQ21obTFrWjRRc0xtUC1xSjBpM184SGRJTmpVY2J0S0VJYWxLRFVvS2I5X291Y2diSGxJekZnUzFmNktlVXcw?oc=5",
+      "source": "Nature",
+      "section": "climate_energy",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Second person tests positive for bird flu in Oregon as outbreak grows",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb2FIS3h6MUhRaW84VjVEVllHTUlCaFU4eEpxbDZudWJkeDZpLTdKNERORW1Yd0N6RmRibnZJZUh4TFBTSEdLdmVVQWV1alNZWXRxRERUQlBhZFJhMHF2SlBPOGc4VENDbGlDVjlWNF9oQl9Cb0pUMHNyV2U2Rk1wT05BUnJCUQ?oc=5",
+      "source": "The Guardian",
+      "section": "health",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died",
+      "url": "https://www.thehindu.com/news/international/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6000-people-have-died/article71766613.ece",
+      "source": "The Hindu International",
+      "section": "health",
+      "published": "2026-12-02",
+      "line": "The candidate was developed by Oxford and the Serum Institute of India."
+    },
+    {
+      "title": "EU citizens to face lottery for UK youth mobility scheme visas",
+      "url": "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas",
+      "source": "The Guardian World",
+      "section": "society",
+      "published": "2026-12-02",
+      "line": "A 100,000 visa cap will be split by country and drawn by lot."
+    },
+    {
+      "title": "Boat carrying migrants capsizes off Mauritania, with at least 50 dead and dozens missing",
+      "url": "https://www.thehindu.com/news/international/boat-carrying-migrants-capsizes-off-mauritania-many-dead-and-dozens-missing/article71766731.ece",
+      "source": "The Hindu International",
+      "section": "society",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+      "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+      "source": "CNBC World Markets",
+      "section": "health",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
+      "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "geopolitics",
+      "published": "2026-12-02",
+      "line": "The case concerns the 2013 sarin attacks."
+    },
+    {
+      "title": "The U.A.E. Quits Group Aiming to End Sudan’s War",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2FkX1VwSUJ0c05wRXJ2U0k4U3UzdVFQNTltVXhzdmxPdUZSM240QmFYcHY2NGNOajc1OXpFMm1GV2RTOHhqbUZSTDB2OGd5aV9sQVJDc1prb01pVjBZM3NaTEV2UHFKRS0zZUVmUkJfRXU0SEZaWU56SGJSX0c2Mmt6X3lPR1dFOEE?oc=5",
+      "source": "The New York Times",
+      "section": "conflict_disaster",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Pakistan seeks to deepen economic cooperation with Russia as Shehbaz Sharif meets Vladimir Putin in Moscow",
+      "url": "https://www.thehindu.com/news/international/pakistan-seeks-to-deepen-economic-cooperation-with-russia-as-shehbaz-sharif-meets-vladimir-putin-in-moscow/article71768006.ece",
+      "source": "The Hindu International",
+      "section": "geopolitics",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Trump administration clears Syria to receive military assistance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3dKNkJaNWNVakpsck9aRjZXV2JFTU85ejM5V1ZvdUs4U3BxNW1iLWtyckY4QWZZN0Z2NmNOZUV3UnBwOFUwbEdmcFRTTjkxeU1lZnBPbTlhZzhIbTJuTzdZQ2FiTjZLRXdscmx1TXpmd19zMDBBRnlBSC1ZTER3V0gzV2xZUE9FZXFvU3NSajFBYnZtaTJhbUozeFR3U0IteGh1M2J2WTfSAa4BQVVfeXFMUElkZzA4eUdaVlNQeTdlN1YwTGJoeFo1d2NjbF9VS1dyWV82QnNuZ29jYzE0dVRjVzNqbHRwWjBfaXhGOENGdWMzTjJtaGRDSHltbTNpREhKN0NfTmxDS0VfdzBLaFZKNDhwT2pKdGpxRXZyUDhOV1ZZVExYLWY5S2d6ZnY2U1h3UnJVZkt2aXVQSmJhanAxVEV2LUJpcllEcDVNNE50NGl0Tk10U0N3?oc=5",
+      "source": "Al Jazeera",
+      "section": "geopolitics",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "North Korea’s Kim tells Xi ties with China are ‘first strategic task’",
+      "url": "https://www.thehindu.com/news/international/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/article71768003.ece",
+      "source": "The Hindu International",
+      "section": "geopolitics",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Spanish Police Ask to Investigate Pedro Sánchez",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNXzdTUndNLUNQMmMxVjRUX1BMS2hVdWF5T1NseEw5RFpwNWxoSTBraTFLb3hibHNGOXBHNTZLRElRS0FoZnV2X2YyT2EzczI0b2xsWnBtOEVLMEF5aWV5UHVCbGJqbU80U3BHbzBCdHdVV3hON3RLaElGX25ZcEJJcnhyVHJ5SnM?oc=5",
+      "source": "The New York Times",
+      "section": "geopolitics",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Gambian leader Barrow vows to push for term limits if re-elected",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDllZy0xYUFTMDNLRGN6Y2s0OGIwTmlpRGpnWEFUWjZ5QmZiMTJZMzl4S2xab3lSVnZvbEVaZ0lkV2FFY0paQlZ4b2x4VUlZU3BobWpRRVVLQ3BJMG5GZzQ2cEtVUnlaOC0wc0NGaTJwZ012eHpDdktjcVdBN2xNc2tJNkdhX1hhTDNPMUxlUDVqbGlwM3FrQlNScTJrSW1SZS1ERkZLd0Eyd3k4NHhuSA?oc=5",
+      "source": "Reuters",
+      "section": "leadership",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Nobel Peace Prize chair ousted by Norway in rare upheaval",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdGhUVjlGWDQ0bWlfenlGMzNvaHJyYzUwWFFENWM3b0MxMHM4V3I1RmpxTlI5cEctRTR1SEVwLWZHd0FiZWZMZldaUFVrMXBnazh3amxoZmpwWlFFNkZqLVozTXFfOXlZUTBzNVRjMFIwaHoxT3B6Y3Flc2QtQ2ZLMFdKOGozMUZKMTZXLXNCSF96VWhFM2w0NGVDSzdrWDRrWklJZmxNQk1YZklRYW0xTmw3eDc?oc=5",
+      "source": "The Independent",
+      "section": "leadership",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Who is K Vijay Raghavan? The first Indian appointed Foreign Secretary of the Royal Society",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVFhLTg0UmxvVjBuOEktRENzUEstYml4TjBvQTNnRnhDVkYxZ2N4NTFZUUt3bXpfVTcwdE5UN3JhN1pHV0QtZWVLcVBMNWNRWUlSQVN3Qmc1MnFocF9OdDc3cWhObzVYWENuMlZXOHZENW5ZbmI0V2hKWWk5ZG9jaFlVWkFBRGVUYnhzY1JuYmY5UHZZNURhU0JGVlVqM2ZmaEhfWEY0REVJdlBXcmpOUzZMaUU0QVNfVzVoQWhWNWxPT25jT0ZMQ2YzNXp6NDlCZ2pFWmVtbzBhQdIB4AFBVV95cUxQQ0p5SlpMSWdOMHg4bmM1am9ZNmxCekl4dURadmJhUDlrSEZuMjVmbDgzbmFfWGFKVmhqU2cxT0xZbnJTV08zaFFRUW8taFl4U25fclRJbzczUE9RQngxRlo3WHF3eHB4cFVHNW9nY3JaNzd5VHh6ZlpGNEdFNFZhMU0tNTlRZXVFRm1EWVRaS1dvdjUtckVQQi1MVFBBTGltcEhoOU1HNlQ2SXFzdXUxMk5fa3BQcmJWNGJrNUt0REcxY0RPa2hZeDJtNXJKZEZ5MWhmZENuRUU4Qzk2azRBcA?oc=5",
+      "source": "The Financial Express",
+      "section": "leadership",
+      "published": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-03",
+  "items": [
+    {
+      "id": "disc-2026-12-03-brain-organoids",
+      "title": "376 | Sergiu Pasca on What We Can Learn from Artificial Brain Organoids",
+      "type": "podcast",
+      "category": "neuroscience",
+      "topic": "brain organoids",
+      "url": "https://preposterousuniverse.com/podcast/2026/11/30/376-sergiu-pasca-on-what-we-can-learn-from-artificial-brain-organoids/",
+      "url_verified": true,
+      "description": "Sergiu Pasca on growing pieces of brain-like tissue from stem cells.",
+      "why_recommended": "A fresh way into how brains are built, and a useful contrast with artificial networks.",
+      "what_i_might_get_from_it": "What organoids are and what building a brain piece by piece can teach us.",
+      "tier": "growth",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "knowledge"
+      ],
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/1d1ac211-8392-45fe-82db-99fa7f77076e/sergiu_pasca.mp3?dest-id=5264190",
+      "creator": "Sean Carroll's Mindscape: Science, Society, Philosophy, Culture, Arts, and Ideas",
+      "duration": "75 min",
+      "cross_domain": {
+        "fields": [
+          "neuroscience",
+          "AI"
+        ],
+        "connection": "Both try to understand intelligence by building systems and studying how their parts work together."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-03-nn-recipe",
+      "title": "A Recipe for Training Neural Networks",
+      "type": "article",
+      "category": "deep learning practice",
+      "topic": "debugging model training",
+      "url": "http://karpathy.github.io/2019/04/25/recipe/",
+      "url_verified": true,
+      "description": "Andrej Karpathy's step by step habits for training and debugging networks.",
+      "why_recommended": "A lasting guide to research craft that pays off in any experiment.",
+      "what_i_might_get_from_it": "An order of checks that catches silent bugs before you spend time and compute on tuning.",
+      "tier": "established",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "creator": "Andrej Karpathy",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-03-red-turtle",
+      "title": "The Red Turtle (2016)",
+      "type": "film",
+      "category": "animation and visual storytelling",
+      "topic": "wordless animated film",
+      "url": "https://en.wikipedia.org/wiki/The_Red_Turtle",
+      "url_verified": true,
+      "description": "Michael Dudok de Wit's animated fable about a castaway, told without dialogue.",
+      "why_recommended": "A quiet film for an evening, with no language barrier.",
+      "what_i_might_get_from_it": "A feel for how images and sound alone can carry a whole life and its emotions.",
+      "tier": "exploration",
+      "action": "watch",
+      "time_required": "2h",
+      "dimensions": [
+        "culture"
+      ],
+      "creator": "Michael Dudok de Wit",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-03-solargraph",
+      "title": "Make a solargraphy pinhole camera",
+      "type": "project",
+      "category": "making and astronomy",
+      "topic": "solargraphy",
+      "url": "https://www.skyatnightmagazine.com/advice/skills/how-to-make-a-pinhole-camera/",
+      "url_verified": true,
+      "description": "Build a simple pinhole camera that records the Sun's path over days or months.",
+      "why_recommended": "The December solstice is close, a natural point to start or end an exposure.",
+      "what_i_might_get_from_it": "A picture you made yourself that shows how the Sun's path moves across your sky.",
+      "tier": "exploration",
+      "action": "build",
+      "time_required": "multi-session",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "overview": true
+    },
+    {
+      "id": "yt-f-D4266zN_U",
+      "title": "Mr. Amodei, tear down this wall",
+      "type": "video",
+      "category": "AI safety and policy",
+      "topic": "internal and public models",
+      "url": "https://www.youtube.com/watch?v=f-D4266zN_U",
+      "url_verified": true,
+      "description": "Dwarkesh Patel argues about the gap between labs' internal and public models.",
+      "why_recommended": "A new, short argument with a lot of discussion around it.",
+      "what_i_might_get_from_it": "The case for why that gap may grow, and why real world use matters for testing alignment.",
+      "tier": "established",
+      "action": "watch",
+      "time_required": "30m",
+      "dimensions": [
+        "research",
+        "world"
+      ],
+      "duration": "25 min",
+      "creator": "Dwarkesh Patel",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-03-jalapeno-inference",
+      "title": "Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs with Richard Ho - #787",
+      "type": "podcast",
+      "category": "AI infrastructure and inference",
+      "topic": "inference hardware",
+      "url": "https://twimlai.com/podcast/twimlai/openais-jalapeo-bets-flexibility-cut-inference-costs",
+      "url_verified": true,
+      "description": "OpenAI's hardware lead on its first inference chip and the bet on flexibility.",
+      "why_recommended": "Hardware choices shape which model and serving ideas are practical.",
+      "what_i_might_get_from_it": "Why one chip handles both prefill and decode, and how better utilisation can lower inference costs.",
+      "tier": "established",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "research"
+      ],
+      "audio_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN4932930557.mp3",
+      "creator": "The TWIML AI Podcast (formerly This Week in Machine Learning & Artificial Intelligence)",
+      "duration": "62 min"
+    },
+    {
+      "id": "disc-2026-12-03-tohoku-folklore",
+      "title": "Mt Fear & Beyond: Supernatural Tales from Japan's Great North",
+      "type": "podcast",
+      "category": "Japanese culture and folklore",
+      "topic": "Tohoku folklore",
+      "url": "https://podcasts.apple.com/us/podcast/mt-fear-beyond-supernatural-tales-from-japans-great-north/id1440454968?i=1000805013226&uo=4",
+      "url_verified": true,
+      "description": "Folklore, yokai and the supernatural in Japan's Tohoku region, in English.",
+      "why_recommended": "A side of Japan you rarely meet in everyday guides.",
+      "what_i_might_get_from_it": "The legend of Otakemaru and the shining swords, and how stories attach to places in northern Japan.",
+      "tier": "exploration",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "culture"
+      ],
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/japanstation/JS_242_-_Legends_and_Folklore_of_Tohoku_GR.mp3?dest-id=837902",
+      "creator": "Japan Station: Deep Dives into Japanese Culture, Language & Society",
+      "duration": "38 min"
+    },
+    {
+      "id": "disc-2026-12-03-buffett-bet",
+      "title": "Remembering Warren Buffett’s big bet",
+      "type": "podcast",
+      "category": "economics and statistics",
+      "topic": "index funds and a long bet",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6060870/warren-buffett-obituary-seides-bet-index-hedge",
+      "url_verified": true,
+      "description": "Planet Money remembers Buffett through his million dollar bet on index funds.",
+      "why_recommended": "A short, clear story about judging skill against a simple baseline.",
+      "what_i_might_get_from_it": "Why a plain baseline over a long period is a hard test for expert choices.",
+      "tier": "exploration",
+      "action": "listen",
+      "time_required": "30m",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
+      "creator": "Planet Money",
+      "duration": "21 min"
+    },
+    {
+      "id": "yt-or7HNFrK3Lg",
+      "title": "Something Is Very Wrong Inside Neptune",
+      "type": "video",
+      "category": "planetary science",
+      "topic": "Neptune's interior",
+      "url": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
+      "url_verified": true,
+      "description": "An animated explainer on a puzzle inside the planet Neptune.",
+      "why_recommended": "A well made detour into physics far from your daily work.",
+      "what_i_might_get_from_it": "A picture of what is puzzling about Neptune's inside and how people reason about places they cannot visit.",
+      "tier": "growth",
+      "action": "watch",
+      "time_required": "15m",
+      "dimensions": [
+        "knowledge"
+      ],
+      "duration": "14 min",
+      "creator": "Kurzgesagt"
+    },
+    {
+      "id": "yt-tE0sz0p2DiY",
+      "title": "There's lithium in those English hills.",
+      "type": "video",
+      "category": "geography and industry",
+      "topic": "lithium in Cornwall",
+      "url": "https://www.youtube.com/watch?v=tE0sz0p2DiY",
+      "url_verified": true,
+      "description": "Tom Scott looks at efforts to bring a lithium industry back to Cornwall.",
+      "why_recommended": "A concrete look at where battery materials could come from.",
+      "what_i_might_get_from_it": "How an old mining region might supply lithium again, and what makes that risky.",
+      "tier": "exploration",
+      "action": "watch",
+      "time_required": "30m",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "duration": "17 min",
+      "creator": "Tom Scott"
+    },
+    {
+      "id": "disc-2026-12-03-reich-18",
+      "title": "Music for 18 Musicians",
+      "type": "album",
+      "category": "music appreciation",
+      "topic": "minimalism",
+      "url": "https://en.wikipedia.org/wiki/Music_for_18_Musicians_(album)",
+      "url_verified": true,
+      "description": "Steve Reich's landmark work of pulsing, slowly shifting patterns.",
+      "why_recommended": "A major piece of twentieth century music built from simple rules.",
+      "what_i_might_get_from_it": "An ear for how small repeated patterns, changed slowly, create large structure.",
+      "tier": "exploration",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "culture"
+      ],
+      "creator": "Steve Reich"
+    },
+    {
+      "id": "disc-2026-12-03-good-news",
+      "title": "Capitalizing on Positive Events",
+      "type": "experience",
+      "category": "people skills",
+      "topic": "responding to good news",
+      "url": "https://ggia.berkeley.edu/practice/capitalizing_on_positive_events",
+      "url_verified": true,
+      "description": "A five minute practice for responding well when someone shares good news.",
+      "why_recommended": "A small, kind way to practise listening in a real conversation.",
+      "what_i_might_get_from_it": "How to ask open questions that let someone enjoy their news more fully.",
+      "tier": "growth",
+      "action": "try",
+      "time_required": "5m",
+      "dimensions": [
+        "people"
+      ],
+      "creator": "Greater Good in Action"
+    }
+  ],
+  "generated_at": "2026-12-03T02:54:09Z",
+  "generator": "claude-scheduled-task"
+}

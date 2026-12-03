@@ -1,0 +1,119 @@
+{
+  "schema": "language",
+  "date": "2026-12-03",
+  "items": [
+    {
+      "id": "lang-2026-12-03",
+      "language": "japanese",
+      "title": "What day is it?",
+      "theme": "days of the week: today, tomorrow, yesterday, asking if a place is open on a given day",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "今日は何曜日ですか",
+          "romanization": "kyō wa nan'yōbi desu ka",
+          "meaning": "what day is it today?",
+          "note": "何曜日 (nan'yōbi) means which day of the week. 今日 (kyō) means today."
+        },
+        {
+          "text": "木曜日です",
+          "romanization": "mokuyōbi desu",
+          "meaning": "it's Thursday",
+          "note": "Every day ends in 曜日 (yōbi). Mon to Sun: getsu, ka, sui, moku, kin, do, nichi."
+        },
+        {
+          "text": "昨日、今日、明日",
+          "romanization": "kinō, kyō, ashita",
+          "meaning": "yesterday, today, tomorrow",
+          "note": "Learn these three as a set."
+        },
+        {
+          "text": "日曜日は開いていますか",
+          "romanization": "nichiyōbi wa aite imasu ka",
+          "meaning": "are you open on Sunday?",
+          "note": "開いています (aite imasu) means it is open."
+        },
+        {
+          "text": "月曜日は休みです",
+          "romanization": "getsuyōbi wa yasumi desu",
+          "meaning": "we're closed on Monday",
+          "note": "休み (yasumi) means a day off or closed."
+        },
+        {
+          "text": "明日は何時からですか",
+          "romanization": "ashita wa nanji kara desu ka",
+          "meaning": "what time do you open tomorrow?",
+          "note": "This reuses yesterday's 何時から (nanji kara)."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "すみません、明日は開いていますか。",
+          "romanization": "Sumimasen, ashita wa aite imasu ka.",
+          "meaning": "Excuse me, are you open tomorrow?",
+          "note": "You"
+        },
+        {
+          "text": "明日は金曜日ですね。はい、開いていますよ。",
+          "romanization": "Ashita wa kin'yōbi desu ne. Hai, aite imasu yo.",
+          "meaning": "Tomorrow is Friday, right? Yes, we're open.",
+          "note": "Shop staff. ね (ne) asks for gentle agreement."
+        },
+        {
+          "text": "何時からですか。",
+          "romanization": "Nanji kara desu ka.",
+          "meaning": "From what time?",
+          "note": "You"
+        },
+        {
+          "text": "10時からです。でも、月曜日は休みです。",
+          "romanization": "Jūji kara desu. Demo, getsuyōbi wa yasumi desu.",
+          "meaning": "From ten. But we're closed on Mondays.",
+          "note": "Shop staff. でも (demo) means but."
+        },
+        {
+          "text": "わかりました。ありがとうございます。",
+          "romanization": "Wakarimashita. Arigatō gozaimasu.",
+          "meaning": "I see. Thank you.",
+          "note": "You"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask \"What day is it today?\"",
+          "answer": "今日は何曜日ですか。(Kyō wa nan'yōbi desu ka.)"
+        },
+        {
+          "question": "How would you ask a shop \"Are you open on Sunday?\"",
+          "answer": "日曜日は開いていますか。(Nichiyōbi wa aite imasu ka.)",
+          "hint": "Sunday is nichiyōbi"
+        },
+        {
+          "question": "The staff says 火曜日は休みです。(Kayōbi wa yasumi desu.) What does it mean?",
+          "answer": "We're closed on Tuesday."
+        },
+        {
+          "question": "Ask what time they open tomorrow. You learned the end of this yesterday.",
+          "answer": "明日は何時からですか。(Ashita wa nanji kara desu ka.)"
+        }
+      ],
+      "say_aloud": "Say today and tomorrow out loud three times: 今日は木曜日です。明日は金曜日です。(Kyō wa mokuyōbi desu. Ashita wa kin'yōbi desu.)",
+      "resource": {
+        "title": "What Day of the Week is it in Japanese? (Lower Beginner, Lesson 12)",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/lower-beginner-12-what-day-of-the-week-is-it-in-japanese",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It teaches all seven days and the question 何曜日ですか. The hosts pause so you can repeat."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-03T02:54:22Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Eighth pack. After telling the time, it moves to days of the week: today, tomorrow, yesterday, and whether a place is open. It reuses sumimasen and yesterday's nanji kara desu ka. The listening link was found by search and opened in this run."
+}

@@ -70,6 +70,31 @@
       "choices": [
         "AI and formal proof with Lean"
       ]
+    },
+    {
+      "kind": "weekly",
+      "period": "2026-W50",
+      "ts": "1796267577.616199",
+      "options": [
+        {
+          "key": "1",
+          "topic": "Monitoring AI agents: chain-of-thought and action monitoring"
+        },
+        {
+          "key": "2",
+          "topic": "RL for LLM reasoning: score centering, self-distillation and learning from rollouts"
+        },
+        {
+          "key": "3",
+          "topic": "Looped transformers and parameter reuse"
+        },
+        {
+          "key": "4",
+          "topic": "Agent harnesses: the loop, tools and memory around a model"
+        }
+      ],
+      "status": "open",
+      "choices": []
     }
   ]
 }

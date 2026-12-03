@@ -689,7 +689,7 @@
  },
  "https://old.reddit.com/r/MachineLearning+LocalLLaMA+LocalLLM+computervision+LanguageTechnology+reinforcementlearning+deeplearning+StableDiffusion/top/.rss?t=week": {
   "checked": "2026-12-03",
-  "fails": 32,
+  "fails": 34,
   "name": "reddit papers",
   "status": "ParseError"
  },
@@ -946,7 +946,7 @@
  "https://www.reddit.com/r/MachineLearning+LocalLLaMA+LocalLLM+computervision+LanguageTechnology+reinforcementlearning+deeplearning+StableDiffusion/top/.rss?t=week": {
   "checked": "2026-12-03",
   "dead_since": "2026-11-26",
-  "fails": 10,
+  "fails": 12,
   "name": "reddit papers",
   "status": "404"
  },

@@ -1,0 +1,176 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-04",
+  "items": [
+    {
+      "id": "ru-2026-12-04-gpt-6-2-cyber",
+      "priority": "top",
+      "kind": "lab_announcement",
+      "title": "GPT-6.2 Cyber is announced for security work",
+      "what_happened": "A post on X announces GPT-6.2 Cyber, a model it says has new cybersecurity capabilities and uses tokens more efficiently. It also offers up to $25 million in AWS credits for essential-services security work.",
+      "why_it_matters": "Stronger cyber models change what safety evaluations and defences need to cover.",
+      "what_to_watch": "A model card and independent cyber evaluations.",
+      "source": {
+        "name": "X",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFbG1jOVAtdmFBbDFuQ19SdjJKZC11QTNoYWVyUDFvWnlUNTFUX0o4T2ZvVmpXRGFBNEZNR3NYVFFkUlVVWFNRZ3hUaERfcXhLRUpOSmxISVVsTEE?oc=5",
+        "type": "x_post"
+      },
+      "published": "2026-12-02",
+      "research_area": "AI security",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Seen only as a post excerpt. The capability claims are the developer's own.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-04-gemini-4-live",
+      "priority": "top",
+      "kind": "lab_announcement",
+      "title": "Google announces Gemini 4 Live and Live Translate",
+      "what_happened": "Google published a post introducing Gemini 4 Live and Gemini 4 Live Translate.",
+      "why_it_matters": "Live speech and translation are a demanding test for multimodal models.",
+      "what_to_watch": "Independent tests of delay, translation quality and less common languages.",
+      "source": {
+        "name": "Google blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-02",
+      "research_area": "Multimodal AI",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Only the headline was available in the fetched file.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-04-pictor-27b",
+      "priority": "more",
+      "kind": "new_method",
+      "title": "Pictor-27B makes images by writing code",
+      "what_happened": "A post on X presents Pictor-27B, a model post-trained from Qwen. Given a prompt, it writes JavaScript code to generate the image.",
+      "why_it_matters": "It tests whether open language models can be trained to draw through code.",
+      "what_to_watch": "A paper, released weights and comparisons with image models.",
+      "source": {
+        "name": "X",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3b0liRlQ0VlFiWFNvYjRNSVRVV3BYMUt4SW1PajVWc3lVR0pCU0hobW8wbDBkUGlUSDZaVkZNdXFPZ09aQjF6bXBWWWx2ZGdoU3BFNW5GSkZjZDhmX0swQ2xXakI?oc=5",
+        "type": "x_post"
+      },
+      "published": "2026-12-02",
+      "research_area": "Generative models",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Seen only as a post excerpt."
+    },
+    {
+      "id": "ru-2026-12-04-unlimited-svg",
+      "priority": "more",
+      "kind": "tool",
+      "title": "Baidu opens an image-to-vector model",
+      "what_happened": "TechNode reports that Baidu opened an image-to-vector model built on DeepSeek-OCR. Baidu's Unlimited-SVG is also trending on Hugging Face.",
+      "why_it_matters": "Turning pictures into editable vector code is useful for figures and design.",
+      "what_to_watch": "How well it handles complex figures.",
+      "source": {
+        "name": "TechNode",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVVgwNFN5QlVFemNQY3JndGVJSmhvMVl4cUZtWnZpMzgta005Zk5Xbkx1RVdpU2ZKS1RyeXZ3X24xR0p1NXAwQTVYQXFfWW5xU0s1ckRFQXVvT215MkEyZGFLT2xfMkJ0Y0tRNVJQRjNTVXRyT0xhT1pZc3MtbnBISllURkNKaWZLSlh6aGxrbG9SZw?oc=5",
+        "type": "news"
+      },
+      "published": "2026-12-02",
+      "research_area": "Multimodal AI",
+      "dimensions": [
+        "research"
+      ],
+      "additional_sources": [
+        {
+          "name": "Hugging Face model page",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "type": "other"
+        }
+      ]
+    },
+    {
+      "id": "ru-2026-12-04-qwen-audio-live",
+      "priority": "more",
+      "kind": "lab_announcement",
+      "title": "Qwen releases a full-duplex voice model",
+      "what_happened": "MarkTechPost reports Qwen-Audio-3.1-Live, a voice model that can keep talking while agents work.",
+      "why_it_matters": "Speaking and acting at once is a hard problem for voice agents.",
+      "what_to_watch": "Official details and tests on interruptions and task success.",
+      "source": {
+        "name": "MarkTechPost",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5",
+        "type": "news"
+      },
+      "published": "2026-12-02",
+      "research_area": "Agents",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Based on a news headline."
+    },
+    {
+      "id": "ru-2026-12-04-voice-code-bench",
+      "priority": "more",
+      "kind": "benchmark",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "what_happened": "Hugging Face announced that Voice Code Bench has joined its Open ASR Leaderboard for speech recognition.",
+      "why_it_matters": "A shared leaderboard makes speech models easier to compare on one more kind of task.",
+      "what_to_watch": "What the benchmark measures and how model rankings differ on it.",
+      "source": {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/voice-code-bench",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-02",
+      "research_area": "Evaluation",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Only the headline was available."
+    },
+    {
+      "id": "ru-2026-12-04-nemotron-computer-use",
+      "priority": "more",
+      "kind": "resource",
+      "title": "NVIDIA guide to post-training a computer-use agent",
+      "what_happened": "NVIDIA shows how to train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behaviour changes.",
+      "why_it_matters": "Checking what changed after training is a useful habit for agent research.",
+      "what_to_watch": "Whether gains carry over to workflows it was not trained on.",
+      "source": {
+        "name": "NVIDIA Technical Blog",
+        "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+        "type": "lab_blog"
+      },
+      "published": "2026-11-30",
+      "research_area": "Agents",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-04-seed-tts-3",
+      "priority": "more",
+      "kind": "new_result",
+      "title": "ByteDance voice model tops a speech arena",
+      "what_happened": "Artificial Analysis says Seed TTS 3.0 now ranks first in its Controlled Voice Arena.",
+      "why_it_matters": "Arena rankings are one outside view of how speech models compare.",
+      "what_to_watch": "Whether the ranking holds with more votes.",
+      "source": {
+        "name": "X",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xYmVzc3VHMWRQRXBveW5XMG01bzdKRnczVzBOajVlQ1AydVVfMzhhQ1pZZE5UVVF2M1Z4UXRON3pEdWdVeFBqT3lSTTBnbUpJZG5URjZDQjgwLTZEc2JkT3pmV0Z6SVU?oc=5",
+        "type": "x_post"
+      },
+      "published": "2026-12-02",
+      "research_area": "Generative models",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "An arena ranking seen only as a post excerpt."
+    }
+  ],
+  "generated_at": "2026-12-04T03:05:09Z",
+  "generator": "claude-scheduled-task",
+  "notes": "No newer fetch was available, so this uses the files fetched for 2026-12-03, mostly leftovers from 2 December and earlier. No X or LinkedIn web searches this run. X items come from the fetched file. No new podcast episodes in the date window. Failed sources: LangChain Blog, EleutherAI Blog, two Reddit feeds and The Gradient Podcast."
+}

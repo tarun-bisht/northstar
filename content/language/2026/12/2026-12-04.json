@@ -1,0 +1,114 @@
+{
+  "schema": "language",
+  "date": "2026-12-04",
+  "items": [
+    {
+      "id": "lang-2026-12-04",
+      "language": "japanese",
+      "title": "It's cold, isn't it?",
+      "theme": "small talk: the weather, cold, hot, nice weather, and agreeing with someone",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "今日は寒いですね",
+          "romanization": "kyō wa samui desu ne",
+          "meaning": "it's cold today, isn't it?",
+          "note": "寒い (samui) means cold. ね (ne) at the end invites the other person to agree."
+        },
+        {
+          "text": "いい天気ですね",
+          "romanization": "ii tenki desu ne",
+          "meaning": "nice weather, isn't it?",
+          "note": "天気 (tenki) means weather. いい (ii) means good."
+        },
+        {
+          "text": "暑いですね",
+          "romanization": "atsui desu ne",
+          "meaning": "it's hot, isn't it?",
+          "note": "暑い (atsui) means hot weather. You can drop 今日は (kyō wa) in casual small talk."
+        },
+        {
+          "text": "そうですね",
+          "romanization": "sō desu ne",
+          "meaning": "it really is, isn't it?",
+          "note": "The easiest reply in small talk. It shows you agree."
+        },
+        {
+          "text": "明日は雨ですか",
+          "romanization": "ashita wa ame desu ka",
+          "meaning": "will it rain tomorrow?",
+          "note": "雨 (ame) means rain. This reuses yesterday's 明日は (ashita wa)."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "おはようございます。今日は寒いですね。",
+          "romanization": "Ohayō gozaimasu. Kyō wa samui desu ne.",
+          "meaning": "Good morning. It's cold today, isn't it?",
+          "note": "Neighbour"
+        },
+        {
+          "text": "そうですね。寒いですね。",
+          "romanization": "Sō desu ne. Samui desu ne.",
+          "meaning": "It really is. It's cold.",
+          "note": "You. Repeating their word is a natural, friendly reply."
+        },
+        {
+          "text": "でも、いい天気ですね。",
+          "romanization": "Demo, ii tenki desu ne.",
+          "meaning": "But it's nice weather, isn't it?",
+          "note": "Neighbour. でも (demo) means but."
+        },
+        {
+          "text": "はい。明日は雨ですか。",
+          "romanization": "Hai. Ashita wa ame desu ka.",
+          "meaning": "Yes. Will it rain tomorrow?",
+          "note": "You"
+        },
+        {
+          "text": "はい、明日は雨ですよ。",
+          "romanization": "Hai, ashita wa ame desu yo.",
+          "meaning": "Yes, it will rain tomorrow.",
+          "note": "Neighbour. よ (yo) means they are telling you something new."
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you say \"It's cold today, isn't it?\"",
+          "answer": "今日は寒いですね。(Kyō wa samui desu ne.)"
+        },
+        {
+          "question": "Someone says いい天気ですね。(Ii tenki desu ne.) How do you agree?",
+          "answer": "そうですね。(Sō desu ne.)",
+          "hint": "It starts with sō"
+        },
+        {
+          "question": "What does 暑いですね (atsui desu ne) mean?",
+          "answer": "It's hot, isn't it?"
+        },
+        {
+          "question": "Ask if it will rain tomorrow.",
+          "answer": "明日は雨ですか。(Ashita wa ame desu ka.)",
+          "hint": "Rain is ame"
+        }
+      ],
+      "say_aloud": "Say the opener and the reply out loud three times: 今日は寒いですね。そうですね。(Kyō wa samui desu ne. Sō desu ne.)",
+      "resource": {
+        "title": "How to Give an Opinion About the Weather (Can-Do Japanese, Lesson 14)",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/listen-learn-speak-audio-can-do-japanese-14-how-to-give-an-opinion-about-the-weather",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It teaches samui desu ne, ii tenki desu ne and the reply sō desu ne. Some extras need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-04T03:16:56Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Ninth pack. After days of the week, it moves into real small talk about the weather, a natural opener in December. It reuses ohayō gozaimasu, demo and ashita wa. The listening link was found by search and opened in this run."
+}

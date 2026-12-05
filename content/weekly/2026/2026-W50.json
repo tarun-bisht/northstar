@@ -1,0 +1,1073 @@
+{
+  "schema": "weekly",
+  "week": "2026-W50",
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-13",
+  "generated_at": "2026-12-05T01:23:22Z",
+  "generator": "claude-weekly",
+  "load": "normal",
+  "intro": "The delta rule in linear attention leads the week, with a matching maths question and a hunt for confounds in looped models. Then Ozu's Tokyo Story, Gould playing Bach twice, and a slime mould that designs railways. Pick anything, or nothing.",
+  "reflection_prompt": "Optional: which item this week made you curious enough to look further?",
+  "notes": "No reply to the W50 poll, so New in AI picks from the week's trending papers: Stable Gated DeltaNet-2 for the delta rule, and LoopTitan for the experiment-design exercise. The Penney's game question builds on last week's HH versus HT. Both LoopTitan and Stable Gated DeltaNet-2 come from the candidate files.",
+  "items": [
+    {
+      "id": "w-2026-W50-delta-rule-linear-attention",
+      "origin": "system",
+      "status": "suggested",
+      "title": "New in AI: the delta rule in linear attention, and why its memory can blow up",
+      "category": "ai_study",
+      "section": "research_reading",
+      "dimensions": [
+        "research"
+      ],
+      "tier": "established",
+      "mode": "learn",
+      "topic": "linear attention and recurrent state stability",
+      "time_estimate": "few_hours",
+      "description": "Linear attention keeps a fixed-size memory matrix instead of a growing KV cache. The delta rule decides how that memory is edited: erase what the key currently points to, then write the new value. Gated DeltaNet is now used in real models, and this week's trending Stable Gated DeltaNet-2 paper shows how a small asymmetry in erasing makes the state grow without bound.",
+      "why": "Long-context efficiency is moving to recurrent and hybrid models. Knowing how their memory update works, and how it fails, lets you read this whole family of papers quickly.",
+      "explain": {
+        "what": "A recurrent memory S that maps keys to values. Each token updates S with S = S(I - beta k kT) + beta v kT. The first part erases the old value stored under key k. The second part writes the new value v.",
+        "why": "Plain linear attention only adds to memory, so old entries pile up and interfere. The delta rule overwrites instead, which makes retrieval much sharper at the same state size.",
+        "how": "The update is one step of online gradient descent on the loss ||S k - v||^2 with step size beta. Gating adds a decay alpha that forgets everything a little each step. Training is made fast with a chunked parallel form built on products of Householder-like matrices.",
+        "components": [
+          "a fixed-size state matrix S",
+          "keys, values and queries per token",
+          "a write strength beta",
+          "a decay gate alpha (Gated DeltaNet)",
+          "a chunkwise parallel algorithm for training"
+        ],
+        "limitations": "A fixed-size state can hold only so much. Recall-heavy tasks still favour full attention, which is why many models mix the two. Stable Gated DeltaNet-2 reports that when the erase direction and the read direction differ, the erase matrix is non-normal and can grow the state exponentially in long-context training.",
+        "research_relevance": "Links efficient inference, learning dynamics and stability. A good question to carry: which state updates are provably non-expansive, and what expressiveness do they give up?"
+      },
+      "steps": [
+        "Read sections 1 to 3 of Linear Transformers Are Secretly Fast Weight Programmers. Note how linear attention becomes a fast weight memory",
+        "Skim the DeltaNet talk slides for the picture of the update and the chunkwise trick",
+        "Read the Gated DeltaNet abstract and method. Write one line on what the gate adds",
+        "Read the Stable Gated DeltaNet-2 abstract. Explain in two sentences why a non-normal erase matrix can grow the state",
+        "In NumPy, write 20 random key-value pairs into a 16-dimensional state with plain linear attention (S += v kT) and with the delta rule. Query each key and compare the retrieval error"
+      ],
+      "resources": [
+        {
+          "title": "Linear Transformers Are Secretly Fast Weight Programmers",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2102.11174v3",
+          "creator": "Imanol Schlag, Kazuki Irie, Jürgen Schmidhuber",
+          "year": 2021
+        },
+        {
+          "title": "Parallelizing Linear Transformers with the Delta Rule over Sequence Length",
+          "type": "paper",
+          "url": "https://arxiv.org/html/2406.06484v6",
+          "creator": "Songlin Yang et al.",
+          "year": 2024
+        },
+        {
+          "title": "DeltaNet talk slides",
+          "type": "lecture",
+          "url": "https://sustcsonglin.github.io/assets/pdf/deltanet_talk_slides.pdf",
+          "creator": "Songlin Yang"
+        },
+        {
+          "title": "DeltaNet Explained (Part II)",
+          "type": "blog",
+          "url": "https://sustcsonglin.github.io/blog/2024/deltanet-2",
+          "creator": "Songlin Yang",
+          "year": 2024
+        },
+        {
+          "title": "Gated Delta Networks: Improving Mamba2 with Delta Rule",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2412.06464",
+          "creator": "Songlin Yang, Jan Kautz, Ali Hatamizadeh",
+          "year": 2024
+        },
+        {
+          "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2611.34051",
+          "year": 2026,
+          "note": "trending this week"
+        }
+      ],
+      "then": "Explain to a friend why overwriting beats adding when memory is small."
+    },
+    {
+      "id": "w-2026-W50-looped-moe-confounds",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Find the confound: what does a looped model's gain really come from?",
+      "category": "research_fundamentals",
+      "section": "research_practice",
+      "dimensions": [
+        "research"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "experiment design and ablations",
+      "time_estimate": "1-2h",
+      "difficulty": "medium",
+      "description": "An experiment-design exercise. Imagine a paper that says: our looped mixture-of-experts reuses layers across depth and beats a standard MoE at matched parameters, FLOPs and KV cache. Before reading anything, list what else changed and design the controls that would isolate parameter reuse. Then compare your plan with LoopTitan, a trending paper that ran exactly this test.",
+      "why": "Matched budgets can still hide confounds. Spotting them before you read the answer is the core skill of reviewing and of designing your own ablations.",
+      "steps": [
+        "Write the claim in one sentence. What is the single variable it says matters?",
+        "List every other difference a looped model brings: depth, width, number of experts per layer, residual scaling, learning rate tuning, training tokens",
+        "Design two or three control models that match all of these but do not reuse parameters. Say what result would support the claim and what would refute it",
+        "Read the LoopTitan abstract and results. Which of your confounds did they control? Did they find any you missed?",
+        "Read the section of Troubling Trends on failing to identify the sources of gains"
+      ],
+      "hints": [
+        "Reusing a layer makes the network deeper at the same parameter count. Is there another way to get that depth?",
+        "At a fixed parameter budget, an MoE can trade experts for layers: more layers, fewer experts in each.",
+        "A fair control is a non-looped MoE with the same depth and shape, not the original shallower one."
+      ],
+      "solution_available_on_request": true,
+      "resources": [
+        {
+          "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2611.34821",
+          "year": 2026,
+          "note": "trending this week, read after your own plan"
+        },
+        {
+          "title": "Universal Transformers",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/1807.03819v3",
+          "creator": "Mostafa Dehghani et al.",
+          "year": 2018,
+          "note": "the classic looped transformer"
+        },
+        {
+          "title": "Troubling Trends in Machine Learning Scholarship",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/1807.03341v2",
+          "creator": "Zachary Lipton and Jacob Steinhardt",
+          "year": 2018,
+          "chapters": "section on failure to identify the sources of empirical gains"
+        }
+      ],
+      "then": "Use the same checklist on the next architecture paper you read."
+    },
+    {
+      "id": "w-2026-W50-householder-reflections",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Householder reflections: the matrix inside every delta-rule update",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "subject": "maths",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "established",
+      "mode": "learn",
+      "topic": "linear algebra: reflections and projections",
+      "time_estimate": "1-2h",
+      "description": "A Householder matrix H = I - 2vvT reflects every vector across the plane orthogonal to v. Change the 2 to any beta and you get the family I - beta kkT. At beta = 1 it erases the k direction. At beta = 2 it flips it. This is the erase step in DeltaNet, and also the workhorse behind the QR decomposition.",
+      "why": "One small matrix family explains why some recurrent updates are stable and others are not. It pairs with this week's New in AI item.",
+      "steps": [
+        "Read the definition and the geometric picture of a Householder reflection",
+        "Show that H is symmetric and orthogonal, and that its eigenvalues are -1 once and 1 for all other directions",
+        "Work out the eigenvalues of I - beta kkT for a unit vector k and any beta",
+        "Read how Householder reflections build a QR decomposition, one column at a time"
+      ],
+      "resources": [
+        {
+          "title": "Householder transformation",
+          "type": "article",
+          "url": "https://en.wikipedia.org/wiki/Householder_transformation",
+          "creator": "Wikipedia"
+        },
+        {
+          "title": "Advanced Linear Algebra: Foundations to Frontiers, Householder transformation",
+          "type": "course",
+          "url": "https://www.cs.utexas.edu/%7Eflame/laff/alaff/chapter03-householder-transformation.html",
+          "creator": "Robert van de Geijn and Margaret Myers, UT Austin"
+        },
+        {
+          "title": "Numerical Linear Algebra",
+          "type": "book",
+          "creator": "Lloyd N. Trefethen and David Bau",
+          "chapters": "Lecture 10, Householder triangularization"
+        }
+      ],
+      "then": "Draw what H does to a square in 2D, then show it to someone in one minute."
+    },
+    {
+      "id": "w-2026-W50-noether-theorem",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Noether's theorem: every symmetry hides a conservation law",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "subject": "physics",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "growth",
+      "mode": "learn",
+      "topic": "symmetry and conservation laws",
+      "time_estimate": "1-2h",
+      "description": "In 1918 Emmy Noether proved that each continuous symmetry of a physical system gives a conserved quantity. Laws that do not change over time give conservation of energy. Laws that are the same everywhere give conservation of momentum. Laws that look the same in every direction give conservation of angular momentum.",
+      "why": "It is one of the deepest ideas in physics, and the same thinking now drives equivariant and symmetry-aware neural networks.",
+      "steps": [
+        "Read the Quanta article for the story and the big picture",
+        "Read John Baez's short note to see the theorem in a few lines",
+        "Read Feynman Vol. I Ch. 52 on symmetry in physical laws",
+        "Pick one conservation law and say which symmetry it comes from, without notes"
+      ],
+      "resources": [
+        {
+          "title": "How Noether's Theorem Revolutionized Physics",
+          "type": "article",
+          "url": "https://www.quantamagazine.org/how-noethers-theorem-revolutionized-physics-20250207/",
+          "creator": "Quanta Magazine",
+          "year": 2025
+        },
+        {
+          "title": "Noether's Theorem in a Nutshell",
+          "type": "article",
+          "url": "https://math.ucr.edu/home/baez/noether.html",
+          "creator": "John Baez"
+        },
+        {
+          "title": "The Feynman Lectures on Physics, Vol. I",
+          "type": "book",
+          "creator": "Richard Feynman",
+          "chapters": "Ch. 52, Symmetry in Physical Laws"
+        }
+      ],
+      "then": "Try the central-force question in this week's set: it is Noether in one line."
+    },
+    {
+      "id": "w-2026-W50-clonal-selection",
+      "origin": "system",
+      "status": "suggested",
+      "title": "How your immune system learns: clonal selection in a few days",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "subject": "biology",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "tier": "exploration",
+      "mode": "learn",
+      "topic": "immunology: clonal selection and affinity maturation",
+      "time_estimate": "30-60m",
+      "description": "Your body makes billions of B cells, each with a randomly assembled antibody. When a germ arrives, the few cells that happen to bind it are selected and copy themselves. Their antibody genes then mutate fast, and the copies that bind better win. Within days the body has evolved a precise weapon. Macfarlane Burnet proposed the theory in 1957.",
+      "why": "It is evolution by variation and selection running inside you on a timescale of days, and a beautiful example of a generate-and-select search.",
+      "steps": [
+        "Read the overview of clonal selection: random variety, selection, expansion",
+        "Read about somatic hypermutation and affinity maturation in germinal centres",
+        "Read the opening of the artificial immune systems tutorial to see how computer scientists borrowed the idea",
+        "Explain why a vaccine booster can give a better antibody than the first shot"
+      ],
+      "resources": [
+        {
+          "title": "Clonal selection",
+          "type": "article",
+          "url": "https://en.wikipedia.org/wiki/Clonal_selection",
+          "creator": "Wikipedia"
+        },
+        {
+          "title": "Artificial Immune Systems Tutorial",
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/0803.3912"
+        },
+        {
+          "title": "Immune: A Journey into the Mysterious System That Keeps You Alive",
+          "type": "book",
+          "creator": "Philipp Dettmer",
+          "year": 2021,
+          "chapters": "the chapters on B cells and antibodies"
+        }
+      ],
+      "cross_domain": {
+        "fields": [
+          "immunology",
+          "machine learning"
+        ],
+        "connection": "Clonal selection is a search algorithm: generate random candidates, keep the ones that score well, mutate them and repeat. It is the same loop as evolutionary search, and it inspired a family of optimisation methods."
+      }
+    },
+    {
+      "id": "w-2026-W50-comparative-advantage",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Comparative advantage: Ricardo's difficult idea",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "subject": "economics",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "tier": "exploration",
+      "mode": "learn",
+      "topic": "trade theory",
+      "time_estimate": "30-60m",
+      "description": "In 1817 David Ricardo showed that two countries gain from trade even if one is better at making everything. What matters is what each gives up to make something, its opportunity cost. Paul Krugman called it the idea that is simple, true and widely misunderstood.",
+      "why": "Trade, tariffs and supply chains are in the news constantly. This is the one model you need to read those stories with a clear head.",
+      "steps": [
+        "Read Krugman's essay Ricardo's Difficult Idea",
+        "Work Ricardo's own example: England and Portugal, cloth and wine, with made-up hours per unit",
+        "Read the VoxEU column on Ricardo at 200 for what the model gets right and what it leaves out",
+        "Think of one case where the gains from trade are real but not shared evenly"
+      ],
+      "resources": [
+        {
+          "title": "Ricardo's Difficult Idea",
+          "type": "article",
+          "url": "https://web.mit.edu/krugman/www/ricardo.htm",
+          "creator": "Paul Krugman",
+          "year": 1996
+        },
+        {
+          "title": "Ricardo and comparative advantage at 200",
+          "type": "article",
+          "url": "https://cepr.org/voxeu/columns/ricardo-and-comparative-advantage-200",
+          "creator": "VoxEU, CEPR",
+          "year": 2017
+        }
+      ],
+      "then": "Explain comparative advantage with two friends who split cooking and cleaning."
+    },
+    {
+      "id": "w-2026-W50-indian-monsoon",
+      "origin": "system",
+      "status": "suggested",
+      "title": "The Indian monsoon: how one weather system shapes a subcontinent",
+      "category": "world_understanding",
+      "section": "knowledge",
+      "subject": "world",
+      "dimensions": [
+        "world",
+        "knowledge"
+      ],
+      "tier": "exploration",
+      "mode": "learn",
+      "topic": "the monsoon and South Asia",
+      "time_estimate": "30-60m",
+      "description": "In summer the land heats faster than the sea, low pressure forms over the subcontinent, and moist winds from the Indian Ocean rush in. The southwest monsoon brings most of India's yearly rain between June and September. Right now it is the turn of the northeast monsoon, which brings rain to Tamil Nadu and Sri Lanka from October to December.",
+      "why": "Farms, food prices, water, power and even interest rates in South Asia move with the monsoon. Knowing how it works makes a lot of news make sense.",
+      "steps": [
+        "Read the Met Office explainer on what monsoons are",
+        "Read the Mongabay explainer on how the Indian monsoon develops, including the role of the Tibetan Plateau",
+        "Read the Penn State page on monsoons as giant sea breezes",
+        "Look up why a weak monsoon year shows up in food inflation a few months later"
+      ],
+      "resources": [
+        {
+          "title": "Met Office explains: What are monsoons?",
+          "type": "article",
+          "url": "https://www.metoffice.gov.uk/blog/2025/met-office-explains-what-are-monsoons",
+          "creator": "Met Office",
+          "year": 2025
+        },
+        {
+          "title": "Explainer: How does the Indian monsoon develop?",
+          "type": "article",
+          "url": "https://india.mongabay.com/2022/05/explainer-how-does-the-indian-monsoon-develop/",
+          "creator": "Mongabay India",
+          "year": 2022
+        },
+        {
+          "title": "Monsoons: Giant Sea / Land Breezes",
+          "type": "course",
+          "url": "https://courses.ems.psu.edu/meteo3/node/2271",
+          "creator": "Penn State, METEO 3"
+        },
+        {
+          "title": "Unruly Waters: How Rains, Rivers, Coasts, and Seas Have Shaped Asia's History",
+          "type": "book",
+          "creator": "Sunil Amrith",
+          "year": 2018,
+          "chapters": "introduction and chapter 1"
+        }
+      ]
+    },
+    {
+      "id": "w-2026-W50-cosmic-distance-ladder",
+      "origin": "system",
+      "status": "suggested",
+      "title": "The cosmic distance ladder: how we measure the universe with a ruler of reasoning",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "subject": "astronomy",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "tier": "exploration",
+      "mode": "learn",
+      "topic": "astronomical distance measurement",
+      "time_estimate": "1-2h",
+      "description": "Nobody has a tape measure to the stars. Instead each rung uses the one below: the size of the Earth from shadows, the Moon and Sun from geometry, nearby stars from parallax, far stars from Cepheid variables, and distant galaxies from supernovae. Terence Tao's popular lecture walks up the whole ladder with high school maths.",
+      "why": "It is a masterclass in chaining evidence, with each step's error passing to the next. The current Hubble tension lives on the top rungs.",
+      "steps": [
+        "Watch or read Terence Tao's Cosmic Distance Ladder lecture",
+        "Redo Eratosthenes' Earth measurement with his numbers",
+        "Read how Henrietta Leavitt's period and brightness law for Cepheids turned stars into standard candles",
+        "Note which rung you trust least, and why"
+      ],
+      "resources": [
+        {
+          "title": "The Cosmic Distance Ladder, 2010 AMS Einstein Lecture",
+          "type": "lecture",
+          "url": "https://ams.org/meetings/lectures/einstein-2010",
+          "creator": "Terence Tao",
+          "year": 2010
+        },
+        {
+          "title": "The Cosmic Distance Ladder (slides)",
+          "type": "lecture",
+          "url": "https://www.slideshare.net/slideshow/cosmic-distance-ladder/4732465",
+          "creator": "Terence Tao"
+        }
+      ],
+      "then": "Explain parallax to someone using your thumb at arm's length."
+    },
+    {
+      "id": "w-2026-W50-cognitive-dissonance",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Cognitive dissonance: what happened when the prophecy failed",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "subject": "psychology",
+      "dimensions": [
+        "knowledge",
+        "people"
+      ],
+      "tier": "growth",
+      "mode": "learn",
+      "topic": "cognitive dissonance and belief",
+      "time_estimate": "30-60m",
+      "description": "In 1954 a small group believed a flood would end the world on 21 December. Leon Festinger and colleagues joined them to watch. When nothing happened, several members did not give up the belief. They started recruiting harder. Festinger's theory says that when actions and beliefs clash, people often change the belief that is cheapest to change.",
+      "why": "It helps explain why smart people double down, including in research, and how to make it easier for someone to change their mind.",
+      "steps": [
+        "Read the Britannica entry on Festinger and cognitive dissonance",
+        "Read the summary of When Prophecy Fails and its conditions for doubling down",
+        "Read about the 1959 one-dollar versus twenty-dollar experiment",
+        "Think of one time you defended a choice harder because it cost you something"
+      ],
+      "resources": [
+        {
+          "title": "Cognitive dissonance (Leon Festinger)",
+          "type": "article",
+          "url": "https://www.britannica.com/biography/Leon-Festinger/Cognitive-dissonance",
+          "creator": "Encyclopaedia Britannica"
+        },
+        {
+          "title": "When Prophecy Fails",
+          "type": "article",
+          "url": "https://Www.wikipedia.org/wiki/When_Prophecy_Fails",
+          "creator": "Wikipedia"
+        },
+        {
+          "title": "Mistakes Were Made (But Not by Me)",
+          "type": "book",
+          "creator": "Carol Tavris and Elliot Aronson",
+          "year": 2007,
+          "chapters": "Ch. 1"
+        }
+      ],
+      "then": "Next time you disagree with someone, offer them a way to change their mind without losing face."
+    },
+    {
+      "id": "w-2026-W50-q-penney-game",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Penney's game: you pick HHT, I pick THH. Who wins?",
+      "category": "question",
+      "section": "questions",
+      "subject": "probability",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "pattern races in coin tosses",
+      "time_estimate": "10-30m",
+      "difficulty": "easy",
+      "description": "We toss a fair coin until either HHT or THH appears. You win if HHT comes first, I win if THH comes first. Is this a fair bet? If not, what is your chance of winning? Last week's HH versus HT question was the warm-up.",
+      "why": "Races between patterns are not about which pattern is rarer. They train you to look at how one pattern can sit inside another.",
+      "hints": [
+        "Think about the first two tosses. In which case can THH never beat you?",
+        "Suppose the first two tosses are not HH. Look at the first time HH ever appears. What must come right before it?",
+        "If a T comes just before that first HH, which pattern has already appeared?"
+      ],
+      "solution": "THH wins with probability 3/4. If the first two tosses are HH, then HHT must win, because the run of heads continues until the first T, which completes HHT. That happens with probability 1/4. In every other case, the first HH is preceded by a T, so THH is completed at that moment, before any HHT. So you win only 1 time in 4.",
+      "source": "Walter Penney, 1969",
+      "source_url": "https://en.wikipedia.org/wiki/Penney%27s_game"
+    },
+    {
+      "id": "w-2026-W50-q-delta-erase-eigen",
+      "origin": "system",
+      "status": "suggested",
+      "title": "When does an erase step shrink memory, and when can it grow it?",
+      "category": "question",
+      "section": "questions",
+      "subject": "maths",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "eigenvalues and non-normal matrices",
+      "time_estimate": "10-30m",
+      "difficulty": "medium",
+      "description": "Let k be a unit vector in R^n and M = I - beta kkT. (a) Find the eigenvalues of M. (b) For which beta does M never increase the length of a vector? (c) Now take M = I - abT with a not equal to b. Show that its eigenvalues can all be at most 1 while M still stretches some vector a lot.",
+      "why": "This is the exact maths behind this week's New in AI item, and a first look at why eigenvalues alone do not tell you whether a system is stable.",
+      "hints": [
+        "For (a), test M on k itself and on any vector orthogonal to k.",
+        "A symmetric matrix never stretches a vector more than its largest absolute eigenvalue.",
+        "For (c), try n = 2, a = (1, 0) and b = (1, c), and write M out."
+      ],
+      "solution": "(a) Mk = (1 - beta)k, and Mx = x for any x orthogonal to k. So the eigenvalues are 1 - beta once and 1 for the rest. (b) M is symmetric, so its norm is the largest absolute eigenvalue. M never stretches when |1 - beta| <= 1, that is 0 <= beta <= 2. At beta = 1 it erases k, at beta = 2 it reflects. (c) With a = (1, 0) and b = (1, c), M = [[0, -c], [0, 1]]. The eigenvalues are 0 and 1, yet M sends (0, 1) to (-c, 1), which is long when c is large. Such a matrix is non-normal. Products of many different non-normal matrices can grow without bound, which is the failure Stable Gated DeltaNet-2 describes."
+    },
+    {
+      "id": "w-2026-W50-q-escape-velocity",
+      "origin": "system",
+      "status": "suggested",
+      "title": "How fast must you throw a ball to leave the Earth for good?",
+      "category": "question",
+      "section": "questions",
+      "subject": "physics",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "growth",
+      "mode": "practise",
+      "topic": "energy conservation and gravity",
+      "time_estimate": "10-30m",
+      "difficulty": "easy",
+      "description": "Ignore air. Find the smallest launch speed from the Earth's surface that lets an object escape to infinity. Use GM = 3.99 x 10^14 m^3/s^2 for the Earth and R = 6.37 x 10^6 m. Then do the same for the Moon, with GM = 4.90 x 10^12 m^3/s^2 and R = 1.74 x 10^6 m.",
+      "why": "A two-line energy argument gives a number every space mission depends on. It also shows why the Moon could not hold an atmosphere.",
+      "hints": [
+        "Use energy, not forces. What is the total energy of an object that just barely reaches infinity?",
+        "Kinetic energy is mv^2/2 and gravitational potential energy is -GMm/r.",
+        "Set the total energy at the surface to zero and solve for v."
+      ],
+      "solution": "Barely escaping means the speed reaches zero at infinity, so the total energy is zero. Then mv^2/2 - GMm/R = 0, so v = sqrt(2GM/R). For the Earth: 2 x 3.99e14 / 6.37e6 is about 1.25e8, and the square root is about 11,200 m/s, or 11.2 km/s. For the Moon: about 2.4 km/s. The mass m cancels, so a feather and a rocket need the same speed."
+    },
+    {
+      "id": "w-2026-W50-q-central-force-areas",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Why does a planet sweep out equal areas in equal times?",
+      "category": "question",
+      "section": "questions",
+      "subject": "physics",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "growth",
+      "mode": "practise",
+      "topic": "angular momentum and central forces",
+      "time_estimate": "10-30m",
+      "difficulty": "easy",
+      "description": "A planet moves under a force that always points straight at the Sun. Show that its angular momentum L = r x mv stays constant. Then show that this means the line from the Sun to the planet sweeps out equal areas in equal times, which is Kepler's second law.",
+      "why": "It is Noether's theorem in its simplest form: a force with no preferred direction around the Sun conserves angular momentum.",
+      "hints": [
+        "Differentiate L = r x p with respect to time. What is dr/dt x p?",
+        "The torque is r x F. What is the cross product of two parallel vectors?",
+        "In a short time dt the planet sweeps a thin triangle with sides r and v dt. What is its area?"
+      ],
+      "solution": "dL/dt = (dr/dt x mv) + (r x F). The first term is v x mv = 0. The second is zero because F is parallel to r. So L is constant. In time dt the swept triangle has area |r x v dt| / 2, so dA/dt = |L| / (2m), which is constant. Equal areas in equal times.",
+      "source": "Kepler's second law, standard mechanics"
+    },
+    {
+      "id": "w-2026-W50-antikythera-mechanism",
+      "origin": "system",
+      "status": "suggested",
+      "title": "The Antikythera mechanism: a 2,000-year-old computer from a shipwreck",
+      "category": "talking_point",
+      "section": "curiosities",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "tier": "exploration",
+      "mode": "reflect",
+      "topic": "ancient technology",
+      "time_estimate": "10-30m",
+      "description": "In 1901 sponge divers found lumps of corroded bronze in a Roman-era wreck off the Greek island of Antikythera. Inside were dozens of precise gears. It turned out to be a hand-cranked calculator that showed the positions of the Sun and Moon, the phase of the Moon and eclipse dates. In 2021 a UCL team published a full reconstruction of its front display of the planets.",
+      "why": "Nothing this complex survives again for over a thousand years. It is a great opener about lost knowledge and the history of computing.",
+      "steps": [
+        "Read the UCL news story on the 2021 reconstruction",
+        "Look at the gear diagrams in the Scientific Reports paper"
+      ],
+      "resources": [
+        {
+          "title": "Experts recreate a mechanical Cosmos for the world's first computer",
+          "type": "article",
+          "url": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+          "creator": "UCL",
+          "year": 2021
+        },
+        {
+          "title": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism",
+          "type": "paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085",
+          "creator": "Tony Freeth et al., Scientific Reports",
+          "year": 2021
+        }
+      ],
+      "then": "Discuss: what other technologies might have been invented and then forgotten?"
+    },
+    {
+      "id": "w-2026-W50-kola-superdeep-borehole",
+      "origin": "system",
+      "status": "suggested",
+      "title": "The deepest hole ever dug, and why it stopped at 12 km",
+      "category": "talking_point",
+      "section": "curiosities",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "tier": "exploration",
+      "mode": "reflect",
+      "topic": "earth science",
+      "time_estimate": "10-30m",
+      "description": "From 1970 Soviet scientists drilled into the Kola Peninsula to see how far they could go. By 1989 they reached 12,262 metres, still the deepest hole people have made, yet only a third of the way through the continental crust. The rock was hotter than predicted, about 180 °C, and began to behave almost like plastic. They also found water deep down, where nobody expected it.",
+      "why": "We have sent probes past Pluto but have barely scratched the planet under our feet. It is a fine story about predictions meeting reality.",
+      "steps": [
+        "Read the overview of the project and what it found",
+        "Read the Damn Interesting long read for the human side"
+      ],
+      "resources": [
+        {
+          "title": "Kola Superdeep Borehole",
+          "type": "article",
+          "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+          "creator": "Wikipedia"
+        },
+        {
+          "title": "The Deepest Hole",
+          "type": "article",
+          "url": "https://www.damninteresting.com/the-deepest-hole/",
+          "creator": "Damn Interesting"
+        },
+        {
+          "title": "Kola Superdeep Borehole",
+          "type": "place",
+          "url": "https://www.atlasobscura.com/places/kola-superdeep-borehole",
+          "creator": "Atlas Obscura"
+        }
+      ],
+      "then": "Discuss: why is it easier to reach space than the Earth's mantle?"
+    },
+    {
+      "id": "w-2026-W50-tokyo-story",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Tokyo Story (1953): Ozu and the quiet passing of time",
+      "category": "culture",
+      "section": "culture",
+      "dimensions": [
+        "culture",
+        "people"
+      ],
+      "tier": "exploration",
+      "mode": "experience",
+      "topic": "Japanese cinema",
+      "time_estimate": "few_hours",
+      "description": "An elderly couple travel to Tokyo to visit their grown children, who are too busy to spend time with them. Only their widowed daughter-in-law, Noriko, played by Setsuko Hara, treats them with real warmth. Ozu keeps the camera low and still, and lets empty rooms and passing trains carry the feeling. Many directors voted it the greatest film ever made in the 2012 Sight and Sound poll.",
+      "why": "A film about family, ageing and attention that grows on you for days. It is also a gentle window into everyday Japanese life and manners.",
+      "steps": [
+        "Read the BFI anatomy of the film after watching, not before, as it gives away the plot",
+        "While watching, notice the camera height and the short shots of places with no people in them",
+        "Read the Criterion essay on compassionate detachment"
+      ],
+      "resources": [
+        {
+          "title": "Tokyo Story",
+          "type": "film",
+          "creator": "Yasujiro Ozu",
+          "year": 1953,
+          "url": "https://www.bfi.org.uk/film/65edaa59-6546-57b5-9fa3-9409f93d1383"
+        },
+        {
+          "title": "Tokyo Story: anatomy of a classic",
+          "type": "article",
+          "url": "https://www.bfi.org.uk/features/tokyo-story-anatomy-classic",
+          "creator": "BFI"
+        },
+        {
+          "title": "Tokyo Story: Compassionate Detachment",
+          "type": "article",
+          "url": "https://www.criterion.com/current/posts/301-tokyo-story-compassionate-detachment",
+          "creator": "The Criterion Collection"
+        }
+      ],
+      "then": "Call or visit an older relative this week, with no agenda."
+    },
+    {
+      "id": "w-2026-W50-goldberg-gould",
+      "origin": "system",
+      "status": "suggested",
+      "title": "The Goldberg Variations, played twice by Glenn Gould 26 years apart",
+      "category": "culture",
+      "section": "culture",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "tier": "exploration",
+      "mode": "experience",
+      "topic": "music appreciation: Bach",
+      "time_estimate": "1-2h",
+      "description": "Bach's Goldberg Variations (1741) are an aria followed by 30 variations on its bass line. Every third variation is a canon, and the gap between the two voices grows by one step each time, from unison to a ninth. Glenn Gould's fast, bright 1955 recording made him famous overnight. In 1981 he recorded it again, slower and more inward, and died the next year. Listen to the Aria, Variation 3 and Variation 25 in both versions.",
+      "why": "Hearing the same notes from the same person at 22 and at 48 teaches you to listen for interpretation, not just music.",
+      "cross_domain": {
+        "fields": [
+          "music",
+          "mathematics"
+        ],
+        "connection": "The canons are rule-based transformations: one line copied, delayed and shifted by a fixed interval. Bach builds a structure as strict as a proof and still makes it sing."
+      },
+      "steps": [
+        "Listen to the 1955 Aria, then the 1981 Aria. Note the difference in tempo and mood",
+        "Listen to Variation 3, the canon at the unison, and try to follow the second voice",
+        "Listen to Variation 25 in both versions. The harpsichordist Wanda Landowska called it the black pearl",
+        "Read the NPR piece on the two recordings"
+      ],
+      "resources": [
+        {
+          "title": "Bach: Goldberg Variations, BWV 988 (The 1955 & 1981 Recordings)",
+          "type": "album",
+          "url": "https://music.apple.com/us/album/594521223",
+          "creator": "Glenn Gould"
+        },
+        {
+          "title": "The Variations of Glenn Gould",
+          "type": "article",
+          "url": "https://www.npr.org/2004/08/30/1967623/the-variations-of-glenn-gould",
+          "creator": "NPR",
+          "year": 2004
+        },
+        {
+          "title": "Goldberg Variations",
+          "type": "article",
+          "url": "https://en.wikipedia.org/wiki/Goldberg_Variations",
+          "creator": "Wikipedia",
+          "note": "the structure of the canons"
+        }
+      ],
+      "then": "Play both Arias for someone and ask which one they prefer, and why."
+    },
+    {
+      "id": "w-2026-W50-library-of-babel",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Borges' Library of Babel: every possible book, and why that is useless",
+      "category": "culture",
+      "section": "culture",
+      "dimensions": [
+        "culture",
+        "curiosity",
+        "research"
+      ],
+      "tier": "exploration",
+      "mode": "experience",
+      "topic": "literature and information",
+      "time_estimate": "30-60m",
+      "description": "In a short story from 1941, Jorge Luis Borges imagines a library that holds every possible book of 410 pages, made from 25 symbols. Somewhere it holds the cure for every disease and the true story of your life, and also endless near-copies full of errors. In 2015 Jonathan Basile built it as a website you can search.",
+      "why": "Ten pages that say something deep about meaning, search and noise. It reads differently in an age of language models that can write any text.",
+      "cross_domain": {
+        "fields": [
+          "literature",
+          "information theory"
+        ],
+        "connection": "A library with every text holds no information, because finding the true book costs as much as writing it. That is a story about entropy and about why a good generator is worth more than all possible outputs."
+      },
+      "steps": [
+        "Read the story. It is in Borges' collection Ficciones or Labyrinths",
+        "Search the website for a sentence you like and find the page where it already exists",
+        "Read the Smithsonian piece on the website"
+      ],
+      "resources": [
+        {
+          "title": "The Library of Babel",
+          "type": "book",
+          "creator": "Jorge Luis Borges",
+          "year": 1941,
+          "chapters": "in Ficciones or Labyrinths"
+        },
+        {
+          "title": "Library of Babel (website)",
+          "type": "website",
+          "url": "https://libraryofbabel.info/About.html",
+          "creator": "Jonathan Basile",
+          "year": 2015
+        },
+        {
+          "title": "This Digital Library Contains Every Phrase That Could Ever Be Uttered",
+          "type": "article",
+          "url": "https://www.smithsonianmag.com/innovation/digital-library-contains-every-phrase-that-could-ever-be-uttered-180956623",
+          "creator": "Smithsonian Magazine",
+          "year": 2015
+        }
+      ],
+      "then": "Ask a friend: if a model can write every answer, what is still worth knowing?"
+    },
+    {
+      "id": "w-2026-W50-name-the-feeling",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Name the feeling: one emotion label in a real conversation",
+      "category": "people",
+      "section": "people_self",
+      "dimensions": [
+        "people"
+      ],
+      "tier": "growth",
+      "mode": "practise",
+      "topic": "empathy and understanding emotions",
+      "time_estimate": "real_world_practice",
+      "description": "When someone tells you about something hard, try reflecting the feeling instead of jumping to advice. Say it as a guess: it sounds like that was really frustrating, or you seem relieved. Research by Matthew Lieberman found that putting feelings into words calms the brain's alarm response.",
+      "why": "People often feel more understood by one accurate feeling word than by any solution. It is the smallest step from listening to empathy.",
+      "steps": [
+        "Pick one conversation this week where someone shares a problem",
+        "Before any advice, offer one feeling label as a gentle guess",
+        "If you guessed wrong, let them correct you. That is still a win",
+        "Afterwards, notice whether they kept talking or opened up more"
+      ],
+      "resources": [
+        {
+          "title": "Putting feelings into words: affect labeling disrupts amygdala activity",
+          "type": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17576282/",
+          "creator": "Matthew Lieberman et al., Psychological Science",
+          "year": 2007
+        }
+      ],
+      "then": "Try it once on yourself: name what you feel in one word at the end of a hard day."
+    },
+    {
+      "id": "w-2026-W50-rapoport-rules",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Disagree well: Rapoport's rules before your reply",
+      "category": "people",
+      "section": "people_self",
+      "dimensions": [
+        "people",
+        "research"
+      ],
+      "tier": "growth",
+      "mode": "practise",
+      "topic": "disagreement and articulation",
+      "time_estimate": "real_world_practice",
+      "description": "Daniel Dennett popularised four rules for criticism. First restate the other view so well that they say thanks, I wish I had put it that way. Then list where you agree. Then say what you learned from them. Only then give your criticism. Try it once this week, in a meeting, a paper review or a friendly debate.",
+      "why": "It makes people listen to your point instead of defending theirs, and it forces you to understand the view properly. Good reviewers do this.",
+      "steps": [
+        "Pick one disagreement this week, small is fine",
+        "Say their view back in your own words and ask if you got it right",
+        "Name one point of agreement and one thing you learned",
+        "Then make your point, once and briefly"
+      ],
+      "resources": [
+        {
+          "title": "How to Criticize with Kindness: Daniel Dennett on the Four Steps to Arguing Intelligently",
+          "type": "article",
+          "url": "https://www.themarginalian.org/2014/03/28/daniel-dennett-rapoport-rules-criticism/",
+          "creator": "The Marginalian"
+        }
+      ],
+      "then": "Use the same four steps in your next written paper review."
+    },
+    {
+      "id": "w-2026-W50-slime-mould-network",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Grow a slime mould and watch it design a railway",
+      "category": "making",
+      "section": "curiosity_making",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "tier": "exploration",
+      "mode": "create",
+      "topic": "slime moulds and network design",
+      "time_estimate": "few_hours",
+      "description": "Physarum polycephalum is a single giant cell with no brain that can find the shortest path through a maze. In 2010 Japanese researchers placed oat flakes in the pattern of cities around Tokyo, and the slime mould grew a network close to the real rail system in efficiency and robustness. You can grow one at home on damp paper towel with oats, starting from a dried sample bought from a biology supplier.",
+      "why": "Something weird, alive and cheap that you can watch change over days. It turns network optimisation into a pet.",
+      "cross_domain": {
+        "fields": [
+          "biology",
+          "network optimisation"
+        ],
+        "connection": "The mould strengthens tubes that carry more flow and lets others wither. That simple feedback rule finds networks that balance cost, speed and fault tolerance, and engineers have turned it into an algorithm."
+      },
+      "steps": [
+        "Read the Warwick guide on caring for slime mould",
+        "Set up a dish with damp paper towel, a piece of the mould and a few oat flakes",
+        "Place oats at the positions of a few towns on a printed map and watch for two or three days",
+        "Read the National Geographic story on the Tokyo experiment and compare your network"
+      ],
+      "resources": [
+        {
+          "title": "Slime mould: care",
+          "type": "website",
+          "url": "https://warwick.ac.uk/fac/sci/lifesci/outreach/slimemold/care",
+          "creator": "University of Warwick"
+        },
+        {
+          "title": "Slime mould: mazes",
+          "type": "website",
+          "url": "https://warwick.ac.uk/fac/sci/lifesci/outreach/slimemold/mazes/",
+          "creator": "University of Warwick"
+        },
+        {
+          "title": "Slime mould attacks simulates Tokyo rail network",
+          "type": "article",
+          "url": "https://www.nationalgeographic.com/science/article/slime-mould-attacks-simulates-tokyo-rail-network",
+          "creator": "National Geographic",
+          "year": 2010
+        },
+        {
+          "title": "Rules for biologically inspired adaptive network design",
+          "type": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20093467/",
+          "creator": "Atsushi Tero et al., Science",
+          "year": 2010
+        }
+      ],
+      "then": "Take a photo each day and make a short timelapse to share."
+    }
+  ],
+  "language": {
+    "lessons": [
+      {
+        "language": "japanese",
+        "title": "Saying what you like: 〜がすきです",
+        "explanation": "To say you like something, put the thing first, then が (ga), then すきです (suki desu). が marks the thing you like. Add か (ka) at the end to make a question. To say no softly, use あまりすきじゃないです (not really). Japanese speakers rarely say a flat I hate it, so the soft form is the polite default.",
+        "examples": [
+          {
+            "text": "すしがすきです。",
+            "romanization": "sushi ga suki desu.",
+            "meaning": "I like sushi."
+          },
+          {
+            "text": "コーヒーがすきですか。",
+            "romanization": "kōhī ga suki desu ka.",
+            "meaning": "Do you like coffee?"
+          },
+          {
+            "text": "はい、すきです。",
+            "romanization": "hai, suki desu.",
+            "meaning": "Yes, I like it."
+          },
+          {
+            "text": "いいえ、あまりすきじゃないです。",
+            "romanization": "iie, amari suki ja nai desu.",
+            "meaning": "No, not really."
+          },
+          {
+            "text": "なにがすきですか。",
+            "romanization": "nani ga suki desu ka.",
+            "meaning": "What do you like?"
+          },
+          {
+            "text": "わたしも。",
+            "romanization": "watashi mo.",
+            "meaning": "Me too."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Say: I like tea. (tea = おちゃ, ocha)",
+            "answer": "おちゃがすきです。(ocha ga suki desu.)"
+          },
+          {
+            "question": "Ask a new friend: Do you like music? (music = おんがく, ongaku)",
+            "answer": "おんがくがすきですか。(ongaku ga suki desu ka.)"
+          },
+          {
+            "question": "Someone asks コーヒーがすきですか。 You don't really like it. Answer politely.",
+            "answer": "いいえ、あまりすきじゃないです。(iie, amari suki ja nai desu.)"
+          },
+          {
+            "question": "Someone says ラーメンがすきです。 You like it too. What do you say?",
+            "answer": "わたしも。(watashi mo.) or わたしもすきです。(watashi mo suki desu.)"
+          }
+        ],
+        "practice": [
+          "Say five things you like aloud, each with 〜がすきです",
+          "Ask Claude なにがすきですか and keep the chat going for three turns",
+          "Practise the soft no, あまりすきじゃないです, until it feels natural"
+        ],
+        "resources": [
+          {
+            "title": "Saying you like or don't like something in Japanese (Absolute Beginner 9)",
+            "type": "video",
+            "url": "https://www.japanesepod101.com/lesson/learn-japanese-grammar-video-absolute-beginner-9-saying-you-like-or-dont-like-something-in-japanese",
+            "creator": "JapanesePod101"
+          }
+        ]
+      },
+      {
+        "language": "telugu",
+        "title": "Where are you from? మీది ఏ ఊరు?",
+        "explanation": "A friendly way to ask where someone is from is మీది ఏ ఊరు? (mīdi ē ūru?), literally which town is yours? Answer with మాది (mādi, ours) and the place. To say where you live now, use the place plus లో (lō, in) and ఉంటాను (uṇṭānu, I live).",
+        "examples": [
+          {
+            "text": "మీది ఏ ఊరు?",
+            "romanization": "mīdi ē ūru?",
+            "meaning": "Where are you from? (polite)"
+          },
+          {
+            "text": "మాది హైదరాబాదు.",
+            "romanization": "mādi haidarābādu.",
+            "meaning": "I'm from Hyderabad."
+          },
+          {
+            "text": "మీరు ఎక్కడ ఉంటారు?",
+            "romanization": "mīru ekkaḍa uṇṭāru?",
+            "meaning": "Where do you live? (polite)"
+          },
+          {
+            "text": "నేను బెంగళూరులో ఉంటాను.",
+            "romanization": "nēnu beṅgaḷūrulō uṇṭānu.",
+            "meaning": "I live in Bengaluru."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Ask an older person where they are from.",
+            "answer": "మీది ఏ ఊరు? (mīdi ē ūru?)"
+          },
+          {
+            "question": "Say: I'm from Delhi.",
+            "answer": "మాది ఢిల్లీ. (mādi ḍhillī.)"
+          },
+          {
+            "question": "What does లో (lō) add to a place name?",
+            "answer": "in, as in బెంగళూరులో (beṅgaḷūrulō), in Bengaluru"
+          },
+          {
+            "question": "Say: I live in Chennai.",
+            "answer": "నేను చెన్నైలో ఉంటాను. (nēnu cennailō uṇṭānu.)"
+          }
+        ],
+        "practice": [
+          "Say all four lines aloud three times, slowly, then at normal speed",
+          "Role-play with Claude: greet with నమస్కారం, ask a name, then ask మీది ఏ ఊరు?",
+          "Combine last week's lesson and this one: నా పేరు …, మాది …"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "schema": "reading",
+  "week": "2026-W50",
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-13",
+  "papers": [
+    {
+      "id": "rl-reward-opt-undetected-violations",
+      "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+      "arxiv_id": "2612.04113",
+      "authors": [
+        "Yoshua Bengio",
+        "Tony Metger",
+        "Kevin Baum"
+      ],
+      "tags": [
+        "useful for your work",
+        "notable researcher"
+      ],
+      "note": "Argues that reward optimization favours undetected rule-breaking and motivated reasoning.",
+      "kind": "for_you",
+      "url": "https://arxiv.org/abs/2612.04113",
+      "source": "arxiv",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "rl-fantastic-ml-discoveries",
+      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "arxiv_id": "2612.03329",
+      "authors": [
+        "Bohan Lyu",
+        "Hengyu Fu",
+        "Zhifei Li",
+        "Siqiao Huang",
+        "Jiaru Zhang",
+        "Fang Wu",
+        "Wenduo Cheng",
+        "Wenkun He"
+      ],
+      "tags": [
+        "benchmark or dataset",
+        "useful for your work"
+      ],
+      "note": "An expert-verified benchmark for judging whether AI agents make real progress on empirical ML research problems.",
+      "kind": "for_you",
+      "url": "https://arxiv.org/abs/2612.03329",
+      "source": "arxiv",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "rl-energy-based-reasoners",
+      "title": "Energy-Based Reasoners: Your Recurrent Reasoner Should Be an Energy-Based Model",
+      "arxiv_id": "2611.08977",
+      "authors": [
+        "William Xingxu Chen",
+        "Alexi Gladstone",
+        "Zeyu Michael Li",
+        "Heng Ji",
+        "Yilun Du"
+      ],
+      "tags": [
+        "new method or architecture"
+      ],
+      "note": "Gives looped reasoning models an energy function, so they have a measure of progress that tells them when to stop and how to improve.",
+      "kind": "for_you",
+      "url": "https://arxiv.org/abs/2611.08977",
+      "source": "arxiv",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "rl-reasoning-effort-opd-vs-rl",
+      "title": "Rethinking Reasoning Effort Training in Large Language Models: On-Policy Distillation or Reinforcement Learning?",
+      "arxiv_id": "2611.32131",
+      "authors": [
+        "Tianliang Lv",
+        "Hao Li",
+        "Xinchao Xu",
+        "Zhengkun Zhang",
+        "Ju Huo"
+      ],
+      "tags": [
+        "useful for your work"
+      ],
+      "note": "A systematic comparison of RL and on-policy distillation for teaching models to control how long they reason.",
+      "kind": "for_you",
+      "url": "https://arxiv.org/abs/2611.32131",
+      "source": "arxiv",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "rl-platonic-reasoning",
+      "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+      "arxiv_id": "2611.41696",
+      "authors": [
+        "Randall Balestriero",
+        "Yann LeCun"
+      ],
+      "tags": [
+        "theory",
+        "notable researcher"
+      ],
+      "note": "Lets a language model reason about a new modality using a frozen encoder, unpaired text and only a few pairs.",
+      "kind": "trending",
+      "alphaxiv_votes": 285,
+      "hf_upvotes": 0,
+      "url": "https://arxiv.org/abs/2611.41696",
+      "source": "arxiv",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "rl-stable-gated-deltanet-2",
+      "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+      "arxiv_id": "2611.34051",
+      "authors": [
+        "Xichong Zhang",
+        "Xixuan Hao",
+        "Zhichen Liu",
+        "Le Zhou",
+        "Zeyu Zhang",
+        "Boyu Chen",
+        "Mingfei Lu",
+        "Zehao Lin",
+        "Bo Tang",
+        "Yonggang Zhang"
+      ],
+      "tags": [
+        "theory",
+        "new method or architecture"
+      ],
+      "note": "Traces long-context training failures in a linear attention model to non-normal erase operators and fixes them with symmetric erasure.",
+      "kind": "trending",
+      "alphaxiv_votes": 0,
+      "hf_upvotes": 147,
+      "url": "https://arxiv.org/abs/2611.34051",
+      "source": "arxiv",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "rl-freehand-harness",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "arxiv_id": "2612.02442",
+      "authors": [
+        "Zezi Zeng",
+        "Yuke Zhao",
+        "Muzhao Tian",
+        "Yifan Yang",
+        "Qi Dai",
+        "Bei Liu",
+        "Kai Qiu",
+        "Bohan Zhuang",
+        "Jihua Zhu",
+        "Chong Luo"
+      ],
+      "tags": [
+        "worth knowing",
+        "new method or architecture"
+      ],
+      "note": "A minimal agent harness that gives the model a shell, its own memory and a budget meter, and leaves every other decision to the model.",
+      "kind": "trending",
+      "alphaxiv_votes": 0,
+      "hf_upvotes": 167,
+      "url": "https://arxiv.org/abs/2612.02442",
+      "source": "arxiv",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "rl-looptitan",
+      "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+      "arxiv_id": "2611.34821",
+      "authors": [
+        "Zichen Tian",
+        "Yudong Lu",
+        "Xuansheng Wu",
+        "Na Zou",
+        "Xia Hu",
+        "Guanchu Wang",
+        "Qianru Sun"
+      ],
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "note": "With matched non-looped controls, finds that reusing layers in an MoE buys almost nothing beyond trading experts for depth.",
+      "kind": "trending",
+      "alphaxiv_votes": 0,
+      "hf_upvotes": 105,
+      "url": "https://arxiv.org/abs/2611.34821",
+      "source": "arxiv",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "rl-embodiverse",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "arxiv_id": "2612.04362",
+      "authors": [
+        "Chengyang Li",
+        "Bai Xu",
+        "Chi Su",
+        "Anqi Li",
+        "Haowen Sun",
+        "Kui Wu",
+        "Li Lin",
+        "Yiming Shi",
+        "Jinshan Ren",
+        "Fengrui Tian"
+      ],
+      "tags": [
+        "benchmark or dataset"
+      ],
+      "note": "1,000 tasks across 143 robot bodies, including sensor and actuator faults, to test how well physical AI adapts.",
+      "kind": "trending",
+      "alphaxiv_votes": 4,
+      "hf_upvotes": 189,
+      "url": "https://arxiv.org/abs/2612.04362",
+      "source": "arxiv",
+      "added": "2026-12-05"
+    }
+  ],
+  "generated_at": "2026-12-05T01:23:52Z"
+}

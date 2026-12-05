@@ -1457,6 +1457,235 @@
       ],
       "status": "suggested",
       "url": null
+    },
+    "weekly:w-2026-W50-antikythera-mechanism": {
+      "date": "2026-12-07",
+      "title": "The Antikythera mechanism: a 2,000-year-old computer from a shipwreck",
+      "category": "talking_point",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-clonal-selection": {
+      "date": "2026-12-07",
+      "title": "How your immune system learns: clonal selection in a few days",
+      "category": "new_knowledge",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-cognitive-dissonance": {
+      "date": "2026-12-07",
+      "title": "Cognitive dissonance: what happened when the prophecy failed",
+      "category": "new_knowledge",
+      "dimensions": [
+        "knowledge",
+        "people"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-comparative-advantage": {
+      "date": "2026-12-07",
+      "title": "Comparative advantage: Ricardo's difficult idea",
+      "category": "new_knowledge",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-cosmic-distance-ladder": {
+      "date": "2026-12-07",
+      "title": "The cosmic distance ladder: how we measure the universe with a ruler of reasoning",
+      "category": "new_knowledge",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-delta-rule-linear-attention": {
+      "date": "2026-12-07",
+      "title": "New in AI: the delta rule in linear attention, and why its memory can blow up",
+      "category": "ai_study",
+      "dimensions": [
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-goldberg-gould": {
+      "date": "2026-12-07",
+      "title": "The Goldberg Variations, played twice by Glenn Gould 26 years apart",
+      "category": "culture",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-householder-reflections": {
+      "date": "2026-12-07",
+      "title": "Householder reflections: the matrix inside every delta-rule update",
+      "category": "new_knowledge",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-indian-monsoon": {
+      "date": "2026-12-07",
+      "title": "The Indian monsoon: how one weather system shapes a subcontinent",
+      "category": "world_understanding",
+      "dimensions": [
+        "world",
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-kola-superdeep-borehole": {
+      "date": "2026-12-07",
+      "title": "The deepest hole ever dug, and why it stopped at 12 km",
+      "category": "talking_point",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-library-of-babel": {
+      "date": "2026-12-07",
+      "title": "Borges' Library of Babel: every possible book, and why that is useless",
+      "category": "culture",
+      "dimensions": [
+        "culture",
+        "curiosity",
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-looped-moe-confounds": {
+      "date": "2026-12-07",
+      "title": "Find the confound: what does a looped model's gain really come from?",
+      "category": "research_fundamentals",
+      "dimensions": [
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-name-the-feeling": {
+      "date": "2026-12-07",
+      "title": "Name the feeling: one emotion label in a real conversation",
+      "category": "people",
+      "dimensions": [
+        "people"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-noether-theorem": {
+      "date": "2026-12-07",
+      "title": "Noether's theorem: every symmetry hides a conservation law",
+      "category": "new_knowledge",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-q-central-force-areas": {
+      "date": "2026-12-07",
+      "title": "Why does a planet sweep out equal areas in equal times?",
+      "category": "question",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-q-delta-erase-eigen": {
+      "date": "2026-12-07",
+      "title": "When does an erase step shrink memory, and when can it grow it?",
+      "category": "question",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-q-escape-velocity": {
+      "date": "2026-12-07",
+      "title": "How fast must you throw a ball to leave the Earth for good?",
+      "category": "question",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-q-penney-game": {
+      "date": "2026-12-07",
+      "title": "Penney's game: you pick HHT, I pick THH. Who wins?",
+      "category": "question",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-rapoport-rules": {
+      "date": "2026-12-07",
+      "title": "Disagree well: Rapoport's rules before your reply",
+      "category": "people",
+      "dimensions": [
+        "people",
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-slime-mould-network": {
+      "date": "2026-12-07",
+      "title": "Grow a slime mould and watch it design a railway",
+      "category": "making",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2026-W50-tokyo-story": {
+      "date": "2026-12-07",
+      "title": "Tokyo Story (1953): Ozu and the quiet passing of time",
+      "category": "culture",
+      "dimensions": [
+        "culture",
+        "people"
+      ],
+      "status": "suggested",
+      "url": null
     }
   }
 }

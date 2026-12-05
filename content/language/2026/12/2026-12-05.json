@@ -1,0 +1,114 @@
+{
+  "schema": "language",
+  "date": "2026-12-05",
+  "items": [
+    {
+      "id": "lang-2026-12-05",
+      "language": "japanese",
+      "title": "What's your hobby?",
+      "theme": "small talk: hobbies, saying what you like, and replying with me too",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "趣味は何ですか",
+          "romanization": "shumi wa nan desu ka",
+          "meaning": "what's your hobby?",
+          "note": "趣味 (shumi) means hobby. 何 (nan) means what."
+        },
+        {
+          "text": "趣味は料理です",
+          "romanization": "shumi wa ryōri desu",
+          "meaning": "my hobby is cooking",
+          "note": "Swap in your own hobby. 料理 (ryōri) means cooking."
+        },
+        {
+          "text": "音楽が好きです",
+          "romanization": "ongaku ga suki desu",
+          "meaning": "I like music",
+          "note": "好き (suki) means liked. The thing you like comes before が (ga)."
+        },
+        {
+          "text": "映画が好きですか",
+          "romanization": "eiga ga suki desu ka",
+          "meaning": "do you like films?",
+          "note": "Add か (ka) to turn it into a question. 映画 (eiga) means film."
+        },
+        {
+          "text": "私もです",
+          "romanization": "watashi mo desu",
+          "meaning": "me too",
+          "note": "も (mo) means too. A warm, easy reply."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "趣味は何ですか。",
+          "romanization": "Shumi wa nan desu ka.",
+          "meaning": "What's your hobby?",
+          "note": "New friend"
+        },
+        {
+          "text": "趣味は料理です。音楽も好きです。",
+          "romanization": "Shumi wa ryōri desu. Ongaku mo suki desu.",
+          "meaning": "My hobby is cooking. I also like music.",
+          "note": "You. 音楽も (ongaku mo) means music too."
+        },
+        {
+          "text": "そうですか。私も音楽が好きです。",
+          "romanization": "Sō desu ka. Watashi mo ongaku ga suki desu.",
+          "meaning": "Oh, really? I like music too.",
+          "note": "New friend. そうですか (sō desu ka) means oh, really?"
+        },
+        {
+          "text": "映画が好きですか。",
+          "romanization": "Eiga ga suki desu ka.",
+          "meaning": "Do you like films?",
+          "note": "You"
+        },
+        {
+          "text": "はい、大好きです。",
+          "romanization": "Hai, daisuki desu.",
+          "meaning": "Yes, I love them.",
+          "note": "New friend. 大好き (daisuki) means really like or love."
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask \"What's your hobby?\"",
+          "answer": "趣味は何ですか。(Shumi wa nan desu ka.)"
+        },
+        {
+          "question": "Say \"I like music.\"",
+          "answer": "音楽が好きです。(Ongaku ga suki desu.)",
+          "hint": "Music is ongaku"
+        },
+        {
+          "question": "Someone says 映画が好きです。(Eiga ga suki desu.) You like films too. How do you reply?",
+          "answer": "私もです。(Watashi mo desu.)",
+          "hint": "It uses mo"
+        },
+        {
+          "question": "What does 大好きです (daisuki desu) mean?",
+          "answer": "I really like it, or I love it."
+        }
+      ],
+      "say_aloud": "Answer the question about yourself out loud three times: 趣味は何ですか。趣味は ___ です。(Shumi wa nan desu ka. Shumi wa ___ desu.)",
+      "resource": {
+        "title": "How to Talk About Your Hobbies (Can-Do Japanese, Lesson 13)",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://japanesepod101.com/lesson/listen-learn-speak-audio-can-do-japanese-13-how-to-talk-about-your-hobbies",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It teaches shumi wa nan desu ka and shumi wa ... desu. Some extras need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-05T03:11:17Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Tenth pack. After weather small talk, it moves to hobbies and likes, the next step toward real conversation. It reuses sō desu and the ka question. The listening link was found by search and opened in this run."
+}

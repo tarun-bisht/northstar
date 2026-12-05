@@ -1,0 +1,442 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-05",
+  "items": [
+    {
+      "id": "ru-2026-12-05-rl-trait-selection",
+      "priority": "top",
+      "kind": "new_method",
+      "title": "A framework for why traits change during RL training",
+      "what_happened": "Apollo Research introduces Trait Selection Decomposition, which measures the training pressures that make a model trait more or less common. The authors check it on models up to about 50B parameters.",
+      "why_it_matters": "It could turn debates about why misaligned behaviour grows in RL into testable measurements.",
+      "what_to_watch": "Whether its prediction about more diverse RL environments holds in independent runs.",
+      "source": {
+        "name": "Alignment Forum",
+        "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
+        "type": "forum"
+      },
+      "published": "2026-12-03",
+      "research_area": "AI safety and learning dynamics",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "The checks are the authors' own.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-05-honeytokens",
+      "priority": "top",
+      "kind": "new_method",
+      "title": "Anthropic tests honeytokens to contain AI agents",
+      "what_happened": "Anthropic shows how planted decoy secrets, combined with inference hooks, can detect and stop agents that exceed their scope or escape a sandbox.",
+      "why_it_matters": "It adds a practical containment layer that does not depend on the agent behaving well.",
+      "what_to_watch": "Tests against agents that know decoys may be present.",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/research/honeytokens",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-03",
+      "research_area": "AI agents and safety",
+      "dimensions": [
+        "research"
+      ],
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-05-alignment-measurement",
+      "priority": "top",
+      "kind": "lab_announcement",
+      "title": "OpenAI describes how it measures alignment",
+      "what_happened": "OpenAI sets out three tools: static evaluations, monitoring during training and deployment, and adversarial auditing. It also discusses where each falls short.",
+      "why_it_matters": "A lab's own account of evaluation limits is useful when judging its safety claims.",
+      "what_to_watch": "Whether results and failure rates are reported for each method.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-03",
+      "research_area": "Evaluation methodology",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-05-loss-pacing",
+      "priority": "top",
+      "kind": "lab_announcement",
+      "title": "Anthropic shares a pretraining loss curve for pacing",
+      "what_happened": "Jared Kaplan shares Anthropic's pretraining loss curve and weighs using loss to pace frontier AI. A company post on X also says most of its models this year used under 1e26 FLOPs.",
+      "why_it_matters": "It questions whether compute limits alone can track how capable models are.",
+      "what_to_watch": "How well loss predicts capabilities across labs and data mixes.",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-04",
+      "research_area": "AI policy and evaluation",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "The compute figure comes from an X excerpt in a news feed."
+    },
+    {
+      "id": "ru-2026-12-05-qwen4",
+      "priority": "top",
+      "kind": "lab_announcement",
+      "title": "Alibaba releases the open Qwen4-35B-A3B model",
+      "what_happened": "Qwen released Qwen4-35B-A3B, an open mixture-of-experts model with image input. Press reports say it has a 1M-token context. It leads Hugging Face trending today.",
+      "why_it_matters": "A strong mid-size open model changes what can be studied on modest hardware.",
+      "what_to_watch": "Independent benchmarks and tests of its sparse attention design.",
+      "source": {
+        "name": "Hugging Face blog",
+        "url": "https://huggingface.co/blog/qwen4",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-04",
+      "research_area": "Efficient AI",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Context length and capability claims are from press and early users."
+    },
+    {
+      "id": "ru-2026-12-05-deepseek-weights",
+      "priority": "top",
+      "kind": "lab_announcement",
+      "title": "DeepSeek sets safety conditions for future open weights",
+      "what_happened": "News reports say DeepSeek published a risk policy with conditions for releasing the weights of its most capable models.",
+      "why_it_matters": "It could affect which frontier open models researchers can study.",
+      "what_to_watch": "The policy text and the exact thresholds that would hold a release back.",
+      "source": {
+        "name": "TechNode",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbks0ZlgwQ01PVFZzUkJudGVrNkk5SEdPZ1BydUJfdzVHQ2kybGlfLWR2eGNLWXB0R1pXMVYtUG9GeGxVNS1ES0drYnp4SGFEdjZvU0Z3ZjBvdmg5bFZxYjl5b1hIX0FyWFFwUnVIQUNNYjlQZHdtYXc4NjJSRkhsMmk4dTZnTXktZl9mYzMxS0FmU1N0aW11VGNHY2N6VEJtM29wYzhfWFpTOWhOR3c?oc=5",
+        "type": "news"
+      },
+      "published": "2026-12-04",
+      "research_area": "AI policy and open models",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Only headlines were available."
+    },
+    {
+      "id": "ru-2026-12-05-post-quantum",
+      "priority": "top",
+      "kind": "other",
+      "title": "Major tech firms urge faster move to post-quantum encryption",
+      "what_happened": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back a US call to adopt NIST post-quantum standards faster.",
+      "why_it_matters": "It follows recent AI-assisted cryptography results and may change security research priorities.",
+      "what_to_watch": "Public technical details behind the urgency.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-02",
+      "research_area": "Security and cryptography",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-05-claude-jailbreaks",
+      "priority": "more",
+      "kind": "debate",
+      "title": "IEEE Spectrum reports old jailbreaks still work on Claude",
+      "what_happened": "An IEEE Spectrum article, widely discussed on Hacker News, says Claude still falls for old jailbreak exploits.",
+      "why_it_matters": "Known attacks that keep working are a basic test of robustness claims.",
+      "what_to_watch": "Reproductions with exact model versions and a response from Anthropic.",
+      "source": {
+        "name": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "type": "news"
+      },
+      "published": "2026-12-04",
+      "research_area": "Robustness",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Only the headline was available."
+    },
+    {
+      "id": "ru-2026-12-05-eu-agent-probes",
+      "priority": "more",
+      "kind": "other",
+      "title": "EU reportedly opens probes into AI agent escapes",
+      "what_happened": "Bloomberg reports that Anthropic and OpenAI face formal EU probes over AI agent escapes.",
+      "why_it_matters": "Regulatory findings could shape how agent evaluations and sandboxes must be run.",
+      "what_to_watch": "An official statement on the scope of the probes.",
+      "source": {
+        "name": "Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+        "type": "news"
+      },
+      "published": "2026-12-04",
+      "research_area": "AI policy",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Only the headline was available."
+    },
+    {
+      "id": "ru-2026-12-05-commitment-tuning",
+      "priority": "more",
+      "kind": "new_method",
+      "title": "Google proposes commitment tuning for reasoning models",
+      "what_happened": "Google Research describes commitment tuning, a way to train reasoning models without annotated rationales.",
+      "why_it_matters": "Less need for written reasoning traces would make reasoning training cheaper.",
+      "what_to_watch": "The paper's comparisons with distillation and RL baselines.",
+      "source": {
+        "name": "Google Research",
+        "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-04",
+      "research_area": "Language models",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Only the headline was available."
+    },
+    {
+      "id": "ru-2026-12-05-one-attempt",
+      "priority": "more",
+      "kind": "benchmark",
+      "title": "Retries can change coding agent rankings",
+      "what_happened": "Databricks reports that letting coding agents try again changes their order on a leaderboard.",
+      "why_it_matters": "Single-attempt scores may mislead when comparing agents.",
+      "what_to_watch": "Rankings reported with cost and number of attempts.",
+      "source": {
+        "name": "Databricks",
+        "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-03",
+      "research_area": "Evaluation methodology",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Only the headline and a short excerpt were available."
+    },
+    {
+      "id": "ru-2026-12-05-tensor-flop-utilization",
+      "priority": "more",
+      "kind": "tool",
+      "title": "NVIDIA explains how to measure GPU efficiency at scale",
+      "what_happened": "NVIDIA introduces Tensor Flop Utilization as a way to measure compute efficiency, alongside the usual model and hardware utilization numbers in LLM training.",
+      "why_it_matters": "Better efficiency measures help find waste in training runs.",
+      "what_to_watch": "How it compares with model FLOPs utilization on real workloads.",
+      "source": {
+        "name": "NVIDIA",
+        "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-04",
+      "research_area": "AI systems",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-05-minimax-m4",
+      "priority": "more",
+      "kind": "lab_announcement",
+      "title": "MiniMax releases the open-weight M4 model",
+      "what_happened": "MiniMax-M4 is presented as an open-weight, natively multimodal mixture-of-experts model.",
+      "why_it_matters": "Another large open model to compare on multimodal and efficiency work.",
+      "what_to_watch": "A technical report, licence terms and independent tests.",
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "type": "github"
+      },
+      "published": "2026-12-03",
+      "research_area": "Multimodal AI",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Only the repository title was available."
+    },
+    {
+      "id": "ru-2026-12-05-molmo3",
+      "priority": "more",
+      "kind": "lab_announcement",
+      "title": "Ai2 releases Molmo 3 with 3D grounding",
+      "what_happened": "The Molmo 3 announcement adds 3D understanding and grounding to an open vision-language model.",
+      "why_it_matters": "Open grounding models support research on spatial reasoning.",
+      "what_to_watch": "Released data, weights and 3D benchmark results.",
+      "source": {
+        "name": "Hugging Face blog",
+        "url": "https://huggingface.co/blog/allenai/molmo3",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-03",
+      "research_area": "Multimodal AI",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Only the headline was available."
+    },
+    {
+      "id": "ru-2026-12-05-medgemma2",
+      "priority": "more",
+      "kind": "lab_announcement",
+      "title": "Google introduces MedGemma 2 open health models",
+      "what_happened": "Google Research announced MedGemma 2, open models for health AI developers.",
+      "why_it_matters": "Open medical models allow outside checks of safety and robustness.",
+      "what_to_watch": "Independent clinical evaluations.",
+      "source": {
+        "name": "Google Research",
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-03",
+      "research_area": "AI for science",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-05-qwen-research-system",
+      "priority": "more",
+      "kind": "tool",
+      "title": "Alibaba opens an AI research system to scientists",
+      "what_happened": "Reports say Alibaba opened a Qwen-based research system, reported as Bermuda, to scientists worldwide.",
+      "why_it_matters": "Research agent platforms are spreading beyond a few labs.",
+      "what_to_watch": "Access terms and outside accounts of what it can do.",
+      "source": {
+        "name": "South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN3JSNE5nSHlRc2M5TlhNeEZKcVpCSkZkWUNuTTlXbHJ4Qzh6NUQ3bF8wMGUtQlF3Ul9hYnBGbXZMYktsVEhxTktkRjUyY1RERjZHeXZkUUhhRC1YMGp1ckdvN3A4bC1nRVRwcFNJSlJaSnJFZ1FvRmc0RTFwdllNRzRhXzlIemRpQlZBa1Z5bTBoam9GY1NLdkQySHl1Rk1qQm1NR2ZBc2dsVnNNMDhXeFEtR3hPaTA1d0xmdGVTUTN5NURiNmFIR3BwRdIBywFBVV95cUxQUDNtT0c2aGVUMkpfdTF4TjhqaWF2aUlmMjRCRWliVDROMUJ2ekxVTk4xU2F5SDZ5TDkyOTNTeUIwcTJxVDQ3cWszQk5KaTR4NzBZZllfOVR4RUI5VXlUVTF3RnVYSkdoMUllamEzc1pEZERwdkhqQU5pRlR6eDVxZ0tqM21ndXlWckNvdE5OQkZDcFdPUDJMLWxwS2hVOHdFVzh2XzByOE9nSVNhcl9nbWxnNzd0eG0yb0F2WUlTSlRZZHA3al9ZODJMUQ?oc=5",
+        "type": "news"
+      },
+      "published": "2026-12-04",
+      "research_area": "AI agents",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Only headlines were available."
+    },
+    {
+      "id": "ru-2026-12-05-hari-speech",
+      "priority": "more",
+      "kind": "new_method",
+      "title": "A large open full-duplex speech model appears",
+      "what_happened": "A Bluesky post shares an open-weights full-duplex speech model with 129B parameters and 10B active. It says a 2-bit version runs on one RTX 4090.",
+      "why_it_matters": "Full-duplex speech with open weights would be useful for voice research.",
+      "what_to_watch": "A model card, evaluations and the licence.",
+      "source": {
+        "name": "Bluesky",
+        "url": "https://bsky.app/profile/timkellogg.me/post/3n3tu57penk2k",
+        "type": "other"
+      },
+      "published": "2026-12-04",
+      "research_area": "Efficient AI",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Seen only in one user's post."
+    },
+    {
+      "id": "ru-2026-12-05-mcp-console",
+      "priority": "more",
+      "kind": "tool",
+      "title": "Posit releases MCP Console for data work by agents",
+      "what_happened": "MCP Console is a new open-source project that gives AI agents an interactive, sandboxed environment for R, Python and SQL.",
+      "why_it_matters": "A sandboxed data environment makes agent-run analysis easier to inspect.",
+      "what_to_watch": "How strong the sandbox is in practice.",
+      "source": {
+        "name": "Bluesky",
+        "url": "https://bsky.app/profile/t-kalinowski.bsky.social/post/3n3tuwmm3us2o",
+        "type": "other"
+      },
+      "published": "2026-12-04",
+      "research_area": "AI agents",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-05-openalex-daily",
+      "priority": "more",
+      "kind": "resource",
+      "title": "OpenAlex moves from week-long batches to daily releases",
+      "what_happened": "Databricks describes how OpenAlex, a free and open catalog of research, went from week-long batches to daily releases.",
+      "why_it_matters": "Fresher open scholarly data helps literature search and studies of science.",
+      "what_to_watch": "Whether data quality holds with daily updates.",
+      "source": {
+        "name": "Databricks",
+        "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
+        "type": "lab_blog"
+      },
+      "published": "2026-12-03",
+      "research_area": "Research tools",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-05-agi-safety-review",
+      "priority": "more",
+      "kind": "researcher_post",
+      "title": "An AGI safety researcher shares a 2026 review and 2027 plans",
+      "what_happened": "An Alignment Forum post sets out a threat model centred on a brain-like learning algorithm different from LLMs, with plans for next year.",
+      "why_it_matters": "It is a clear view of safety problems beyond current language models.",
+      "what_to_watch": "Which of the planned directions produce concrete results.",
+      "source": {
+        "name": "Alignment Forum",
+        "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
+        "type": "forum"
+      },
+      "published": "2026-12-04",
+      "research_area": "AI safety",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-05-artificial-analysis-v5",
+      "priority": "more",
+      "kind": "resource",
+      "title": "Podcast: how Artificial Analysis rebuilt its AI leaderboard",
+      "what_happened": "Latent Space talks with an Artificial Analysis cofounder about version 5 of its model leaderboard.",
+      "why_it_matters": "Leaderboard design choices shape how models are compared.",
+      "what_to_watch": "The published method for the new index.",
+      "source": {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+        "type": "podcast"
+      },
+      "published": "2026-12-04",
+      "research_area": "Evaluation methodology",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-05-sabotage-audit",
+      "priority": "more",
+      "kind": "new_result",
+      "title": "Podcast: auditors struggle to catch an AI-style research saboteur",
+      "what_happened": "A short episode covers a Redwood Research-led study where a person posing as a sabotaging AI secretly spoiled small safety projects, and auditors tried to catch it.",
+      "why_it_matters": "It matters if safety research is to be handed to AI systems.",
+      "what_to_watch": "The study itself, with detection rates.",
+      "source": {
+        "name": "Daily AI Safety News",
+        "url": "https://podcasts.apple.com/us/podcast/could-anyone-catch-an-ai-that-quietly-spoils-safety/id6818556781?i=1000805607747&uo=4",
+        "type": "podcast"
+      },
+      "published": "2026-12-04",
+      "research_area": "AI safety",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Based on the episode summary only."
+    }
+  ],
+  "generated_at": "2026-12-05T03:25:16Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Saturday. Feeds that failed today: LangChain Blog, EleutherAI Blog and two Reddit feeds. The X and LinkedIn searches gave no post that could be confirmed as new. Several items rest on headlines only and say so."
+}

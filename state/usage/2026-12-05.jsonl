@@ -22,3 +22,10 @@
 {"t": "2026-12-05T01:24:17+00:00", "run": "weekly", "read": "-q", "chars": 87}
 {"t": "2026-12-05T01:24:18+00:00", "run": "weekly", "read": "-q", "chars": 87}
 {"t": "2026-12-05T01:24:38+00:00", "run": "weekly", "event": "end"}
+{"t": "2026-12-05T02:43:45+00:00", "run": "daily", "event": "start"}
+{"t": "2026-12-05T02:43:45+00:00", "run": "daily", "read": "runbook and prompts", "chars": 78475}
+{"t": "2026-12-05T02:53:06+00:00", "run": "daily", "read": "polls list --open", "chars": 3}
+{"t": "2026-12-05T03:10:01+00:00", "run": "daily", "read": "papers stage1 batches (Haiku)", "chars": 1714058}
+{"t": "2026-12-05T03:10:01+00:00", "run": "daily", "read": "papers stage1 --date", "chars": 4509}
+{"t": "2026-12-05T03:10:01+00:00", "run": "daily", "read": "period", "chars": 226}
+{"t": "2026-12-05T03:40:21+00:00", "run": "daily", "event": "end"}

@@ -1,0 +1,299 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-06",
+  "items": [
+    {
+      "id": "disc-2026-12-06-transformer-inference",
+      "title": "All About Transformer Inference",
+      "type": "article",
+      "category": "inference",
+      "topic": "inference",
+      "tier": "established",
+      "url": "https://jax-ml.github.io/scaling-book/inference",
+      "url_verified": true,
+      "time_required": "1h",
+      "dimensions": [
+        "research"
+      ],
+      "description": "A chapter of How To Scale Your Model on serving transformers: KV cache, prefill, batching and sharding.",
+      "what_i_might_get_from_it": "You will be able to tell whether inference is limited by compute or memory, and why batching changes cost.",
+      "why_recommended": "It puts numbers behind the quantization episode.",
+      "action": "read",
+      "creator": "Google DeepMind authors",
+      "overview": true
+    },
+    {
+      "id": "yt-aMz_DfEbNc4",
+      "title": "Stories of Art: Monet and the Birth of Impressionism, Part 1",
+      "type": "video",
+      "category": "art history",
+      "topic": "art history",
+      "tier": "growth",
+      "url": "https://www.youtube.com/watch?v=aMz_DfEbNc4",
+      "url_verified": true,
+      "time_required": "1h",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "description": "James Fox and Alastair Sooke on Impression, Sunrise and the first Impressionist exhibition of 1874.",
+      "what_i_might_get_from_it": "Why a group of painters broke from the state-run art system, and how one picture gave the movement its name.",
+      "why_recommended": "A well-made art history conversation with strong viewer response for its size.",
+      "action": "watch",
+      "creator": "HENI Talks",
+      "duration": "45 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-06-quantization-talk",
+      "title": "AI Street Cred in 4 Bits or Less: How to Talk Quantization at a Holiday Party",
+      "type": "podcast",
+      "category": "efficient AI",
+      "topic": "efficient AI",
+      "tier": "established",
+      "url": "https://share.transistor.fm/s/1d32ae52",
+      "url_verified": true,
+      "time_required": "1h",
+      "dimensions": [
+        "research"
+      ],
+      "description": "Practical AI on quantization, with a home setup where cameras and a house assistant run together.",
+      "what_i_might_get_from_it": "A plain way to explain what quantization is and why fewer bits matter when running models.",
+      "why_recommended": "A fresh episode on efficient AI in a relaxed format for a Sunday.",
+      "action": "listen",
+      "creator": "Practical AI",
+      "duration": "55 min",
+      "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/1d32ae52/4ddda63f.mp3",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-06-tampopo",
+      "title": "Tampopo (1985)",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "world cinema",
+      "tier": "exploration",
+      "url": "https://www.criterion.com/films/28880-tampopo",
+      "url_verified": true,
+      "time_required": "2h",
+      "dimensions": [
+        "culture"
+      ],
+      "description": "Juzo Itami's comedy about a widow learning to make great ramen, with side stories about food.",
+      "what_i_might_get_from_it": "A joyful look at craft and appetite, and how people learn a skill through patient practice.",
+      "why_recommended": "A warm, funny Sunday film.",
+      "action": "watch",
+      "creator": "Juzo Itami",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-06-gnn-intro",
+      "title": "A Gentle Introduction to Graph Neural Networks",
+      "type": "article",
+      "category": "graph neural networks",
+      "topic": "graph neural networks",
+      "tier": "established",
+      "url": "https://distill.pub/2021/gnn-intro/",
+      "url_verified": true,
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "description": "An interactive Distill article that builds a graph neural network step by step.",
+      "what_i_might_get_from_it": "How nodes, edges and whole graphs pass messages, and which design choices change what a model can learn.",
+      "why_recommended": "A visual way into geometric deep learning.",
+      "action": "read",
+      "creator": "Distill"
+    },
+    {
+      "id": "disc-2026-12-06-dp-friendly",
+      "title": "A friendly, non-technical introduction to differential privacy",
+      "type": "article",
+      "category": "privacy",
+      "topic": "privacy",
+      "tier": "established",
+      "url": "https://desfontain.es/blog/friendly-intro-to-differential-privacy",
+      "url_verified": true,
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "description": "A blog series that explains differential privacy in everyday language.",
+      "what_i_might_get_from_it": "What the privacy guarantee actually promises, and why adding noise can protect one person in a dataset.",
+      "why_recommended": "Clear intuition for a core idea in trustworthy AI.",
+      "action": "read",
+      "creator": "Damien Desfontaines"
+    },
+    {
+      "id": "yt-WRibE2nt8wM",
+      "title": "Lecture 1: Introduction to Individual Decision-Making (MIT 14.12)",
+      "type": "lecture",
+      "category": "game theory",
+      "topic": "game theory",
+      "tier": "growth",
+      "url": "https://www.youtube.com/watch?v=WRibE2nt8wM",
+      "url_verified": true,
+      "time_required": "1h",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "description": "The opening lecture of MIT's course on economic applications of game theory.",
+      "what_i_might_get_from_it": "How actions, outcomes and preferences are set up formally before any game is played.",
+      "why_recommended": "A solid start from a full open course, useful for thinking about decisions and agents.",
+      "action": "watch",
+      "creator": "MIT OpenCourseWare",
+      "duration": "57 min"
+    },
+    {
+      "id": "yt-SZeCCTEIw90",
+      "title": "The Sabians: A Lost Religion of the Ancient World",
+      "type": "video",
+      "category": "ancient religion",
+      "topic": "ancient religion",
+      "tier": "exploration",
+      "url": "https://www.youtube.com/watch?v=SZeCCTEIw90",
+      "url_verified": true,
+      "time_required": "30m",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "description": "An animated history of a little-known ancient community whose identity is still debated.",
+      "what_i_might_get_from_it": "Who has been called Sabian across the centuries, and why historians find the name hard to pin down.",
+      "why_recommended": "Something unfamiliar, in a short and clear form.",
+      "action": "watch",
+      "creator": "Kings and Generals",
+      "duration": "18 min"
+    },
+    {
+      "id": "disc-2026-12-06-chichibu",
+      "title": "The Japanese Pilgrimage You Should Add to Your Bucket List",
+      "type": "podcast",
+      "category": "Japanese culture",
+      "topic": "Japanese culture",
+      "tier": "exploration",
+      "url": "https://podcasts.apple.com/us/podcast/the-japanese-pilgrimage-you-should-add-to-your-bucket-list/id1440454968?i=1000805426747&uo=4",
+      "url_verified": true,
+      "time_required": "1h",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "description": "Japan Station walks through the 34 Kannon temples of Chichibu and weighs whether to do the route.",
+      "what_i_might_get_from_it": "What the Chichibu pilgrimage involves and how to judge if a walk like this suits you.",
+      "why_recommended": "A quiet real-world idea to enjoy by ear.",
+      "action": "listen",
+      "creator": "Japan Station",
+      "duration": "46 min",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/japanstation/JS_243_-_The_Chichibu_34_Temple_Pilgrimage_GR.mp3?dest-id=837902"
+    },
+    {
+      "id": "disc-2026-12-06-mushishi",
+      "title": "Mushishi",
+      "type": "anime",
+      "category": "anime",
+      "topic": "anime",
+      "tier": "exploration",
+      "url": "https://wikiwand.com/en/articles/Mushishi",
+      "url_verified": true,
+      "time_required": "30m",
+      "dimensions": [
+        "culture"
+      ],
+      "description": "A calm anime of self-contained stories about a wanderer who studies strange life forms called mushi.",
+      "what_i_might_get_from_it": "A slow, thoughtful mood and a different way of picturing nature and illness through folklore. Try one episode.",
+      "why_recommended": "Each episode stands alone, so there is no commitment.",
+      "action": "watch",
+      "creator": "Yuki Urushibara (manga)"
+    },
+    {
+      "id": "disc-2026-12-06-periodic-table",
+      "title": "The Periodic Table",
+      "type": "book",
+      "category": "chemistry and literature",
+      "topic": "chemistry and literature",
+      "tier": "growth",
+      "url": "https://www.penguinrandomhouse.com/books/100657/the-periodic-table-by-primo-levi",
+      "url_verified": true,
+      "time_required": "multi-session",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "description": "Primo Levi, a chemist, tells his life in chapters each named after an element.",
+      "what_i_might_get_from_it": "How careful work with matter can become a way to understand character, history and survival.",
+      "why_recommended": "Short chapters make it easy to start with just one.",
+      "action": "read",
+      "creator": "Primo Levi",
+      "cross_domain": {
+        "fields": [
+          "chemistry",
+          "literature"
+        ],
+        "connection": "Each element's behaviour becomes a lens on a person or a moment in a life."
+      }
+    },
+    {
+      "id": "disc-2026-12-06-zero-hour",
+      "title": "Tango: Zero Hour (1986)",
+      "type": "album",
+      "category": "music",
+      "topic": "music",
+      "tier": "exploration",
+      "url": "https://nonesuch.com/albums/tango-zero-hour",
+      "url_verified": true,
+      "time_required": "1h",
+      "dimensions": [
+        "culture"
+      ],
+      "description": "Astor Piazzolla and his quintet play his new tango, mixing dance roots with jazz and classical form.",
+      "what_i_might_get_from_it": "An ear for how tension and release work when tango becomes music for listening.",
+      "why_recommended": "A vivid change of sound from recent picks.",
+      "action": "listen",
+      "creator": "Astor Piazzolla"
+    },
+    {
+      "id": "disc-2026-12-06-self-compassion",
+      "title": "Self-Compassion Break",
+      "type": "experience",
+      "category": "self-understanding",
+      "topic": "self-understanding",
+      "tier": "growth",
+      "url": "https://ggia.berkeley.edu/practice/self_compassion_break",
+      "url_verified": true,
+      "time_required": "5m",
+      "dimensions": [
+        "people"
+      ],
+      "description": "A short guided practice for responding kindly to yourself in a hard moment.",
+      "what_i_might_get_from_it": "Three simple steps you can use when you are being harsh with yourself.",
+      "why_recommended": "Five minutes, and useful any day.",
+      "action": "practise",
+      "creator": "Greater Good in Action"
+    },
+    {
+      "id": "disc-2026-12-06-tristan",
+      "title": "Tristan da Cunha",
+      "type": "place",
+      "category": "geography",
+      "topic": "geography",
+      "tier": "exploration",
+      "url": "https://en.wikivoyage.org/wiki/Tristan_da_Cunha",
+      "url_verified": true,
+      "time_required": "15m",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "description": "A travel guide to a very remote inhabited island in the South Atlantic.",
+      "what_i_might_get_from_it": "How people reach a place with no airport and how a tiny community arranges daily life.",
+      "why_recommended": "A small armchair journey somewhere truly far.",
+      "action": "explore",
+      "creator": "Wikivoyage"
+    }
+  ],
+  "generated_at": "2026-12-06T03:16:17Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos come from the candidate files fetched on 2026-12-05."
+}

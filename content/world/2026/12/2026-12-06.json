@@ -1,0 +1,768 @@
+{
+  "schema": "world",
+  "date": "2026-12-06",
+  "items": [
+    {
+      "id": "world-2026-12-06-encryption-joint-statement",
+      "title": "OpenAI and Anthropic say unreleased AI models found weak spots in encryption",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "United States",
+        "Global"
+      ],
+      "what_happened": "OpenAI and Anthropic confirmed that unreleased AI models found weak points in encryption used across the internet. They told the NSA, which urged an earlier upgrade. Both firms now say new security should arrive in 2027.",
+      "confirmed_facts": [
+        "Anthropic says its models found a new theoretical way to break the maths behind some encryption.",
+        "The finding cannot be used for practical attacks today.",
+        "US and UK aim for quantum-resistant encryption by 2031. The EU targets 2030 for high-risk systems."
+      ],
+      "why_it_matters": "Encryption protects banking, messages and government data. If AI can find flaws faster than people, the safe upgrade window shrinks.",
+      "context": "Post-quantum cryptography means encryption built to resist both future quantum computers and clever new attacks. NIST has already published standards for it.",
+      "uncertainty": "Details of the flaws are not public. Officials say there is no immediate, widespread threat.",
+      "what_to_watch": "Which systems are patched first, and whether other labs report similar finds.",
+      "lesson": {
+        "concept": "Why encryption can age out",
+        "explanation": "Most encryption relies on maths problems that are hard to solve, not provably impossible. If someone finds a shortcut, the lock weakens. Attackers can also store scrambled data today and unlock it later. That is why upgrades are planned years ahead.",
+        "learn_more": {
+          "title": "Tech companies call for urgent upgrade to advanced encryption (The Conversation)",
+          "url": "https://theconversation.com/tech-companies-call-for-urgent-upgrade-to-advanced-encryption-how-worried-should-people-be-298278"
+        }
+      },
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05",
+          "type": "news"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
+          "published": "2026-12-03",
+          "type": "news"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "published": "2026-12-05",
+          "type": "lab_blog"
+        }
+      ],
+      "published": "2026-12-05",
+      "follows_up": "world-2026-12-04-post-quantum-push"
+    },
+    {
+      "id": "world-2026-12-06-nvidia-misses-sec-deadline",
+      "title": "Nvidia misses its SEC filing deadline as it probes Jensen Huang's affairs",
+      "section": "technology",
+      "topic": "business",
+      "regions": [
+        "United States"
+      ],
+      "what_happened": "Nvidia missed the deadline for its quarterly report while its board widens an inquiry. Reports say about $400 billion in market value was wiped out. Huang was brought back as CEO last month.",
+      "confirmed_facts": [
+        "Nvidia did not file its 10-Q on its usual day, 19 November.",
+        "The CFO said the filing needed more diligence and would come soon.",
+        "Reuters reported the SEC is looking at possible accounting issues. Nvidia has not confirmed details."
+      ],
+      "why_it_matters": "Nvidia is the AI boom's biggest chip supplier. Doubts over its books and leadership shake the whole AI trade.",
+      "context": "A 10-Q is a company's quarterly report to the SEC. Late filings can break lender agreements and push credit raters to act.",
+      "uncertainty": "The $400 billion figure comes from a finance site and is not confirmed by Nvidia.",
+      "what_to_watch": "When the filing lands, and what risks it names.",
+      "lesson": {
+        "concept": "Why a late quarterly report alarms investors",
+        "explanation": "Public companies must file audited-style numbers on a fixed schedule. A delay can mean auditors or boards are still checking something serious. Investors cannot price what they cannot see, so they sell first and ask later.",
+        "learn_more": {
+          "title": "Nvidia's leadership turmoil reveals the need for better big tech governance (The Conversation)",
+          "url": "https://theconversation.com/nvidias-leadership-turmoil-reveals-the-urgent-need-for-better-big-tech-governance-297764"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Hindu Sci-Tech",
+          "url": "https://www.thehindu.com/sci-tech/technology/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/article71779859.ece",
+          "published": "2026-12-05",
+          "type": "news"
+        },
+        {
+          "name": "CFO Dive",
+          "url": "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/",
+          "published": "2026-12-02",
+          "type": "news"
+        }
+      ],
+      "published": "2026-12-05",
+      "follows_up": "world-2026-12-05-nvidia-board-probe"
+    },
+    {
+      "id": "world-2026-12-06-lagarde-wef-chair",
+      "title": "Christine Lagarde elected to lead the World Economic Forum",
+      "section": "leadership",
+      "topic": "economics",
+      "regions": [
+        "Europe",
+        "Global"
+      ],
+      "what_happened": "The WEF board elected ECB president Christine Lagarde as its chair. She plans to leave the ECB on 7 February 2027 and start at the WEF around March.",
+      "confirmed_facts": [
+        "The WEF has had no permanent chair since Klaus Schwab left in April 2025.",
+        "Lagarde has been a WEF trustee since 2008.",
+        "Spain's Pablo Hernandez de Cos is the eurozone's pick to succeed her at the ECB."
+      ],
+      "why_it_matters": "It moves one of the world's top central bankers to the body behind Davos, and opens a major ECB handover.",
+      "context": "Larry Fink and Andre Hoffmann have co-chaired the board in the interim and will oversee Davos in January.",
+      "uncertainty": "Start date at the WEF and the exact board rule change come from press reports.",
+      "what_to_watch": "The formal ECB appointment and her first priorities at the WEF.",
+      "lesson": {
+        "concept": "Who runs the World Economic Forum",
+        "explanation": "The WEF is a Swiss non-profit, not a government body. A board of trustees picks its chair, and the chair sets its agenda, including the Davos meeting. Its influence comes from who it convenes, not from any legal power."
+      },
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/outgoing-ecb-president-christine-lagarde-set-to-chair-the-world-economic-forum-reports-say",
+          "published": "2026-12-01",
+          "type": "news"
+        },
+        {
+          "name": "The Brussels  Times",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNekhVVExJN2VBMTZXUHQtRWEwQUkyc3owTlZiUHpfbEdxQlk1QUhCYVQzbmc4YkYwUUZWRkVHUENxRlJFNmJicGRsa1NvcWlNa1FaY1pfWlh3UWhNZGlIaWNSSDVGdWktUGtOSXR2TGI4emFCQl9BMko4TUJab01JamtjVmMwdW1fU0dUUXpkbjlTWW9RWTIteGFBU0twUQ?oc=5",
+          "published": "2026-12-05",
+          "type": "news"
+        }
+      ],
+      "published": "2026-12-05"
+    },
+    {
+      "id": "world-2026-12-06-hormuz-five-tankers",
+      "title": "Iran says five tankers are on fire in Hormuz after hitting mines",
+      "section": "geopolitics",
+      "topic": "conflict",
+      "regions": [
+        "Middle East",
+        "South Asia"
+      ],
+      "what_happened": "Iran's Revolutionary Guards say five oil tankers caught fire in the Strait of Hormuz. They say the ships used unauthorised routes. A US F-16 was also downed near the strait on Friday.",
+      "confirmed_facts": [
+        "The claim comes from the IRGC navy, as reported by Al Jazeera.",
+        "The US struck an Iranian sea drone trying to lay mines, the second such strike this week.",
+        "Qatar's energy minister says Hormuz disruption has cost it billions and delayed expansions."
+      ],
+      "why_it_matters": "About a fifth of the world's oil passes through Hormuz. India imports much of its crude and gas from the Gulf.",
+      "context": "Pakistan has offered to host US and Iran talks. Iran says it is ready for dialogue and wants sanctions relief.",
+      "uncertainty": "Independent maritime officials have not confirmed the number of ships or the cause.",
+      "what_to_watch": "Crude prices on Monday, and whether the Pakistan talks offer is taken up.",
+      "lesson": {
+        "concept": "Why naval mines can choke a strait",
+        "explanation": "A mine is cheap and hard to find. Even a few suspected mines make shipowners and insurers refuse the route. The strait stays physically open but commercially shut. Clearing mines is slow, so disruption lasts long after the shooting slows."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+          "published": "2026-12-05",
+          "type": "news"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/tanker-explodes-near-strait-of-hormuz-as-us-strikes-iranian-sea-drone-irgc/article71778821.ece",
+          "published": "2026-12-04",
+          "type": "news"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+          "published": "2026-12-05",
+          "type": "news"
+        }
+      ],
+      "published": "2026-12-05",
+      "follows_up": "world-2026-12-05-hormuz-f16-mediation"
+    },
+    {
+      "id": "world-2026-12-06-odisha-liquor-deaths",
+      "title": "Toxic liquor deaths in Odisha rise sharply, with dozens in hospital",
+      "section": "india",
+      "topic": "health",
+      "regions": [
+        "South Asia",
+        "India"
+      ],
+      "what_happened": "NDTV reports 37 people died and 95 are in hospital after drinking poisonous liquor in Odisha. Earlier reports from Balasore district put deaths at seven, so the toll has grown fast.",
+      "confirmed_facts": [
+        "NDTV reports 37 dead and 95 hospitalised.",
+        "The Odisha Human Rights Commission ordered an inquiry on 3 December.",
+        "Excise officials and the district administration must file a report."
+      ],
+      "why_it_matters": "Illicit liquor kills poor drinkers in India again and again. Each case tests state excise enforcement.",
+      "context": "Hooch is often homemade liquor mixed with industrial alcohol.",
+      "uncertainty": "Tolls differ between reports, and the location of the 37 deaths is not clear from the sources.",
+      "what_to_watch": "The inquiry report, arrests and the official toll.",
+      "lesson": {
+        "concept": "How bootleg liquor kills",
+        "explanation": "Cheap illegal liquor is sometimes cut with methanol, an industrial alcohol. The body turns methanol into toxic chemicals that damage the eyes, brain and organs. Doctors can treat it if patients arrive early, so speed matters."
+      },
+      "sources": [
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQjNrNkpBeEZnSnFyRW91OW5FLUdpV2RaU2EzV2EzX3JObU11U3YwZE5uUzhhRUxQZ25pbXRrUkFZQnRHRW05RmYxQW9DSUZhWUNKWEZ2WTB1Y3hNS2JYVzlBX2luMndsUUFyQVdtWFV5MVlzTkpPT0ZGaDRZMTlmUUxVbDN5YkVpMS1PbXpnUVB0R21tLTVaNDBkcS1DQVNOR2trc1VfRVdTa3g5TVHSAbYBQVVfeXFMUHNnWnpIckpSSEhwVHdqa1R5MWtrMEozVlRLWHlqX0RtLU5scU1DNEI0alJWVno1S21WSHA0XzlCYlBDRE9LSHNxUkZxZURiYjdydlFvOUNTUUhkVU05OGVjcVRxcVpMUHpJNVFmZjdrRi1pOU1UZTNGS1NoV21wQlVZaGp3R05YN3BnY193UXd4SEJkSGxRLTZHdm9KQ3VhNl9SNDBScGVZQkkwUEp0TUs0eUxjc1E?oc=5",
+          "published": "2026-12-05",
+          "type": "news"
+        },
+        {
+          "name": "UNI",
+          "url": "https://www.uniindia.com/east-india/rights-odisha-commission-hooch-tragedy/265569",
+          "published": "2026-12-03",
+          "type": "news"
+        }
+      ],
+      "published": "2026-12-05"
+    },
+    {
+      "id": "world-2026-12-06-winter-session-fcra",
+      "title": "Parliament's winter session is set for 21 to 30 December, with the FCRA bill in dispute",
+      "section": "india",
+      "topic": "politics",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "Parliament will meet from 21 to 30 December with a break from 25 to 27 December. The government expects to seek approval for the first supplementary demands for 2026-27. Congress wants the FCRA Amendment Bill held back.",
+      "confirmed_facts": [
+        "The session runs 21 to 30 December.",
+        "A Joint Parliamentary Committee on the FCRA bill was formed in September.",
+        "Congress's K C Venugopal wants the JPC to finish before the bill is taken up."
+      ],
+      "why_it_matters": "The FCRA bill governs foreign funding of NGOs. The row shows how far committees can slow a bill.",
+      "context": "This follows the clearing of the delimitation bills last week.",
+      "uncertainty": "The government has not said whether it will list the FCRA bill.",
+      "what_to_watch": "The session agenda and whether the JPC report arrives in time.",
+      "lesson": {
+        "concept": "What a Joint Parliamentary Committee does",
+        "explanation": "A JPC has members from both Houses. It studies a bill or issue in detail, hears experts and reports back. Its report advises Parliament but does not bind it. Sending a bill to a JPC is a common way to slow it down."
+      },
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/parliament-winter-session-from-december-21-to-30-christmas-holiday-to-be-taken-care-of-rijiju/article71780084.ece",
+          "published": "2026-12-05",
+          "type": "news"
+        },
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/dont-consider-fcra-amendment-bill-during-winter-session-allow-jpc-to-finish-its-work-venugopal/article71781346.ece",
+          "published": "2026-12-06",
+          "type": "news"
+        }
+      ],
+      "published": "2026-12-05"
+    },
+    {
+      "id": "world-2026-12-06-sebi-closing-auction",
+      "title": "SEBI's new market rules start tomorrow, with a shorter closing auction",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "From 7 December SEBI shortens the closing auction to 10 minutes and extends regular trading to 3:30 pm for eligible stocks. Expiring derivatives will settle on the 3 pm to 3:30 pm average price.",
+      "confirmed_facts": [
+        "Closing Auction Session shrinks to 10 minutes from 7 December.",
+        "Expiring index derivatives stop trading at 3:30 pm.",
+        "Settlement uses the VWAP from 3 pm to 3:30 pm."
+      ],
+      "why_it_matters": "Expiry days often bring wild swings. A longer averaging window makes it harder to push prices at the close.",
+      "context": "VWAP means volume weighted average price, the average of trades weighted by size.",
+      "uncertainty": "Which stocks are eligible for the longer session is not clear from the source summary.",
+      "what_to_watch": "Trading behaviour on the first expiry day under the new rules.",
+      "lesson": {
+        "concept": "Why settle on an average price",
+        "explanation": "If a contract settles on one last price, a large trade at that moment can swing the outcome. Using an average over thirty minutes spreads the risk. It is harder and costlier to manipulate."
+      },
+      "sources": [
+        {
+          "name": "Mint  Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/sebi-shares-detail-of-revised-market-framework-cas-f-o-trading-hours-expiry-day-settlement-check-implementation-11796450997777.html",
+          "published": "2026-12-05",
+          "type": "news"
+        }
+      ],
+      "published": "2026-12-05"
+    },
+    {
+      "id": "world-2026-12-06-markets-fed-week",
+      "title": "Markets turn to the Fed after a weak US jobs report and the RBI hike",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India",
+        "United States"
+      ],
+      "what_happened": "The Sensex rose over 400 points and the Nifty neared 25,700 after the RBI's rate hike. The US lost 6,000 jobs in November, yet traders still expect a Fed rate rise next week and two more in 2027.",
+      "confirmed_facts": [
+        "The Sensex jumped over 400 points after the RBI hike, per Economic Times.",
+        "US payrolls fell by 6,000 in November, and unemployment edged lower.",
+        "Traders expect a Fed hike next week, per Economic Times."
+      ],
+      "why_it_matters": "US rate moves shift flows into and out of Indian shares, bonds and the rupee. Goldman sees the Nifty at 28,500 in 2027, but warns of oil and inflation.",
+      "context": "A Fed hike despite falling jobs is unusual. Inflation, not jobs, is driving the decision.",
+      "uncertainty": "Payroll numbers have been volatile, and market forecasts can change quickly.",
+      "what_to_watch": "The Fed decision, crude near Hormuz news, and the rupee on Monday.",
+      "lesson": {
+        "concept": "Why a central bank can raise rates when jobs fall",
+        "explanation": "Central banks weigh inflation against jobs. If prices are rising too fast, they may act on inflation first. A rate rise cools spending, which can hurt hiring. They accept that cost to stop prices from becoming a habit."
+      },
+      "sources": [
+        {
+          "name": "Economic Times",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
+          "published": "2026-12-05",
+          "type": "news"
+        },
+        {
+          "name": "Economic Times",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
+          "published": "2026-12-05",
+          "type": "news"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+          "published": "2026-12-04",
+          "type": "news"
+        }
+      ],
+      "published": "2026-12-05",
+      "follows_up": "world-2026-12-05-markets-week-rbi"
+    },
+    {
+      "id": "world-2026-12-06-openai-revenue-shortfall",
+      "title": "Chip and AI cloud stocks fall on report OpenAI is missing revenue targets",
+      "section": "technology",
+      "topic": "business",
+      "regions": [
+        "United States"
+      ],
+      "what_happened": "The WSJ reports OpenAI is behind its internal fourth-quarter revenue targets. Chip stocks and AI cloud firms fell on Friday, and Nvidia shares tumbled.",
+      "confirmed_facts": [
+        "WSJ reported OpenAI is falling behind internal Q4 revenue targets.",
+        "The report could weigh on a possible 2027 IPO.",
+        "AI chip stocks and US markets slid on Friday, per the BBC and CNBC."
+      ],
+      "why_it_matters": "Much AI chip and data centre spending depends on a few labs paying their bills. A revenue miss raises doubts about all of it.",
+      "context": "Wall Street has now fallen three months in a row as the AI trade unwinds.",
+      "uncertainty": "OpenAI's figures are internal and the report relies on unnamed sources.",
+      "what_to_watch": "OpenAI's response and whether other labs show similar gaps.",
+      "lesson": {
+        "concept": "Why one company's miss moves a whole sector",
+        "explanation": "AI labs buy chips and rent computing power. Chipmakers and cloud firms book those orders as future income. If a big buyer earns less than hoped, its orders may shrink. Investors then cut the value of everyone selling to it."
+      },
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+          "published": "2026-12-04",
+          "type": "news"
+        },
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04",
+          "type": "news"
+        }
+      ],
+      "published": "2026-12-04",
+      "follows_up": "world-2026-12-01-ai-stocks-slide"
+    },
+    {
+      "id": "world-2026-12-06-tianwen2-samples",
+      "title": "China's Tianwen-2 reportedly collects samples from an asteroid a billion km away",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "East Asia"
+      ],
+      "what_happened": "Dawn reports China's Tianwen-2 has collected samples from its target asteroid. The probe launched in May 2025 and reached the asteroid, Kamo'oalewa, in July 2026.",
+      "confirmed_facts": [
+        "Dawn reports sample collection on the asteroid.",
+        "The plan is to gather 20 to 100 grams of material.",
+        "The sample capsule is due back on Earth in November 2027."
+      ],
+      "why_it_matters": "It is China's first asteroid sample return. Kamo'oalewa may be a piece of the Moon, so it could shed light on how the Moon formed.",
+      "context": "Kamo'oalewa is a near-Earth asteroid whose orbit keeps pace with Earth. It is about the size of the Statue of Liberty.",
+      "uncertainty": "I could only confirm the sampling claim from one report. China has not been checked here.",
+      "what_to_watch": "An official announcement and the return date in 2027.",
+      "lesson": {
+        "concept": "What a quasi-moon is",
+        "explanation": "A quasi-moon travels around the Sun but stays near Earth, so from Earth it seems to circle us. It is not held by Earth's gravity like the real Moon. Kamo'oalewa's light looks like Moon rock, which hints it was thrown off the Moon long ago."
+      },
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hUDF5U2M5NU1jaEFDYmlaWWdFVGYzS01ZZGtnaldYTUgxb2NtTlZzdVpXTXJBdGNnTnFub3NST2g5YzJMMC1VYw?oc=5",
+          "published": "2026-12-05",
+          "type": "news"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/670750-chinas-taiwan-2-reaches-earths-mini-moon-sample-collection-set-to-begin",
+          "published": "2026-07-01",
+          "type": "news"
+        }
+      ],
+      "published": "2026-12-05"
+    },
+    {
+      "id": "world-2026-12-06-la-nina-monsoon",
+      "title": "Scientists see La Nina by mid-2027, which could favour India's monsoon",
+      "section": "climate_energy",
+      "topic": "climate",
+      "regions": [
+        "South Asia",
+        "India",
+        "Global"
+      ],
+      "what_happened": "Scientists quoted by the Times of India say La Nina signs may appear by mid-2027 in India, which could help the monsoon. This follows the strongest El Nino on record.",
+      "confirmed_facts": [
+        "The BBC calls the current El Nino the strongest on record.",
+        "El Nino is driving floods and wildfires in several regions.",
+        "Times of India reports scientists see La Nina signals by mid-2027."
+      ],
+      "why_it_matters": "India's farms and food prices depend on the June to September rains. El Nino years often bring weaker rains and La Nina years stronger ones.",
+      "context": "The Times of India article was not read in full. This item relies on its headline and the BBC piece.",
+      "uncertainty": "Forecasts this far ahead are rough. The detail of the claim comes from a headline only.",
+      "what_to_watch": "Pacific temperature updates through early 2027 and the first monsoon forecast.",
+      "lesson": {
+        "concept": "How El Nino and La Nina steer the monsoon",
+        "explanation": "El Nino is a warm patch in the Pacific that shifts rain away from India and often weakens the monsoon. La Nina is the cool phase, which tends to strengthen it. They swing back and forth every few years."
+      },
+      "sources": [
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV1IzZlJXZ0xiS19NUWxIelFTeEV6Z2ZLdzdFN0JhQzF5SzRaMWk5QmE5cnYwTkhBQi1Hd3hnc3VIVV93WV9CVnA2OGZfWkt6N3hwdU84bGhRdzhWSzJrR3k4c3RTOFBqckRoMFFyckdvRE1fbV9hMDlUNURNbkZULUd5S2x5dk5MX0ZvQ0JnS2Q1czIxQ0t2VVhXUXhYTTB0S056WkJaajIxa0poZHQ5dUFWN3UyVmZUSmZuU3RIN0hmX1BnNHp5anRvR3lsOEt4RjlFZ1JtbkpIZ3pZTUFpZ0RHdUlZRnpPWmFIcDAycEtMS1VT0gH6AUFVX3lxTE5ianFNQ0V3MXc5UXkxeUd5UFJqY1dUbUxabVJlQVI1V0xzQm9rTno0bmxkN1BxdGVObWxwNEZ2bVR0X2hSUEZ4Y2pBYkVsNkpBNUxyQ0h2OGY3SmtlNnBaUm1jMXk4Qm1SRVZmaUExOVFkZTc3MWlpR3FUajBtN25MeDlSWjBCM1NBUllCLXlOd3NnUnBSY0hTRTJIX3I4Rl96RWxPUGRrYnYxanMxaHZIb1BGdHdnS1lEeWxiS2dxbjhTWmpVQmh3aDdHYUZHZ3pteTkyYWozNEhRcWJGZUJqWG5rcWxQQmZuM0V3ZFhWSkxic1hOaDluLWc?oc=5",
+          "published": "2026-12-06",
+          "type": "news"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05",
+          "type": "news"
+        }
+      ],
+      "published": "2026-12-06"
+    },
+    {
+      "id": "world-2026-12-06-explainer-un-lebanon",
+      "title": "Explainer: why a non-binding UN finding on Israeli war crimes in Lebanon matters",
+      "section": "explainers",
+      "topic": "international_relations",
+      "regions": [
+        "Middle East"
+      ],
+      "what_happened": "An expert on The Conversation explains a UN investigation into violence by Israel and Hezbollah. It found reasonable grounds to believe war crimes took place. The finding is not legally binding.",
+      "confirmed_facts": [
+        "The UN investigation covered violence by both Hezbollah and Israel.",
+        "It found reasonable grounds to believe war crimes had taken place.",
+        "The author argues the finding matters even though it is non-binding."
+      ],
+      "why_it_matters": "Such findings shape evidence for later courts and public pressure on governments.",
+      "context": "Hezbollah supporters are also protesting in Beirut over a weapons case sent to the highest court.",
+      "analysis": "The author's main argument is that non-binding findings still build a record that courts and states can use later.",
+      "uncertainty": "Israel and Hezbollah may contest the findings.",
+      "what_to_watch": "Whether states or courts cite the report.",
+      "lesson": {
+        "concept": "Binding and non-binding in international law",
+        "explanation": "A court ruling can bind states that accept its power. A UN investigation only gathers facts and makes a legal assessment. It has no way to punish anyone. Its value is the record, which later courts and governments can use."
+      },
+      "sources": [
+        {
+          "name": "The Conversation",
+          "url": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
+          "published": "2026-12-05",
+          "type": "news"
+        }
+      ],
+      "published": "2026-12-05"
+    },
+    {
+      "id": "world-2026-12-06-explainer-polygenic-risk",
+      "title": "Explainer: why genetic risk scores are tempting but premature",
+      "section": "explainers",
+      "topic": "health",
+      "regions": [
+        "United States",
+        "Global"
+      ],
+      "what_happened": "A Conversation article explains polygenic risk scores, which add up many small gene variants to estimate disease risk. The author says where to use them in medicine is still unclear.",
+      "confirmed_facts": [
+        "A polygenic score sums mutations spread across the genome.",
+        "The author calls the tests tantalizing but premature.",
+        "The article focuses on statistical challenges."
+      ],
+      "why_it_matters": "Consumer genetic tests are growing. Knowing their limits helps you read the results sensibly.",
+      "context": "One gene rarely decides common illnesses such as heart disease. Many small effects add up.",
+      "analysis": "The author's main argument is that the scores are not yet reliable enough to guide most medical choices.",
+      "uncertainty": "Accuracy varies by disease and by ancestry group.",
+      "what_to_watch": "Studies that show whether using scores improves health outcomes.",
+      "lesson": {
+        "concept": "What a polygenic risk score is",
+        "explanation": "Instead of one faulty gene, a polygenic score adds up thousands of tiny differences. Each one nudges risk a little. The total gives a probability, not a diagnosis. It says nothing certain about any one person."
+      },
+      "sources": [
+        {
+          "name": "The Conversation",
+          "url": "https://theconversation.com/genetic-tests-that-decode-your-risk-of-disease-are-tantalizing-but-premature-the-statistical-challenge-of-polygenic-risk-scores-295424",
+          "published": "2026-12-02",
+          "type": "news"
+        }
+      ],
+      "published": "2026-12-02"
+    }
+  ],
+  "generated_at": "2026-12-06T03:24:15Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Weekend edition from the shortlist. Failed sources: Indian Express Explained, Indian Express India, Reddit. India has two explained items plus briefs and no Indian Express feed. Health, conflict and society are covered by briefs only. Items that rely on a headline or one report are flagged in uncertainty. Odisha toll differs across reports. Hormuz claims are from Iran and not independently confirmed.",
+  "briefs": [
+    {
+      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+      "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "conflict_disaster",
+      "line": "Fighting nears Uvira in eastern Congo, with families fleeing to Burundi.",
+      "published": "2026-12-06"
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "conflict_disaster",
+      "line": "Hostages were held at the Reko Diq mining project in Balochistan, and three of the eight dead were foreigners.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Gunmen kill at least 50 in central Nigerian villages",
+      "url": "https://www.thehindu.com/news/international/gunmen-kill-at-least-50-in-central-nigerian-villages/article71780911.ece",
+      "source": "The Hindu International",
+      "section": "conflict_disaster",
+      "line": "Land stress from climate change and expansion fuels deadly farmer and herder clashes in Nigeria's Middle Belt.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+      "source": "The Guardian World",
+      "section": "conflict_disaster",
+      "line": "A truck fire trapped vehicles in a Fujian expressway tunnel late on Friday.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Blast at Kerala temple town of Guruvayur leaves two dead, several injured",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0FoTkxyWk1OMmdVeTBfVHkxcXh3X1RlZnJRamc0dWE5WDNHa01nRTRad0NxdjBrMlNOQkdXcXFXd0NxMW5tMmFSc3JZWWhuTUFoV2N3d2ozUW5XeHhuUEcySGN3bjlkVUh4dWtPVk9IVzVkTkdmdzd6M1NJY29jelVBeS11MEZBTXdkbTBFN3M5MnlfdERWR9IBnwFBVV95cUxOTWdSNEVSSndWM3dPQllReldiRnZ2TnR4WVloZzUyRzVDbDh4VkZLWFVxVHVocVdNR3JLYzU3S3p4cVJBWnlpSVNyd0NxSVlPVEtBZXpwQXpwZnlKVHVISkJLYUJiZEV5amREWVlRdUNhR3dfX0dWYlFsVVVkMkZJVmxkV1M3MUo0Y2NoQUtXUzdSWGhoenFVdU5Qc2tQVHc?oc=5",
+      "source": "The Indian  Express",
+      "section": "conflict_disaster",
+      "line": "A blast at the Guruvayur temple town in Kerala killed two and injured several.",
+      "published": "2026-12-04"
+    },
+    {
+      "title": "At least 12 people killed in Russian attacks across Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
+      "source": "Al Jazeera",
+      "section": "conflict_disaster",
+      "line": "Russian attacks across Ukraine killed at least 12, and a key dam was reported targeted.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUjgyWEFpdDhDMDF1N2NYV0tNZzRPSUlRQm9adEQ5UkpKSE85NC1KVHRfTHBtM01JQlZvMWZrYkVrazdVSkVhNjFzRVBPaG5ObHRqWkJJbnI0ZndBMnpQZVlUcWtWaUxSZWNzMFUxcXl6TnNNbmNUeUFjaHd3MUtGQ2Jfcm1zcGtsb3A5UVhuSWhfM3FEbWp6WE9NNnVQMmZoUC1DXzhWNmhQaUtldXNjUmRoSVNwS3diTDFPNDdSckt6N210Z1JMTmxGcmdrZUpj?oc=5",
+      "source": "The Guardian",
+      "section": "geopolitics",
+      "line": "The head of MI6 says more than 600,000 Russian troops have died in the war.",
+      "published": "2026-12-06"
+    },
+    {
+      "title": "Trump doesn't expect Putin at Florida G20 Summit; Russia to send top official",
+      "url": "https://www.thehindu.com/news/international/trump-doesnt-expect-putin-at-florida-g20-summit-russia-to-send-top-official/article71778694.ece",
+      "source": "The Hindu  International",
+      "section": "geopolitics",
+      "line": "Trump does not expect Putin at the G20 in Florida, and Russia will send a senior official.",
+      "published": "2026-12-04"
+    },
+    {
+      "title": "Trump claims again that threat of tariffs stopped India-Pakistan conflict",
+      "url": "https://www.thehindu.com/news/international/trump-claims-again-that-threat-of-tariffs-stopped-india-pakistan-conflict/article71780005.ece",
+      "source": "The Hindu  International",
+      "section": "geopolitics",
+      "line": "India has long rejected the claim that tariff threats stopped the 2025 conflict with Pakistan.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
+      "url": "https://www.thehindu.com/news/international/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/article71779882.ece",
+      "source": "The Hindu  International",
+      "section": "geopolitics",
+      "line": "Bolton was sentenced in the classified documents case.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Takaichi Administration Eyes 5-Year Defense Budget of 70 T. Yen",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KdXVxc3FQREYwM0ttMnZvaUwzTFc3blExTm81LUQxTF9jZmZTMGd1a1QxbUVrZWhVTUlzckNnaXNacjJmV0JCbEJVVTY1dTlUNXpzbA?oc=5",
+      "source": "Nippon.com",
+      "section": "geopolitics",
+      "line": "Japan's government is eyeing a five-year defence budget of 70 trillion yen.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "leadership",
+      "line": "Ultra-Orthodox leaders weigh Eisenkot's coalition offer as his Sunday deadline arrives. Military service exemptions are the sticking point.",
+      "published": "2026-12-06"
+    },
+    {
+      "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWEZkN0FsWDNfTlJPMFhLZld5RlJYeTVDU3FjalAwVTR0SFpDcEs3anlDckNnSTQ1NWljeHJ4aVp5Mm1PSXNYV2NUbXZLMzN6Y1VsaWVtR2tOVnpENXpFX2dHV0tMZHFPOXpTSFcwVDVmdDctVnhldHd5SEM3anNrRkxGRjBuQzhkcnZtNF96TFE2NjVYZld6Y3llV2FGS1kwdkZnc3hYZ2d1UdIBrwFBVV95cUxNQmNLWjJ0am9YR2cwbVRzTHZsTXpvOGpfdUQteTg5THVuVkhFVENITndicnhFZ0NSQU83QjNUaXFka3lZdkdxb1ZVSF9Lb1dHYjJqLXl3TFAtc1ZkQ2xMMUU3RDRVUy1BTGh2TmZBMWljVFVIRTNGU3dkUjRtaEF2T1RUOENycDVHWFdvX1phMHFCOEN6VkZpWExVNU53djNMYWlYeEVqdTgyYlkzYzZ3?oc=5",
+      "source": "Al Jazeera",
+      "section": "leadership",
+      "line": "Polls closed in The Gambia, where President Barrow was leading in pre-vote polls and seeks a third term.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "‘What a mockery of democracy’: Sonam Wangchuk questions Ladakh poll process, calls it ‘vote of protest, n",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNcFdWWWNIS0dTUG5Bb2t6WkpydGhIZy1lbzJETy04ZHhROWdBLS1zcklkYmRoZmpEcGtwd1hQdE5FeFFVSWd2SHdZX29WSnptYUg5YTRqeVBKNmhvNEloSHJNRGMxNEx4Z0RjT2N2MTZzeF9UV1FsUUVqVkJ5bnJTRmtTQ25jajFkQnZCdmtkQUpqSlNYQmQzWF9VaDFpc3hBOWI1WWN2LXQ3V253bkNkZ0lWSW9fSG1YbC1pWWE1TWNDajNBZlBQTWJQbC1vRF9IU0MzOGN3OWdSa1gyU01QcXlXLXJaRmhWX2JTd0dlWXFlUmxzOG40MS1JUkpIMnFGYTJjbm1fa183dk90V0hLa0JKWnV2d9IBmwJBVV95cUxPTlVCMGptRnVSemFtaDhzNGRfdm1NOGJ1Q3NPc1p1Z2FHbjFRRW9wQW40dXdVdFc3RW1jbUlkSjBxMnUyUE9KSXNiS1BKalNUbnRMNzFmTHYxLTZ6VU5KN1p4N0tFYlg5c1c5SGpwbVc2M25vTEVFb0FkcGVXcjJoTTI3dlBaeXJUdlk5Q1RxY3VfTWFscVhvbkIxc2pVOFhDRGphZVZmV0N0OW5INjhtSXBuOVljT2VSTDNfbHExMnJSOFVDVTNPYmIzM3BlU3Q2ZnFJNUVxb3hyWGtDdE9DZjJmWDluT0hkcVVtbjlNc0JqSHZaOG5lX0JrZk5odFNQUG1QSFZnYzFTUDlHYnRNTEdmSVE3YkNvMFBR?oc=5",
+      "source": "The Times of  India",
+      "section": "india",
+      "line": "Sonam Wangchuk called the Ladakh poll process a vote of protest.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Delhi bans honking within 100 metres of schools and colleges: 24-hour silent zones declared, old notificati...",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaHR6dUc1UTE5WFhxazkydXJUS0xJOGhvQ1RRcWFzYk9laG1FRElGbkRPX3k1WW12dnE4TUplT1RzcUgxZ2xwczBIWVF0T1gxY1pHTW81ZjZWWFFKV2phYVNOd296TmtkZ1NrQzB3OEM5ejRMOWpNSGMtTFZvQk90WmdobTNRM1JfVFRCMk5PRFN1Nk9TOXFURC1HVHJJWFNVVXJCV2J3WXUwWUlQbTNjM2RjU1FfUXp6MUE0VlpsT25DUdIBwgFBVV95cUxQaHR6dUc1UTE5WFhxazkydXJUS0xJOGhvQ1RRcWFzYk9laG1FRElGbkRPX3k1WW12dnE4TUplT1RzcUgxZ2xwczBIWVF0T1gxY1pHTW81ZjZWWFFKV2phYVNOd296TmtkZ1NrQzB3OEM5ejRMOWpNSGMtTFZvQk90WmdobTNRM1JfVFRCMk5PRFN1Nk9TOXFURC1HVHJJWFNVVXJCV2J3WXUwWUlQbTNjM2RjU1FfUXp6MUE0VlpsT25DUQ?oc=5",
+      "source": "Bhaskar English",
+      "section": "india",
+      "line": "Delhi declared 24-hour silent zones, with no honking within 100 metres of schools and colleges.",
+      "published": "2026-12-06"
+    },
+    {
+      "title": "Tamil Nadu to integrate JEE, NEET coaching into regular school hours under Vetri Padhai",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1VhaW5QMjdlSE9JSUVQZXJwT0t3dWhWd1Z0OTBJU3dCR09VLUFrTWx2dTBvRzlYcmdJMGZxeHZEUldsUk81MER6MWNYN3k4VjlEVDZKQ09EUTFMTEQ5Q05ydTk5Uk5PM1F1WjczbF9OWVNuMldMZjVFQzNzdExpWGY0YVU0MVN0WmoxUnlqakk0bG9aeWRFZllSSnhWZE43d08zLTQzZGtacjVuNGlJQm5QTDFwaXRJLS1iQ0l3emk3TUt2Zm1uY1A2ZFMyTnNoQjFjYU80TGNQSXE0bmxWejBMcVhLYURxbnJaTmZQY3NPZ1dnUG1mODgzZ2jSAYICQVVfeXFMUGRZdndyVzNReWxDT1J1b0ctRWttbm12LW1xOS1fZXpEbEw5SU8xcll0ek5fM2RscUNXZG9GNnI5clpuNVdfajdwNjhxb0VobHdsWE9JRlIyREpMUEZFMHhGa1RrNzlabWRibHhVTk10YzNCOXZ2TnZhWFZaaHpFMlphZVNxQXNrQi00SlUwNEhYS0hoT2ptc2VlMWlhbHh0M0t1cUYxUXFEZkR6TWJsaWpqcXRtTGN4NXpGcGRaMGwtbXdzdG1QSTlTYk9pVUNsS3I4dUI3bTNxdm5HWmNUYUdjQ3F4dzAybDhmRTJyeGNWYWFJWHc5MTU5Q3kxRmtKaFJn?oc=5",
+      "source": "ET  Education",
+      "section": "society",
+      "line": "Tamil Nadu will fold JEE and NEET coaching into regular school hours under Vetri Padhai.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Tata dispute must be settled privately at the earliest: FM Sitharaman",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOFpmRDJDb3FZYjZPMmJuZjlxQnhlU1FkUmx1aFNsUWwtRjJRaGpXTm91VGJXUWl4X0ltaEpwT0JvRXBUQmt4MmdHeUxxM1lMRjFXZkpsc1otUzdDTnA1SDRyTjlQT291aWtmVUp6V0F4b1VPNmtEdE9keEc2dTVydU1ZeVpqTzl2WFVmZzJZRGUxVGZPM2VnbENLNTdsMnMtTU1lLXlYb2pQSFRWOUlyZzFaQi03T3RlZUgyM0hUMUVhdzcxa2gzOTNCVU13Z9IB0wFBVV95cUxPZzYtbk9QcTdFVVBqN1FmdjloODZod0dsY2d3c2duSG5QRzBmVWZRbndEbjZNSURJUU5Ua2xJYVZ2czZVaERrZlZ0TERvNW5XcUE2LWxPb2xReXZJNkYtLTlVXy1qUm9BX3ExTnZNeDNEQV9uQU82UnRGekh2OFRyWHhKSGtZY0VIYUk3eGtqMDlIbmJCTXVPUkZQV2JCenJVaFZsZEJQR3hiSWgwZ2xhTUc4SHh1eEhTcnhFam5xWkFOUF93NjBNbG1hcEd0NTdPUVU0?oc=5",
+      "source": "Business Standard",
+      "section": "business",
+      "line": "The finance minister says the Tata group dispute should be settled privately and soon.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "source": "CNBC World Markets",
+      "section": "business",
+      "line": "TSMC raised its Arizona plan by $100 billion to $265 billion ahead of a Trump speech.",
+      "published": "2026-12-04"
+    },
+    {
+      "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQmhwN1dvRzhWbzE3VXZRRWF6bExjS2RSVnlPaEJ3Q1JFOUdJQ0pDMEx4LURQM1BybDE0aEx5YjVlQ29mYXA5V01vbTdsdzZObVVlSDdIbElQSE4zaGJDalBoMzM3V3J6NEpKUF9NNzRZTHppak1WNDZzR2hhMk1FZW5WQzZSZmo4N251NkhFeERJSUJDLS11RUFXcU5JRlBONXhMZS1WbGdyX3pKTkh6a2psRi15ZUdTQTFxeWlUMjVfX1dMVVlMRlZoVTFVQWFYTHI5eNIB2gFBVV95cUxNUUxDb2RGaG1MbnZSWWt5QWhkNDlwVUh2M0pVRHd0SHBsUWJTOVV1VjRKbHlYdTlFTXRFVExDd3h1Q1ZWQ0NYRmhZX0dDUFF3eC1Cak5qbGRMLVd5bVk3cVd2UWZFVGhsZlllaXZJWGR3Z3QzaTZDOUZVZENFaDBwbHF5S2RxcHJ1ZmVHWXZBSUtGMGZILUdGX3pCTDVPRmpNcFdZMVpNc3ltOENnUGZKNUVuR3JjZFRhWW03WEUwS0pidnBXdFdmWGpyTVg3UjZlSGxkOXoyaWxUZw?oc=5",
+      "source": "GMA Network",
+      "section": "technology",
+      "line": "The New York Times reports China-linked hackers used AI in breaches of US agencies.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+      "source": "AP  News",
+      "section": "technology",
+      "line": "The British spy chief warned of catastrophic AI risks and cyber disruption.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Smoking cannabis is likely to be a cause of cancer, says the WHO | The Guardian - newspaper",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVJ0MVlFN2N3c3g5YURjUXk5eGhNZ2MxRVRFVkF3YXlGeGhJbF8zOFdneWJ1OXhmZEs0WWhUWUFMYWJEbnZsNDgtRXBWR196cTR3WERneXVSM0FQN3gwTWRXTDd6cXY2MUdHSm1IMFhlYVFXc1lTMzhFdXNLbTR4MDR3R1llUXJDTXE1MUNzOWV0OXRKYnJPc05reXdpVTdrT1A0Q1dlQlRkQjhnMVNmT25nSGdGbjJMV3c?oc=5",
+      "source": "Magzter",
+      "section": "health",
+      "line": "The WHO says smoking cannabis is likely a cause of cancer, per The Guardian.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "WHO issues first guidelines on Type 1 diabetes in adults: What are they, why do they matter",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkFsTFUwVEx4WG03d3Y5bHpOQVd3bFRvQ195NEVWRkNCdGJkakdUQngxU2FucG0zb3E4SkxRdU9MaE9QR2liSTMzdmh4T1VkUDNNTTNIR0N5R1pBNDNJcEpMOHFuR3l3OWZ5NTBabm1mRXFWRHFlNDliSWU2VEZLOW5lb0hRMndyOFJSd0R3NzNkVU5yVXpPV0stdzlKR0VPbVNYTktaQVNsbkhiZmlzTkxuaWRYdWo5LVJfb1RIcGdzZ1VfVTJnSFNCanNNWkFnS0x0T3d1Q0QyOVdnMS0tY3pn0gHnAUFVX3lxTE5NZzRKTy1sTExSbWc0b2RFN3Zzd25jUGpIbk0ta0xZbi1vN0xGSnFmc2dCMC1XZVpmX3JqTmU1VWU4UEJVc25laUFaTHgwdEhBNEpZdW1hc3BNa21YUHloSTZ3QXNnVkVRMGRhUTBKYXJULWVhZDNZclFwVEVqSmNYa2t0cjl1U0dLaHVOVWZoY1lEbkltZ2tCWHQ3bU5Kby13MFFQdzFIS0IxVENRMF9TaHY4bC1BdFM3UWhiRDdkZW5Jazgxb3otc3pVMFliZjlSQ3diZjRHR2R5Z3c1SVdyNklZZ0pGNA?oc=5",
+      "source": "CNBC  TV18",
+      "section": "health",
+      "line": "The WHO issued its first guidelines on Type 1 diabetes in adults.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "What to know about the new covid variant: ‘Perijove’",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3lhOWpaNDBtLUFSNWxOaFRGYkJROFlKNTBPMVlXNzUxUnhjenA5N2dwdGlDYW4tZ3NIUC1SeTFEcmhsT1VCcFB0SU1JSEFwSG1YamJFT3JCOUh5N05POU9Nc0ZLajJiMXFQNkdVdmkxSXBha29CdmJ1LVVxcjdhUWZpTnNnWk9GSmJ3OHJCaTVMZWJp?oc=5",
+      "source": "TribLIVE.com",
+      "section": "health",
+      "line": "A new covid variant nicknamed Perijove is drawing attention.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Two Himalayan glaciers record highest annual ice loss",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd1pSMFpQT3I4alRlNHRpdElpZkR3R3VSUWNMUzUtSGo4RVB5cDFZcmxJbFp6N3ItSFhlcE53enJiUWVXWS1DcVhRM0E1LTZ4MmNfWXV2MXhIYTRBaGJFdUNBRUxCMG9sV1QwdjFiTUk4N1Z4NVJZZ2ZneGNUekNOVmlzaWNJeTRFRHJ6R2ZWWHBBaGNUd3p4NkhsWEJIMHUz0gGuAUFVX3lxTE1MNUhpVHhlTDlkU29zY3ZZeUEyRldKb01hYmE2T0JhWUJCRjg4bUFUYldNWWVRQVFFTFRxX2tGZG9OTDU1MEJfNU1UbVNLX1Bod0Q3ZnMwWGJqTlhTVEtIRGZZQ3hkazg3V0hDdk9IZ1NfaGJ0c1EtQmxuS01JN2tlN0ZiT0syWllKSGFJdzhiSTlYeS1UcncyUGxWOXJtX1NtVkRKVVc3UWRtMXJuUQ?oc=5",
+      "source": "Down To Earth",
+      "section": "climate_energy",
+      "line": "Two Himalayan glaciers recorded their highest annual ice loss.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "IMO delays shipping decarbonisation vote to October 2027, leaving green fuel producers without a demand signal",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNEtneFExcFdMcklrS2VxM1ZNOXZMM0c4UnhlelFNaDdmZGZSZUFJdjZtaU5kSzZ4al9NeDVocTJVazYxbnh1eTdhMHBPbUphbVVBVzlKa2tzM3kzS2JRR3I2MnJSamlNcUw2UE1zUzRhUXNWRWZJRkFwT3Q5bm9vbmZrVVFrR1p6RG5GdDc5cUR0UGxPVGh6Y2EyeEttVzZ4M2xNb0VvWVFidmVwVE5NUUZVa1pyLUl1RmxZSG1OanVwZTMtck1MNmRlSGF3MkJ5b3ZmZHd1OFhRVHZJM19wQ0FR?oc=5",
+      "source": "Green Building Africa",
+      "section": "climate_energy",
+      "line": "The IMO pushed its shipping decarbonisation vote to October 2027, leaving green fuel makers without a demand signal.",
+      "published": "2026-12-06"
+    },
+    {
+      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+      "source": "CNBC World Markets",
+      "section": "climate_energy",
+      "line": "Qatar's energy minister says Hormuz disruption has cost billions and delayed expansions.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It  Is",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWm1Ybm1kem1veWd0NG9McUtrVVVYMEpkeG0xOTZrSGVUU3pnQWZMOG9LOG9oNnVmLU5JOW9aUVpNbm9UZHNYNm43WUxBOW1Jem9Ob1E1OWxLbGQyNXd4cm14ZmFEcm9rTTYzaGFwNldxTFV0dHJOYmxIX2hHMjVlS1RiWVROVFl2c0N3R01iZFpWNV9IRXRpSUlucUkzMGpReGFHaTkxTXc2ekxIcW9yUFA2emJoVGFa?oc=5",
+      "source": "WIRED",
+      "section": "science_space",
+      "line": "Astronomers found the oldest known Little Red Dot, and still do not know what these objects are.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "NASA firms up design for nuclear spacecraft bound for Mars in 2028",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hZldLc2hQdGpYWWRuekkxTmZXdkw0dkE5Q3ZzRHI0ZnUzT1hYWXNJY2pJUDBJTFJ3aGFkZXQ4VFNsVkl6ajVPY0JHemZITXhhQVlhWGNIVmdZZ0lVdUhCSjRXampOZ1Nsd25rT3VNeEJTa2FFZ2JpYWxyWQ?oc=5",
+      "source": "Mashable",
+      "section": "science_space",
+      "line": "NASA firmed up the design of a nuclear-powered spacecraft bound for Mars in 2028.",
+      "published": "2026-12-06"
+    },
+    {
+      "title": "ESA astronaut Luca Parmitano joins NASA’s Artemis III mission as pilot",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNE1LdmpZdnNTZ1VadkRxT2ZIXzRoOEJUYkJWTnlpVDkzcndZcDVSOEFRRG5nbGtxRmFRaFBHUEJaVU1lVHNDaUxLSDZIQm5rM3BDM1dPNEdPSFRKN3NVaUZNNzYwTkdNTkpmOVlpNnZTWkl3eC1SS21QRExBdEYyNzZ3cHBtRUFzZjhjRnduVTlYSXlCclhxakZIcFNLbEdOUGVRV28ydEpsQ0lSYVJRaEFiQUdMSlU4ZDVMcUFULXloTFJRLWpMRVMxcG8tSk9nbkU4UzNHZXlmdk1nYWpZWWk0cVM1Zk1CbDNORnNXTHNYdlo3SldCUDBiWQ?oc=5",
+      "source": "ESA",
+      "section": "science_space",
+      "line": "ESA astronaut Luca Parmitano joins Artemis III as pilot.",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQmhwN1dvRzhWbzE3VXZRRWF6bExjS2RSVnlPaEJ3Q1JFOUdJQ0pDMEx4LURQM1BybDE0aEx5YjVlQ29mYXA5V01vbTdsdzZObVVlSDdIbElQSE4zaGJDalBoMzM3V3J6NEpKUF9NNzRZTHppak1WNDZzR2hhMk1FZW5WQzZSZmo4N251NkhFeERJSUJDLS11RUFXcU5JRlBONXhMZS1WbGdyX3pKTkh6a2psRi15ZUdTQTFxeWlUMjVfX1dMVVlMRlZoVTFVQWFYTHI5eNIB2gFBVV95cUxNUUxDb2RGaG1MbnZSWWt5QWhkNDlwVUh2M0pVRHd0SHBsUWJTOVV1VjRKbHlYdTlFTXRFVExDd3h1Q1ZWQ0NYRmhZX0dDUFF3eC1Cak5qbGRMLVd5bVk3cVd2UWZFVGhsZlllaXZJWGR3Z3QzaTZDOUZVZENFaDBwbHF5S2RxcHJ1ZmVHWXZBSUtGMGZILUdGX3pCTDVPRmpNcFdZMVpNc3ltOENnUGZKNUVuR3JjZFRhWW03WEUwS0pidnBXdFdmWGpyTVg3UjZlSGxkOXoyaWxUZw?oc=5",
+      "source": "GMA Network",
+      "section": "technology",
+      "line": "The New York Times reports China-linked hackers used AI in breaches of US agencies.",
+      "published": "2026-12-05"
+    }
+  ]
+}

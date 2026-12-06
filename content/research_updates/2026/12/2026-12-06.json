@@ -1,0 +1,144 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-06",
+  "items": [
+    {
+      "id": "ru-2026-12-06-crypto-joint-statement",
+      "title": "Anthropic and OpenAI confirm their unreleased models found cryptography flaws",
+      "kind": "lab_announcement",
+      "what_happened": "The labs say they separately found weaknesses in the maths behind some internet cryptography. NIST's post-quantum standards are not affected. This follows the industry warning of 2 December.",
+      "why_it_matters": "It confirms that model-driven maths now has direct security effects. Both labs back a faster move to post-quantum standards.",
+      "what_to_watch": "Watch for technical disclosure and outside cryptographers checking the findings.",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      },
+      "published": "2026-12-05",
+      "priority": "top",
+      "research_area": "AI and security",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "The labs say it is not an immediate threat. Details are not public.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-06-fantasticml",
+      "title": "FantasticML tests whether agents can push ML research forward",
+      "kind": "benchmark",
+      "what_happened": "Berkeley researchers built 48 expert-checked tasks on open ML questions. Frontier agents beat the human state of the art on nearly every task, mostly by using existing techniques.",
+      "why_it_matters": "It sets a stricter test of automated ML research than reproducing one paper.",
+      "what_to_watch": "Watch whether the gains hold in other settings and larger scales.",
+      "source": {
+        "name": "BAIR Blog",
+        "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+      },
+      "published": "2026-12-05",
+      "priority": "top",
+      "research_area": "evaluation methodology",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "The authors' own results. They report few new mechanisms.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-06-poincare-4d-claim",
+      "title": "OpenAI preprint claims the smooth 4D Poincaré conjecture is false",
+      "kind": "new_result",
+      "what_happened": "A preprint in OpenAI's maths repository reports exotic four-spheres, detected using Khovanov homology. That would disprove a major open conjecture in topology.",
+      "why_it_matters": "If correct, it settles one of the central questions about four-dimensional spaces.",
+      "what_to_watch": "Wait for topologists to check the argument or for a formal proof.",
+      "source": {
+        "name": "OpenAI math repository",
+        "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+      },
+      "published": "2026-12-04",
+      "priority": "top",
+      "research_area": "topology",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "uncertainty": "Unreviewed claim."
+    },
+    {
+      "id": "ru-2026-12-06-deepmind-formal-papers",
+      "title": "DeepMind releases nearly 28,000 papers formalised in Lean",
+      "kind": "resource",
+      "what_happened": "Formal Papers holds AI-written Lean 4 versions of about 27,900 works, mostly arXiv preprints. Each project compiles without gaps, and some flag statements that fail as written.",
+      "why_it_matters": "It is a large resource for theorem proving research and for checking published maths.",
+      "what_to_watch": "Watch for authors reporting statements that do not match their papers.",
+      "source": {
+        "name": "OfficeChai",
+        "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/"
+      },
+      "published": "2026-12-05",
+      "priority": "top",
+      "research_area": "formal mathematics",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Lean checks the proofs, not whether the definitions match the authors' intent."
+    },
+    {
+      "id": "ru-2026-12-06-neurips-2026-opens",
+      "title": "NeurIPS 2026 opens in Sydney",
+      "kind": "conference",
+      "what_happened": "The conference runs 6 to 12 December in Sydney, with satellite sites in Atlanta and Paris from 9 December. BAIR published a schedule of its sessions.",
+      "why_it_matters": "Many new results and talks will appear this week.",
+      "what_to_watch": "Watch for award papers and widely discussed orals.",
+      "source": {
+        "name": "BAIR Blog",
+        "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
+      },
+      "published": "2026-12-04",
+      "priority": "more",
+      "research_area": "machine learning",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-06-robot-peeling-preference",
+      "title": "A robot learns to peel produce from demonstrations and human ratings",
+      "kind": "new_method",
+      "what_happened": "The method first imitates 50 to 200 demonstrations using force sensing, then finetunes on human preferences. The authors report over 90% success across produce.",
+      "why_it_matters": "It shows a way to train tasks where quality is a matter of judgment.",
+      "what_to_watch": "See whether it transfers to other contact-rich tasks.",
+      "source": {
+        "name": "BAIR Blog",
+        "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/"
+      },
+      "published": "2026-12-02",
+      "priority": "more",
+      "research_area": "robot learning",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Authors' own evaluation."
+    },
+    {
+      "id": "ru-2026-12-06-million-bench",
+      "title": "A new benchmark asks AI agents to build real companies",
+      "kind": "benchmark",
+      "what_happened": "Andon Labs published Make Me a Million-Bench, described as a benchmark where AIs build companies in the real world. It drew wide discussion on Hacker News.",
+      "why_it_matters": "Long-running tasks in the real world probe agent planning beyond sandbox tests.",
+      "what_to_watch": "Look for the setup, safeguards and how much humans stepped in.",
+      "source": {
+        "name": "Andon Labs",
+        "url": "https://andonlabs.com/evals/mmm-bench"
+      },
+      "published": "2026-12-05",
+      "priority": "more",
+      "research_area": "AI agents",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Based on the title only. The method was not checked."
+    }
+  ],
+  "generated_at": "2026-12-06T03:12:44Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Failed sources today: LangChain Blog, EleutherAI Blog, Reddit AI community, Reddit ML research. Targeted X and LinkedIn searches found no confirmable new posts to add."
+}

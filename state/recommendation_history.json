@@ -913,6 +913,119 @@
         "world"
       ]
     },
+    "discovery:disc-2026-12-06-chichibu": {
+      "date": "2026-12-06",
+      "title": "The Japanese Pilgrimage You Should Add to Your Bucket List",
+      "url": "https://podcasts.apple.com/us/podcast/the-japanese-pilgrimage-you-should-add-to-your-bucket-list/id1440454968?i=1000805426747&uo=4",
+      "category": "Japanese culture",
+      "type": "podcast",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ]
+    },
+    "discovery:disc-2026-12-06-dp-friendly": {
+      "date": "2026-12-06",
+      "title": "A friendly, non-technical introduction to differential privacy",
+      "url": "https://desfontain.es/blog/friendly-intro-to-differential-privacy",
+      "category": "privacy",
+      "type": "article",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-06-gnn-intro": {
+      "date": "2026-12-06",
+      "title": "A Gentle Introduction to Graph Neural Networks",
+      "url": "https://distill.pub/2021/gnn-intro/",
+      "category": "graph neural networks",
+      "type": "article",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-06-mushishi": {
+      "date": "2026-12-06",
+      "title": "Mushishi",
+      "url": "https://wikiwand.com/en/articles/Mushishi",
+      "category": "anime",
+      "type": "anime",
+      "dimensions": [
+        "culture"
+      ]
+    },
+    "discovery:disc-2026-12-06-periodic-table": {
+      "date": "2026-12-06",
+      "title": "The Periodic Table",
+      "url": "https://www.penguinrandomhouse.com/books/100657/the-periodic-table-by-primo-levi",
+      "category": "chemistry and literature",
+      "type": "book",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ]
+    },
+    "discovery:disc-2026-12-06-quantization-talk": {
+      "date": "2026-12-06",
+      "title": "AI Street Cred in 4 Bits or Less: How to Talk Quantization at a Holiday Party",
+      "url": "https://share.transistor.fm/s/1d32ae52",
+      "category": "efficient AI",
+      "type": "podcast",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-06-self-compassion": {
+      "date": "2026-12-06",
+      "title": "Self-Compassion Break",
+      "url": "https://ggia.berkeley.edu/practice/self_compassion_break",
+      "category": "self-understanding",
+      "type": "experience",
+      "dimensions": [
+        "people"
+      ]
+    },
+    "discovery:disc-2026-12-06-tampopo": {
+      "date": "2026-12-06",
+      "title": "Tampopo (1985)",
+      "url": "https://www.criterion.com/films/28880-tampopo",
+      "category": "world cinema",
+      "type": "film",
+      "dimensions": [
+        "culture"
+      ]
+    },
+    "discovery:disc-2026-12-06-transformer-inference": {
+      "date": "2026-12-06",
+      "title": "All About Transformer Inference",
+      "url": "https://jax-ml.github.io/scaling-book/inference",
+      "category": "inference",
+      "type": "article",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-06-tristan": {
+      "date": "2026-12-06",
+      "title": "Tristan da Cunha",
+      "url": "https://en.wikivoyage.org/wiki/Tristan_da_Cunha",
+      "category": "geography",
+      "type": "place",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ]
+    },
+    "discovery:disc-2026-12-06-zero-hour": {
+      "date": "2026-12-06",
+      "title": "Tango: Zero Hour (1986)",
+      "url": "https://nonesuch.com/albums/tango-zero-hour",
+      "category": "music",
+      "type": "album",
+      "dimensions": [
+        "culture"
+      ]
+    },
     "discovery:yt-0r6DrlY6Yqw": {
       "date": "2026-12-02",
       "title": "Dot matrix printers could print in full color. Sort of.",
@@ -1053,6 +1166,17 @@
         "knowledge"
       ]
     },
+    "discovery:yt-SZeCCTEIw90": {
+      "date": "2026-12-06",
+      "title": "The Sabians: A Lost Religion of the Ancient World",
+      "url": "https://www.youtube.com/watch?v=SZeCCTEIw90",
+      "category": "ancient religion",
+      "type": "video",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ]
+    },
     "discovery:yt-UhdIEq_h0es": {
       "date": "2026-12-05",
       "title": "The Most Hated (and loved) Architecture in History | Brutalism",
@@ -1084,6 +1208,17 @@
         "knowledge"
       ]
     },
+    "discovery:yt-WRibE2nt8wM": {
+      "date": "2026-12-06",
+      "title": "Lecture 1: Introduction to Individual Decision-Making (MIT 14.12)",
+      "url": "https://www.youtube.com/watch?v=WRibE2nt8wM",
+      "category": "game theory",
+      "type": "lecture",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ]
+    },
     "discovery:yt-WbM7GP7QoEM": {
       "date": "2026-11-27",
       "title": "Scientists Said This Wave Was Impossible",
@@ -1093,6 +1228,17 @@
       "dimensions": [
         "knowledge",
         "curiosity"
+      ]
+    },
+    "discovery:yt-aMz_DfEbNc4": {
+      "date": "2026-12-06",
+      "title": "Stories of Art: Monet and the Birth of Impressionism, Part 1",
+      "url": "https://www.youtube.com/watch?v=aMz_DfEbNc4",
+      "category": "art history",
+      "type": "video",
+      "dimensions": [
+        "culture",
+        "knowledge"
       ]
     },
     "discovery:yt-f-D4266zN_U": {

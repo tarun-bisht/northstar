@@ -1,0 +1,126 @@
+{
+  "schema": "language",
+  "date": "2026-12-06",
+  "items": [
+    {
+      "id": "lang-2026-12-06",
+      "language": "japanese",
+      "title": "Shall we go together?",
+      "theme": "making plans: inviting someone, saying yes, politely saying no, and suggesting another day",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "一緒に映画を見ませんか",
+          "romanization": "issho ni eiga o mimasen ka",
+          "meaning": "would you like to watch a film together?",
+          "note": "一緒に (issho ni) means together. Verb + ませんか (masen ka) is a soft, polite invitation."
+        },
+        {
+          "text": "いいですね",
+          "romanization": "ii desu ne",
+          "meaning": "that sounds good",
+          "note": "The easiest way to say yes to a plan."
+        },
+        {
+          "text": "行きましょう",
+          "romanization": "ikimashō",
+          "meaning": "let's go",
+          "note": "Verb + ましょう (mashō) means let's."
+        },
+        {
+          "text": "土曜日はどうですか",
+          "romanization": "doyōbi wa dō desu ka",
+          "meaning": "how about Saturday?",
+          "note": "どうですか (dō desu ka) means how about it? Swap in any day or time."
+        },
+        {
+          "text": "すみません、日曜日はちょっと…",
+          "romanization": "sumimasen, nichiyōbi wa chotto…",
+          "meaning": "sorry, Sunday is a bit difficult",
+          "note": "ちょっと (chotto) means a little. Trailing off is the polite way to say no."
+        },
+        {
+          "text": "楽しみにしています",
+          "romanization": "tanoshimi ni shite imasu",
+          "meaning": "I'm looking forward to it",
+          "note": "A warm way to close a plan."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "日曜日、一緒に映画を見ませんか。",
+          "romanization": "Nichiyōbi, issho ni eiga o mimasen ka.",
+          "meaning": "Would you like to watch a film together on Sunday?",
+          "note": "Friend"
+        },
+        {
+          "text": "すみません、日曜日はちょっと…。土曜日はどうですか。",
+          "romanization": "Sumimasen, nichiyōbi wa chotto… Doyōbi wa dō desu ka.",
+          "meaning": "Sorry, Sunday is a bit difficult. How about Saturday?",
+          "note": "You"
+        },
+        {
+          "text": "いいですね。何時がいいですか。",
+          "romanization": "Ii desu ne. Nanji ga ii desu ka.",
+          "meaning": "Sounds good. What time is good for you?",
+          "note": "Friend. 何時 (nanji) means what time."
+        },
+        {
+          "text": "二時はどうですか。",
+          "romanization": "Niji wa dō desu ka.",
+          "meaning": "How about two o'clock?",
+          "note": "You"
+        },
+        {
+          "text": "いいですよ。じゃあ、二時に駅で会いましょう。",
+          "romanization": "Ii desu yo. Jā, niji ni eki de aimashō.",
+          "meaning": "Sure. Then let's meet at the station at two.",
+          "note": "Friend. 会いましょう (aimashō) means let's meet."
+        },
+        {
+          "text": "はい、楽しみにしています。",
+          "romanization": "Hai, tanoshimi ni shite imasu.",
+          "meaning": "Yes, I'm looking forward to it.",
+          "note": "You"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you invite a friend to drink tea together?",
+          "answer": "一緒にお茶を飲みませんか。(Issho ni ocha o nomimasen ka.)",
+          "hint": "Drink is nomimasu. Tea is ocha."
+        },
+        {
+          "question": "A friend invites you for Saturday, but you can't go. Say no politely.",
+          "answer": "すみません、土曜日はちょっと…。(Sumimasen, doyōbi wa chotto…)",
+          "hint": "It uses chotto"
+        },
+        {
+          "question": "Someone says 一緒に行きませんか。(Issho ni ikimasen ka.) Say yes and \"let's go.\"",
+          "answer": "いいですね。行きましょう。(Ii desu ne. Ikimashō.)"
+        },
+        {
+          "question": "What does 楽しみにしています (tanoshimi ni shite imasu) mean?",
+          "answer": "I'm looking forward to it."
+        }
+      ],
+      "say_aloud": "Invite someone out loud three times, then answer yourself: 一緒に映画を見ませんか。いいですね。行きましょう。(Issho ni eiga o mimasen ka. Ii desu ne. Ikimashō.)",
+      "resource": {
+        "title": "Suggestions and Invitations in Japanese (Absolute Beginner grammar video, Lesson 16)",
+        "creator": "JapanesePod101",
+        "type": "video",
+        "url": "https://www.japanesepod101.com/lesson/learn-japanese-grammar-video-absolute-beginner-16-suggestions-and-invitations-in-japanese",
+        "url_verified": true,
+        "note": "A short grammar video explained in English. It opens with a masen ka invitation and then teaches mashō ka for shall we. Lesson notes need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-06T03:11:15Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Eleventh pack. After hobbies, it moves to making plans with someone, the next step toward real conversation. It reuses days of the week, o'clock and dō desu ka. The listening link was found by search and opened in this run."
+}

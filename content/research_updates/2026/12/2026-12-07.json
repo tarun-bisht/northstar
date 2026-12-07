@@ -1,0 +1,136 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-07",
+  "items": [
+    {
+      "id": "ru-2026-12-07-ecc-nsa-2015",
+      "title": "Debate: did AI rediscover an attack the NSA knew in 2015?",
+      "kind": "debate",
+      "what_happened": "A widely shared post asks if the elliptic curve weakness found by AI labs was already known to the NSA since 2015. It drew almost 1,000 points on Hacker News.",
+      "why_it_matters": "It shapes how the labs' crypto claims are judged: new discovery or rediscovery.",
+      "what_to_watch": "Replies from the labs or independent cryptographers.",
+      "source": {
+        "name": "Hacker News discussion linking the post",
+        "url": "https://an.dywa.ng/ecc.html",
+        "type": "other",
+        "published": "2026-12-04"
+      },
+      "published": "2026-12-04",
+      "research_area": "AI and cryptography",
+      "uncertainty": "A claim in a blog post. Not confirmed by the labs or the NSA.",
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-07-antigravity-kernel-agent",
+      "title": "Google releases a codebase optimization agent in Antigravity",
+      "kind": "tool",
+      "what_happened": "A Google researcher post says a Codebase Optimization agent is now in Antigravity teamwork. It reports up to 2.69x speedups on DeepSeek-V4 TPU kernels.",
+      "why_it_matters": "Agents that speed up kernels could shorten the loop of ML systems research.",
+      "what_to_watch": "Independent runs on other kernels and hardware.",
+      "source": {
+        "name": "X post found in news feed",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XZFdVTzFwc29QRkEtTlB1dGxlR2lOSXV4dkpId01BbVhLMmstZW9TY19ma3VTc3ZUTVJDVV9UYWpTNFQzZGxlblZzS29DZGI0YkEyQ0JlX1hIQlF5OWc?oc=5",
+        "type": "x_post",
+        "published": "2026-12-05"
+      },
+      "published": "2026-12-05",
+      "research_area": "AI systems",
+      "uncertainty": "Self-reported results. Not independently checked.",
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-07-qwen4-layer-looping",
+      "title": "A small add-on that reruns middle layers lifts Qwen4 on coding",
+      "kind": "new_method",
+      "what_happened": "A developer reports a 22.8 MB add-on for Qwen4-35B that runs the middle 16 layers three times. LiveCodeBench rose from 48.3% to 66.7% with frozen weights.",
+      "why_it_matters": "It would show a cheap way to add test-time compute without retraining.",
+      "what_to_watch": "Whether others reproduce it on more tasks.",
+      "source": {
+        "name": "X post found in news feed",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CeHRNVDYwaUdKUFNKdXFfWm9tdFNiNl9IejJjRE9JUEt2TjNWLTJUNnJoTGxvVjRDOEtPZGoyYkhWWlhSOHI0ZEdRSjFJRHNYZ2xZTkExNjR6Qk03M3dyWg?oc=5",
+        "type": "x_post",
+        "published": "2026-12-05"
+      },
+      "published": "2026-12-05",
+      "research_area": "efficient AI and inference",
+      "uncertainty": "One developer's report. Not replicated.",
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more"
+    },
+    {
+      "id": "ru-2026-12-07-task-bounded-services",
+      "title": "DeepMind paper models AI as an ecosystem of task-bounded services",
+      "kind": "debate",
+      "what_happened": "A post highlights a Google DeepMind paper. It argues AI is better seen as many task-bounded services than as one unified agent.",
+      "why_it_matters": "It offers a different frame for safety and system design than single-agent thinking.",
+      "what_to_watch": "Whether safety and evaluation work adopts the framing.",
+      "source": {
+        "name": "X post found in news feed",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YOFdSbmJFbWFTeHlZZzJFb3pEMlpzWkJwQlgteXl6NUp6Unp2S3NwdjRZeVYtT2VLTDBHOU5OMnV0UDJHaV9aNTVXNXlDdGZiMG9aSU80bnN1TkpIZGc?oc=5",
+        "type": "x_post",
+        "published": "2026-12-05"
+      },
+      "published": "2026-12-05",
+      "research_area": "AI safety and agents",
+      "uncertainty": "Seen only through a social post summary. The paper was not read.",
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more"
+    },
+    {
+      "id": "ru-2026-12-07-matrix-mult-followup",
+      "title": "New Scientist says the OpenAI matrix paper solved a harder problem too",
+      "kind": "new_result",
+      "what_happened": "New Scientist reports that OpenAI's matrix multiplication preprint also settled a bigger computer science problem, apparently without the authors noticing. This follows the earlier claim of a 9/4 exponent (ru-2026-11-26-matrix-multiplication-exponent).",
+      "why_it_matters": "If true, the result reaches beyond fast matrix products.",
+      "what_to_watch": "Expert checks of the preprint.",
+      "source": {
+        "name": "New Scientist via Hacker News",
+        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+        "type": "news",
+        "published": "2026-12-04"
+      },
+      "published": "2026-12-04",
+      "research_area": "theory of computation",
+      "uncertainty": "Only the headline was seen. The preprint is unverified.",
+      "dimensions": [
+        "knowledge"
+      ],
+      "priority": "more"
+    },
+    {
+      "id": "ru-2026-12-07-mistral-crash-dynamics",
+      "title": "Mistral introduces a physics foundation model for crash simulation",
+      "kind": "lab_announcement",
+      "what_happened": "Mistral announced Crash Dynamics. It is a physics foundation model in its Forged family, built for engineering crash problems.",
+      "why_it_matters": "It is another sign of foundation models moving into physical simulation.",
+      "what_to_watch": "Published accuracy against standard solvers.",
+      "source": {
+        "name": "Mistral News",
+        "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "type": "lab_blog",
+        "published": "2026-12-03"
+      },
+      "published": "2026-12-03",
+      "research_area": "scientific machine learning",
+      "dimensions": [
+        "knowledge"
+      ],
+      "priority": "more"
+    }
+  ],
+  "generated_at": "2026-12-07T03:11:54Z",
+  "generator": "claude-scheduled-task",
+  "notes": "No new X or LinkedIn posts could be confirmed by search, so social items come from the fetched news feed. Most other feed items were repeats of recent stories, product news or funding news and were left out. Podcast and Hugging Face candidates held nothing new."
+}

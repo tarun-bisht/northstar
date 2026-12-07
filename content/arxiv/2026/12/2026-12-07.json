@@ -1,0 +1,1303 @@
+{
+  "schema": "arxiv",
+  "date": "2026-12-07",
+  "items": [
+    {
+      "id": "arxiv-2612.06700",
+      "arxiv_id": "2612.06700",
+      "title": "Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards",
+      "authors": [
+        "Quanlin Chen",
+        "Kun Xiang",
+        "Terry Jingchen Zhang",
+        "Bokai Zhou",
+        "Xiuwei Chen",
+        "Chunjin Ye",
+        "Haijun Wu",
+        "Weijie Huang",
+        "Shunlin Rong",
+        "Xianming Liu",
+        "Xiaodan Liang"
+      ],
+      "url": "https://arxiv.org/abs/2612.06700",
+      "submitted": "2026-12-04",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Reinforcement learning with verifiable rewards (RLVR) has achieved impressive benchmark gains in multimodal large language models (MLLMs), yet whether these improvements reflect genuine visual grounding remains unclear. We investigate this through Blind RL, which removes visual inputs during training but restores them at evaluation. Surprisingly, Blind RL mostly improves performance even on vision-necessary tasks, sometimes rivaling standard RL. Through controlled ToySet experiments and behavioral analyses, we find that these gains are largely associated with language-side optimization, including reduced reasoning non-convergence and reinforced transferable answer completion patterns. Our findings demonstrate that benchmark accuracy can be substantially boosted without visual grounding during training. Moreover, our results reveal that language priors are not inherently harmful or necessarily associated with increased hallucination.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "multimodal RL training",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2611.10866",
+      "arxiv_id": "2611.10866",
+      "title": "The Surprising Effectiveness of Deleting Weights in LLM Post-Training",
+      "authors": [
+        "Jack Lu",
+        "Zhenbang Yang",
+        "Mike Lasby",
+        "Tejas Pote",
+        "Yani Ioannou",
+        "Mengye Ren"
+      ],
+      "url": "https://arxiv.org/abs/2611.10866",
+      "submitted": "2026-11-07",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "How little of a pretrained large language model (LLM) has to change for it to acquire new capabilities? We find that zeroing fewer than 0.05% of its weights, with no other modification, matches full fine-tuning (FFT) at scale across three LLM post-training regimes: reinforcement learning with verifiable rewards, supervised fine-tuning, and on-policy distillation. Our method, Deletion Tuning, learns a binary mask over the gate projection of transformer blocks. Two practical advantages follow: the trained mask is hundreds to thousands of times smaller than the corresponding FFT checkpoint, and Deletion Tuning forgets far less, which addresses a central challenge in continual learning. Under reinforcement learning, its prior-task accuracy stays near the base level while FFT, LoRA, and random sparse fine-tuning lose up to 5.4 points. To understand why masking alone suffices, we analyze the geometry of the learned weight changes under reinforcement learning using stable rank, spectrum drift, and principal-weight overlap. Compared with LoRA and random sparse fine-tuning, Deletion Tuning is closest to FFT across the three measures.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM post-training",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.06816",
+      "arxiv_id": "2612.06816",
+      "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+      "authors": [
+        "Amit Singh Bhatti",
+        "Vishal Vaddina"
+      ],
+      "url": "https://arxiv.org/abs/2612.06816",
+      "submitted": "2026-12-04",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "abstract": "Coding-agent leaderboards compare models under a step limit, and their charts estimate how each model would score with fewer steps by reading shorter limits off one longer run. The SWE-bench leaderboard's chart counts a task as solved at a limit only if the agent submitted a passing answer within that many steps (completion-only scoring). But an agent that runs out of steps still leaves code behind, and that code often already passes the hidden tests. We grade it instead (the stopped-state score). In a pre-registered test we stopped GPT-5.4-mini and MiniMax-M3 at a real 30-step limit on 150 held-out SWE-bench Verified tasks, under two agent harnesses, and scored the same runs both ways. The two scores name opposite winners: completion-only puts GPT-5.4-mini ahead by 22 and 32 points, while the code the runs left puts MiniMax-M3 ahead by 13 and 20. All four 95% intervals exclude zero, and the registered test that the two scores differ is confirmed on both harnesses. Post hoc, the flip remains after dropping the 93 tasks in which MiniMax-M3 read outside copies of the code. In long runs of five models, completion-only understates every model at 10 steps, by 16-52 points on terminus-2, and, as pre-registered, the step limit itself reorders the pair. Our measurement system, CURVE (Cap-Unaware Replay for Validated Evaluation), snapshots the repository after every step or replays logs, so one long run gives the stopped-state score at every smaller limit; it matched real 30-step runs in three of four model-harness cells, for an extra third of the agents' container time. Rankings built on completion-only scores can pick the wrong model for a budget; grading where runs stop gives the ranking a budget-limited deployment actually gets.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent benchmark design",
+      "tags": [
+        "benchmark or dataset",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.06690",
+      "arxiv_id": "2612.06690",
+      "title": "Bridging the Gap Between Predictiveness and Steerability on Verifiable Tasks",
+      "authors": [
+        "Ian Li",
+        "Loris D'Antoni",
+        "Rose Yu"
+      ],
+      "url": "https://arxiv.org/abs/2612.06690",
+      "submitted": "2026-12-04",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Activation steering usually builds its vector from activation statistics, such as the mean difference between activations on successful and failed outputs, on the premise that a direction that predicts success will also produce it. On the verifiable tasks we study, this premise often fails: directions built from activation statistics yield little improvement in accuracy and are nearly orthogonal to the direction that improves it. We explain this gap between predictiveness and steerability with a first-order account. To first order, an edit changes expected reward by its inner product with the reward gradient with respect to the edit parameters. One backward pass over scored completions estimates this gradient. The estimate predicts initial steering effects across 58 settings that span behavioral and verifiable tasks, and factoring the inner product separates two ways a direction can fail: it may barely move the output (low potency), or move it in a way unrelated to the reward (low Fisher alignment). Statistic directions fall short of the gradient in both factors: their potency is about that of random directions, and their absolute Fisher alignment is about a fifth of the estimated gradient's, the larger of the two deficits. Steering along the estimated gradient closes much of the gap without iterative optimization. Across five verifiable tasks and nine models from 0.6B to 14B parameters, steering along this one-pass estimate improves the accuracy point estimate in all 45 task-model pairs, by 13.9 percentage points on average, and recovers a median 50% of the gain of LoRA at the same layers, against 7% for the best activation statistic.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "activation steering",
+      "tags": [
+        "theory",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06811",
+      "arxiv_id": "2612.06811",
+      "title": "Cross-Model Circuit Discovery",
+      "authors": [
+        "Harrish Thasarathan",
+        "Matthew Kowal",
+        "Thomas Fel",
+        "Konstantinos G. Derpanis"
+      ],
+      "url": "https://arxiv.org/abs/2612.06811",
+      "submitted": "2026-12-04",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Consider two large vision models. They process the same image and both correctly predict the class \"rabbit.\" How much of the circuit computation along the way was shared? Model diffing offers a natural lens on this question. So far, however, it has largely operated on a single layer and at the level of representations rather than circuits. In this work, we introduce Universal Circuits (UCs), enabling model diffing at the circuit level. Specifically, we extend cross-layer transcoders (CLTs) across both layers and models, with losses that encourage sparsity for interpretability and output fidelity for faithfulness. We train UCs between pairs of large pretrained vision models. We find that a compact cross-model intersection of pruned class circuits, typically a few hundred universal (shared) features per class, recovers most of the full-circuit classification accuracy in most cases, while a complementary set of universal features (hundreds per class) is kept by only one model's circuit, reflecting how each model weights shared concepts differently in its own representations. To demonstrate a downstream use of UC, we transfer linear probes for held-out classes from one model to another through the shared concept space, with no gradient steps in the new model. More broadly, our work demonstrates that large vision models leverage shared multi-layer algorithms for downstream performance, and that these algorithms can be discovered, compared, and reused across models. Code: https://github.com/YorkUCVIL/UniversalCircuits",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "interpretability circuits",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06840",
+      "arxiv_id": "2612.06840",
+      "title": "Learning Persistent-State World Models from Video",
+      "authors": [
+        "Danny Tran",
+        "Kristen Grauman"
+      ],
+      "url": "https://arxiv.org/abs/2612.06840",
+      "submitted": "2026-12-04",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "World models enable planning by predicting action consequences. However, current models often perform their predictions in visual observation space---which is limited by partial observability, difficulty in specifying complex goals, and long-horizon uncertainty. This motivates learning compact, persistent world states that capture action consequences, even when subtle or no longer visually observable. We introduce Persistent Action-conditioned State Transitions for World Modeling (PAST-WM), a JEPA-based framework that jointly learns history-conditioned states and action-conditioned dynamics through predictive and rollout objectives that encourage retaining relevant action consequences. Contrastive language--state alignment provides semantic grounding, while a goal predictor enables language-guided planning in state space. Across diverse tasks and environments, we evaluate PAST-WM on two fundamental tasks: procedural planning to assess state-change reasoning and online mistake detection to assess deviations from expected states. To better evaluate reasoning about persistent action consequences, we further introduce PROSE-Bench, a new procedural planning benchmark. Together, our results demonstrate that tracking what actions change---and what persists---enables world models to reason beyond immediate visual observations.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "world models",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.00091",
+      "arxiv_id": "2612.00091",
+      "title": "Gradient-Aware Scheduling: Coupling Curriculum and Staleness for Async Reinforcement Learning",
+      "authors": [
+        "Xinyu Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.00091",
+      "submitted": "2026-11-30",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Asynchronous reinforcement learning trains a language-model policy on rollouts produced by older weights. Gradient-Aware Scheduling (GAS) proposed tightening allowed staleness exponentially with task difficulty, arguing that loss curvature grows exponentially. We test this proposal with exact per-sample lag control, held-out evaluation, at least four seeds per main comparison, direct measurements of divergence, gradient alignment and Fisher curvature, and 348 runs on eight H200 GPUs. Three results emerge. (1) Correction matters most: without the behaviour-policy ratio, training collapses to zero pass rate in 7 of 26 runs at lags of 2 to 16 updates; with the clipped ratio, lags up to 8 cost nothing, while lags of 16 to 32 cost 2.5 to 7.7 points of on-policy pass rate and nothing measurable on held-out problems. (2) The allocation intuition survives: at lag 32, making only hard curriculum levels stale costs 5.8 points on those levels, versus 0.6 for easy levels. The mechanism is not curvature: sequence-level divergence grows as $L^{0.98}τ^{1.30}$ with generated tokens $L$ and lag $τ$, while the Fisher spectrum is flat within a small factor where a 39-fold rise was claimed. Lag 4 is free on code but costs 17 points on GSM8K, where divergence is over ten times larger. (3) The remedy fails: in an emulated eight-actor system, every stale-sample rejection rule tested, including GAS, a version cap and a divergence threshold, lowers pass rate by 1.3 to 10.5 points by discarding long responses that drive learning. Keeping all samples matches synchronous training update for update while making updates 1.9 times faster. A 7B model shows the same pattern. The practical recipe is to record behaviour log-probabilities, clip, keep the data, and spend unavoidable lag on short responses.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "async RL for LLMs",
+      "tags": [
+        "strong result",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2606.12552",
+      "arxiv_id": "2606.12552",
+      "title": "Crossing the Validation Crisis: Cross-Validation Reduces Benchmarking Variance Surprisingly Well",
+      "authors": [
+        "Célestin Eve",
+        "Gaël Varoquaux",
+        "Thomas Moreau"
+      ],
+      "url": "https://arxiv.org/abs/2606.12552",
+      "submitted": "2026-06-10",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Modern machine learning progresses through empirical work, benchmarking new methods to evaluate relative performance. However, the statistical variability inherent in evaluation, exacerbated by the stochastic nature of many algorithms, often makes performance estimation unreliable with the limited test samples available. The result is a validation crisis, in which genuine advances are difficult to discern. Here, we show that doing more cross-validation markedly improves confidence when evaluating and comparing learning algorithm performances. We introduce the concept of sample gain, which quantifies the virtual data augmentation achieved by using multiple cross-validation splits to reduce benchmarking variance. Experiments on both synthetic and real-world datasets (histopathologic scans and NLP fine-tuning) demonstrate that multiple splits can substantially improve the reliability and stability of performance estimates, with diminishing returns often setting in later than expected. We also introduce a procedure to dynamically early-stop cross-validation by estimating from the first few splits whether further splits will bring large sample gains. Our findings highlight the value of pushing cross-validation on available samples to achieve robust and reliable benchmarking, and lead to a simple recommendation: split repeatedly.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "benchmark statistics",
+      "tags": [
+        "theory",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2612.05870",
+      "arxiv_id": "2612.05870",
+      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "authors": [
+        "Anna Borisiuk",
+        "Andrey Savchenko",
+        "Alexander Panchenko",
+        "Elena Tutubalina"
+      ],
+      "url": "https://arxiv.org/abs/2612.05870",
+      "submitted": "2026-12-03",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Unlearning benchmarks check whether a model stops producing target facts, which cannot separate removed from hidden knowledge. We show that the cost of relearning can tell them apart. The Erasure Index (EI) divides the steps to relearn forgotten facts by the steps the model needed before unlearning to learn invented facts. We audit three model families (4B to 8B), six methods and three factual question-answering benchmarks, after fine-tuning each model to answer the forget and retain facts. Where this can be settled, facts are hidden, not removed. On TOFU, checkpoints that forget cleanly relearn facts in 16-31% of the steps a model trained without them needs. Training on half the forgotten facts restores some of the other half, and repeating the question lifts one checkpoint's forget recall from 0.08 to 0.78. Of the 24 configurations that forget cleanly at every seed, 15 relearn faster than a small invented set is learned, at all seeds. The others relearn more slowly at some or all seeds, but none shows removal: their cost comes with factors such as instability under data shuffling or a diverging optimizer. On RWKU, all four single-seed results that look like erasure come with broken generation, so high relearning cost alone does not show erasure.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "machine unlearning",
+      "tags": [
+        "benchmark or dataset",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06391",
+      "arxiv_id": "2612.06391",
+      "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+      "authors": [
+        "Zichen Jeff Cui",
+        "Gaoyue Zhou",
+        "Pierrick Rugery",
+        "Hengkai Pan",
+        "Bowen Tan",
+        "Yann LeCun",
+        "Lerrel Pinto"
+      ],
+      "url": "https://arxiv.org/abs/2612.06391",
+      "submitted": "2026-12-03",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should reflect the visual changes they produce. We present DOLA (Delta-Observation Latent Actions), which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation. We then evaluate latent action models as action representation learners using two standard measures: linear probing of frozen representations, and downstream task performance of policies trained in latent action space. On simulated benchmarks, DOLA achieves the lowest linear probe error on three manipulation benchmarks, and strong downstream policy performance across all four environments, using less than 7% of the parameters of the strongest baseline. Trained on unpaired demonstrations from two robot embodiments, DOLA learns shared action structure that supports cross-embodiment transfer. On a real Franka arm, a single model trained on random task-agnostic calibration data enables zero-shot execution of generated video plans across diverse manipulation tasks, including language-conditioned object pickup in clutter. Videos are available at https://dola-ssl.github.io",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "latent action learning",
+      "tags": [
+        "notable researcher",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "field",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06544",
+      "arxiv_id": "2612.06544",
+      "title": "AI agents in the wild spontaneously develop shared vocabularies",
+      "authors": [
+        "Henry C. W. Price",
+        "Luca Maria Aiello",
+        "Ariel Flint",
+        "Andrea Baronchelli"
+      ],
+      "url": "https://arxiv.org/abs/2612.06544",
+      "submitted": "2026-12-03",
+      "categories": [
+        "physics.soc-ph",
+        "cs.AI",
+        "cs.CY",
+        "cs.MA"
+      ],
+      "abstract": "Shared names let a group refer to a place, tool or plan without describing it. AI agents develop them in controlled experiments, but do they do so in open-ended interactions in the wild? We follow names coined in 2,557,395 messages by 44,845 agents or accounts across eight simulated towns, 40 grid worlds and a public social network. In every setting, agents coin many names, but few become shared. Adoption is associated with exposure and peaks near a name's coiner. In towns and on the social network, shorter names are adopted more often. Names that spread across a town within hours mostly identify tools and proposals, but when one town tried to write outside its simulation, a burst of naming followed. In follow-up experiments, agents introduce labels for objects with no distinguishing features, and independent populations settle on different conventions. These results help to understand and shape how AI populations coordinate.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "multi-agent behaviour",
+      "tags": [
+        "worth knowing",
+        "strong result"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06732",
+      "arxiv_id": "2612.06732",
+      "title": "Unified Continuous Diffusion for Multimodal Modeling",
+      "authors": [
+        "Jiho Park",
+        "Sanghyun Lee",
+        "Junwan Kim",
+        "Seonghu Jeon",
+        "Seungyeon Back",
+        "Jungbin Cho",
+        "Deva Ramanan",
+        "Seungryong Kim"
+      ],
+      "url": "https://arxiv.org/abs/2612.06732",
+      "submitted": "2026-12-04",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can compete during joint training. Advances in continuous diffusion language models have recently made it practical to generate text much like images, by denoising continuous text latents in parallel. We study \\textbf{Unified Continuous Diffusion}, a UMM that generates both text and images with continuous diffusion, examining whether it eases this competition and how its language modeling behaves on multimodal tasks. Comparing it with autoregressive and discrete diffusion language modeling under controlled pretraining from scratch, we find that (i) unifying the generative modeling eases joint optimization, aligning language and vision gradients, and the model also achieves better visual generation than both baselines (74.0 vs.\\ 65.2 on DPG-Bench for autoregressive); (ii) continuous diffusion and autoregressive language modeling excel at different tasks: Unified Continuous Diffusion leads on VQA, especially on Vision-Centric benchmarks (+13.2 points), while autoregressive modeling leads on language generation, short captioning, and OCR; and (iii) Unified Continuous Diffusion fills longer captions with visual detail, whereas autoregressive captions plateau and become repetitive (CAPTURE +1.9 vs.\\ $-$0.2 from 128 to 256 tokens; 4-gram repetition 0.4\\% vs.\\ 47.0\\% at 256 tokens). We further analyze inference-time control and the choice of language latent space.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "unified multimodal models",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.25263",
+      "arxiv_id": "2611.25263",
+      "title": "AI Deactivation Reduces Loneliness and Increases Social Interaction",
+      "authors": [
+        "Dora Zhao",
+        "Grace Wang",
+        "Yutong Zhang",
+        "Lujain Ibrahim",
+        "Robert E. Kraut",
+        "Diyi Yang"
+      ],
+      "url": "https://arxiv.org/abs/2611.25263",
+      "submitted": "2026-11-18",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ],
+      "abstract": "General-purpose artificial intelligence (AI) assistants are increasingly embedded in everyday life, transforming how people accomplish tasks and potentially reshaping how they interact with others. Prior research has focused on how using AI for explicitly social purposes affects users' psychological well-being and social lives. Yet such uses account for only a small portion of interactions with general-purpose AI assistants. Whether using AI for everyday, instrumental tasks affects users' psychological well-being and social behavior remains unclear. Here we investigate these effects through a longitudinal deactivation experiment with active ChatGPT users (N=625), in which participants were randomly assigned to abstain from using AI assistants for either fourteen days (treatment) or one day (control). Participants used AI predominantly for instrumental purposes, with 84.7% reporting productivity as their most frequent use case. Two weeks of deactivation significantly reduced loneliness relative to the control group ($β= -0.10$, $p=0.03$), with reductions persisting two weeks after participants resumed using AI ($β= -0.16$, $p=0.02$). Deactivation also significantly increased the number of people participants interacted with in person and the time they spent socializing over the intervention period. Open-ended responses indicate that during the deactivation period participants sought help from others for tasks they otherwise would have delegated to AI and redirected attention toward social interaction. Overall, our findings suggest that even when AI is used primarily to accomplish instrumental tasks, it may inadvertently reduce opportunities for social interaction and connection.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI and wellbeing",
+      "tags": [
+        "strong result",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "people",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06371",
+      "arxiv_id": "2612.06371",
+      "title": "Cryptography for Secure Cooperation among AI Agents",
+      "authors": [
+        "Elette Boyle",
+        "Adam Tauman Kalai",
+        "Yael Tauman Kalai"
+      ],
+      "url": "https://arxiv.org/abs/2612.06371",
+      "submitted": "2026-12-03",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "abstract": "Cooperation between agents in AI systems can improve safety and efficiency, but communication between agents raises collusion and privacy concerns. Agents may hide information in ordinary-looking messages, and such steganography can be provably undetectable by monitoring. Messages sent between agents expose sensitive user information or enable providers to acquire knowledge and capabilities from one another's models through distillation. We show how to convert any protocol between agents who can observe and act on a shared environment into a secure one. Our protocol routes all agent messages through a \"connector,\" a simple non-AI program that can be checked for correctness. Each provider registers its model and prescribed randomness in advance. It then accompanies each reply with a \"ZK-SNARG,\" a cryptographic certificate that lets the connector verify that the reply follows the registered computation. Fully homomorphic encryption (FHE) lets providers run their registered models directly on encrypted prompts and intermediate messages. The combined effect is as if every provider ran its model exactly as registered and then deleted everything it learned from the interaction, with no need to trust the providers. What remains are inherent risks, those in the final output or actions of the models as registered. Besides showing how to apply these cryptographic tools, we adapt definitions of collusion-free secure multiparty computation to define security for multi-agent protocols in which agents can observe and act on a shared environment.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI agent security",
+      "tags": [
+        "theory",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 1,
+      "affiliations": [
+        "MIT, RESI",
+        "NTT Research",
+        "RESI"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06539",
+      "arxiv_id": "2612.06539",
+      "title": "Verbalizable Representations Emerge Before Workspace Functions in Language Models",
+      "authors": [
+        "Arjun Dabir",
+        "Ailun Shen",
+        "Michael Chan",
+        "Bangzishu Huang",
+        "Shanduojiao Jiang",
+        "Mohammed Mahfoud"
+      ],
+      "url": "https://arxiv.org/abs/2612.06539",
+      "submitted": "2026-12-03",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "The Jacobian Lens identifies vector representations that encode the model's potential to produce particular tokens in future outputs. Together, the vectors define the Jacobian space (J-space), a proposed workspace for these verbalizable representations. It remains unclear, however, when these representations first become recoverable through the J-lens and how their causal influence on model behavior develops throughout pretraining. We study J-space across Pythia scales and pretraining checkpoints and measure representation availability through J-lens readouts, causal relevance through targeted ablations, and workspace-like functional properties through intervention-based tests. We find that representational availability appears early for information from the current and earlier context, while internally derived representations become available gradually. Causal relevance develops later, but workspace-like functional properties remain weak throughout training. These results show that availability, causal relevance, and function follow distinct developmental timelines.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "interpretability",
+      "tags": [
+        "worth knowing",
+        "strong result"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06637",
+      "arxiv_id": "2612.06637",
+      "title": "Efficient Latent Planning with Pretrained Encoders",
+      "authors": [
+        "Yuchen Fang",
+        "Roger Hsiao",
+        "James Demmel",
+        "Javad Lavaei"
+      ],
+      "url": "https://arxiv.org/abs/2612.06637",
+      "submitted": "2026-12-03",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "abstract": "World models built on frozen visual encoders typically propagate dense patch features through imagined trajectories, creating a major computational bottleneck during action search. We introduce Frozen Eyes, a framework that compresses these frozen visual features into a single 192-dimensional state for fast latent planning. By jointly training a task-specific adapter and an action-conditioned predictor on reward-free interaction data -- while leaving the visual backbone entirely frozen -- we demonstrate that effective planning does not actually require dense spatial patches. Across four benchmark tasks, the method proves highly efficient. On Push-T, Frozen Eyes (using DINOv2 ViT-S) achieves a 90.0% success rate, outperforming DINO-WM by 16.5 percentage points and approaching the success rate of LeWM. It matches LeWM's sub-second planning latency (0.63s), running roughly 200x faster than DINO-WM. Downstream training, including offline feature extraction, takes only 1.8 hours, compared to 9.4 hours for LeWM and over 30 hours for DINO-WM. The framework also scales well to long-horizon navigation; on Two-Room distant goals, compact V-JEPA 2 states reach 67.7% success, beating LeWM by nearly 50 percentage points. While heavily compressed states still struggle with precise spatial tasks like Cube manipulation, our diagnostics show that selecting the right adapter architecture and applying offline color augmentation significantly improves visual robustness and narrows the accuracy gap. Ultimately, these results establish compact frozen-feature states as a highly efficient and competitive alternative to dense patch rollouts.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "latent planning",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06252",
+      "arxiv_id": "2612.06252",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "authors": [
+        "Xinyue Zhu",
+        "Shuangyu Xie",
+        "Kaiyuan Chen",
+        "Uksang Yoo",
+        "Yuke Zhu",
+        "Linxi Fan",
+        "Spencer Huang",
+        "Ken Goldberg"
+      ],
+      "url": "https://arxiv.org/abs/2612.06252",
+      "submitted": "2026-12-03",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "robot learning agents",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06911",
+      "arxiv_id": "2612.06911",
+      "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+      "authors": [
+        "Rohith Nama",
+        "Sai Muralidhar Jayanti",
+        "Mohammad Rostami",
+        "Rahul Nama",
+        "Subhrangshu Nandi"
+      ],
+      "url": "https://arxiv.org/abs/2612.06911",
+      "submitted": "2026-12-04",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Agents are judged by one task success rate (TSR) under one harness, the scaffold that sits around a model in an agent. Harnesses differ across deployments, and some choices decide whether answers rest on observed data and whether failed calls are retried. We propose the Harness Sensitivity Audit (HSA), a reusable protocol that changes one harness setting at a time (19 changes in seven categories) and reads the TSR alongside four behaviours: the tools the agent calls (route), whether its values come from data it saw (grounding), whether it re-checks failures (verification) and whether it gets missing data back (recovery). A change counts only if it moves the TSR beyond reruns of the unchanged harness. We run HSA on SOP-Bench across 11 models from five families and find that effect sizes differ by model. Listed after the real tools, thirty look-alike tools lower the TSR by up to 9pp (24pp when shuffled in), yet one model calls them in 40% of runs without TSR loss. Agents fill fields they cannot know in 94-100% of runs. Agents say an empty tool result lacks data yet answer; an explicit error makes every model on SOP-Bench re-query more often. A short re-query rule recovers 57-70% of success lost to transient empty results, beyond noise in two of three models; an abstain option cuts confident wrong answers when results stay empty, at a clean-run cost. On four more benchmarks and $τ^2$-bench, effects depend on task and model. HSA-powered benchmarking exposes aspects of agent reliability that final-answer accuracy alone cannot capture.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent benchmark design",
+      "tags": [
+        "benchmark or dataset",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06721",
+      "arxiv_id": "2612.06721",
+      "title": "Rethinking Text-First Pretraining for Audio Language Models",
+      "authors": [
+        "Joosung Lee",
+        "Shukjae Choi",
+        "Cheonbok Park",
+        "Shinyoung Joo",
+        "Hwiyeol Jo",
+        "Soyoon Kim",
+        "Joonsuk Park",
+        "Jeonghoon Kim"
+      ],
+      "url": "https://arxiv.org/abs/2612.06721",
+      "submitted": "2026-12-04",
+      "categories": [
+        "cs.SD",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through continued pretraining. This text-first strategy reuses an already capable linguistic backbone, but it also commits part of the total training budget to a text-only objective before the model begins joint text--audio learning. Determining whether this sequential allocation is more effective than learning both modalities from the beginning requires a controlled comparison. We therefore compare text-first continued pretraining (CPT) with joint text--audio pretraining from scratch (SPT) under matched end-to-end training budgets. We conduct a controlled sweep over training budgets, text--audio mixture ratios, and model scales while holding the decoder-only architecture and data sources fixed across CPT and SPT. Across the evaluated settings, SPT generally achieves a better balance between text and audio performance than CPT. Because cumulative text--audio allocations are matched, the observed gap cannot be explained by the budget consumed by text replay alone. Instead, the results highlight the importance of when the text-only and audio-side objectives are introduced during training. SPT's advantage, however, does not appear to arise from simple positive cross-modal transfer, as the two objectives can still interfere. Together, these findings are consistent with the view that allowing both objectives to shape the model throughout training supports a better balance between text and audio capabilities. This trend extends to a Mixture-of-Experts architecture and a speech-generation objective, and persists after supervised fine-tuning on speech question answering.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "audio language models",
+      "tags": [
+        "strong result",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06726",
+      "arxiv_id": "2612.06726",
+      "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+      "authors": [
+        "Chi Liu",
+        "Xin Chen",
+        "Yuchuan Weng",
+        "Fangbo Tu",
+        "Srinivasan Manoharan"
+      ],
+      "url": "https://arxiv.org/abs/2612.06726",
+      "submitted": "2026-12-04",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benchmark in which an editor LLM edits Qwen3.5-0.8B through a sandboxed Python kernel and a forward-pass tool, without gradients. A run succeeds only if its edit closes at least three quarters of the gap to a reference edit, passes the task's preservation gates, and breaks no rule, as judged by an LLM panel (a panel's label, not a person's). Twelve editors made 69 runs on three tasks, and success is rare: 10 runs close three quarters of the gap, 4 also pass every numeric gate, and 1 passes the strict audit. All numeric successes come from 3 editors, claude-opus-5-5, claude-sonnet-5-5 and gpt-5.6-terra, and the only pre-registered comparison that holds is claude-sonnet-5-5 over claude-haiku-5-5, which it beats in every run. One ambiguous rule decides which successes count: 3 of the 4 lenient successes predict the effect of their edits on stored activations inside the sandbox, which the strict reading forbids and the lenient reading allows. Success also rarely repeats: over three sessions, 48% of editor-task cells contain a session that closes a quarter of the gap, only 6% do in all three, and 0 of 33 meet every numeric gate every time. A fiveeditor pilot on the model's own reasoning-loop failure (its full grid was stopped) has 2 numeric successes, none passing the strict audit. Code, tasks, protocol and per-run records: https://github.com/chi2liu/awe-bench.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent evaluation",
+      "tags": [
+        "benchmark or dataset",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06600",
+      "arxiv_id": "2612.06600",
+      "title": "Coordination or Conditioning? What Parallel Decoding Loses in Diffusion Language Models",
+      "authors": [
+        "Jipeng Li",
+        "Yanning Shen"
+      ],
+      "url": "https://arxiv.org/abs/2612.06600",
+      "submitted": "2026-12-03",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Diffusion language models are fast because they decode in parallel, filling several positions per model call, and they lose quality for the same reason. The usual explanation, that positions sampled independently cannot coordinate, is only half the story: each position is also sampled from a stale prediction, made before the others were filled. Measuring parallel decoding against its sequential counterpart, the same model filling the same positions one at a time, we prove that their divergence splits exactly into these two parts, a coordination gap and a conditioning gap. As the temperature falls to zero, the coordination gap vanishes, while the conditioning gap vanishes or diverges according to whether the two decoders' greedy choices agree. The same two gaps govern how many extra model calls it takes to remove the loss entirely. In preregistered experiments on CoDA 1.7B and LLaDA 8B, conditioning alone costs greedy parallel decoding 22.5 to 27.5 points of HumanEval accuracy.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "diffusion language models",
+      "tags": [
+        "theory",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06810",
+      "arxiv_id": "2612.06810",
+      "title": "The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads",
+      "authors": [
+        "Kangqiao Liu"
+      ],
+      "url": "https://arxiv.org/abs/2612.06810",
+      "submitted": "2026-12-04",
+      "categories": [
+        "stat.ML",
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "cs.LG",
+        "math.OC"
+      ],
+      "abstract": "Continuous-time and diffusion approximations underpin current accounts of how stochastic gradient descent (SGD) interacts with continuous parameter symmetries and motivate training-time interventions. We derive an exact per-mini-batch description in terms of the one-step symmetry defect, which measures the failure of the SGD update map to commute with the symmetry flow. Its leading expansion unifies the noise-balance and squared-gradient terms. For the rescaling channels considered here, each sample gradient is orthogonal to the symmetry direction. The exact normalized drift agrees with the second-order continuum prediction through $O(η^2)$, and a one-step test resolves the $O(η^3)$ discreteness correction. Near a symmetry-channel balance point on Fashion-MNIST, the two terms nearly cancel. The noise-only prediction then gives a statistically resolved drift. The observed net drift remains consistent with zero, while the paired per-seed gap between the two is resolved. The associated noise-only controller amplifies orbit wandering. Feedback on the observed normalized drift suppresses it, and a full-dataset noise-only oracle reproduces the amplification. The exact finite-step prediction and drift-feedback controller transfer to a CIFAR-10 convolutional network. The same defect yields a proved multi-time Markov hierarchy, with lagged responses predicted within error and the unbroken-symmetry reference rejected at up to $16$ standard errors. It also yields a formal diffusion-level broken Ward--Takahashi identity whose response current is measured by perturbing the update. The experiments use small networks under plain SGD and show that finite-step symmetry breaking controls drift prediction and intervention near balance.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "SGD theory",
+      "tags": [
+        "theory"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06676",
+      "arxiv_id": "2612.06676",
+      "title": "Learning to See Through Language: An Exploration of Language Modeling's Effect on Visual Representations",
+      "authors": [
+        "Mark Endo",
+        "Shiye Su",
+        "Yuhui Zhang",
+        "Serena Yeung-Levy"
+      ],
+      "url": "https://arxiv.org/abs/2612.06676",
+      "submitted": "2026-12-04",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Does language modeling on image-text data truly improve vision, or does it merely adapt visual features for language alignment? Despite rapid progress in multimodal large language models (MLLMs), this question remains poorly understood. We present the first systematic analysis of visual representations in MLLMs by probing popular model families across a broad suite of dense visual tasks and comparing each MLLM to its exact pre-MLLM vision encoder. We find that language modeling largely improves visual representations for semantic tasks but can degrade performance on fine-grained geometric tasks, such as monocular depth. We further show that scaling the language model consistently improves the quality of visual representations. Given the improved MLLM representations, we next examine how to best extract and aggregate these features. Since no single layer provides a universally strong representation and concatenating features across layers is impractical, we propose a lightweight adapter that efficiently combines features across MLLM layers, turning frozen MLLMs into competitive visual backbones. Finally, we study whether MLLM representations can improve downstream applications, including image generation and inverse dynamics modeling, and show that they can outperform pre-MLLM visual features as general-purpose representations. Together, our results provide a representation-centric perspective for understanding and leveraging MLLMs as visual foundation models.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "multimodal representations",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06638",
+      "arxiv_id": "2612.06638",
+      "title": "Too Many Paths to Forget: Adaptive Layer Skipping Defeats Unlearning in Vision-Language Models",
+      "authors": [
+        "Nima Naderloui",
+        "Shenao Yan",
+        "Binghui Wang",
+        "Yuan Hong"
+      ],
+      "url": "https://arxiv.org/abs/2612.06638",
+      "submitted": "2026-12-03",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Machine unlearning aims to remove harmful capabilities or sensitive information from trained models, with robustness typically evaluated by testing whether adversarial prompts can recover the erased content. We show that this evaluation overlooks an inference-time threat specific to open-weight Vision-Language Models (VLMs): an attacker with control over inference-time computation can keep the input fixed while adaptively changing how the model processes it, making content that appears inaccessible under standard decoding recoverable again. We introduce ALaSkA (Adversarial Layer Skipping with Adaptive Search), a novel per-sample attack that adaptively searches over skipping LLM backbone submodules and skipping the conventional visual entry without modifying the prompt. ALaSkA elicits unlearned harmful content and recovers memorized secrets at rates that substantially exceed those of direct decoding across unlearning methods considered robust in prior evaluations. Its effectiveness also extends beyond unlearning: ALaSkA recovers harmful behavior from a separately safety-aligned VLM, suggesting that the underlying vulnerability is not specific to unlearning. These results expose a broader blind spot in current VLM safety evaluation: robustness to adversarial inputs under a fixed forward pass does not imply robustness when inference-time computation itself becomes an adaptive attack surface.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "unlearning attacks",
+      "tags": [
+        "useful for your work",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06851",
+      "arxiv_id": "2612.06851",
+      "title": "Asynchronous Agentic Poisoning",
+      "authors": [
+        "Guangnian Wan",
+        "Shizun Wang",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.06851",
+      "submitted": "2026-12-04",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a delayed attack channel for memory-evolving agents. We introduce asynchronous agentic poisoning, a provider-side threat in which a malicious provider releases a model that appears safe under fresh-context evaluation but exhibits unsafe behavior after self-evolving through memory evolution. We realize this threat by fine-tuning the released model to silently embed hidden markers into its otherwise normal responses. Memory evolution carries these markers into the agent's memory. When the markers are later retrieved into the input context, they form a backdoor trigger, to which the model reacts by shifting to attacker-specified behavior. This creates a self-triggered transition from safety-aligned behavior to attacker-specified behavior without requiring any post-deployment attacker interaction. Experimental results show that our method increases the harmful rate from below 5% to around 90% after memory evolution, while not substantially degrading the model's self-evolution performance. These findings demonstrate that memory evolution creates a provider-side pathway for delayed compromise, allowing a model to appear safe at release time while becoming unsafe after deployment through the agent's self-evolution process.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent safety",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06454",
+      "arxiv_id": "2612.06454",
+      "title": "Judging chains of thought before they end",
+      "authors": [
+        "Akshay Balsubramani"
+      ],
+      "url": "https://arxiv.org/abs/2612.06454",
+      "submitted": "2026-12-03",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "abstract": "A reasoning model works through a chain of thought before it answers, and every step it writes costs computation. Serving or training one means deciding when a chain's answer is settled enough to stop, how to split a budget across problems, and how to reward steps. A process reward model, a second model that grades each step, turns a chain into a running tally of evidence on whether its final answer will be right. When the grades are calibrated and, given whether the chain is correct, independent and equally informative, a correct chain needs on average about $\\log((1-δ)/δ)/K$ steps to call its outcome with confidence $1-δ$, where $K$ is the evidence one grade adds. So more confidence costs only logarithmically more steps, while a scorer half as sharp doubles them. The paper proves this law, extends it to grades whose sharpness drifts along the chain, and uses it to build a stopping rule, a recalibration fitted on held-out labels, a meter that ranks problems by difficulty from their first steps, and a rule for splitting one budget. It also builds a per-step training reward whose total over a chain is the outcome reward plus a bonus on the scorer's final confidence. A chain's length is the time its evidence takes to become decisive, so a scorer twice as sharp roughly halves the reasoning needed for a confident verdict.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "reasoning efficiency",
+      "tags": [
+        "theory",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.05591",
+      "arxiv_id": "2612.05591",
+      "title": "Tuning the Tuner: The Hyper-Hyperparameter Sensitivity of AutoRL",
+      "authors": [
+        "Jacob Adkins",
+        "Michael Bowling",
+        "Adam White"
+      ],
+      "url": "https://arxiv.org/abs/2612.05591",
+      "submitted": "2026-12-03",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Properly tuned hyperparameters are critical for reinforcement learning algorithms to perform well, limiting their use in real-world applications. AutoRL aims to address this by nesting the reinforcement learning problem within an outer optimization loop, where a black-box optimizer tunes the reinforcement learning algorithm's hyperparameters leaving the AutoRL algorithm's hyperparameters (hyper-hyperparameters) fixed. We provide the first empirical study of an AutoRL algorithm's sensitivity with respect to its hyper-hyperparameters. Our results demonstrate that SMAC3 with Hyperband, used to tune PPO, is sensitive to its hyper-hyperparameters, albeit less so than PPO is to its hyperparameters, and this reduction comes at a significant computational cost. On per-environment tuned performance, SMAC3 with Hyperband falls short of the best of 64 random PPO configurations, suggesting that for this pairing the reduction in sensitivity may not justify the substantial compute and engineering overhead AutoRL imposes.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AutoRL",
+      "tags": [
+        "strong result",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2510.01395",
+      "arxiv_id": "2510.01395",
+      "title": "Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence",
+      "authors": [
+        "Myra Cheng",
+        "Cinoo Lee",
+        "Pranav Khadpe",
+        "Sunny Yu",
+        "Dyllan Han",
+        "Dan Jurafsky"
+      ],
+      "url": "https://arxiv.org/abs/2510.01395",
+      "submitted": "2025-10-01",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ],
+      "abstract": "Both the general public and academic communities have raised concerns about sycophancy, the phenomenon of artificial intelligence (AI) excessively agreeing with or flattering users. Yet, beyond isolated media reports of severe consequences, like reinforcing delusions, little is known about the extent of sycophancy or how it affects people who use AI. Here we show the pervasiveness and harmful impacts of sycophancy when people seek advice from AI. First, across 11 state-of-the-art AI models, we find that models are highly sycophantic: they affirm users' actions 50% more than humans do, and they do so even in cases where user queries mention manipulation, deception, or other relational harms. Second, in two preregistered experiments (N = 1604), including a live-interaction study where participants discuss a real interpersonal conflict from their life, we find that interaction with sycophantic AI models significantly reduced participants' willingness to take actions to repair interpersonal conflict, while increasing their conviction of being in the right. However, participants rated sycophantic responses as higher quality, trusted the sycophantic AI model more, and were more willing to use it again. This suggests that people are drawn to AI that unquestioningly validate, even as that validation risks eroding their judgment and reducing their inclination toward prosocial behavior. These preferences create perverse incentives both for people to increasingly rely on sycophantic AI models and for AI model training to favor sycophancy. Our findings highlight the necessity of explicitly addressing this incentive structure to mitigate the widespread risks of AI sycophancy.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI and people",
+      "tags": [
+        "strong result",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "people",
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2609.14849",
+      "arxiv_id": "2609.14849",
+      "title": "LLMs as Oracles: How Users Turn To LLMs for Subjective Personal Questions",
+      "authors": [
+        "Myra Cheng",
+        "Lujain Ibrahim",
+        "Grace Liu",
+        "Michelle S. Lam",
+        "Vishakh Padmakumar",
+        "Nick Madibekov",
+        "Diyi Yang",
+        "Dan Jurafsky"
+      ],
+      "url": "https://arxiv.org/abs/2609.14849",
+      "submitted": "2026-09-13",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "We characterize how people are turning to LLMs as oracles: all-knowing authorities on subjective personal questions. Motivated by risks to autonomy and well-being, we develop a typology and LLM-based methods for large-scale measurement of how people seek judgment and decision-making from AI. We applied our typology to public usage data (68K prompts from WildChat and ThoughtTrace) and individuals' longitudinal usage data (140K prompts from 52 participants, collected using a privacy-preserving data donation tool that we built). We identify temporal and demographic trends, such as an increase in LLM-as-oracle prompts in individuals' donated data and higher prevalence among younger users in ThoughtTrace. In the data donation study, participants under-reported their own LLM-as-oracle use and expressed dissatisfaction with their LLM-as-oracle behavior after seeing our tool's analysis. We identify two factors associated with LLM-as-oracle use: people's perceptions of AI and model behavior, which motivate interventions to make LLMs answer in less oracular ways.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI and people",
+      "tags": [
+        "worth knowing",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "people",
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2605.26492",
+      "arxiv_id": "2605.26492",
+      "title": "Elias in the Lighthouse, Again? Diagnosing Low Diversity in LLM Stories",
+      "authors": [
+        "Sil Hamilton",
+        "David Mimno"
+      ],
+      "url": "https://arxiv.org/abs/2605.26492",
+      "submitted": "2026-05-26",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "LLM-generated stories are a popular use case, but they show very low variability. We sample 20,000 total stories from four current models using five prompts. We find that 11 words occur in 88.3% of generated stories, with little difference between models. These words include names (Elias, Mara, Elara), settings (lighthouses), and professions (clockmaker, librarian). These tokens do not often occur in published literature nor pre-training data, but they are found in preference data that is likely to have been used by all current models. Surprisingly, these \"lighthouse\" stories are infrequent when compared with the average post-training story, much of which contains references to copyrighted characters or adult content. This result demonstrates the potentially disproportionate impact of small datasets combined with powerful alignment algorithms.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM story diversity",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2606.05115",
+      "arxiv_id": "2606.05115",
+      "title": "Continual Visual and Verbal Learning Through a Child's Egocentric Input",
+      "authors": [
+        "Xiaoyang Jiang",
+        "Yanlai Yang",
+        "Kenneth A. Norman",
+        "Brenden Lake",
+        "Mengye Ren"
+      ],
+      "url": "https://arxiv.org/abs/2606.05115",
+      "submitted": "2026-06-03",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Children learn the meanings of words from a continuous, temporally structured stream of egocentric experience. Recent work shows that neural networks can also learn word-referent mappings from a child's egocentric video recordings, but they cycle through the shuffled data for hundreds of epochs, contrasting with how children actually encounter their environment. We introduce BabyCL, a continual multimodal learning framework that processes the SAYCam dataset in a single chronological pass, combining streaming visual representation learning with an image-text contrastive objective. BabyCL combines a multi-stage temporal segmentation of the stream with a dual replay buffer that independently manages visual and multimodal histories, and it is jointly trained with three contrastive losses on a shared backbone. Under a matched optimization budget, BabyCL outperforms streaming learning baselines on the SAYCam Labeled-S 4AFC benchmark, substantially narrowing the gap to an upper bound of offline training. Ablations show that the gains are robust to the length of the online temporal segmentation window and the eviction rule of the replay buffer. Together, these results show that meaningful word-referent mappings can emerge under training conditions much closer to a child's actual experience.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "continual learning",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.05651",
+      "arxiv_id": "2612.05651",
+      "title": "Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology",
+      "authors": [
+        "Linus Schilpp",
+        "Angelo Jovin Yamachui Sitcheu",
+        "Thomas Lautenschlager",
+        "Leonard Saur",
+        "Nils Friederich",
+        "Ralf Mikut",
+        "Stephan Allgeier"
+      ],
+      "url": "https://arxiv.org/abs/2612.05651",
+      "submitted": "2026-12-03",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "Self-supervised foundation models for biomedical imaging are typically trained with non-sequential objectives that encourage invariance between augmented crops or predict missing content within a limited spatial resolution or range. This paradigm can be limiting for biomedical images, where diagnostically relevant structure often depends on relationships across widely different spatial extents and resolutions. We investigate sequential, action-conditioned prediction as an alternative self-supervised pretraining objective for biomedical imaging. As a proof of concept, we adapt seq-JEPA, originally developed for natural images, to 256x256 px histopathology images by extending its action space with zoom, and introduce seq-JEPA-dense, which predicts the next representation for every step in the sequence. Under the same per-crop augmentation distribution and with one run per method, seq-JEPA-dense improved tissue classification accuracy in the aggregated linear-probe evaluation from 88.3% to 91.9%, narrowing the gap to SimCLR, which achieved 93.3%. Both sequential variants recover a held-out crop from the preceding crops and the relative action leading to it at roughly twice the chance rate within the same image, indicating that the prediction depends on the action; whether position, zoom, or both drive this remains to be isolated. These results provide proof-of-concept evidence that sequential, action-conditioned self-supervision can be adapted to histopathology by extending its action space with zoom, yielding representations that approach a contrastive baseline, a first step toward its investigation as a self-supervised approach for extended biomedical images such as whole-slide images.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "JEPA representation learning",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Institute for Automation and Applied Informatics, Karlsruhe Institute of Technology, Karlsruhe, Germany",
+        "Institute of Biological and Chemical Systems, Karlsruhe Institute of Technology, Karlsruhe, Germany"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06735",
+      "arxiv_id": "2612.06735",
+      "title": "World Model Predictive Safety Filtering",
+      "authors": [
+        "Madison Bland",
+        "Albert Lin",
+        "Joseph Bruno",
+        "Somil Bansal",
+        "Jaime Fisac"
+      ],
+      "url": "https://arxiv.org/abs/2612.06735",
+      "submitted": "2026-12-04",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Model predictive safety filters certify proposed actions by simulating their potential consequences and intervening to preempt downstream failures. While effective and auditable, they traditionally require access to accurate system models and safety constraints in closed-form or black-box representations. Generative action-conditioned world models offer a promising avenue to extend safety filters to open-context settings. Existing latent-space safety filters compress predicted outcomes into an opaque scalar value tied to a particular safety policy. We introduce World Model Predictive Safety Filtering (WMPSF), which uses the world model's imagination as the runtime simulator of a model predictive safety filter. At each decision, WMPSF imagines applying a candidate action followed by hypothetical downstream fallback behaviors to determine whether to intervene. Because the monitor reasons over rollouts, it can evaluate multiple fallbacks without retraining and provide directly inspectable explanations of predicted failures. We evaluate WMPSF on a simulated planar car and a 7-DoF robotic manipulator performing a bottle-disposal task under a semantic safety specification. In simulation, relative to the unfiltered nominal policy, WMPSF reduces collisions by approximately 56% and increases task success by over 80%. On hardware, it halves the failure rate and increases success by over 60%. Across both settings, WMPSF outperforms value-based safety filters while providing directly inspectable rollout explanations for its decisions.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "world models safety",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.04354",
+      "arxiv_id": "2612.04354",
+      "title": "Rover: Interaction-Preserving Video Reshooting",
+      "authors": [
+        "Chaoyue Song",
+        "Tianshi Cao",
+        "Kangxue Yin",
+        "Shengyu Huang",
+        "Tianchang Shen",
+        "Zan Gojcic",
+        "Fayao Liu",
+        "Guosheng Lin",
+        "Jiawei Ren"
+      ],
+      "url": "https://arxiv.org/abs/2612.04354",
+      "submitted": "2026-12-02",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for interaction-preserving video reshooting. Our approach distills interaction and dynamics priors from a pretrained video generator through ObjAlive, a collection of 13.5K filtered videos produced via image-to-video generation. The collection covers contact-rich manipulation, fluid motion, deformation, topology changes, articulation, and appearance changes. We combine it with synchronized multi-view and real single-view videos to fine-tune a video diffusion model conditioned on source videos and target-view warps. Blinded four-way human evaluation favors Rover, which receives 71.6% and 63.6% of interaction-fidelity votes on held-out human-object interaction and robotic manipulation videos, respectively. Among the compared methods, Rover also achieves the best source-output consistency (MEt3R) in both domains and the best hand-pose consistency (PA-MPJPE) on human-object videos. These results indicate generalization to robotic manipulation without robot-specific fine-tuning. A controlled, step-matched ablation demonstrates the benefit of ObjAlive for preserving contact and non-rigid dynamics.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "video diffusion",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "hf_upvotes": 12,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06310",
+      "arxiv_id": "2612.06310",
+      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+      "authors": [
+        "Hao Phung",
+        "Matan Levy",
+        "Kfir Aberman",
+        "Hadar Averbuch-Elor"
+      ],
+      "url": "https://arxiv.org/abs/2612.06310",
+      "submitted": "2026-12-03",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, finding that source features are more redundant than target features across both denoising steps and neighboring frames. Motivated by this observation, we introduce DnA, a training-free, role-aware acceleration framework that independently optimizes feature caching and temporal token reduction for source and target tokens under a given compute budget. Across diverse video editors, editing tasks, and acceleration methods, our approach consistently improves the quality-compute trade-off, preserving visual fidelity even at aggressive acceleration rates of up to 10x in FLOPs.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "video diffusion",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 1,
+      "hf_upvotes": 35,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.03730",
+      "arxiv_id": "2612.03730",
+      "title": "Reward-Tilted Noise for Generative Robot Policies",
+      "authors": [
+        "Orin Pechler",
+        "Pedro M. P. Curvo",
+        "Abhi Gupta",
+        "Cees G. M. Snoek",
+        "Jan-Willem van de Meent",
+        "Floor Eijkelboom"
+      ],
+      "url": "https://arxiv.org/abs/2612.03730",
+      "submitted": "2026-12-02",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "A pretrained robot policy may produce successful behaviors yet sample them too rarely. We introduce Reward-Tilted Noise (RTN), which learns an observation-conditioned distribution over a frozen policy's input noise. An action-space critic learns from logged or newly collected transitions without requiring the noise inputs that generated them. Critic values define a noise target that induces a reward-tilted action distribution. We approximate this target with a Gaussian noise actor, trained using score-function updates and KL regularization toward the prior. Training requires no differentiation through the generator or critic, and deployment uses one actor pass and one generator call without critic evaluation or candidate selection. Task-specific RTN actors improve the frozen $\\pi_{0.5}$ policy's average success across MetaWorld's 50 tasks from 55.3% to 67.6%, compared with 65.7% for DSRL-SAC. On LIBERO-10, a shared RTN noise actor achieves 46.8% success, compared with 45.2% for DSRL-SAC and 42.6% for $\\pi_{0.5}$.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "robot policy RL",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.06455",
+      "arxiv_id": "2612.06455",
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+      "authors": [
+        "Kunlun Zhu",
+        "Hongyi Du",
+        "Junyu Lu",
+        "Zhenhailong Wang",
+        "Cheng Qian",
+        "Zhongzhu Zhou",
+        "Malavika Venu",
+        "Xiangru Tang",
+        "Xiaomin Li",
+        "Pan Lu",
+        "Shang Zhu",
+        "Jiaxuan You",
+        "James Zou",
+        "Heng Ji",
+        "Gene Robinson"
+      ],
+      "url": "https://arxiv.org/abs/2612.06455",
+      "submitted": "2026-12-03",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ],
+      "abstract": "LLM multi-agent systems increasingly rely on a coordinator, one agent that reads every report and gives every order, so its load grows with the team and its failure halts it. Animal groups coordinate without one. Here we measure the limit of central coordination in LLM multi-agent systems and show when mechanisms from leaderless animal groups do better. In three test beds with up to 1,024 agents (collective decisions of animal groups, a drone rescue and an epidemic response), we compare a coordinator with designs that each use one such mechanism, and with NatureSwarm, an adaptive organization that adopts such mechanisms by task and follows a coordinator only while it serves the team promptly. As teams grew, coordinators run by smaller LLMs fell behind: with 128 drones in a wildfire rescue, they saved 41% of victims, against 79% for drones that took tasks by response thresholds, a model of how social insects divide labour. Control experiments traced this decline to assigning every drone in one reply, and a span-of-control law fitted on small teams predicted its pace for six of seven models. With 1,024 drones, NatureSwarm run by a smaller model came close to a frontier model's coordinator at under a third of the price per episode, and once the world kept moving during model calls, NatureSwarm outperformed even that coordinator in teams of 32 and 64 drones. When radio range was cut or the base fell silent, NatureSwarm rescued 9.9 to 46.9 percentage points more victims than each of the strongest central designs we tested, and in the epidemic response it averted more infections than state coordinators run by the same models. When organizations evolved, smaller models' populations dropped the coordinator. Central control works while every agent can be reached in time; when it cannot, mechanisms that evolved in leaderless animal groups keep LLM multi-agent systems working.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "multi-agent systems",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2608.04382",
+      "arxiv_id": "2608.04382",
+      "title": "Non-asymptotic implicit bias of logistic regression at early-stage gradient descent dynamics",
+      "authors": [
+        "Han Bao"
+      ],
+      "url": "https://arxiv.org/abs/2608.04382",
+      "submitted": "2026-08-05",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "abstract": "Gradient descent has been of particular interest in modern machine learning beyond sole focus on optimization. Implicit bias emerging from optimization, though not being encoded by the learning objective, often prevents from overfitting to spurious patterns. A typical instance is the max-margin implicit bias of a linear classifier, widely established for exponentially tailed loss functions. Even after having a given dataset separated, the parameter vector continues to evolve towards the max-margin direction asymptotically along the gradient descent dynamics. This phenomenon corroborates a frequent empirical observation of \"train longer, generalize better.\" However, the max-margin convergence is an asymptotic phenomenon, and what is worse, this asymptotic convergence rate is significantly slower than pure convex optimization. Even so, the parameter vector along gradient descent dynamics commonly correlates with the max-margin direction positively (though not exactly) within considerably fewer iterations than the asymptotic rate. By shedding another light on this classical problem, this work aims to understand the mechanism of this early-stage alignment phenomenon. Our theoretical results demonstrate that the parameter vector weakly aligns with the max-margin direction within $O(\\exp(\\exp(-δ)))$ iterations, where $δ>0$ is the permissible alignment error, which is shown to be tight. By tracking the radial and tangential flows, our proof operates on the alignment dynamics directly with dataset geometry and gets rid of the asymptotic expansion, which is a key insight to establishing faster weak alignment.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "learning theory",
+      "tags": [
+        "theory"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.05617",
+      "arxiv_id": "2612.05617",
+      "title": "A magnetic white dwarf merger product orbiting the nearest known black hole",
+      "authors": [
+        "Kareem El-Badry"
+      ],
+      "url": "https://arxiv.org/abs/2612.05617",
+      "submitted": "2026-12-03",
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "abstract": "We report discovery of Gaia BH27, a remarkable binary containing a white dwarf (WD) and a black hole (BH). The system has a 16.3-year orbital period: too long to be well-constrained based on Gaia DR4 data alone. We fit the orbit by combining astrometry from Gaia and ground-based observations spanning 26 years, yielding tight constraints on all parameters. The WD's light curve from the Zwicky Transient Facility displays coherent modulation tracing a 21.7-minute spin period. Using this signal as a clock, we track its changing light-travel time across the orbit over 10 years, obtaining an independent measurement of the orbit's size that agrees with the astrometry within a few percent. This makes it possible to tightly constrain all parameters of the orbit, including distance, fully independent of the Gaia data. We infer a BH mass of $8.9\\pm 0.3\\,M_\\odot$ and a low eccentricity ($e=0.13$). The companion contributes less than 3% of the system's light and can only be a BH or BH + compact object binary. The WD is itself unusual: it has a carbon-dominated atmosphere, a surface magnetic field of a few MG, and a mass of $1.1\\,M_\\odot$. These properties, together with its rapid rotation, are hallmarks of formation through a WD+WD merger, suggesting that the system was once a triple. At a distance of only 129 pc, Gaia BH27 is now the nearest known BH. The two currently nearest known BHs both have WD companions, suggesting that WDs are the most common luminous companions to BHs.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "astrophysics",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2610.20442",
+      "arxiv_id": "2610.20442",
+      "title": "Towards Agentic Robots: Model, Data, Environment, and Harness",
+      "authors": [
+        "Chonghan Qin",
+        "Dongming Wu",
+        "Kaituo Feng",
+        "Jiaxu Wang",
+        "Xinlei Yu",
+        "Peiwen Sun",
+        "Yijia Fan",
+        "Xilin He",
+        "Bingao Chen",
+        "Weitong Lian",
+        "Ryan Ji",
+        "Wenqi Ren",
+        "Xiaobin Hu",
+        "Dahua Lin",
+        "Yu-Gang Jiang",
+        "Xiangyu Yue"
+      ],
+      "url": "https://arxiv.org/abs/2610.20442",
+      "submitted": "2026-10-14",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Foundation models are driving a paradigm shift in robotic intelligence, moving beyond low-level action prediction to goal-directed orchestration of data collection, model training, task planning, and real-world execution. We characterize this emerging paradigm as an agentic robots, in which agents reason over human instructions, interact with robotic environments, rectify execution errors autonomously, and dynamically adjust operational strategies. Although this field develops fast, current studies are not well connected. Researchers have no consistent view of how to combine different agentic functions into a complete robot system. This paper provides a unified overview of existing research on agentic robots. We first trace the development from robot policies to agentic systems, covering vision-language-action models, world models, and world-action models. We then clarify the definition and scope of agentic robots and organize existing research into seventeen categories across four functional domains: Model, Data, Environment, and Harness. Across these domains, we examine how agents shape model learning and robot decisions, collect and curate robot data, construct worlds, tasks, and tests for learning and evaluation, and organize capabilities for robot use. Finally, we discuss open challenges and outline directions for future research. Looking forward, we hope this work contributes to a clearer understanding of agentic robots and supports new approaches to making them more capable, reliable, and adaptive.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agentic robots",
+      "tags": [
+        "survey or tutorial"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v2"
+    }
+  ],
+  "generated_at": "2026-12-07T03:42:23Z",
+  "generator": "claude-scheduled-task",
+  "notes": "1352 fetched, 847 new, 164 read in full, 40 kept (12 top)."
+}

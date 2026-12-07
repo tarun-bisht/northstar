@@ -1,0 +1,126 @@
+{
+  "schema": "language",
+  "date": "2026-12-07",
+  "items": [
+    {
+      "id": "lang-2026-12-07",
+      "language": "japanese",
+      "title": "What did you do at the weekend?",
+      "theme": "Monday small talk: asking about the weekend, saying what you did with the past tense, and how it was",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "週末は何をしましたか",
+          "romanization": "shūmatsu wa nani o shimashita ka",
+          "meaning": "what did you do at the weekend?",
+          "note": "週末 (shūmatsu) means weekend. しました (shimashita) is the past of します (shimasu), to do."
+        },
+        {
+          "text": "映画を見ました",
+          "romanization": "eiga o mimashita",
+          "meaning": "I watched a film",
+          "note": "To make the past, change ます (masu) to ました (mashita). 見ます becomes 見ました."
+        },
+        {
+          "text": "家でゆっくりしました",
+          "romanization": "ie de yukkuri shimashita",
+          "meaning": "I relaxed at home",
+          "note": "ゆっくりする (yukkuri suru) means to take it easy."
+        },
+        {
+          "text": "どこにも行きませんでした",
+          "romanization": "doko ni mo ikimasen deshita",
+          "meaning": "I didn't go anywhere",
+          "note": "ませんでした (masen deshita) means did not. 行きます becomes 行きませんでした."
+        },
+        {
+          "text": "どうでしたか",
+          "romanization": "dō deshita ka",
+          "meaning": "how was it?",
+          "note": "The past of どうですか (dō desu ka), which you learned yesterday."
+        },
+        {
+          "text": "楽しかったです",
+          "romanization": "tanoshikatta desu",
+          "meaning": "it was fun",
+          "note": "楽しい (tanoshii) means fun. Its past is 楽しかった (tanoshikatta)."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "おはようございます。週末は何をしましたか。",
+          "romanization": "Ohayō gozaimasu. Shūmatsu wa nani o shimashita ka.",
+          "meaning": "Good morning. What did you do at the weekend?",
+          "note": "Colleague"
+        },
+        {
+          "text": "土曜日に友達と映画を見ました。",
+          "romanization": "Doyōbi ni tomodachi to eiga o mimashita.",
+          "meaning": "I watched a film with a friend on Saturday.",
+          "note": "You. 友達と (tomodachi to) means with a friend."
+        },
+        {
+          "text": "いいですね。どうでしたか。",
+          "romanization": "Ii desu ne. Dō deshita ka.",
+          "meaning": "Nice. How was it?",
+          "note": "Colleague"
+        },
+        {
+          "text": "とても楽しかったです。田中さんは？",
+          "romanization": "Totemo tanoshikatta desu. Tanaka-san wa?",
+          "meaning": "It was really fun. And you, Tanaka-san?",
+          "note": "You. Name + は？ (wa?) is a short way to ask the question back."
+        },
+        {
+          "text": "私はどこにも行きませんでした。家でゆっくりしました。",
+          "romanization": "Watashi wa doko ni mo ikimasen deshita. Ie de yukkuri shimashita.",
+          "meaning": "I didn't go anywhere. I relaxed at home.",
+          "note": "Colleague"
+        },
+        {
+          "text": "それもいいですね。",
+          "romanization": "Sore mo ii desu ne.",
+          "meaning": "That sounds nice too.",
+          "note": "You. それも (sore mo) means that too."
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you say \"I ate sushi\"?",
+          "answer": "寿司を食べました。(Sushi o tabemashita.)",
+          "hint": "To eat is tabemasu. Change masu to mashita."
+        },
+        {
+          "question": "How would you say \"I didn't watch TV\"?",
+          "answer": "テレビを見ませんでした。(Terebi o mimasen deshita.)",
+          "hint": "TV is terebi. Did not uses masen deshita."
+        },
+        {
+          "question": "Someone asks 週末は何をしましたか。(Shūmatsu wa nani o shimashita ka.) Say you relaxed at home.",
+          "answer": "家でゆっくりしました。(Ie de yukkuri shimashita.)"
+        },
+        {
+          "question": "What does どうでしたか (dō deshita ka) mean?",
+          "answer": "How was it?"
+        }
+      ],
+      "say_aloud": "Tell someone, or yourself, one true thing you did this weekend, then say how it was: 週末は映画を見ました。楽しかったです。(Shūmatsu wa eiga o mimashita. Tanoshikatta desu.) Swap in your own verb.",
+      "resource": {
+        "title": "Conjugating Formal Verbs in Japanese (Absolute Beginner grammar video, Lesson 15)",
+        "creator": "JapanesePod101",
+        "type": "video",
+        "url": "https://www.japanesepod101.com/lesson/learn-japanese-grammar-video-absolute-beginner-15-conjugating-formal-verbs-in-japanese",
+        "url_verified": true,
+        "note": "A grammar video explained in English. It covers masen, mashita and masen deshita with everyday verbs. Lesson notes need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-07T03:11:54Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Twelfth pack. After making plans, it moves to Monday small talk about the weekend and the polite past tense. It reuses days of the week, dō desu ka and ii desu ne. The listening link was found by search and opened in this run."
+}

@@ -214,7 +214,74 @@
       "url": "https://arxiv.org/abs/2612.04362",
       "source": "arxiv",
       "added": "2026-12-05"
+    },
+    {
+      "id": "rl-blind-rl-visual-grounding",
+      "title": "Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards",
+      "url": "https://arxiv.org/abs/2612.06700",
+      "arxiv_id": "2612.06700",
+      "authors": [
+        "Quanlin Chen",
+        "Kun Xiang",
+        "Terry Jingchen Zhang",
+        "Bokai Zhou",
+        "Xiuwei Chen",
+        "Chunjin Ye",
+        "Haijun Wu",
+        "Weijie Huang",
+        "Shunlin Rong",
+        "Xianming Liu",
+        "Xiaodan Liang"
+      ],
+      "source": "arxiv",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "note": "Training without images still lifts vision benchmark scores, so the gains may not come from seeing.",
+      "kind": "for_you",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "rl-deletion-tuning",
+      "title": "The Surprising Effectiveness of Deleting Weights in LLM Post-Training",
+      "url": "https://arxiv.org/abs/2611.10866",
+      "arxiv_id": "2611.10866",
+      "authors": [
+        "Jack Lu",
+        "Zhenbang Yang",
+        "Mike Lasby",
+        "Tejas Pote",
+        "Yani Ioannou",
+        "Mengye Ren"
+      ],
+      "source": "arxiv",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "note": "Zeroing under 0.05% of weights matches full fine-tuning and forgets less.",
+      "kind": "for_you",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "rl-step-limit-leaderboards",
+      "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+      "url": "https://arxiv.org/abs/2612.06816",
+      "arxiv_id": "2612.06816",
+      "authors": [
+        "Amit Singh Bhatti",
+        "Vishal Vaddina"
+      ],
+      "source": "arxiv",
+      "tags": [
+        "benchmark or dataset",
+        "useful for your work"
+      ],
+      "note": "Scoring agents by where they stop, not only by finished runs, can flip the ranking.",
+      "kind": "for_you",
+      "added": "2026-12-07"
     }
   ],
-  "generated_at": "2026-12-05T01:23:52Z"
+  "generated_at": "2026-12-07T03:42:23Z"
 }

@@ -1,0 +1,278 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-07",
+  "items": [
+    {
+      "id": "disc-2026-12-07-feynman-cargo-cult-science",
+      "title": "Cargo Cult Science",
+      "type": "article",
+      "category": "research skills",
+      "topic": "scientific integrity",
+      "description": "Richard Feynman's 1974 Caltech talk on what honest science needs. It asks researchers to report everything that might make their result wrong.",
+      "why_recommended": "A short classic that improves research taste for any field.",
+      "what_i_might_get_from_it": "A simple test for your own results: have you told people everything that could prove you wrong?",
+      "action": "read",
+      "time_required": "30m",
+      "tier": "growth",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "url": "https://calteches.library.caltech.edu/3043/",
+      "creator": "Richard Feynman",
+      "difficulty": "easy",
+      "overview": true
+    },
+    {
+      "id": "yt-Iv293b0fy_o",
+      "title": "Gaps Between Gaps - Numberphile",
+      "type": "video",
+      "category": "number theory",
+      "topic": "prime gaps",
+      "description": "Matt Parker explains how a topic once seen as minor in number theory became central. It is about the gaps between prime numbers.",
+      "why_recommended": "A short, clear maths talk from a trusted channel, new this week.",
+      "what_i_might_get_from_it": "How mathematicians study the gaps between primes, and why small patterns there matter.",
+      "action": "watch",
+      "time_required": "30m",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge"
+      ],
+      "url": "https://www.youtube.com/watch?v=Iv293b0fy_o",
+      "creator": "Numberphile",
+      "duration": "19 min",
+      "difficulty": "medium",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-07-ikiru",
+      "title": "Ikiru (1952)",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "Japanese cinema",
+      "description": "Akira Kurosawa's film about a city official who learns he is dying and looks for something that matters.",
+      "why_recommended": "Japanese cinema is on your list, and this is one of its most humane films.",
+      "what_i_might_get_from_it": "A quiet, moving look at what makes work and a short life feel meaningful.",
+      "action": "watch",
+      "time_required": "multi-session",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://tv.apple.com/us/movie/ikiru/umc.cmc.52fkxbe3toqs259outmn47cdg",
+      "creator": "Akira Kurosawa",
+      "duration": "143 min",
+      "difficulty": "easy",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-07-world-models-agenda",
+      "title": "World Models: Can AI Learn How the World Works?",
+      "type": "podcast",
+      "category": "world models",
+      "topic": "world models",
+      "description": "A World Economic Forum session on AI systems that build an inner picture of physical, social and digital settings, instead of only recognising patterns.",
+      "why_recommended": "Short and clear, and world models are a live direction in your field.",
+      "what_i_might_get_from_it": "What world models are, why labs invest in them, and where they might fall short.",
+      "action": "listen",
+      "time_required": "30m",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/world-models-can-ai-learn-how-the-world-works/id1574956552?i=1000804824428&uo=4",
+      "creator": "Agenda Dialogues",
+      "duration": "32 min",
+      "difficulty": "easy",
+      "audio_url": "https://traffic.libsyn.com/secure/7a4c7c40-80cc-489d-b5e9-5136b25359c1/AD_World_Models_final.mp3?dest-id=4190921",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-07-learn-go",
+      "title": "Learn Go: interactive tutorial",
+      "type": "tool",
+      "category": "game design",
+      "topic": "the game of Go",
+      "description": "A step-by-step tutorial for the rules of Go. You place stones on a small board and learn captures and territory by playing.",
+      "why_recommended": "Go is simple to start and deep, and it links to the AlphaGo story.",
+      "what_i_might_get_from_it": "The rules of Go and a first feel for why it is hard for computers.",
+      "action": "try",
+      "time_required": "30m",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity"
+      ],
+      "url": "https://playgogame.org/learn",
+      "difficulty": "easy",
+      "cross_domain": {
+        "fields": [
+          "games",
+          "AI"
+        ],
+        "connection": "Go's huge number of positions is why AlphaGo was a milestone. Playing a few moves shows what search had to handle."
+      },
+      "overview": true
+    },
+    {
+      "id": "yt-un-SX0Egcb8",
+      "title": "Lilian Weng on Recursive Self-Improvement and the Future of AI Research",
+      "type": "video",
+      "category": "AI research",
+      "topic": "automated AI research",
+      "description": "Lilian Weng explains what it means in practice to use AI to make researchers more effective. She covers verifiable tasks, evaluation and the limits of automated ideas.",
+      "why_recommended": "A first-hand view from a respected researcher, from a talk this week.",
+      "what_i_might_get_from_it": "A grounded view of which parts of research AI can speed up now, and which parts still need people.",
+      "action": "watch",
+      "time_required": "30m",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://www.youtube.com/watch?v=un-SX0Egcb8",
+      "creator": "LMSYS Org",
+      "duration": "34 min",
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt-_wpj-7r_Exs",
+      "title": "A New Way to Achieve Nuclear Fusion: Pacific Fusion",
+      "type": "video",
+      "category": "engineering",
+      "topic": "fusion energy",
+      "description": "Real Engineering looks at a fusion design that uses short pulses of power. It explains how this differs from the usual magnetic designs.",
+      "why_recommended": "New this week, and a good case study in how an engineering idea is tested.",
+      "what_i_might_get_from_it": "The main trade-offs between fusion designs, and what is still unproven.",
+      "action": "watch",
+      "time_required": "30m",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity"
+      ],
+      "url": "https://www.youtube.com/watch?v=_wpj-7r_Exs",
+      "creator": "Real Engineering",
+      "duration": "24 min",
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt-i92uBelzEZc",
+      "title": "The REAL reason the ocean is rising",
+      "type": "video",
+      "category": "geography and climate",
+      "topic": "sea level rise",
+      "description": "Johnny Harris visits Palau to see how a rising ocean changes daily life on a Pacific island.",
+      "why_recommended": "A human look at a big topic, set in a place we have not visited yet.",
+      "what_i_might_get_from_it": "A clearer picture of why seas rise and what that means for people who live by the sea.",
+      "action": "watch",
+      "time_required": "1h",
+      "tier": "exploration",
+      "dimensions": [
+        "world"
+      ],
+      "url": "https://www.youtube.com/watch?v=i92uBelzEZc",
+      "creator": "Johnny Harris",
+      "duration": "41 min",
+      "difficulty": "easy"
+    },
+    {
+      "id": "disc-2026-12-07-in-our-time-immune-cells",
+      "title": "In Our Time: Immune cells",
+      "type": "podcast",
+      "category": "biology",
+      "topic": "immune system",
+      "description": "A BBC panel explains how specialised cells protect the body from infections, cuts and cancer.",
+      "why_recommended": "A calm, expert-led episode on a part of biology we have not covered yet.",
+      "what_i_might_get_from_it": "How the immune system tells friend from foe, and why that is such a hard problem.",
+      "action": "listen",
+      "time_required": "1h",
+      "tier": "exploration",
+      "dimensions": [
+        "knowledge"
+      ],
+      "url": "http://www.bbc.co.uk/programmes/m0033g1x",
+      "creator": "BBC Radio 4",
+      "duration": "55 min",
+      "difficulty": "medium",
+      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pk09bm.mp3"
+    },
+    {
+      "id": "disc-2026-12-07-weng-diffusion-models",
+      "title": "What are Diffusion Models?",
+      "type": "article",
+      "category": "generative models",
+      "topic": "diffusion models",
+      "description": "Lilian Weng's long, careful guide to diffusion models. It builds up from noise and denoising to modern sampling methods.",
+      "why_recommended": "Pairs well with the flow matching lecture from last week, and goes past the basics.",
+      "what_i_might_get_from_it": "A clear mental model of the maths behind diffusion, one step at a time.",
+      "action": "read",
+      "time_required": "2h",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://lilianweng.github.io/posts/2021-07-11-diffusion-models/",
+      "creator": "Lilian Weng",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "disc-2026-12-07-principled-negotiation",
+      "title": "What is Principled Negotiation?",
+      "type": "article",
+      "category": "negotiation",
+      "topic": "principled negotiation",
+      "description": "The Harvard Program on Negotiation explains the method from Getting to Yes: separate people from the problem, focus on interests and invent options.",
+      "why_recommended": "Negotiation is on your growth list, and this is the standard starting point.",
+      "what_i_might_get_from_it": "Four habits you can use in any disagreement, from a salary talk to a group decision.",
+      "action": "read",
+      "time_required": "15m",
+      "tier": "growth",
+      "dimensions": [
+        "people"
+      ],
+      "url": "https://www.pon.harvard.edu/tag/principled-negotiation/",
+      "creator": "Harvard Program on Negotiation",
+      "difficulty": "easy"
+    },
+    {
+      "id": "disc-2026-12-07-kind-of-blue",
+      "title": "Kind of Blue",
+      "type": "album",
+      "category": "jazz",
+      "topic": "music appreciation",
+      "description": "Miles Davis's 1959 album, built on a few simple scales that leave the players room to explore.",
+      "why_recommended": "A landmark chosen for beauty and influence, good for a slow evening.",
+      "what_i_might_get_from_it": "How music can be spare and free at the same time, and what to listen for in modal jazz.",
+      "action": "listen",
+      "time_required": "1h",
+      "tier": "growth",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://www.milesdavis.com/albums/kind-of-blue/",
+      "creator": "Miles Davis",
+      "duration": "46 min",
+      "difficulty": "easy"
+    },
+    {
+      "id": "disc-2026-12-07-socotra",
+      "title": "Socotra",
+      "type": "place",
+      "category": "geography",
+      "topic": "island ecology",
+      "description": "A remote island in the Indian Ocean with dragon blood trees and many plants found nowhere else.",
+      "why_recommended": "A place for the world.regions list that is far from the usual routes.",
+      "what_i_might_get_from_it": "Why isolated islands grow such strange life, and how it looks on the ground.",
+      "action": "explore",
+      "time_required": "30m",
+      "tier": "exploration",
+      "dimensions": [
+        "world",
+        "curiosity"
+      ],
+      "url": "https://en.wikivoyage.org/wiki/Socotra",
+      "difficulty": "easy"
+    }
+  ],
+  "generated_at": "2026-12-07T03:12:15Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos come from the 2026-12-06 candidate files. Reads, film, album, place and tool are from web search results. Lilian Weng talk has low view counts but a strong speaker and a substantive description."
+}

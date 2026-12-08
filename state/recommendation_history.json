@@ -1118,6 +1118,122 @@
         "research"
       ]
     },
+    "discovery:disc-2026-12-08-brrr": {
+      "date": "2026-12-08",
+      "title": "Making Deep Learning Go Brrrr From First Principles",
+      "url": "https://horace.io/brrr_intro.html",
+      "category": "AI systems",
+      "type": "article",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ]
+    },
+    "discovery:disc-2026-12-08-desert-storm-cards": {
+      "date": "2026-12-08",
+      "title": "100 Objects #27: Desert Storm Trading Cards",
+      "url": "https://99percentinvisible.org/?p=48718",
+      "category": "design and history",
+      "type": "podcast",
+      "dimensions": [
+        "culture",
+        "world"
+      ]
+    },
+    "discovery:disc-2026-12-08-hardt-benchmarks": {
+      "date": "2026-12-08",
+      "title": "He Wants AI Benchmarking To Be a Science, Not a Dark Art",
+      "url": "https://quantamagazine.org/he-wants-ai-benchmarking-to-be-a-science-not-a-dark-art-20261016",
+      "category": "evaluation methodology",
+      "type": "article",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-08-miura-fold": {
+      "date": "2026-12-08",
+      "title": "Fold a Miura map",
+      "url": "https://www.sciencefriday.com/educational-resources/tessellation-and-miura-folds/",
+      "category": "making",
+      "type": "project",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ]
+    },
+    "discovery:disc-2026-12-08-more-is-different": {
+      "date": "2026-12-08",
+      "title": "More Is Different",
+      "url": "https://www.mit.edu/~kardar/research/seminars/EPB/PWA-Science72.pdf",
+      "category": "philosophy of science",
+      "type": "article",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-08-neurips-top100": {
+      "date": "2026-12-08",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "category": "AI research",
+      "type": "podcast",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-08-sbi-feedback": {
+      "date": "2026-12-08",
+      "title": "Give feedback with Situation, Behaviour, Impact",
+      "url": "https://www.ucalgary.ca/hr/training-development/connect-perform/one-one-meetings/sbi-model",
+      "category": "people skills",
+      "type": "article",
+      "dimensions": [
+        "people"
+      ]
+    },
+    "discovery:disc-2026-12-08-still-walking": {
+      "date": "2026-12-08",
+      "title": "Still Walking (2008)",
+      "url": "https://www.criterion.com/films/27540-still-walking",
+      "category": "world cinema",
+      "type": "film",
+      "dimensions": [
+        "culture",
+        "people"
+      ]
+    },
+    "discovery:disc-2026-12-08-voice-agents": {
+      "date": "2026-12-08",
+      "title": "Testing and Designing Voice Agents for Production",
+      "url": "https://podcasters.spotify.com/pod/show/mlops/episodes/Testing-and-Designing-Voice-Agents-for-Production-e3tgg3n",
+      "category": "AI agents",
+      "type": "podcast",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-08-voting-preferences": {
+      "date": "2026-12-08",
+      "title": "The Strategy of Voting: Social Preference Functions",
+      "url": "https://podcasts.apple.com/us/podcast/the-strategy-of-voting-social-preference-functions/id6824570654?i=1000806193028&uo=4",
+      "category": "game theory",
+      "type": "podcast",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ]
+    },
+    "discovery:disc-2026-12-08-weng-agents": {
+      "date": "2026-12-08",
+      "title": "LLM Powered Autonomous Agents",
+      "url": "https://lilianweng.github.io/posts/2023-06-23-agent",
+      "category": "agents",
+      "type": "article",
+      "dimensions": [
+        "research"
+      ]
+    },
     "discovery:yt-0r6DrlY6Yqw": {
       "date": "2026-12-02",
       "title": "Dot matrix printers could print in full color. Sort of.",
@@ -1364,6 +1480,28 @@
         "world"
       ]
     },
+    "discovery:yt-fO-DT-f9dz8": {
+      "date": "2026-12-08",
+      "title": "Fred again..: Behind The Sound",
+      "url": "https://www.youtube.com/watch?v=fO-DT-f9dz8",
+      "category": "music making",
+      "type": "video",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ]
+    },
+    "discovery:yt-fqZ9olqIEwM": {
+      "date": "2026-12-08",
+      "title": "Sodium Ion Batteries are Here. Now What?",
+      "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
+      "category": "engineering",
+      "type": "video",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ]
+    },
     "discovery:yt-g6mOO3D9Mkc": {
       "date": "2026-12-01",
       "title": "Hollow Core: Breakthrough Optical Fiber",
@@ -1415,6 +1553,17 @@
       "dimensions": [
         "knowledge",
         "people"
+      ]
+    },
+    "discovery:yt-nGJ_ceyHuBw": {
+      "date": "2026-12-08",
+      "title": "The Brutal Reality of Charlemagne’s Rule",
+      "url": "https://www.youtube.com/watch?v=nGJ_ceyHuBw",
+      "category": "history",
+      "type": "video",
+      "dimensions": [
+        "knowledge",
+        "world"
       ]
     },
     "discovery:yt-nRrt7AczYV4": {

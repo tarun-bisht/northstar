@@ -1,0 +1,127 @@
+{
+  "schema": "language",
+  "date": "2026-12-08",
+  "items": [
+    {
+      "id": "lang-2026-12-08",
+      "language": "japanese",
+      "title": "Eating out at a restaurant",
+      "theme": "at a restaurant: how many people, asking what they recommend, ordering food, saying it is delicious, and asking for the bill",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "何名様ですか",
+          "romanization": "nanmei-sama desu ka",
+          "meaning": "how many people?",
+          "note": "Staff ask this at the door. 様 (sama) is a very polite word for a person. You only need to understand it."
+        },
+        {
+          "text": "二人です",
+          "romanization": "futari desu",
+          "meaning": "two people",
+          "note": "One person is 一人 (hitori). Three people is 三人 (sannin)."
+        },
+        {
+          "text": "おすすめは何ですか",
+          "romanization": "osusume wa nan desu ka",
+          "meaning": "what do you recommend?",
+          "note": "おすすめ (osusume) means recommendation. Start with すみません (sumimasen) to call the staff."
+        },
+        {
+          "text": "これにします",
+          "romanization": "kore ni shimasu",
+          "meaning": "I'll have this",
+          "note": "Thing + にします (ni shimasu) means I'll go with that. Point at the menu as you say it."
+        },
+        {
+          "text": "おいしいです",
+          "romanization": "oishii desu",
+          "meaning": "it's delicious",
+          "note": "Its past is おいしかったです (oishikatta desu), it was delicious. Same pattern as tanoshikatta yesterday."
+        },
+        {
+          "text": "お会計お願いします",
+          "romanization": "okaikei onegai shimasu",
+          "meaning": "the bill, please",
+          "note": "お会計 (okaikei) means the bill. In many places you then pay at the counter by the door."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "いらっしゃいませ。何名様ですか。",
+          "romanization": "Irasshaimase. Nanmei-sama desu ka.",
+          "meaning": "Welcome. How many people?",
+          "note": "Staff"
+        },
+        {
+          "text": "二人です。",
+          "romanization": "Futari desu.",
+          "meaning": "Two people.",
+          "note": "You. You can also hold up two fingers."
+        },
+        {
+          "text": "すみません、おすすめは何ですか。",
+          "romanization": "Sumimasen, osusume wa nan desu ka.",
+          "meaning": "Excuse me, what do you recommend?",
+          "note": "You, once you are seated"
+        },
+        {
+          "text": "天ぷらそばです。",
+          "romanization": "Tenpura soba desu.",
+          "meaning": "The tempura soba.",
+          "note": "Staff. Soba are buckwheat noodles."
+        },
+        {
+          "text": "じゃあ、これにします。",
+          "romanization": "Jā, kore ni shimasu.",
+          "meaning": "Then I'll have this.",
+          "note": "You. じゃあ (jā) means well then."
+        },
+        {
+          "text": "おいしかったです。お会計お願いします。",
+          "romanization": "Oishikatta desu. Okaikei onegai shimasu.",
+          "meaning": "That was delicious. The bill, please.",
+          "note": "You, at the end of the meal"
+        }
+      ],
+      "practice": [
+        {
+          "question": "Staff ask 何名様ですか (nanmei-sama desu ka). There are three of you. What do you say?",
+          "answer": "三人です。(Sannin desu.)",
+          "hint": "Three people is sannin."
+        },
+        {
+          "question": "How would you ask the staff what they recommend?",
+          "answer": "すみません、おすすめは何ですか。(Sumimasen, osusume wa nan desu ka.)"
+        },
+        {
+          "question": "You point at a dish on the menu. How do you say \"I'll have this\"?",
+          "answer": "これにします。(Kore ni shimasu.)",
+          "hint": "This is kore. Add ni shimasu."
+        },
+        {
+          "question": "You have finished eating. Say it was delicious and ask for the bill.",
+          "answer": "おいしかったです。お会計お願いします。(Oishikatta desu. Okaikei onegai shimasu.)",
+          "hint": "Oishii in the past is oishikatta."
+        }
+      ],
+      "say_aloud": "At your next meal, even at home, say おいしいです (oishii desu) after the first bite. When you finish, say ごちそうさまでした (gochisōsama deshita). It means thank you for the meal.",
+      "resource": {
+        "title": "Ordering at a Restaurant (3-Minute Japanese, Lesson 22)",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/3minute-japanese-22-ordering-at-a-restaurant",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It covers asking for the menu, osusume wa nan desu ka, and ordering with kudasai or onegai shimasu. Lesson notes need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-08T03:10:42Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Thirteenth pack. After weekend small talk, it moves to eating out. It reuses sumimasen, onegai shimasu, irasshaimase and the -katta past from yesterday. The listening link was found by search and opened in this run."
+}

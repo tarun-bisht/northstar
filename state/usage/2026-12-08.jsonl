@@ -1,0 +1,20 @@
+{"t": "2026-12-08T02:43:54+00:00", "run": "daily", "event": "start"}
+{"t": "2026-12-08T02:43:54+00:00", "run": "daily", "read": "runbook and prompts", "chars": 78475}
+{"t": "2026-12-08T02:53:16+00:00", "run": "daily", "read": "polls list --open", "chars": 3}
+{"t": "2026-12-08T03:09:13+00:00", "run": "daily", "read": "papers stage1 batches (Haiku)", "chars": 1044417}
+{"t": "2026-12-08T03:09:13+00:00", "run": "daily", "read": "papers stage1 --date", "chars": 2868}
+{"t": "2026-12-08T03:09:54+00:00", "run": "daily", "read": "period", "chars": 226}
+{"t": "2026-12-08T03:09:56+00:00", "run": "daily", "event": "start"}
+{"t": "2026-12-08T03:09:56+00:00", "run": "daily", "read": "runbook and prompts", "chars": 78475}
+{"t": "2026-12-08T03:12:04+00:00", "run": "daily", "read": "period", "chars": 226}
+{"t": "2026-12-08T03:12:05+00:00", "run": "daily", "read": "candidates news --date", "chars": 311251}
+{"t": "2026-12-08T03:13:53+00:00", "run": "daily", "read": "papers merge --date", "chars": 3110}
+{"t": "2026-12-08T03:25:32+00:00", "run": "daily", "read": "context world --date", "chars": 44789}
+{"t": "2026-12-08T03:25:33+00:00", "run": "daily", "read": "candidates news --date", "chars": 112954}
+{"t": "2026-12-08T03:27:30+00:00", "run": "daily", "read": "history rebuild", "chars": 95}
+{"t": "2026-12-08T03:27:47+00:00", "run": "daily", "read": "history rebuild", "chars": 95}
+{"t": "2026-12-08T03:28:12+00:00", "run": "daily", "read": "papers stage2 --date", "chars": 599081}
+{"t": "2026-12-08T03:28:12+00:00", "run": "daily", "read": "context arxiv --date", "chars": 80824}
+{"t": "2026-12-08T03:28:12+00:00", "run": "daily", "read": "reading show --week", "chars": 8744}
+{"t": "2026-12-08T03:28:52+00:00", "run": "daily", "read": "history rebuild", "chars": 95}
+{"t": "2026-12-08T03:29:22+00:00", "run": "daily", "event": "end"}

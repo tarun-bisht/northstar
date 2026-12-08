@@ -1,0 +1,307 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-08",
+  "items": [
+    {
+      "id": "disc-2026-12-08-hardt-benchmarks",
+      "title": "He Wants AI Benchmarking To Be a Science, Not a Dark Art",
+      "type": "article",
+      "category": "evaluation methodology",
+      "topic": "benchmark validity",
+      "url": "https://quantamagazine.org/he-wants-ai-benchmarking-to-be-a-science-not-a-dark-art-20261016",
+      "url_verified": true,
+      "description": "Quanta talks with Moritz Hardt about why benchmark scores mislead and when rankings can still be trusted.",
+      "why_recommended": "It gives a clear test for what a leaderboard can and cannot tell you.",
+      "what_i_might_get_from_it": "Why absolute scores are fragile, why rankings often held, and his proposed fix for language models.",
+      "tier": "established",
+      "action": "read",
+      "time_required": "15m",
+      "dimensions": [
+        "research"
+      ],
+      "creator": "John Pavlus",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-08-neurips-top100",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "type": "podcast",
+      "category": "AI research",
+      "topic": "recursive agents, self-distillation, inference",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "url_verified": true,
+      "description": "A Latent Space tour of the papers readers followed most this year, from recursive agents to faster inference.",
+      "why_recommended": "A good moment to see the year's themes before NeurIPS talk fills your feed.",
+      "what_i_might_get_from_it": "A map of what drew attention this year and a few papers to open yourself.",
+      "tier": "established",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "research"
+      ],
+      "creator": "Latent Space",
+      "duration": "1h 30m",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-08-still-walking",
+      "title": "Still Walking (2008)",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "family and memory",
+      "url": "https://www.criterion.com/films/27540-still-walking",
+      "url_verified": true,
+      "description": "Hirokazu Kore-eda follows one family through a single day as they gather to remember someone.",
+      "why_recommended": "A quiet, precise film for a free evening.",
+      "what_i_might_get_from_it": "A feel for how cooking and small remarks can carry years of regret and affection.",
+      "tier": "exploration",
+      "action": "watch",
+      "time_required": "2h",
+      "dimensions": [
+        "culture",
+        "people"
+      ],
+      "creator": "Hirokazu Kore-eda",
+      "duration": "1h 54m",
+      "overview": true
+    },
+    {
+      "id": "yt-fqZ9olqIEwM",
+      "title": "Sodium Ion Batteries are Here. Now What?",
+      "type": "video",
+      "category": "engineering",
+      "topic": "battery technology",
+      "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
+      "url_verified": true,
+      "description": "Asianometry looks at sodium ion batteries now that they have arrived.",
+      "why_recommended": "Strong response from viewers and a topic that touches energy, industry and chemistry.",
+      "what_i_might_get_from_it": "Where sodium ion cells may fit beside lithium and what still holds them back.",
+      "tier": "exploration",
+      "action": "watch",
+      "time_required": "30m",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "creator": "Asianometry",
+      "duration": "21m",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-08-miura-fold",
+      "title": "Fold a Miura map",
+      "type": "project",
+      "category": "making",
+      "topic": "origami and geometry",
+      "url": "https://www.sciencefriday.com/educational-resources/tessellation-and-miura-folds/",
+      "url_verified": true,
+      "description": "Step-by-step instructions for a fold that opens and closes a whole sheet in one pull.",
+      "why_recommended": "Ten quiet minutes with one sheet of paper.",
+      "what_i_might_get_from_it": "A hands-on sense of how a repeating crease pattern controls how a flat surface moves.",
+      "tier": "exploration",
+      "action": "try",
+      "time_required": "15m",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "creator": "Science Friday",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-08-voice-agents",
+      "title": "Testing and Designing Voice Agents for Production",
+      "type": "podcast",
+      "category": "AI agents",
+      "topic": "agent evaluation",
+      "url": "https://podcasters.spotify.com/pod/show/mlops/episodes/Testing-and-Designing-Voice-Agents-for-Production-e3tgg3n",
+      "url_verified": true,
+      "description": "Amanda Martin of Vapi on what it takes to make a voice agent work on real phone calls.",
+      "why_recommended": "Voice is a hard test for agents because every pause and interruption is heard.",
+      "what_i_might_get_from_it": "Where agents break in live conversation and how teams test for it.",
+      "tier": "established",
+      "action": "listen",
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "creator": "MLOps.community",
+      "duration": "32m",
+      "audio_url": "https://anchor.fm/s/174cb1b8/podcast/play/130612791/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438317338-44100-2-667497d57b50c.mp3"
+    },
+    {
+      "id": "disc-2026-12-08-brrr",
+      "title": "Making Deep Learning Go Brrrr From First Principles",
+      "type": "article",
+      "category": "AI systems",
+      "topic": "hardware-aware performance",
+      "url": "https://horace.io/brrr_intro.html",
+      "url_verified": true,
+      "description": "Horace He splits model slowness into three causes: compute, memory bandwidth and overhead.",
+      "why_recommended": "A short mental model that saves you from optimising the wrong thing.",
+      "what_i_might_get_from_it": "How to tell which bottleneck you have and which speedups will actually help.",
+      "tier": "established",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "creator": "Horace He"
+    },
+    {
+      "id": "disc-2026-12-08-weng-agents",
+      "title": "LLM Powered Autonomous Agents",
+      "type": "article",
+      "category": "agents",
+      "topic": "planning, memory and tool use",
+      "url": "https://lilianweng.github.io/posts/2023-06-23-agent",
+      "url_verified": true,
+      "description": "Lilian Weng's 2023 overview that breaks an agent into planning, memory and tool use.",
+      "why_recommended": "An older map worth rereading to see which of its open problems are still open.",
+      "what_i_might_get_from_it": "A clean frame for comparing agent designs and spotting what each one is missing.",
+      "tier": "established",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "creator": "Lilian Weng"
+    },
+    {
+      "id": "disc-2026-12-08-more-is-different",
+      "title": "More Is Different",
+      "type": "article",
+      "category": "philosophy of science",
+      "topic": "emergence and reductionism",
+      "url": "https://www.mit.edu/~kardar/research/seminars/EPB/PWA-Science72.pdf",
+      "url_verified": true,
+      "description": "Philip Anderson's short 1972 essay arguing that each level of complexity needs its own laws.",
+      "why_recommended": "A classic that speaks directly to today's arguments about emergence in large models.",
+      "what_i_might_get_from_it": "Why knowing the parts does not mean you can predict the whole, with examples from physics.",
+      "tier": "growth",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "creator": "P. W. Anderson",
+      "cross_domain": {
+        "fields": [
+          "physics",
+          "machine learning"
+        ],
+        "connection": "Anderson's case for new behaviour at larger scales is a useful lens on claims of emergent abilities in models."
+      }
+    },
+    {
+      "id": "disc-2026-12-08-voting-preferences",
+      "title": "The Strategy of Voting: Social Preference Functions",
+      "type": "podcast",
+      "category": "game theory",
+      "topic": "social choice",
+      "url": "https://podcasts.apple.com/us/podcast/the-strategy-of-voting-social-preference-functions/id6824570654?i=1000806193028&uo=4",
+      "url_verified": true,
+      "description": "A short lesson on how individual rankings get turned into a group ranking.",
+      "why_recommended": "Nine minutes on a question that sits under elections, committees and model ensembles.",
+      "what_i_might_get_from_it": "What a social preference function is and why the rule you choose shapes the outcome.",
+      "tier": "growth",
+      "action": "listen",
+      "time_required": "15m",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "creator": "William Spaniel",
+      "duration": "9m",
+      "audio_url": "https://traffic.megaphone.fm/HD6154302473.mp3"
+    },
+    {
+      "id": "yt-nGJ_ceyHuBw",
+      "title": "The Brutal Reality of Charlemagne’s Rule",
+      "type": "video",
+      "category": "history",
+      "topic": "early medieval Europe",
+      "url": "https://www.youtube.com/watch?v=nGJ_ceyHuBw",
+      "url_verified": true,
+      "description": "An animated history of how Charlemagne held the Frankish empire together.",
+      "why_recommended": "A compact look past the legend at how power was actually kept.",
+      "what_i_might_get_from_it": "How oaths and force worked as tools of government before modern states.",
+      "tier": "growth",
+      "action": "watch",
+      "time_required": "30m",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "creator": "Kings and Generals",
+      "duration": "17m"
+    },
+    {
+      "id": "disc-2026-12-08-sbi-feedback",
+      "title": "Give feedback with Situation, Behaviour, Impact",
+      "type": "article",
+      "category": "people skills",
+      "topic": "constructive feedback",
+      "url": "https://www.ucalgary.ca/hr/training-development/connect-perform/one-one-meetings/sbi-model",
+      "url_verified": true,
+      "description": "A one-page guide to saying what happened, what you saw and what it caused, then asking a question.",
+      "why_recommended": "Try it once on something small and positive.",
+      "what_i_might_get_from_it": "A simple script for feedback that describes behaviour without judging the person.",
+      "tier": "growth",
+      "action": "try",
+      "time_required": "5m",
+      "dimensions": [
+        "people"
+      ],
+      "creator": "University of Calgary"
+    },
+    {
+      "id": "yt-fO-DT-f9dz8",
+      "title": "Fred again..: Behind The Sound",
+      "type": "video",
+      "category": "music making",
+      "topic": "creative process",
+      "url": "https://www.youtube.com/watch?v=fO-DT-f9dz8",
+      "url_verified": true,
+      "description": "A short film following the week before a big Fred again.. show in Mexico City.",
+      "why_recommended": "Viewers rated it unusually highly, and it is an easy evening watch.",
+      "what_i_might_get_from_it": "A close view of how a live electronic show comes together under time pressure.",
+      "tier": "exploration",
+      "action": "watch",
+      "time_required": "30m",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "creator": "Gawx Art",
+      "duration": "20m"
+    },
+    {
+      "id": "disc-2026-12-08-desert-storm-cards",
+      "title": "100 Objects #27: Desert Storm Trading Cards",
+      "type": "podcast",
+      "category": "design and history",
+      "topic": "media and war",
+      "url": "https://99percentinvisible.org/?p=48718",
+      "url_verified": true,
+      "description": "The story of 1990s trading cards that showed generals and jets from a war still being fought.",
+      "why_recommended": "A small object that opens a big question about how war is packaged.",
+      "what_i_might_get_from_it": "How everyday design can shape the way a public sees a conflict.",
+      "tier": "exploration",
+      "action": "listen",
+      "time_required": "30m",
+      "dimensions": [
+        "culture",
+        "world"
+      ],
+      "creator": "99% Invisible",
+      "duration": "40m",
+      "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/5eeb765d-031b-44b6-811a-a75c8cc04b98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=5eeb765d-031b-44b6-811a-a75c8cc04b98&feed=BqbsxVfO"
+    }
+  ],
+  "generated_at": "2026-12-08T03:10:59Z",
+  "generator": "claude-scheduled-task"
+}

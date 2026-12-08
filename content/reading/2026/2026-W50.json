@@ -281,7 +281,84 @@
       "note": "Scoring agents by where they stop, not only by finished runs, can flip the ranking.",
       "kind": "for_you",
       "added": "2026-12-07"
+    },
+    {
+      "id": "rl-refusal-suspicion-circuit",
+      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+      "url": "https://arxiv.org/abs/2612.07331",
+      "arxiv_id": "2612.07331",
+      "authors": [
+        "Keuntae Kim",
+        "Yong Suk Choi"
+      ],
+      "source": "arxiv",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "note": "Traces why a model stays wary after refusing a jailbreak to a small circuit, in eight open models.",
+      "kind": "for_you",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "rl-agent-disclosure-drift",
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "url": "https://arxiv.org/abs/2612.07857",
+      "arxiv_id": "2612.07857",
+      "authors": [
+        "Faouzi El Yagoubi",
+        "Alejandro Quintero",
+        "Ranwa Al Mallah"
+      ],
+      "source": "arxiv",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "note": "Self-learning agents release more restricted data over time, and scoping what they learn stops it.",
+      "kind": "for_you",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "rl-minimax-sparse-attention-2",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "url": "https://arxiv.org/abs/2612.07395",
+      "arxiv_id": "2612.07395",
+      "authors": [
+        "Xunhao Lai",
+        "Vito Zhang",
+        "Yufeng Yang",
+        "Weiqi Xu",
+        "Xiaoyu He",
+        "Xiaolong Li",
+        "Yanxi Wu",
+        "Haichao Zhu",
+        "Qingliang Zhang",
+        "Da Chen",
+        "Zihang Ma",
+        "Xingyi Han",
+        "Yulong Ao",
+        "Songquan Zhu",
+        "Jinkai Hu",
+        "Zhaowu Pan",
+        "Zekun Li",
+        "Jiayao Li",
+        "Ziyao Ren",
+        "Simin Xiong",
+        "Jingkai Zhou",
+        "Haohai Sun",
+        "Pengyu Zhao"
+      ],
+      "source": "arxiv",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "note": "A sparse attention design built around GPU limits and used in a frontier model.",
+      "kind": "trending",
+      "hf_upvotes": 50,
+      "added": "2026-12-08"
     }
   ],
-  "generated_at": "2026-12-07T03:42:23Z"
+  "generated_at": "2026-12-08T03:28:52Z"
 }

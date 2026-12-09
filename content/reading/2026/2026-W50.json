@@ -358,7 +358,25 @@
       "kind": "trending",
       "hf_upvotes": 50,
       "added": "2026-12-08"
+    },
+    {
+      "id": "rl-short-hops-long-plans-jepa",
+      "title": "Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models",
+      "url": "https://arxiv.org/abs/2612.11606",
+      "authors": [
+        "Tal Oved",
+        "Lior Wolf"
+      ],
+      "arxiv_id": "2612.11606",
+      "source": "arxiv",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "note": "Shows JEPA world model planning collapses at longer goal horizons and fixes it without training.",
+      "kind": "for_you",
+      "added": "2026-12-09"
     }
   ],
-  "generated_at": "2026-12-08T03:28:52Z"
+  "generated_at": "2026-12-09T03:52:43Z"
 }

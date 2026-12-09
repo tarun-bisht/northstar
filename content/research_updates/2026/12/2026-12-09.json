@@ -1,0 +1,271 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-09",
+  "items": [
+    {
+      "id": "ru-2026-12-09-social-science-agents-rct",
+      "title": "Trial: coding agents started more projects, not more papers",
+      "kind": "new_result",
+      "what_happened": "Anthropic randomly gave 400 social scientists access to Claude Code. After six months they had started 14% more empirical projects than the control group, but had not submitted or posted more papers.",
+      "why_it_matters": "It is a rare controlled test of what coding agents change in research output.",
+      "what_to_watch": "Whether finished papers rise with a longer follow-up.",
+      "source": {
+        "name": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/social-science-rct"
+      },
+      "published": "2026-12-07",
+      "research_area": "research methodology",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Run by the maker of the tool. Six months is short for publishing.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-09-aisi-ai-influence",
+      "title": "AISI sums up two years of research on how AI sways people",
+      "kind": "resource",
+      "what_happened": "The UK AI Security Institute brought together its studies on how AI systems can influence what people believe and do, and the risks that follow.",
+      "why_it_matters": "It is one entry point to a large body of evidence on AI persuasion.",
+      "what_to_watch": "Which risks AISI says are already measured and which remain guesses.",
+      "source": {
+        "name": "AI Security Institute Blog",
+        "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"
+      },
+      "published": "2026-12-07",
+      "research_area": "AI safety",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-09-looped-qwen4-retest",
+      "title": "Looped Qwen4 coding gain did not hold up on re-test",
+      "kind": "new_result",
+      "what_happened": "The author of the layer-looping add-on covered on 7 December says the 18 point coding jump did not survive a fair re-test. Accuracy now ties the stock model. Planning and bug repair finish about 9% faster.",
+      "why_it_matters": "It is a quick public correction, and a reminder to control the setup before trusting a big jump.",
+      "what_to_watch": "Independent runs of the speed gain.",
+      "source": {
+        "name": "Author's post on X",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FdkxhSWczeXd6dVkwcU85Qkl0VEUyX2ZnY1pPNjFieGRWOFdsOVFzckJNMGlmMHh4elBXYTJBZkgxckNqbnYzU2ZmZFFIVFI2U25OT2ZsUUxfX2NmNnhwag?oc=5"
+      },
+      "published": "2026-12-07",
+      "research_area": "evaluation methodology",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "A short social post, not a full write-up."
+    },
+    {
+      "id": "ru-2026-12-09-mini-frontier-lab",
+      "title": "Meta releases a benchmark where agents train language models",
+      "kind": "benchmark",
+      "what_happened": "Mini-Frontier-Lab sets agents 29 tasks across pretraining, fine-tuning, reinforcement learning, agents and serving. Each is scored against a reference recipe. Code is MIT licensed.",
+      "why_it_matters": "It measures how much of model training an agent can do on its own.",
+      "what_to_watch": "Outside reruns, and how often agents match the reference recipes.",
+      "source": {
+        "name": "explainx.ai on the release",
+        "url": "https://explainx.ai/blog/mini-frontier-lab-meta-facebookresearch-29-llm-training-tasks-agents-recursive-self-improvement-benchmark-december-2026"
+      },
+      "published": "2026-12-06",
+      "research_area": "benchmark design",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Based on a secondary write-up. No outside reruns yet. Most tasks need eight large GPUs."
+    },
+    {
+      "id": "ru-2026-12-09-vitalik-ai-math",
+      "title": "Vitalik Buterin unpacks an AI-found faster multiplication method",
+      "kind": "researcher_post",
+      "what_happened": "Buterin explains an OpenAI preprint from September that multiplies integers in less than n log n time. He says it stacks long-known building blocks and is far too costly to use in practice.",
+      "why_it_matters": "It is a readable look at what AI-found maths is made of.",
+      "what_to_watch": "Expert checks of the proof, and whether similar methods reach problems where they matter in practice.",
+      "source": {
+        "name": "Vitalik Buterin",
+        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+      },
+      "published": "2026-12-07",
+      "research_area": "algorithms",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "The preprint's proof is not confirmed here."
+    },
+    {
+      "id": "ru-2026-12-09-pachocki-stopping-point",
+      "title": "OpenAI's chief scientist calls for a stopping point",
+      "kind": "debate",
+      "what_happened": "In an MIT Technology Review interview, Jakub Pachocki says he fears an AI arms race and that a stopping point must be established.",
+      "why_it_matters": "A research leader at a frontier lab is arguing for limits on his own field.",
+      "what_to_watch": "Whether labs or governments propose a concrete trigger for stopping.",
+      "source": {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+      },
+      "published": "2026-12-07",
+      "research_area": "AI safety",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-09-freehand-harness",
+      "title": "Freehand: a looser agent harness beats vendor ones",
+      "kind": "new_method",
+      "what_happened": "Microsoft-led authors give the model a shell, its own memory and a usage meter. They report higher scores than first-party harnesses in all 11 settings, at 49% lower cost on average.",
+      "why_it_matters": "Harness design can shift both agent scores and cost, so comparisons should state it.",
+      "what_to_watch": "Independent reruns. With weaker models the vendor harnesses did better.",
+      "source": {
+        "name": "Freehand project page",
+        "url": "https://microsoft.github.io/FreeHand/"
+      },
+      "published": "2026-12-07",
+      "research_area": "AI agents",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "The authors' own results."
+    },
+    {
+      "id": "ru-2026-12-09-llm-honeypot",
+      "title": "A decoy LLM server network logs who probes it",
+      "kind": "new_result",
+      "what_happened": "Vectoral ran fake LiteLLM, vLLM and Ollama servers for four weeks. It logged 426,832 requests, about 16% of them hostile. The first malicious request came within five hours.",
+      "why_it_matters": "Anyone hosting a model server for experiments should expect scans for secrets and tools.",
+      "what_to_watch": "Whether other honeypots see the same patterns.",
+      "source": {
+        "name": "Tech Bytes on Vectoral's study",
+        "url": "https://techbytes.app/posts/learnings-from-running-an-llm-honeypot-network/"
+      },
+      "published": "2026-12-06",
+      "research_area": "AI systems security",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "One company's data."
+    },
+    {
+      "id": "ru-2026-12-09-minimax-ascend",
+      "title": "MiniMax says M4 on Huawei chips matches Nvidia per chip",
+      "kind": "other",
+      "what_happened": "Tom's Hardware reports MiniMax's claim that its M4 model on Huawei's Ascend 950DT matches rivals on Nvidia's GB300 in tokens per chip.",
+      "why_it_matters": "If true, it narrows the hardware gap for serving large models.",
+      "what_to_watch": "Independent measurements with cost and power included.",
+      "source": {
+        "name": "Tom's Hardware",
+        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPamYwRjByYkJrVW5QcE5fTnpveW5SNS1CemtCQ1pSc09MbmxtR29FTkctQmF2dUpkQm5kQTFxdEgyVTZvamtaSzN3WWlTRlBXaDY3c2NIaHZsemQ5cHZJNHBIRWlxQi1IaFVwcnFKYjVyN0ZuRHhRYTVwWjdVc3JvSExfNVhfWW9qV0pjT2VrcTUyM2VVRjQzN2QycXFRa1N3RGtqMl92S2FRMjlsMW12RmVUNGdzSHRxWlB3aGVibmZOWEUydWozc1RrMV90c0E2MXhTbDQ5TXhnMXp2MERBWG9uSGppUUtBcmNJZ2NINXRmOUhucVVXMW9oMWc3eTFQVjU4YVR0ZkZYcEk2OThuTUNuSWc2R1I2Qjltd0RQT2c3bHJfR1hubWpWMmYxcS1idEpVWXNrUFBJLWg1cUE?oc=5"
+      },
+      "published": "2026-12-07",
+      "research_area": "AI infrastructure",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "A vendor claim."
+    },
+    {
+      "id": "ru-2026-12-09-agentaus-deepseek",
+      "title": "Australian sovereign model shows signs of a DeepSeek base",
+      "kind": "debate",
+      "what_happened": "MLQ.ai reports that the Australian Strategic Policy Institute found signs that the Agentaus 1 model is built on DeepSeek.",
+      "why_it_matters": "It raises the question of how to check where a model really comes from.",
+      "what_to_watch": "The developer's reply and the technical evidence.",
+      "source": {
+        "name": "MLQ.ai",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVTUzbGo2M0IzVi1IbDMzOEZja2k4TG1lQWVOSjdfaHpQTGw3X2tSeGkyRWdmUTcwS1Q1THRRQ0RKblAtZE1tWUt3Q0t2dEdmeVJYeGsxdHFUSUM3aXpWU0xUWmpQTWdEYzA0S3NidmNxY1h4Z240bDZtTnczaW84SEVKX1JRNTNEb01CcjBMR0xpaHEzc25CNA?oc=5"
+      },
+      "published": "2026-12-07",
+      "research_area": "model provenance",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Based on a headline report. Not checked here."
+    },
+    {
+      "id": "ru-2026-12-09-kaggle-eval-course",
+      "title": "Google and Kaggle open sign-ups for an AI evaluation course",
+      "kind": "resource",
+      "what_happened": "Registration is open for a five-day AI Evaluation Intensive course, set for January 2027.",
+      "why_it_matters": "A structured way to practise evaluation methods.",
+      "what_to_watch": "The syllabus and whether materials stay public.",
+      "source": {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+      },
+      "published": "2026-12-07",
+      "research_area": "evaluation methodology",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-09-gaze-data-privacy",
+      "title": "Podcast: what eye tracking data reveals about people",
+      "kind": "resource",
+      "what_happened": "Data Skeptic talks with Brendan David-John about privacy risks of eye tracking in extended reality, for users and bystanders.",
+      "why_it_matters": "Gaze is a sensitive signal that privacy research needs to cover.",
+      "what_to_watch": "Practical protections that keep headsets usable.",
+      "source": {
+        "name": "Data Skeptic",
+        "url": "https://dataskeptic.com/blog/episodes/2026/Gaze-data-privacy"
+      },
+      "published": "2026-12-07",
+      "research_area": "privacy",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-09-rsi-human-factors",
+      "title": "Nathan Lambert on the human side of self-improving AI",
+      "kind": "researcher_post",
+      "what_happened": "Lambert argues that the AI industry under-rates how emotions, organisations and individual contributions shape talk of recursive self-improvement.",
+      "why_it_matters": "It is a useful counterweight to forecasts built only on model capability.",
+      "what_to_watch": "Replies from researchers who expect fast self-improvement.",
+      "source": {
+        "name": "Interconnects",
+        "url": "https://www.interconnects.ai/p/rsis-human-factors"
+      },
+      "published": "2026-12-07",
+      "research_area": "AI research",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-09-boltzmann-brains",
+      "title": "Quanta asks what Boltzmann brains can teach physics",
+      "kind": "resource",
+      "what_happened": "Quanta explains why statistical mechanics suggests we could be stray brains at the end of the universe, and how avoiding that conclusion helps test theories.",
+      "why_it_matters": "A clear way into statistical physics and cosmology.",
+      "what_to_watch": "Which cosmological models avoid the problem.",
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/"
+      },
+      "published": "2026-12-07",
+      "research_area": "statistical physics",
+      "priority": "more",
+      "dimensions": [
+        "knowledge"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-09T03:12:30Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Used the 8 December fetch of lab, newsletter, news and social feeds, Hugging Face trending and podcasts, plus targeted web searches. X and LinkedIn searches surfaced nothing new. LangChain, EleutherAI and Reddit feeds failed."
+}

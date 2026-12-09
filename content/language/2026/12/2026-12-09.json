@@ -1,0 +1,126 @@
+{
+  "schema": "language",
+  "date": "2026-12-09",
+  "items": [
+    {
+      "id": "lang-2026-12-09",
+      "language": "japanese",
+      "title": "How are you feeling?",
+      "theme": "feelings: asking how someone is, saying you are fine, a little tired or busy, and showing care",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "お元気ですか",
+          "romanization": "ogenki desu ka",
+          "meaning": "how are you?",
+          "note": "Use it with someone you have not seen for a while. With friends, just 元気？ (genki?) is fine."
+        },
+        {
+          "text": "はい、元気です",
+          "romanization": "hai, genki desu",
+          "meaning": "yes, I'm fine",
+          "note": "A warm, polite answer. Add おかげさまで (okagesama de) at the start to sound extra polite."
+        },
+        {
+          "text": "ちょっと疲れました",
+          "romanization": "chotto tsukaremashita",
+          "meaning": "I'm a little tired",
+          "note": "ちょっと (chotto) means a little. It softens what you say."
+        },
+        {
+          "text": "最近、忙しいです",
+          "romanization": "saikin, isogashii desu",
+          "meaning": "I've been busy lately",
+          "note": "最近 (saikin) means lately. 忙しい (isogashii) means busy."
+        },
+        {
+          "text": "大丈夫ですか",
+          "romanization": "daijōbu desu ka",
+          "meaning": "are you okay?",
+          "note": "The answer is 大丈夫です (daijōbu desu), I'm okay."
+        },
+        {
+          "text": "無理しないでくださいね",
+          "romanization": "muri shinaide kudasai ne",
+          "meaning": "please don't overdo it",
+          "note": "A kind thing to say when someone is tired or busy. ね (ne) makes it gentle."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "あ、田中さん。お元気ですか。",
+          "romanization": "A, Tanaka-san. Ogenki desu ka.",
+          "meaning": "Oh, Tanaka-san. How are you?",
+          "note": "You"
+        },
+        {
+          "text": "はい、元気です。でも、最近忙しいです。",
+          "romanization": "Hai, genki desu. Demo, saikin isogashii desu.",
+          "meaning": "I'm fine. But I've been busy lately.",
+          "note": "Tanaka. でも (demo) means but."
+        },
+        {
+          "text": "そうですか。大丈夫ですか。",
+          "romanization": "Sō desu ka. Daijōbu desu ka.",
+          "meaning": "I see. Are you okay?",
+          "note": "You"
+        },
+        {
+          "text": "大丈夫です。ちょっと疲れましたけど。",
+          "romanization": "Daijōbu desu. Chotto tsukaremashita kedo.",
+          "meaning": "I'm okay. Just a little tired.",
+          "note": "Tanaka. けど (kedo) at the end means though."
+        },
+        {
+          "text": "無理しないでくださいね。",
+          "romanization": "Muri shinaide kudasai ne.",
+          "meaning": "Please don't overdo it.",
+          "note": "You"
+        },
+        {
+          "text": "ありがとうございます。",
+          "romanization": "Arigatō gozaimasu.",
+          "meaning": "Thank you.",
+          "note": "Tanaka"
+        }
+      ],
+      "practice": [
+        {
+          "question": "You meet someone you have not seen for a while. How do you ask how they are?",
+          "answer": "お元気ですか。(Ogenki desu ka.)"
+        },
+        {
+          "question": "Someone asks 元気ですか (genki desu ka). Say you are fine.",
+          "answer": "はい、元気です。(Hai, genki desu.)"
+        },
+        {
+          "question": "How would you say you are a little tired?",
+          "answer": "ちょっと疲れました。(Chotto tsukaremashita.)",
+          "hint": "A little is chotto."
+        },
+        {
+          "question": "A friend says they have been busy lately. Show care. Ask if they are okay, then tell them not to overdo it.",
+          "answer": "大丈夫ですか。無理しないでくださいね。(Daijōbu desu ka. Muri shinaide kudasai ne.)",
+          "hint": "Are you okay is daijōbu desu ka."
+        }
+      ],
+      "say_aloud": "Ask yourself お元気ですか (ogenki desu ka) out loud, then answer honestly: はい、元気です (hai, genki desu) or ちょっと疲れました (chotto tsukaremashita).",
+      "resource": {
+        "title": "Asking How Someone Is (3-Minute Japanese, Lesson 4)",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/3minute-japanese-4-asking-how-someone-is",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It covers genki desu ka, hai genki desu, iie amari and okagesama de."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-09T03:11:39Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Fourteenth pack. After eating out, it moves to feelings and showing care. It reuses sō desu ka, chotto and the -mashita past. The listening link was found by search and opened in this run."
+}

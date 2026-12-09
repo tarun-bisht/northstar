@@ -1,0 +1,324 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-09",
+  "items": [
+    {
+      "id": "disc-2026-12-09-thurston-proof",
+      "title": "On Proof and Progress in Mathematics",
+      "type": "paper",
+      "tier": "growth",
+      "category": "philosophy of mathematics",
+      "topic": "mathematical understanding",
+      "description": "William Thurston argues that mathematics advances when people understand more, not only when theorems are proved.",
+      "why_recommended": "A short classic, and very timely now that AI can produce proofs.",
+      "what_i_might_get_from_it": "Several distinct ways of understanding one idea, such as the derivative, and how that shapes explaining your own work.",
+      "action": "read",
+      "time_required": "1h",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "url": "https://arxiv.org/abs/math/9404236",
+      "url_verified": true,
+      "creator": "William P. Thurston",
+      "cross_domain": {
+        "fields": [
+          "mathematics",
+          "AI"
+        ],
+        "connection": "A verified proof and a shared understanding are different goals, for people and for models."
+      },
+      "overview": true
+    },
+    {
+      "id": "yt-n1Qk8xbqF-M",
+      "title": "How Researchers Test AI for Hidden Goals: Apollo Research",
+      "type": "video",
+      "tier": "established",
+      "category": "AI safety",
+      "topic": "evaluation of reward-seeking",
+      "description": "Apollo Research explains how they measure whether a model does the right thing because of what it thinks the grader rewards.",
+      "why_recommended": "Strong engagement for its size, and a concrete evaluation method.",
+      "what_i_might_get_from_it": "How changing what a model believes about the grader can reveal reward-seeking that normal tests miss.",
+      "action": "watch",
+      "time_required": "1h",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://www.youtube.com/watch?v=n1Qk8xbqF-M",
+      "url_verified": true,
+      "creator": "Machine Learning Street Talk",
+      "duration": "79 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-09-kilwa",
+      "title": "Ruins of Kilwa Kisiwani and Songo Mnara",
+      "type": "place",
+      "tier": "exploration",
+      "category": "places and history",
+      "topic": "Swahili coast trade",
+      "description": "Two island ruins off Tanzania that were once Swahili port cities trading across the Indian Ocean.",
+      "why_recommended": "A place to explore after the Africa documentary.",
+      "what_i_might_get_from_it": "How a small island linked African gold to Arabia, India and China.",
+      "action": "explore",
+      "time_required": "15m",
+      "dimensions": [
+        "world",
+        "culture",
+        "knowledge"
+      ],
+      "url": "https://whc.unesco.org/en/list/144",
+      "url_verified": true,
+      "creator": "UNESCO World Heritage Centre",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-09-movie-camera",
+      "title": "Man with a Movie Camera (1929)",
+      "type": "film",
+      "tier": "exploration",
+      "category": "world cinema",
+      "topic": "silent documentary",
+      "description": "Dziga Vertov's silent film of a day in Soviet city life, built from bold camera tricks and editing.",
+      "why_recommended": "No dialogue, and still startlingly inventive.",
+      "what_i_might_get_from_it": "See where split screens, fast cutting and a film about filming came from.",
+      "action": "watch",
+      "time_required": "2h",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://www.bfi.org.uk/film/cacbb2df-be18-5e59-b5c3-f0eb9ea3a90d/man-with-a-movie-camera",
+      "url_verified": true,
+      "creator": "Dziga Vertov",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-09-schulman-ml-research",
+      "title": "An Opinionated Guide to ML Research",
+      "type": "article",
+      "tier": "established",
+      "category": "research methodology",
+      "topic": "research taste",
+      "description": "John Schulman on choosing problems, making steady progress and growing as an ML researcher.",
+      "why_recommended": "Practical advice on research taste from someone who built widely used methods.",
+      "what_i_might_get_from_it": "Tell idea-driven from goal-driven work, and decide which one your current question needs.",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "url": "http://joschu.net/blog/opinionated-guide-ml-research.html",
+      "url_verified": true,
+      "creator": "John Schulman",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-09-gaze-privacy",
+      "title": "Gaze Data Privacy",
+      "type": "podcast",
+      "tier": "established",
+      "category": "privacy",
+      "topic": "eye-tracking privacy",
+      "description": "Brendan David-John on what eye tracking in headsets reveals about users and bystanders, and how to protect them.",
+      "why_recommended": "A privacy problem where the sensor itself is the leak.",
+      "what_i_might_get_from_it": "What can be inferred from where someone looks, and which protections keep the data useful.",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "research",
+        "curiosity"
+      ],
+      "url": "https://dataskeptic.com/blog/episodes/2026/Gaze-data-privacy",
+      "url_verified": true,
+      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/35/traffic.libsyn.com/secure/dataskeptic/Brendan_No_ads_V1.mp3?dest-id=201630",
+      "creator": "Data Skeptic"
+    },
+    {
+      "id": "disc-2026-12-09-diffusion-same-seed",
+      "title": "Ep16. [ICML] Why Do Diffusion Models Agree on the Same Noise Seed?",
+      "type": "podcast",
+      "tier": "established",
+      "category": "generative models",
+      "topic": "diffusion model theory",
+      "description": "A ten minute paper brief on why separately trained diffusion models make similar images from the same noise.",
+      "why_recommended": "Short, new, and a neat puzzle about generalization.",
+      "what_i_might_get_from_it": "A random matrix view of why different training data can still lead to nearly the same output.",
+      "action": "listen",
+      "time_required": "15m",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/ep16-icml-why-do-diffusion-models-agree-on-the-same/id6842097042?i=1000806275566&uo=4",
+      "url_verified": true,
+      "audio_url": "https://rss.soundon.fm/rssf/9151c180-9989-4118-b13d-8a4554e5b209/feedurl/175a5285-ac7b-4e11-9161-8326f04d0ebe/rssFileVip.mp3?timestamp=1796688365317",
+      "creator": "Xin Paper Brief"
+    },
+    {
+      "id": "disc-2026-12-09-perspectives-diffusion",
+      "title": "Perspectives on Diffusion",
+      "type": "article",
+      "tier": "established",
+      "category": "generative models",
+      "topic": "diffusion models",
+      "description": "Sander Dieleman shows many ways to see one diffusion model, from denoising autoencoder to differential equation.",
+      "why_recommended": "Follows well from the noise seed puzzle.",
+      "what_i_might_get_from_it": "Switch between views of diffusion and pick the one that makes a given question easy.",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "url": "https://sander.ai/2023/07/20/perspectives.html",
+      "url_verified": true,
+      "creator": "Sander Dieleman"
+    },
+    {
+      "id": "disc-2026-12-09-chekhov-misery",
+      "title": "Misery",
+      "type": "article",
+      "tier": "growth",
+      "category": "literature and listening",
+      "topic": "short story",
+      "description": "Chekhov's very short story of a cab driver who keeps trying to tell someone that his son has died.",
+      "why_recommended": "Ten quiet minutes that teach more about listening than a list of tips.",
+      "what_i_might_get_from_it": "Feel what it is like to need to be heard, and notice the small ways people turn away.",
+      "action": "read",
+      "time_required": "15m",
+      "dimensions": [
+        "people",
+        "culture"
+      ],
+      "url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett/text/misery",
+      "url_verified": true,
+      "creator": "Anton Chekhov, translated by Constance Garnett"
+    },
+    {
+      "id": "disc-2026-12-09-iot-karma",
+      "title": "Archive: Karma",
+      "type": "podcast",
+      "tier": "growth",
+      "category": "philosophy",
+      "topic": "Indian philosophy",
+      "description": "In Our Time on karma, the idea that actions shape future existence, and how traditions understand it differently.",
+      "why_recommended": "A familiar word that is worth hearing properly.",
+      "what_i_might_get_from_it": "How ideas of karma differ across traditions, and what each says about choice and responsibility.",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "url": "http://www.bbc.co.uk/programmes/p0plmh9b",
+      "url_verified": true,
+      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0plmj93.mp3",
+      "creator": "In Our Time"
+    },
+    {
+      "id": "yt-A_5xGnBny0k",
+      "title": "Stealth is so much weirder than I thought...",
+      "type": "video",
+      "tier": "growth",
+      "category": "physics and engineering",
+      "topic": "radar and stealth",
+      "description": "Veritasium asks how 20 tonnes of flying metal can hide from radar.",
+      "why_recommended": "A new, popular physics story with real depth.",
+      "what_i_might_get_from_it": "How shape and materials decide where radar waves go, and why stealth planes look so odd.",
+      "action": "watch",
+      "time_required": "1h",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "url": "https://www.youtube.com/watch?v=A_5xGnBny0k",
+      "url_verified": true,
+      "creator": "Veritasium",
+      "duration": "37 min"
+    },
+    {
+      "id": "yt-2XS7s9S6q8Q",
+      "title": "Africa's Great Civilizations: origins",
+      "type": "documentary",
+      "tier": "exploration",
+      "category": "history",
+      "topic": "African history",
+      "description": "Henry Louis Gates Jr. travels through Kenya, Egypt and beyond to trace early societies on the African continent.",
+      "why_recommended": "A wide view of a history that is often skipped.",
+      "what_i_might_get_from_it": "A picture of early African societies and their scientific and cultural achievements.",
+      "action": "watch",
+      "time_required": "1h",
+      "dimensions": [
+        "knowledge",
+        "culture",
+        "world"
+      ],
+      "url": "https://www.youtube.com/watch?v=2XS7s9S6q8Q",
+      "url_verified": true,
+      "creator": "PBS Documentaries",
+      "duration": "53 min"
+    },
+    {
+      "id": "yt-smdGqiV2oyk",
+      "title": "My two worst fears, in one place.",
+      "type": "video",
+      "tier": "exploration",
+      "category": "adventure",
+      "topic": "sea survival training",
+      "description": "Tom Scott takes basic sea survival training and faces cold water and a high jump.",
+      "why_recommended": "Light, fun and honest about fear.",
+      "what_i_might_get_from_it": "What survival training teaches for cold water, and how someone works through a fear step by step.",
+      "action": "watch",
+      "time_required": "30m",
+      "dimensions": [
+        "curiosity",
+        "people"
+      ],
+      "url": "https://www.youtube.com/watch?v=smdGqiV2oyk",
+      "url_verified": true,
+      "creator": "Tom Scott",
+      "duration": "16 min"
+    },
+    {
+      "id": "disc-2026-12-09-koln-concert",
+      "title": "The Köln Concert (1975)",
+      "type": "album",
+      "tier": "exploration",
+      "category": "music",
+      "topic": "solo piano improvisation",
+      "description": "Keith Jarrett improvises a whole solo piano concert live in Cologne.",
+      "why_recommended": "Good company for an evening or a long quiet task.",
+      "what_i_might_get_from_it": "Hear how one player builds long arcs from a few repeating patterns, with no written score.",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://ecmrecords.com/product/the-koln-concert-keith-jarrett/",
+      "url_verified": true,
+      "creator": "Keith Jarrett"
+    },
+    {
+      "id": "disc-2026-12-09-sound-map",
+      "title": "Draw a sound map",
+      "type": "experience",
+      "tier": "exploration",
+      "category": "nature observation",
+      "topic": "listening outdoors",
+      "description": "Sit still, mark yourself in the middle of a page, and draw each sound where it comes from.",
+      "why_recommended": "A tiny way to step outside and notice more.",
+      "what_i_might_get_from_it": "Separate layers of sound you usually ignore, and judge their direction and distance.",
+      "action": "explore",
+      "time_required": "15m",
+      "dimensions": [
+        "curiosity"
+      ],
+      "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Sound%20Mapping%20Activity.pdf",
+      "url_verified": true,
+      "creator": "National Park Service"
+    }
+  ],
+  "generated_at": "2026-12-09T03:12:26Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcast and video candidates are from the 2026-12-08 fetch."
+}

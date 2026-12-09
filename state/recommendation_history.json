@@ -1234,6 +1234,123 @@
         "research"
       ]
     },
+    "discovery:disc-2026-12-09-chekhov-misery": {
+      "date": "2026-12-09",
+      "title": "Misery",
+      "url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett/text/misery",
+      "category": "literature and listening",
+      "type": "article",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    },
+    "discovery:disc-2026-12-09-diffusion-same-seed": {
+      "date": "2026-12-09",
+      "title": "Ep16. [ICML] Why Do Diffusion Models Agree on the Same Noise Seed?",
+      "url": "https://podcasts.apple.com/us/podcast/ep16-icml-why-do-diffusion-models-agree-on-the-same/id6842097042?i=1000806275566&uo=4",
+      "category": "generative models",
+      "type": "podcast",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-09-gaze-privacy": {
+      "date": "2026-12-09",
+      "title": "Gaze Data Privacy",
+      "url": "https://dataskeptic.com/blog/episodes/2026/Gaze-data-privacy",
+      "category": "privacy",
+      "type": "podcast",
+      "dimensions": [
+        "research",
+        "curiosity"
+      ]
+    },
+    "discovery:disc-2026-12-09-iot-karma": {
+      "date": "2026-12-09",
+      "title": "Archive: Karma",
+      "url": "http://www.bbc.co.uk/programmes/p0plmh9b",
+      "category": "philosophy",
+      "type": "podcast",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ]
+    },
+    "discovery:disc-2026-12-09-kilwa": {
+      "date": "2026-12-09",
+      "title": "Ruins of Kilwa Kisiwani and Songo Mnara",
+      "url": "https://whc.unesco.org/en/list/144",
+      "category": "places and history",
+      "type": "place",
+      "dimensions": [
+        "world",
+        "culture",
+        "knowledge"
+      ]
+    },
+    "discovery:disc-2026-12-09-koln-concert": {
+      "date": "2026-12-09",
+      "title": "The Köln Concert (1975)",
+      "url": "https://ecmrecords.com/product/the-koln-concert-keith-jarrett/",
+      "category": "music",
+      "type": "album",
+      "dimensions": [
+        "culture"
+      ]
+    },
+    "discovery:disc-2026-12-09-movie-camera": {
+      "date": "2026-12-09",
+      "title": "Man with a Movie Camera (1929)",
+      "url": "https://www.bfi.org.uk/film/cacbb2df-be18-5e59-b5c3-f0eb9ea3a90d/man-with-a-movie-camera",
+      "category": "world cinema",
+      "type": "film",
+      "dimensions": [
+        "culture"
+      ]
+    },
+    "discovery:disc-2026-12-09-perspectives-diffusion": {
+      "date": "2026-12-09",
+      "title": "Perspectives on Diffusion",
+      "url": "https://sander.ai/2023/07/20/perspectives.html",
+      "category": "generative models",
+      "type": "article",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ]
+    },
+    "discovery:disc-2026-12-09-schulman-ml-research": {
+      "date": "2026-12-09",
+      "title": "An Opinionated Guide to ML Research",
+      "url": "http://joschu.net/blog/opinionated-guide-ml-research.html",
+      "category": "research methodology",
+      "type": "article",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-09-sound-map": {
+      "date": "2026-12-09",
+      "title": "Draw a sound map",
+      "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Sound%20Mapping%20Activity.pdf",
+      "category": "nature observation",
+      "type": "experience",
+      "dimensions": [
+        "curiosity"
+      ]
+    },
+    "discovery:disc-2026-12-09-thurston-proof": {
+      "date": "2026-12-09",
+      "title": "On Proof and Progress in Mathematics",
+      "url": "https://arxiv.org/abs/math/9404236",
+      "category": "philosophy of mathematics",
+      "type": "paper",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ]
+    },
     "discovery:yt-0r6DrlY6Yqw": {
       "date": "2026-12-02",
       "title": "Dot matrix printers could print in full color. Sort of.",
@@ -1265,6 +1382,18 @@
       "dimensions": [
         "culture",
         "knowledge"
+      ]
+    },
+    "discovery:yt-2XS7s9S6q8Q": {
+      "date": "2026-12-09",
+      "title": "Africa's Great Civilizations: origins",
+      "url": "https://www.youtube.com/watch?v=2XS7s9S6q8Q",
+      "category": "history",
+      "type": "documentary",
+      "dimensions": [
+        "knowledge",
+        "culture",
+        "world"
       ]
     },
     "discovery:yt-6TW3BTOsS3U": {
@@ -1307,6 +1436,17 @@
       "type": "lecture",
       "dimensions": [
         "research"
+      ]
+    },
+    "discovery:yt-A_5xGnBny0k": {
+      "date": "2026-12-09",
+      "title": "Stealth is so much weirder than I thought...",
+      "url": "https://www.youtube.com/watch?v=A_5xGnBny0k",
+      "category": "physics and engineering",
+      "type": "video",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
       ]
     },
     "discovery:yt-AbNJtcEoqL8": {
@@ -1555,6 +1695,16 @@
         "people"
       ]
     },
+    "discovery:yt-n1Qk8xbqF-M": {
+      "date": "2026-12-09",
+      "title": "How Researchers Test AI for Hidden Goals: Apollo Research",
+      "url": "https://www.youtube.com/watch?v=n1Qk8xbqF-M",
+      "category": "AI safety",
+      "type": "video",
+      "dimensions": [
+        "research"
+      ]
+    },
     "discovery:yt-nGJ_ceyHuBw": {
       "date": "2026-12-08",
       "title": "The Brutal Reality of Charlemagne’s Rule",
@@ -1639,6 +1789,17 @@
       "dimensions": [
         "knowledge",
         "curiosity"
+      ]
+    },
+    "discovery:yt-smdGqiV2oyk": {
+      "date": "2026-12-09",
+      "title": "My two worst fears, in one place.",
+      "url": "https://www.youtube.com/watch?v=smdGqiV2oyk",
+      "category": "adventure",
+      "type": "video",
+      "dimensions": [
+        "curiosity",
+        "people"
       ]
     },
     "discovery:yt-svl_1upFpQo": {

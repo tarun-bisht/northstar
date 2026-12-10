@@ -1,0 +1,844 @@
+{
+  "schema": "world",
+  "date": "2026-12-10",
+  "items": [
+    {
+      "id": "world-2026-12-10-nipah-toll-five",
+      "section": "india",
+      "topic": "health",
+      "regions": [
+        "India"
+      ],
+      "title": "Nipah outbreak in southern India kills five, nearly 700 quarantined",
+      "what_happened": "Five people have died in the Nipah outbreak in southern India and nearly 700 are in quarantine. Authorities think a contaminated alcoholic drink at a gathering may have started it.",
+      "confirmed_facts": [
+        "Al Jazeera reports five deaths and nearly 700 people quarantined",
+        "A scientist told The Hindu that Nipah is not airborne like Covid but is highly fatal"
+      ],
+      "why_it_matters": "Nipah kills many of the people it infects, so early isolation matters more than speed of spread.",
+      "what_to_watch": "Whether the quarantined contacts stay healthy over the next two weeks.",
+      "lesson": {
+        "concept": "How Nipah spreads",
+        "explanation": "Nipah usually jumps from animals to people through contaminated food or drink. It then passes between people only through close contact with body fluids. That is why hygiene and keeping distance from patients work well against it."
+      },
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+          "published": "2026-12-09",
+          "name": "Al Jazeera"
+        },
+        {
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/nipah-not-airborne-like-covid-but-highly-fatal-hygiene-is-key-says-scientist/article71795507.ece",
+          "published": "2026-12-10",
+          "name": "The Hindu National"
+        }
+      ],
+      "published": "2026-12-09",
+      "context": "Yesterday the Centre stepped in after two deaths. The count has now risen.",
+      "follows_up": "world-2026-12-09-nipah-centre-response",
+      "uncertainty": "The source of the outbreak is still a belief, not a confirmed finding."
+    },
+    {
+      "id": "world-2026-12-10-india-eu-fta-signing",
+      "section": "india",
+      "topic": "trade",
+      "regions": [
+        "India",
+        "Europe"
+      ],
+      "title": "EU clears the India trade pact, with signing set for December 16",
+      "what_happened": "The EU cabinet has cleared the India-EU free trade agreement. Prime Minister Modi is due to sign it in Brussels on December 16.",
+      "confirmed_facts": [
+        "The Times of India reports the EU cabinet cleared the pact",
+        "The signing is planned in Brussels on December 16"
+      ],
+      "why_it_matters": "It would open one of the world's largest markets to Indian goods and services.",
+      "what_to_watch": "What the signed text says on tariffs, and when the pact takes effect.",
+      "lesson": {
+        "concept": "What a free trade agreement does",
+        "explanation": "Two partners agree to cut or remove taxes on many of the goods they sell each other. Firms then pay less to export and buyers pay less to import. Each side usually protects a few sensitive sectors."
+      },
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNHhqLWJ3RUppX2Ytd0N2YU9oaUhOWDRzUXFfSmdUOW4tdDNxblZ5NFFIV3E2Z3VoWS1tV0F4QjVvOWFaM00xTzh2TEFaeTRaQWk2ZXBqaERiekFXWExhZkFSUC1FWnNrZEd0UHZoQTlfWnM5TW93N1g5ZnBnMTkwd2lmdkNlSmVjMW1lTEdFUkM1Q3RfRHcxeUpwd2RSRXk4X1p5b1RMdl9lY1dLdFpWcTJpUjU2Wm84X0FLaENmRU1CcDJoZmZQazY5dkpncWtCT3pscENLbWFPR3RXLTNsREl1RVNMa2FBMXp5T2FkY0xTbjAza0hLOGdxTEJNUEx5RTM5eWJQZVQ?oc=5",
+          "published": "2026-12-10",
+          "name": "The Times of India"
+        }
+      ],
+      "published": "2026-12-10",
+      "uncertainty": "Only the headline is available. The terms are not yet clear to us."
+    },
+    {
+      "id": "world-2026-12-10-modi-canada-visit",
+      "section": "india",
+      "topic": "international_relations",
+      "regions": [
+        "India",
+        "North America"
+      ],
+      "title": "Carney will skip Modi's Toronto rally as the trade deal stays unsettled",
+      "what_happened": "Canada's PM Carney will not attend Modi's rally in Toronto on December 11. He plans to welcome Modi to Ottawa on December 12 as both sides try to finish a free trade agreement.",
+      "confirmed_facts": [
+        "Modi's Canada visit is on December 11 and 12",
+        "Sikhs for Justice plans a protest during the Friday rally",
+        "The Hindu Business says talks may miss the visit deadline"
+      ],
+      "why_it_matters": "It shows that trade ties are warming while diaspora politics still limits how close leaders look.",
+      "what_to_watch": "Whether a deal is signed in Ottawa on December 12.",
+      "lesson": {
+        "concept": "Why leaders avoid some events abroad",
+        "explanation": "A rally for a visiting leader can look like taking sides in a host country's politics. Leaders often meet officials in the capital and skip the crowd event. This keeps the talks focused on the deal."
+      },
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/international/canadas-mark-carney-to-skip-pm-modis-toronto-rally-on-december-11/article71798177.ece",
+          "published": "2026-12-10",
+          "name": "The Hindu National"
+        },
+        {
+          "url": "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece",
+          "published": "2026-12-09",
+          "name": "The Hindu Business"
+        }
+      ],
+      "published": "2026-12-10",
+      "context": "Yesterday's report said the trade deal might not be ready for the visit.",
+      "follows_up": "world-2026-12-09-modi-canada-deal"
+    },
+    {
+      "id": "world-2026-12-10-fed-hike",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "United States"
+      ],
+      "title": "US Fed raises rates again and signals more rises in 2027",
+      "what_happened": "The Federal Reserve raised its key rate by a quarter point on Wednesday. It signalled that more rises are likely in 2027. President Trump had called higher rates very unfair.",
+      "confirmed_facts": [
+        "CNBC says the Fed raised rates by a quarter percentage point",
+        "BBC says the Fed signalled further rises in 2027",
+        "The Hindu reports the 12 member committee voted unanimously"
+      ],
+      "why_it_matters": "US rates set the price of money worldwide. They move the dollar, crude and capital flows into India.",
+      "what_to_watch": "US inflation data and the next Fed meeting for signs of how many more rises come.",
+      "lesson": {
+        "concept": "How a central bank steers inflation",
+        "explanation": "When prices rise too fast, a central bank raises its policy rate. Loans and credit cards cost more, so people and firms spend less. Demand cools and price rises slow. The RBI used the same tool on December 4.",
+        "learn_more": {
+          "title": "The Conversation: how the rate hike affects your borrowing",
+          "url": "https://theconversation.com/how-the-federal-reserves-rate-hike-will-affect-your-borrowing-from-credit-cards-to-mortgages-298674"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09",
+          "name": "BBC World"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+          "published": "2026-12-09",
+          "name": "CNBC World Markets"
+        },
+        {
+          "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
+          "published": "2026-12-10",
+          "name": "The Hindu International"
+        },
+        {
+          "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+          "published": "2026-12-09",
+          "name": "The Guardian Business"
+        }
+      ],
+      "published": "2026-12-09",
+      "context": "Reports said a Trump aide emailed Fed officials days earlier urging cuts. The Fed still raised rates.",
+      "follows_up": "world-2026-12-09-fed-decision-tonight"
+    },
+    {
+      "id": "world-2026-12-10-markets-rupee-crude",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "title": "Rupee firms to 92.54 as crude eases and the Sensex ends in the green",
+      "what_happened": "The rupee closed up 10 paise at 92.54 per dollar on Wednesday. Brent crude hovered near 90.50 dollars a barrel. The Sensex and Nifty ended higher after a choppy session.",
+      "confirmed_facts": [
+        "The Hindu Business reports the rupee close of 92.54 and Brent near 90.50",
+        "Kotak Neo says the Sensex and Nifty 50 ended in the green",
+        "Mint says oil fell after a bigger than expected rise in US crude stocks"
+      ],
+      "why_it_matters": "Cheaper crude eases India's import bill and supports the rupee.",
+      "what_to_watch": "How the rupee and oil react to the Fed's rate hike on Thursday.",
+      "lesson": {
+        "concept": "Why oil prices move the rupee",
+        "explanation": "India buys most of its oil abroad and pays in dollars. When crude gets cheaper, India needs fewer dollars, so the rupee gets support. When crude rises, the rupee usually weakens."
+      },
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/business/Industry/rupee-rises-10-paise-to-close-at-9254-against-us-dollar/article71795153.ece",
+          "published": "2026-12-09",
+          "name": "The Hindu Business"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcjVCQUdQRnZjdFVQUW5UQ0tWd2stTjZXX0dWX0U0LW9RMGZJanNlUnJKRmp2REw5Z2phbVRTV2hCZzJtT1haV0E2a0NmRXlxa1lqQl9kdW56azhJWmJVSjVKY2JVSVRwU21ReHNnMmdESFNvUExYQmloaW1sWXE3NlBpdlBkeTVib0NURGdocGNfTzlvLUpGUWR3S0dnaXVOQUNkLWhrY1RMRnJvRTJySVFQek1KT3lwREhNVndJYTh4YmkxYXhPMXpONXd0a0w2alg4MEJn?oc=5",
+          "published": "2026-12-09",
+          "name": "Kotak Neo"
+        },
+        {
+          "url": "https://www.livemint.com/market/oil-falls-on-larger-than-expected-build-in-us-crude-stockpiles-11796842053832.html",
+          "published": "2026-12-09",
+          "name": "Mint Markets"
+        }
+      ],
+      "published": "2026-12-09",
+      "context": "Morgan Stanley cut its oil forecast, citing a supply glut in 2027. The ADB raised India's FY27 growth forecast to 7.1 percent.",
+      "follows_up": "world-2026-12-09-markets-sensex-rupee-crude",
+      "uncertainty": "Closing index levels were not in the sources we saw."
+    },
+    {
+      "id": "world-2026-12-10-gold-loans-crash",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "title": "Gold price crash puts families with gold loans at risk",
+      "what_happened": "A fall in gold prices puts 5.6 crore families with gold loans at risk. A trade body asked the RBI to halt auctions of pledged gold. The finance minister told banks to give customers time to redeem jewellery.",
+      "confirmed_facts": [
+        "The Times of India reports 5.6 crore families with gold loans are at risk",
+        "CTI asked the RBI to pause auctions and allow six months",
+        "Finance Minister Sitharaman asked banks to give customers time"
+      ],
+      "why_it_matters": "Many households borrow against gold, so a price fall can mean lost jewellery.",
+      "what_to_watch": "Whether the RBI or banks announce a pause on auctions.",
+      "lesson": {
+        "concept": "How a gold loan works",
+        "explanation": "A lender gives a loan worth a share of the gold's value. If the price falls, the cushion shrinks. Below a set level the lender asks for more money or sells the gold in an auction."
+      },
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxOY1RpbHJ1YndwWEE3ZHhldzBqa0hQckstWFNaaWNVRFJnZ3NrMi1DM19mc2ZBMXZXMW12bGl6VEs3VXpWN1djZmdKZUpvQUxJbndGRWZxa3YweUFyTjlZTHloRjdQZkVBZ1QxN050dVdqTkhnUTdFSGtWVjBDa3RoNUtpN2VlX2JyeGZINmRqRTRrdkhoWk14SkhfUVhnUWE3UjB2b2xQQzNlT2licG5tVlF5c1BabG9zVGdLSjRuaTQ2Z0xTeHlJS3cxdjZlTHBobTduZGZ2cEpYcUFNYUVLaWw5a1ZfVjRTamZ6SjgzYTVuUV9tTXdWeWRMc3Jrb0NfUEJQUll1dkh3YUFoeDlpVzBYczg2X18zMzRiQ0xvWER4LTlQYjV1WHFmQWZXMFgyOFBkMXV4U2RJZjVFelFPRktoVmwyelJnX1hTX05Ja2syM1poS0R4YmtBOGxpUFJXWUxlRlE4UXEzTjU4MTB3SlIzTkk1NFA5Sm1jaUd6N0xkYlJwdTBHUjd4SlR5VlZPSjByZVhEOFJ5VklmSkZ5WlhfWThpVnR2dXl4am95WE54SUZWYVNUeA?oc=5",
+          "published": "2026-12-10",
+          "name": "The Times of India"
+        }
+      ],
+      "published": "2026-12-10",
+      "context": "Last week lenders sought RBI relief as gold fell.",
+      "follows_up": "world-2026-12-04-gold-loans-stress",
+      "uncertainty": "The 5.6 crore figure is from one report."
+    },
+    {
+      "id": "world-2026-12-10-nvidia-penalties",
+      "section": "technology",
+      "topic": "business",
+      "regions": [
+        "United States",
+        "China",
+        "Taiwan"
+      ],
+      "title": "Nvidia files late report and warns of large penalties over chip shipments",
+      "what_happened": "Nvidia has filed its overdue quarterly report. It warns of possible large fines and investor lawsuits as it reviews chip shipments, including in Taiwan. CEO Jensen Huang will take a 1 dollar salary.",
+      "confirmed_facts": [
+        "Reuters says Huang loses 189 million dollars in unvested equity",
+        "Al Jazeera reports Nvidia warns of material penalty risk",
+        "MarketWatch says the filing warns of stock swings and lawsuits"
+      ],
+      "why_it_matters": "Nvidia supplies the chips behind most AI. Penalties could change who can buy them and where.",
+      "what_to_watch": "The size of any fines and the House vote on the chip curbs.",
+      "lesson": {
+        "concept": "How chip export controls leak",
+        "explanation": "Governments ban sales of top AI chips to some countries. Chips can still be sold to a third place and then shipped on. Rules and penalties aim to catch these middlemen.",
+        "learn_more": {
+          "title": "The Conversation: the founder myth",
+          "url": "https://theconversation.com/nvidia-jensen-huang-scandal-exemplifies-ayn-rand-inspired-myth-of-the-founder-that-puts-techs-tremendous-power-in-hands-of-a-few-idolized-leaders-280883"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
+          "published": "2026-12-10",
+          "name": "Al Jazeera"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5",
+          "published": "2026-12-10",
+          "name": "Reuters"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdmxwZ1N3VktrcllGOUtFdkt4bVpLNk5LeE5pTm45dExRaTJjNlpTVHlpVnN3em5CQW1WNkh2a2RqYk9CaExnMmFVLWVXa0VSN1JuTTJEdWxYOWVhUkVjV3Vja2t6cE80V3Nmb3pGWnFIUTVjM2w4THpETGxDMTJCa0VEM2JWdEdWWllTNm94aXVRVXBnS2dVb0NhT2N2UDlXaDRRSU5PMTd6N2NsdG9FRnhuSFZHMDZWVHU0aXBBdDNUZHF0?oc=5",
+          "published": "2026-12-10",
+          "name": "MarketWatch"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlVoNy1hbVdZU2NELTRhTG4zeGFVSGdWeUdhWEtOVi1OdHRtZXlfSWV0S3VKN3puSVJjQ293MVBjRldoYzYwQVZVRkNzcUNlazkxdnh6RWtwcy1yQmJRbkcxTG56TV9LbEdwX3Z6OHEzZXVfREhnRTc5U0dST0h1b3hiX1JJX2NnV2NQMl9RZmZTN0NNb1BBblJRdWlabGhRdHhELTh3b0MyOVY1Y2VjVmxIZk84b2lNSXZzX3l3?oc=5",
+          "published": "2026-12-10",
+          "name": "The Washington Post"
+        }
+      ],
+      "published": "2026-12-10",
+      "context": "A US House defence bill now also seeks tighter curbs on China's access to AI chips. Three people were charged yesterday over sending Nvidia chips to China.",
+      "follows_up": "world-2026-12-08-nvidia-filing-slide",
+      "uncertainty": "Fine amounts are not stated and may never be set."
+    },
+    {
+      "id": "world-2026-12-10-nscale-pause",
+      "section": "technology",
+      "topic": "business",
+      "regions": [
+        "United Kingdom",
+        "United States"
+      ],
+      "title": "Nscale pauses a 45 billion dollar AI data centre build and drops a deal",
+      "what_happened": "UK firm Nscale has paused construction of a 45 billion dollar data centre for Anthropic. It also dropped a 1.65 billion dollar deal to buy Anyscale, in what Bloomberg calls a deepening cash crunch.",
+      "confirmed_facts": [
+        "CoinDesk reports Nscale paused the Anthropic data centre build",
+        "Bloomberg says Nscale axed the 1.65 billion dollar Anyscale deal",
+        "Risk markets fell after the news, CoinDesk says"
+      ],
+      "why_it_matters": "Even AI's biggest projects depend on borrowed money. A funding squeeze can slow the build-out of computing power.",
+      "what_to_watch": "Whether other builders pause projects, and how AI labs respond.",
+      "lesson": {
+        "concept": "Why AI data centres strain funding",
+        "explanation": "Builders borrow heavily to pay for sites, power and chips years before customers pay. If lenders or markets turn cautious, a builder can run short of cash and must pause or sell projects."
+      },
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPckFlVDV1UHg1bndsZmxrMTlJdk5NVU56MGNMS0FaOTA3c090WUppR194MkJGRWU3S1dHWnlCQUlmdXhaNDAtdUtZdU9lX3pqQml1TDhUUVRiTXJNc1hfN0hkSzMyS2ltOFgzcGlDTkN2RnpBaTFqVnN4eE1HLUhMVEd2Q3lZdVN4c3poa3pOeHJneVozVi1wQUF0TW1qaEZtczJVcUFWVkpOal95b0NSWmQwNjBsSjlyTWdtYjEwQWNMUDVJaWVleUJXVk5mUW8yWEZ5Sk5Oc0Y?oc=5",
+          "published": "2026-12-10",
+          "name": "CoinDesk"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMmlkR3dFVXR5WllWSDlWZVdiYWRIN2VIcFB0cWZuYWQwcUxzcFZQSVVrWHE4SmFnVllrTDg1NnlYTXVUWmMwQjgzRnY2RWZQeHVmMWpZTmRhV3FMSGxGS1pwY19lRHhJLTdtMjl5ZEpYSXFMY1RKYzdhWnh0b0hucXJKWExwV3lhaERmZUdvZEhhTklvcXVZUWNBVTZqdFBHOHNvek9LenNYdjl4TEs2UmdzZW0?oc=5",
+          "published": "2026-12-09",
+          "name": "Bloomberg.com"
+        }
+      ],
+      "published": "2026-12-10",
+      "context": "AI shares fell for months, and last week reports said OpenAI was missing revenue targets.",
+      "follows_up": "world-2026-12-06-openai-revenue-shortfall",
+      "uncertainty": "Reasons for the pause beyond cash are not given."
+    },
+    {
+      "id": "world-2026-12-10-eisenkot-knesset-vote",
+      "section": "leadership",
+      "topic": "politics",
+      "regions": [
+        "Middle East"
+      ],
+      "title": "Israel's Knesset votes today on a new government led by Eisenkot",
+      "what_happened": "Israel's Knesset votes on Thursday to install a government under Gadi Eisenkot. He won over an ultra-Orthodox party that broke its long alliance with Netanyahu.",
+      "confirmed_facts": [
+        "The vote is set for 2pm Israel time on Thursday",
+        "The opposition repealed key parts of Netanyahu's judicial policies",
+        "Reports say Eisenkot is likely to be sworn in as PM"
+      ],
+      "why_it_matters": "It would end Netanyahu's long hold on power and could change Israel's war and judicial policy.",
+      "what_to_watch": "Whether the vote passes today and who holds the key ministries.",
+      "lesson": {
+        "concept": "How Israel picks a prime minister",
+        "explanation": "Israelis vote for parties in a 120 seat Knesset. The PM needs the backing of a majority, 61 seats, in a confidence vote. A leader builds that majority by trading policy with smaller parties."
+      },
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+          "published": "2026-12-09",
+          "name": "The Guardian World"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQWR1OU1tdDFTTWVldUh5R2NOelhnQlZyRndOS0l1aERZWDFfYmE4Q21IaTJRUmVLMEF5M2IwM2h6ODN6UGRlbThsYVNoZDVCeG5WZ2stcHJkcmJWYWdkRUtVbXZfSlNzX3JPU3Z0aFlXYlVjd3JLVmp1TFpkSldxTHdQOThqYzR0aUtFSXdIU1ZJb3RTRmxjbWxhdUc0b19RT0lUUUt0bm5BN01CSEJVbktWdzlZclpWSzViY2ZYekFoTlNpZHo2MWlRTVNFbHlwNFN0Mk41bTVXWFBsdVBlbS0zSDRpZS1pdGx0M2FIbkQzNXl3cmllek5HZ2s5UQ?oc=5",
+          "published": "2026-12-09",
+          "name": "jewishaz.com"
+        }
+      ],
+      "published": "2026-12-09",
+      "context": "Eisenkot formed a coalition on Monday and analysts said it may be fragile.",
+      "follows_up": "world-2026-12-07-israel-eisenkot-government"
+    },
+    {
+      "id": "world-2026-12-10-iran-fuel-shutdown",
+      "section": "conflict_disaster",
+      "topic": "energy",
+      "regions": [
+        "Middle East"
+      ],
+      "title": "Iran shuts offices and shops for a day to save fuel",
+      "what_happened": "Iran closed government offices and businesses for one day to save fuel. The war and sanctions have strained its energy supply. More such steps are likely this winter.",
+      "confirmed_facts": [
+        "The Guardian reports the one day closure on Wednesday",
+        "The Hindu says US-Israeli strikes hit gas facilities in a war that began in February",
+        "The Guardian points to weak refining capacity"
+      ],
+      "why_it_matters": "It shows how war and sanctions can hurt daily life even in a major energy producer.",
+      "what_to_watch": "More closures as winter demand rises, and any change in the US sanctions.",
+      "lesson": {
+        "concept": "Why oil producers can face fuel shortages",
+        "explanation": "A country can own crude and gas yet lack plants to refine it into petrol and diesel. If strikes or sanctions hit those plants, it must import fuel it cannot easily buy."
+      },
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+          "published": "2026-12-09",
+          "name": "The Guardian World"
+        },
+        {
+          "url": "https://www.thehindu.com/news/international/iran-declares-december-9-a-public-holiday-to-conserve-fuel/article71792905.ece",
+          "published": "2026-12-08",
+          "name": "The Hindu International"
+        }
+      ],
+      "published": "2026-12-09"
+    },
+    {
+      "id": "world-2026-12-10-cyclone-kaani-sri-lanka",
+      "section": "conflict_disaster",
+      "topic": "disaster",
+      "regions": [
+        "South Asia",
+        "Sri Lanka",
+        "Maldives"
+      ],
+      "title": "Cyclone Kaani affects 23,000 in Sri Lanka and heads for the Maldives",
+      "what_happened": "Cyclone Kaani has affected 23,000 people in Sri Lanka and over 2,400 have been evacuated. It is now tracking towards the Maldives coast.",
+      "confirmed_facts": [
+        "Reuters reports 23,000 Sri Lankans affected",
+        "More than 2,400 people were evacuated",
+        "News Today says the storm tracks towards the Maldives"
+      ],
+      "why_it_matters": "Storms near India's south can bring heavy rain and sea surges to coastal states.",
+      "what_to_watch": "Its path and strength, and any alerts for India's south coast.",
+      "lesson": {
+        "concept": "What fuels a cyclone",
+        "explanation": "A cyclone draws energy from warm sea water. Moist air rises, forms storm clouds and spins because of Earth's rotation. A warmer ocean gives it more fuel."
+      },
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUdkTjdWOXRNeVpvcTBCVjJxa2VWejlKajZLSVhpNDFHNWlKUG1yZElYWW9SbGlOLTl1N29hX1I0Tmg3enZpMVFMdHFFRXdrbEFKZ3ZEbXhfT19KUkozRWU2Rlpmd3FSNWo1dzN0VFlhc0tybnVIUnRmRGc4WkQ3MHFJbVFlUzNUbXJfRHJad0ZFUnNaanpMbmZjYmVJOE4taGt0b1B6R0ZZSzdnV0lfU2R4N0t5T1pHU0hEX1Rn?oc=5",
+          "published": "2026-12-09",
+          "name": "Reuters"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeGF3TW5uY1hYcWszR29TMGZFdjB1a2puWWpyczg3S0VYU010eWt4NzIxZ25JVVRMNVY4T05Oc2hkT191QTdFaW9Id1czX0lQVDJubEM3eVhwcUp4SWxSNjlSVDdzYVpHUTJwU3ZReG14bHdINERvMVhaUHJHZ0VoMmxiaVh5d2M?oc=5",
+          "published": "2026-12-10",
+          "name": "News Today"
+        }
+      ],
+      "published": "2026-12-09",
+      "context": "Kaani formed south of Sri Lanka yesterday and could become severe.",
+      "follows_up": "world-2026-12-09-cyclone-kaani"
+    },
+    {
+      "id": "world-2026-12-10-ganga-guarantee-clause",
+      "section": "geopolitics",
+      "topic": "international_relations",
+      "regions": [
+        "South Asia"
+      ],
+      "title": "Bangladesh asks for a guarantee clause in a new Ganga water treaty",
+      "what_happened": "Bangladesh has proposed a new Ganga water pact with a guarantee clause like the 1977 deal. India calls the demand unfeasible and regressive.",
+      "confirmed_facts": [
+        "The 1977 pact guaranteed Bangladesh 80 percent of its share each 10 day period",
+        "India's view is that the clause is unfeasible and regressive"
+      ],
+      "why_it_matters": "Water sharing affects farms and cities on both sides and shapes India's ties with Dhaka.",
+      "what_to_watch": "Whether the two sides start formal talks before the treaty ends.",
+      "lesson": {
+        "concept": "How river treaties share water",
+        "explanation": "A river flows from upstream to downstream, so the upstream country controls timing. Treaties set shares by season or by short periods. The dry months cause the most disputes."
+      },
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece",
+          "published": "2026-12-09",
+          "name": "The Hindu International"
+        }
+      ],
+      "published": "2026-12-09",
+      "context": "The existing treaty is close to expiry, and last week Bangladesh pressed for talks.",
+      "follows_up": "world-2026-12-04-ganga-treaty-talks"
+    },
+    {
+      "id": "world-2026-12-10-mars-odyssey-ends",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "United States",
+        "Mars"
+      ],
+      "title": "NASA ends the 25 year Mars Odyssey mission as fuel runs out",
+      "what_happened": "NASA has ended the Mars Odyssey mission after 25 years because the spacecraft ran out of fuel.",
+      "confirmed_facts": [
+        "Engineering and Technology reports the mission ended after 25 years",
+        "Ars Technica and Space also report the end"
+      ],
+      "why_it_matters": "Odyssey mapped Mars and relayed data from rovers. Its end shows how long a well built probe can last.",
+      "what_to_watch": "Which spacecraft will take over the relay role at Mars.",
+      "lesson": {
+        "concept": "Why fuel decides a spacecraft's life",
+        "explanation": "Orbiters use small fuel burns to keep their orbit and to point antennas at Earth. When the fuel is gone they can no longer steer, so engineers retire them even if the electronics still work."
+      },
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOW5lWEo2cmQ3dWtwSkpBNnl3TUJHVFNXTkp3cmFNX3pRRTNFbHV4SHNjdnFIT1dvNEpoSVp0d2VvSFRuM0EwajBnd21qUTIwQjBjbDgzUWNzcE5vU2tIUjFXTUxrMzEtQ2VSMzg2V2JUU3plQlBIM2l0OFJ0a3ltMndIRTFoTHFPcXlaUmYzV1RBTGMtZUFmSFVmSm1KUi1y?oc=5",
+          "published": "2026-12-10",
+          "name": "Engineering and Technology Magazine"
+        }
+      ],
+      "published": "2026-12-10",
+      "uncertainty": "Details of the final days are not in the headline."
+    },
+    {
+      "id": "world-2026-12-10-met-office-2027-hottest",
+      "section": "climate_energy",
+      "topic": "climate",
+      "regions": [
+        "Global"
+      ],
+      "title": "Met Office says 2027 is virtually certain to be the hottest year on record",
+      "what_happened": "The UK Met Office says 2027 is virtually certain to be the hottest year on record. The warming from El Nino is stacking on top of human-driven climate change.",
+      "confirmed_facts": [
+        "BBC reports the Met Office forecast",
+        "The Weather Channel says Earth had its warmest November on record, helped by a super El Nino"
+      ],
+      "why_it_matters": "Heat records raise risks for crops, health and power demand, including in India.",
+      "what_to_watch": "Whether the forecast holds as El Nino fades through 2027.",
+      "lesson": {
+        "concept": "How El Nino adds to global heat",
+        "explanation": "El Nino releases stored warmth from the Pacific into the air. This gives a temporary boost on top of the steady warming from greenhouse gases. Together they set new records."
+      },
+      "sources": [
+        {
+          "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10",
+          "name": "BBC Science and Environment"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLWJ1aWltSXJDT0ZhYUxzR0dhVDhHejJFb2NqczJCWjZYVUNtQXc1VlpWS21nX25pWDk4MzRsaEtBSWFoa1J6bFkzbmF4aEVFLUc0MERKWmJqaE5zelNBTkQ5eWk5OTVWWFp6TF80ZzhDazBYdmdaZUp0amJXSk1mbERZMTRiLWM1SlFtbzNlZw?oc=5",
+          "published": "2026-12-09",
+          "name": "The Weather Channel"
+        }
+      ],
+      "published": "2026-12-10",
+      "context": "Scientists also expect La Nina by mid-2027, which could favour India's monsoon.",
+      "follows_up": "world-2026-12-02-super-el-nino-attribution"
+    },
+    {
+      "id": "world-2026-12-10-explainer-trump-troops",
+      "section": "explainers",
+      "topic": "geopolitics",
+      "regions": [
+        "Europe",
+        "United States"
+      ],
+      "title": "Explainer: does Trump mean it when he threatens to pull US troops from allies?",
+      "what_happened": "The Conversation UK asks whether Trump is serious in threatening to withdraw US troops from Europe and other allies. Zelenskyy says US troops in Europe are vital to deter Russia.",
+      "confirmed_facts": [
+        "The Conversation UK says Trump threatened to pull troops from allied countries",
+        "The Hindu reports Zelenskyy calls the troops vital for deterrence"
+      ],
+      "why_it_matters": "Allies plan their defence around US forces, so a real pullout would change security across Europe and Asia.",
+      "what_to_watch": "Whether the defence bill or a shutdown puts any troop move into law.",
+      "lesson": {
+        "concept": "Why troops abroad deter attack",
+        "explanation": "Foreign troops act as a tripwire. An attacker knows that hitting them means fighting the US too. Removing them weakens that warning, even if the alliance stays on paper.",
+        "learn_more": {
+          "title": "The Conversation UK",
+          "url": "https://theconversation.com/donald-trump-threatens-to-withdraw-us-troops-from-allied-countries-does-he-mean-it-298749"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://theconversation.com/donald-trump-threatens-to-withdraw-us-troops-from-allied-countries-does-he-mean-it-298749",
+          "published": "2026-12-09",
+          "name": "The Conversation (UK)"
+        },
+        {
+          "url": "https://www.thehindu.com/news/international/zelenskyy-says-us-troops-in-europe-vital-to-deter-russia-after-trump-threatens-pullout/article71793967.ece",
+          "published": "2026-12-09",
+          "name": "The Hindu International"
+        }
+      ],
+      "published": "2026-12-09",
+      "context": "Trump said this week a US shutdown would bring troops home and stop Ukraine aid.",
+      "follows_up": "world-2026-12-08-trump-shutdown-troops",
+      "analysis": "Interpretation of intent belongs to the author. The summary alone does not give the conclusion."
+    },
+    {
+      "id": "world-2026-12-10-explainer-ai-encryption",
+      "section": "explainers",
+      "topic": "technology",
+      "regions": [
+        "Global"
+      ],
+      "title": "Explainer: AI found a weakness in internet security, and your privacy is at risk today",
+      "what_happened": "The Conversation says AI models are beginning to undermine cryptography in theory. It argues that future AIs already pose a threat to private data today.",
+      "confirmed_facts": [
+        "The Conversation US published the piece on December 9",
+        "Anthropic banned Claude from creating new ways to break encryption this week"
+      ],
+      "why_it_matters": "Messages and records sent now could be read later if encryption weakens.",
+      "what_to_watch": "How labs and the NSA limit AI work on codebreaking.",
+      "lesson": {
+        "concept": "Harvest now, decrypt later",
+        "explanation": "An attacker can copy encrypted data today and keep it. Years later, a stronger tool may unlock it. So data that must stay secret for years needs stronger protection now."
+      },
+      "sources": [
+        {
+          "url": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
+          "published": "2026-12-09",
+          "name": "The Conversation (US)"
+        }
+      ],
+      "published": "2026-12-09",
+      "context": "The RBI panel also set a 2029 target for quantum-safe systems.",
+      "follows_up": "world-2026-12-09-anthropic-crypto-ban",
+      "analysis": "The article's full argument was not read, only its summary."
+    }
+  ],
+  "generated_at": "2026-12-10T03:15:44Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Stories come from the shortlist and fetched file. The Indian Express and Reddit feeds failed. Health had little new beyond Nipah, and business and society were thin. Some items and brief lines rest on headlines only.",
+  "briefs": [
+    {
+      "title": "Ukraine, US and Europe weigh peace talks with Russia",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "conflict_disaster",
+      "line": "Ukraine, the US and Europe weigh new peace talks with Russia.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "conflict_disaster",
+      "line": "Rubio urges a 90 day ceasefire in Sudan.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE?oc=5",
+      "source": "The Washington Post",
+      "section": "conflict_disaster",
+      "line": "Houthis hit a 99 storey Riyadh tower.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Colombian President says his helicopter targeted by drone strike, one dead",
+      "url": "https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece",
+      "source": "The Hindu International",
+      "section": "conflict_disaster",
+      "line": "Colombia's president says a drone targeted his helicopter.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+      "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+      "source": "The Guardian World",
+      "section": "conflict_disaster",
+      "line": "Hundreds flee fighting near Port-au-Prince.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Senate stumbles on funding proposal, as shutdown looms",
+      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+      "source": "CNBC World Markets",
+      "section": "geopolitics",
+      "line": "US government funding lapses Friday without a deal.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "G20 Leaders' Summit to Be Hosted at Trump National Doral Miami on December 14 and 15",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVM4VzdnN1l3TTRCNnpzTFpTdFhwdi1kTjVpVWZXeVo2dkxESUZoTDNSNHlOMmRJanBzVWN5X1M3UklGNWY1Zy1FQ2czVkZ4a0dRc0hndnFEdGtMUDZ1MXlKVkJQaGI1Qm9rT1plakc1Y2p3bmZmVGk4b0hPdWk1dQ?oc=5",
+      "source": "Wisevoter",
+      "section": "geopolitics",
+      "line": "The G20 summit is set for Miami on December 14 and 15.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+      "source": "The Guardian World",
+      "section": "geopolitics",
+      "line": "FBI director Kash Patel made an unannounced trip to Moscow.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "US and China Hold Preliminary Talks on Artificial Intelligence, Rubio Says",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iVG1UR2xELVFsbGlMVXdOTF9zMWkzQml2TjB1b1ZtOEQ2N1daWWtuMjRXMmRDTkFlbzFUOXZoS2JDTWRMRV8wUk56SDBtQ3BaZVpQYjI1RTdWTFZoSGl2YTVPMGUwT1hOQkFjWngxYzNYMGNYUWI1NVcwLWVGNzA?oc=5",
+      "source": "Wisevoter",
+      "section": "geopolitics",
+      "line": "US and China held early talks on AI.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Pavan Kapoor appointed India's next Foreign Secretary, to take charge on December 30",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNTR3QURaekRTTkFKRGV2X1VuVldFdl95d3ZNamFuTHd2SGpjS1hFNnZ3cG1pUzZ6ek5xcnFlWEcyT2pjbGhFMzBRMDUwbTRFdkJSLXBVSE9wRUJFR1pDcGM0X3dNMjhnV1F3TmtTT1BUOGRkTmE2c0x4ZWEtekJxMVpCb0tabHBYWVNEUFY3UU0xVi00OXF4cXBJajU4djg2NnpjaVVsRnhyV1hLNUhYZWdWWXBCT0ZfUXl2c1VwSG52SlRn0gHKAUFVX3lxTFBwaW5OYXh1cFdoZklUS0d6T1JKZnJfMjNEc092QV9KbURSdGFPakVBbjBXUnJqYk9qX3FnMXdxS3FlYnR4RkVDYjY0dnZ5cEM3ajRGV3BYUVFGRnR0ZlNvSTNlcEhmZ3BoMXNNel9SSWtIVkIwWkwwZklfWHRvcXNrOWF5bWJoeGtxU0FvdDN6Y1h6UWcxTktrcjVJTGlfQW5FLUtPZkF3b1JFcWZ0WFBDRGh2TDZTd1d4RzVXbElfUmxLRm9HeDlITmc?oc=5",
+      "source": "CNBC TV18",
+      "section": "leadership",
+      "line": "Pavan Kapoor will become India's Foreign Secretary on December 30.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
+      "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
+      "source": "The Guardian World",
+      "section": "leadership",
+      "line": "The AfD's Siegmund names an all-male cabinet in Saxony-Anhalt.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkZ6cDlaM2tZTkJ4S3RTeWRpdE5idUgybExnUzlRU1lmTUZybC13eGhyQnZpeVpOa1c5OEl0TEp0UlhtaVQ1U1ZVZzBFc0tpRWF1U3hDUTZaaFJ0M19xeEJYS0Jva19jbk00SHJjV2EtbUJrUDVwWEg3UG5WMENiY0tva2xHZ3c0dENsaEZqaXRmZE9BSnJRbkhrWFh2Mk1XZkl3M0w2anR4YjY3OXlUQUJqZGR1VWVUNXFIZ01Tc0hZcHdCTXc?oc=5",
+      "source": "The Guardian",
+      "section": "economy_markets",
+      "line": "The EU unveils fast trade war tools, including a kill switch.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Banks begin raising FD rates after RBI’s repo rate increase",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZzdDR2JRM2N2QzFmRnNHd05DV0I5QnVhcHFsWTIzN2Y0TmJhemdsYktBUVdtZS02LWpuZEVpRm1COVJMMzJkdE5XLWMwUWp5cFhRX1J1VGNNa1pDTmdCQ0ctNDQ0VTdrUk9nbTlEZnRGd1F1ZS1tQmNvZkRQRmQ3X0pJVlRaNHZwLVUtX0M3V3NtajI4U25TcDBGazM4OEFTX1hSdGl5djJJMEJLamN1OFd5T09JajFUNlZzYkhza2pVMWJBbjMyek5mOF9TX0tRWmk2bUM3OERIblZK0gHiAUFVX3lxTE1QU0JxcWJrdXp5V0M4V0RNeG1BcEY1UWhNd2djbHpLVTZkbU1ESndqZFo3WVZISThhb2x4aFMzVlJvbFktWnFsaUU4MXg2RHltVDExRmhrNDd1Tm1rWGcyQU5oTS13UW1HMEtQaFExNnZjT0tRc0RQR1VQTFE4YzFqX1dMT3F2MEgwcV9WRi10TlpNTk5VZjRqakYtNzhMdEdpSjBZdHFxX0MxUXhsLVMyRnB0RTJZMVBkaEFLMWxrUjM5UWVBVEtBN2h5Q1hLWDZ3cURLTzF5R3BZQnhDRllrUVE?oc=5",
+      "source": "The Times of India",
+      "section": "economy_markets",
+      "line": "Banks begin raising FD rates after the RBI hike.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Panel sets 2029 target for quantum-safe systems: RBI expert committee on Q-SAFE lays out 21 recommendatio",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOcmdLaFhtWkxMajA0UmJEa0pQLWJuOXZXRkJnaGhwX2RQM2JMRHp0LTl0VC1WSlZ3cUpTcXRuMG1lYzZ1d0gzNTFfNWF5Q1pHTjVZazVBTG5VRDN0Vm5ERllqNFpFNC1VNFJqYXBKbG1EMlVYMldDb1ZLYV9fS0hWLUtoMVg1LVF6SENWVTh1b29nM2NpNUw2SkRpYUVkTmswUXNnU2JZVnkxSXl2eXBwbnFlaGlhbUtobUtlaUhzQTJ5RWVSd3I3X3ExZlhKRjlRSVJmaUpKUk1sYjVSZUlhYWR4b3JDM1NlMXVyOTBTd0xGbkFRZm44V2JFSDZXS3hSUUxYaTZzRUI5WmdrZlZjSjZwdUp0VXB0dEJQUHc3MmtFNmhxblVrWVNmN0x1N1U1YW1WOWxPZ3fSAb4CQVVfeXFMTWt2aTRNWlRFdUNTbk9kR2UzSlYyVGJCZFpSc215ZDM4emxzZDZsRmgzNXJSWUNBVFRiZFYyQjdhRjZ0aEpwT0xiR3B5SUZ3UExuNUhpMkhqWHJnYS1jZGRKQ1lGVGhoTTVRb00yZHhYU0NkQjhJRmFLM2RHQnpzUzJzVy0zRUlOV3QzQjZVU0NsUHNCY0RNZjZEZGl1amZuazUwQUxmbEp1Mzd1Rk55X2N6eEszY290eFJQV082VXZBOHA4bmJJS0lkVDdnNW4wUmppTlhhaVg2RFRINUpuYnNkMDM0NVhJSVBGQXRzUm91WlZqVEtaYW5JcXBXbWJaS1F0R3NRZ1VlQUNWdWpSUm85d09DbEFhQkFNempPQ2FzaEtiYmw2WkV6Q3pFOV9FZ04zaFNheU5WNnN3QjVB?oc=5",
+      "source": "The Times of India",
+      "section": "economy_markets",
+      "line": "An RBI panel sets a 2029 target for quantum-safe systems.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "China’s Biggest Credit Selloff in Years Sparks Contagion Fears",
+      "url": "https://www.livemint.com/market/chinas-biggest-credit-selloff-in-years-sparks-contagion-fears-11796858529408.html",
+      "source": "Mint Markets",
+      "section": "economy_markets",
+      "line": "China faces its biggest credit selloff in years.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Tata Sons to tell RBI it will list within six months of shareholder approval, sources say",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcE5JUWxRVnUzY0hLdHZmcFpUVlpPX09yMU1HVHRndGhYY1NNREdPRmthU0FzMU84dmF3XzdJS3FXN2wyS2U3UWZvQXBnWHZ3VjlSRUQzVzJYZVF1ZEVsSTIydTdGVmI5aEdtcDY2bE9CX1FpOUxOYS0tYzk1U09TYTVmNlloa3l2dWJkLWZsekJDOWkyaFJlR190b2QyYXRjMDdQZnZLaGhaX09qTkFLZ044cDZtTVhXNzVHeGM0em1pM3dRRnlxRzJvek8yaU81bGg1d2dCVGxSV2x1bFdsbjZzVFl3ZEF5MzQ00gHyAUFVX3lxTE1mT2cxUHB3Q1dHZHFNNmFnYXFTbG02Zm1tN2RRRU5GTFhxWllPUGlqY2VBeGxGYldENG9SUlBBcWtZaTZoWkF6RGYwLW1CQ2h1ajlZZFhCSjRrdlJkV3o3QXN6MXM3OG5jR0RqMjZlemZTd09WY2ZVTGl4TjB2VHViNm56TURNUHJyT1U3VzdtcDNNOWdjTzc2cGZvQnJWdmN3Vmt5c2tRZXRmdjFjU3I1eXIzOGpEQ0tZUVFzNGlzeGdEc2tLczJNaHU0NUplNWg4NTBvdks2eG05NXREUzR0ajREdmU2NnRmWWFiczR2T3pB?oc=5",
+      "source": "BusinessLine",
+      "section": "business",
+      "line": "Tata Sons will tell the RBI it will list within six months of approval.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "PhonePe turns profitable for first time with PAT of ₹201 crore",
+      "url": "https://www.thehindu.com/business/Industry/phonepe-turns-profitable-for-first-time-with-pat-of-201-crore/article71794126.ece",
+      "source": "The Hindu Business",
+      "section": "business",
+      "line": "PhonePe posts its first profit, 201 crore rupees.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "EU to target magnets, inverters as first step to cut reliance on China",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzZKem9tU19xdDEzSW03QWZQTWZhUG8xR09Xa0RPazlldHFCNWdfUmwwZ2M2dUdPWElWeXRteHE4bGN5RnJiWGYwM1lMNG9fSGxrV000RDdhVXBQOXBCelNhYnNqb0ZzQS12ZWJKWEZaTU9hQk5iODRxbzQ2NGRmZm9FUWViLS1JRzlPSnMteW41cllSQllxRU04aVZHaFhsX25UY2ZPN0loV2U1ZWNGbGRaNC1HSzdyTktjU2QwNm5EUQ?oc=5",
+      "source": "Reuters",
+      "section": "business",
+      "line": "The EU targets magnets and inverters to cut reliance on China.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Google researchers say Gemini agents proved open math conjectures in Lean",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT0tuMVZkNVBJR3BUdkVhNGVmM3lCQkRyNndlS0ZqWUxISzhGNHZIMlRvMFZITnJTOUM2anFoZ1k4NGNzOVRfWFUzTV95eUw0bHFrbHdmNVFicDZQNXB0U2FRRXI2OWtNS1Y2M2E4dzRXa2hBU1ZjMVBOTVBxd0dQbEFB?oc=5",
+      "source": "Crypto Briefing",
+      "section": "technology",
+      "line": "Google researchers say Gemini agents proved open maths conjectures in Lean.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "source": "Quanta Magazine",
+      "section": "technology",
+      "line": "Quanta reports AI partly solving a Yang-Mills problem.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+      "source": "The Guardian World",
+      "section": "technology",
+      "line": "The UK says Iran was probably behind a July cyberattack.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSWM0NUxWM3RXcU1WWnRud2QxSEdSNDlwa0ZDTVFUeUxIektCR1pRd1N5eDJBUGFUT1VrLXZaR2JJR1VRVGZXZDFweFB0LWJBalhXdTdBakdDN2t6Q0ota0hoZms1TXNkSEVHNVZHYl81QV9mQkFzSG8zU0l4V2FQMEVsS2tOdTBpVmtpbnBxTWpRd3ZJQWZfUUhWWlk5Rk9FcTBNN3hSWWdncElUMGtkemg0R3Rvb1paYjNKTmxlakVlOUVybERMNQ?oc=5",
+      "source": "Spaceflight Now",
+      "section": "science_space",
+      "line": "SpaceX launches a classified payload for the NRO.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
+      "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
+      "source": "The Guardian",
+      "section": "science_space",
+      "line": "Oldest known elephant butchery, 2.6 million years ago, found in Ethiopia.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "WHO warns of Ebola flare-up in parts of eastern Congo after fighting",
+      "url": "https://www.thehindu.com/news/international/who-warns-of-ebola-flare-up-in-parts-of-eastern-congo-after-fighting/article71792837.ece",
+      "source": "The Hindu International",
+      "section": "health",
+      "line": "WHO warns of an Ebola flare-up in eastern Congo after fighting.",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HTHZ4Zl9zNzBDYllPNm9yWk1sYVAtcTBGcEtSWEhrcm9tZlduSDM4TXRPcXliZEtHMm8zbEc4aFJOV2ExdzFOQ2htZk9ybkdKVzg3RUR0aEZPT0swcGJMR2Y4Qm5PMXJMR3RpWk5WQzlSUQ?oc=5",
+      "source": "NPR",
+      "section": "health",
+      "line": "First study measures HIV deaths after USAID cuts.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "‘Exceptional and dangerous’ heatwave forecast for Australia’s eastern states",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
+      "source": "The Guardian World",
+      "section": "climate_energy",
+      "line": "Dangerous heatwave forecast for eastern Australia this weekend.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister | Oceans",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ1FkTHprbnNWZGw4SUE2TW1wRU5VZXFkUklRSmhfMExBczRoeEoydVhsVXhpVll2bzhqWWVSb1pLTE9VOVJvdjRGdU1XWDFtcXZ4dmQyYXZWTE5iRjhuZEZyV01pcWljdGV4X004SVpIOGVDNGpuaTZIVXFaYkJyVnV4dDhUbEQyVTFPS25VN3JKWVNET0h4NFAxVGNNSzdFRkZhdzc2dWRTemNSby1MZGhmTXNsNi1D?oc=5",
+      "source": "The Guardian",
+      "section": "climate_energy",
+      "line": "Iceland calls a collapse of the Atlantic current an existential threat.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Indonesia orders forces to prevent wider violence in Papua",
+      "url": "https://www.thehindu.com/news/international/indonesia-orders-forces-to-prevent-wider-violence-in-papua/article71796973.ece",
+      "source": "The Hindu International",
+      "section": "society",
+      "line": "Indonesia orders forces to prevent wider violence in Papua.",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Serbia’s students pick medical doctor as PM candidate",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/serbias-students-pick-medical-doctor-as-pm-candidate?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "society",
+      "line": "Serbia's students pick a doctor as their PM candidate.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages",
+      "url": "https://theconversation.com/how-the-federal-reserves-rate-hike-will-affect-your-borrowing-from-credit-cards-to-mortgages-298674",
+      "source": "The Conversation (US)",
+      "section": "explainers",
+      "line": "The Conversation on how the Fed hike affects your borrowing.",
+      "published": "2026-12-09"
+    }
+  ]
+}

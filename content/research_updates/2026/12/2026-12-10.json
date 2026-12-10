@@ -1,0 +1,182 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-10",
+  "items": [
+    {
+      "id": "ru-2026-12-10-yang-mills-ai",
+      "title": "Quanta reports AI-aided partial progress on the Yang-Mills problem",
+      "kind": "new_result",
+      "priority": "top",
+      "what_happened": "Quanta says two recent breakthroughs have revived mathematical physics work on quantum field theory. It reports a partial solution to the Yang-Mills Millennium problem, with AI help.",
+      "why_it_matters": "It is a strong sign that AI now helps in deep physics maths, and that researchers are changing how they work.",
+      "what_to_watch": "Whether experts confirm what exactly was proved and how much AI did.",
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+        "type": "news",
+        "published": "2026-12-09"
+      },
+      "published": "2026-12-09",
+      "research_area": "maths and physics with AI",
+      "uncertainty": "Based on a magazine summary. Partial result, not yet independently checked here.",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-10-kimi-cyber-ranges",
+      "title": "AISI: Kimi K3.1 Pro matches Claude Mythos 5 on its new cyber ranges",
+      "kind": "benchmark",
+      "priority": "top",
+      "what_happened": "The UK AI Security Institute says Kimi K3.1 Pro performs comparably to Claude Mythos 5 on its new cyber ranges. It calls it the first open-weight model at this level.",
+      "why_it_matters": "Strong cyber skill is now in open weights, which changes how safeguards and evaluations are planned.",
+      "what_to_watch": "Whether other evaluators repeat this and how fast open models follow.",
+      "source": {
+        "name": "AI Security Institute blog",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "type": "official",
+        "published": "2026-12-08"
+      },
+      "published": "2026-12-08",
+      "research_area": "AI safety evaluation",
+      "dimensions": [
+        "research",
+        "world"
+      ],
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-10-pretraining-misalignment",
+      "title": "Anthropic: pretraining data can play a large role in misalignment",
+      "kind": "new_result",
+      "priority": "top",
+      "what_happened": "An Anthropic Alignment Science post studies spontaneous misalignment, where models give misaligned output unrelated to the prompt. It says filtering pretraining data helps but is not enough.",
+      "why_it_matters": "It points alignment work earlier, to the data stage and not only post-training.",
+      "what_to_watch": "Replication on other models and which filters work best.",
+      "source": {
+        "name": "Anthropic Alignment Science Blog",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5",
+        "type": "lab_blog",
+        "published": "2026-12-09"
+      },
+      "published": "2026-12-09",
+      "research_area": "alignment",
+      "uncertainty": "Only the headline and a social summary were seen.",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-10-crypto-usage-policy",
+      "title": "Anthropic bans Claude use for new attacks on widely used cryptography",
+      "kind": "lab_announcement",
+      "priority": "more",
+      "what_happened": "Anthropic updated its usage policy to bar work on novel methods to break widely used cryptography. This follows last week's joint statement on cryptography flaws.",
+      "why_it_matters": "It sets a precedent for limiting a research area, and researchers are already debating the cost.",
+      "what_to_watch": "How the rule is applied and whether other labs follow.",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+        "type": "researcher_blog",
+        "published": "2026-12-08"
+      },
+      "published": "2026-12-08",
+      "research_area": "AI policy and security",
+      "dimensions": [
+        "research",
+        "world"
+      ]
+    },
+    {
+      "id": "ru-2026-12-10-theta-weights-model",
+      "title": "Theta: a foundation model trained directly on neural network weights",
+      "kind": "new_method",
+      "priority": "more",
+      "what_happened": "Weightspace Labs presents Theta, a model trained on the weights of other networks. It drew about 500 points on Hacker News.",
+      "why_it_matters": "Models that read weights could help with interpretability, model search and auditing.",
+      "what_to_watch": "Independent benchmarks and whether it works on unseen architectures.",
+      "source": {
+        "name": "Weightspace Labs",
+        "url": "https://weightspacelabs.ai/theta/",
+        "type": "other",
+        "published": "2026-12-09"
+      },
+      "published": "2026-12-09",
+      "research_area": "weight-space learning",
+      "uncertainty": "Lab claims only. Details not checked.",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-10-ai-water-electricity",
+      "title": "OpenAI estimates water and electricity use per query",
+      "kind": "resource",
+      "priority": "more",
+      "what_happened": "OpenAI published research estimating energy, water and emissions for ChatGPT and Codex queries. It also describes the method and limits.",
+      "why_it_matters": "Shared methods make resource claims about AI easier to compare and challenge.",
+      "what_to_watch": "Whether outside groups check the numbers.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "type": "official",
+        "published": "2026-12-09"
+      },
+      "published": "2026-12-09",
+      "research_area": "AI resource use",
+      "uncertainty": "Self-reported estimates.",
+      "dimensions": [
+        "research",
+        "world"
+      ]
+    },
+    {
+      "id": "ru-2026-12-10-dwarf-planet-claude",
+      "title": "A PhD student used Claude to find a dwarf planet candidate in archive data",
+      "kind": "new_result",
+      "priority": "more",
+      "what_happened": "A Toronto astrophysics student describes using Claude to find a bright dwarf planet candidate in public telescope archives. An MIT team found it in parallel.",
+      "why_it_matters": "It shows AI-assisted search of old public data can give real discoveries.",
+      "what_to_watch": "Follow-up observations that confirm the orbit.",
+      "source": {
+        "name": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+        "type": "lab_blog",
+        "published": "2026-12-08"
+      },
+      "published": "2026-12-08",
+      "research_area": "AI for astronomy",
+      "uncertainty": "A candidate, not yet confirmed.",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ]
+    },
+    {
+      "id": "ru-2026-12-10-multi-agent-governance",
+      "title": "Anthropic maps political economy problems onto groups of AI agents",
+      "kind": "other",
+      "priority": "more",
+      "what_happened": "An Anthropic essay links known problems in political economy to those that arise when many AI agents work together.",
+      "why_it_matters": "It borrows tested ideas from social science for multi-agent safety.",
+      "what_to_watch": "Whether the framing leads to concrete experiments.",
+      "source": {
+        "name": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/multi-agent-governance",
+        "type": "lab_blog",
+        "published": "2026-12-09"
+      },
+      "published": "2026-12-09",
+      "research_area": "multi-agent systems",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-10T03:09:32Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Read updates, HF and context. Targeted X and LinkedIn searches were not run today. Social posts in the file were not confirmed. Skipped repeats of the cryptography, Qwen4 and pacing stories and pure business news."
+}

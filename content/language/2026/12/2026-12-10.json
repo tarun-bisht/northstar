@@ -1,0 +1,126 @@
+{
+  "schema": "language",
+  "date": "2026-12-10",
+  "items": [
+    {
+      "id": "lang-2026-12-10",
+      "language": "japanese",
+      "title": "Taking the train",
+      "theme": "at the station: buying a ticket, asking which platform, whether the train stops somewhere, and how long it takes",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "渋谷までの切符をください",
+          "romanization": "Shibuya made no kippu o kudasai",
+          "meaning": "a ticket to Shibuya, please",
+          "note": "まで (made) means up to. 切符 (kippu) is a ticket. Swap in any station name."
+        },
+        {
+          "text": "渋谷までいくらですか",
+          "romanization": "Shibuya made ikura desu ka",
+          "meaning": "how much is it to Shibuya?",
+          "note": "You know いくら (ikura) from shopping. Here it asks the fare."
+        },
+        {
+          "text": "何番線ですか",
+          "romanization": "nanban-sen desu ka",
+          "meaning": "which platform is it?",
+          "note": "線 (sen) here means platform or track. The answer sounds like 二番線 (niban-sen), platform two."
+        },
+        {
+          "text": "この電車は渋谷に止まりますか",
+          "romanization": "kono densha wa Shibuya ni tomarimasu ka",
+          "meaning": "does this train stop at Shibuya?",
+          "note": "電車 (densha) is a train. 止まります (tomarimasu) means it stops. Good to ask before an express."
+        },
+        {
+          "text": "次は渋谷ですか",
+          "romanization": "tsugi wa Shibuya desu ka",
+          "meaning": "is the next stop Shibuya?",
+          "note": "Listen for 次は (tsugi wa) in train announcements. It means the next stop is."
+        },
+        {
+          "text": "何分かかりますか",
+          "romanization": "nanpun kakarimasu ka",
+          "meaning": "how many minutes does it take?",
+          "note": "かかります (kakarimasu) means it takes, for time or money."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "すみません、渋谷までの切符をください。",
+          "romanization": "Sumimasen, Shibuya made no kippu o kudasai.",
+          "meaning": "Excuse me, a ticket to Shibuya, please.",
+          "note": "You"
+        },
+        {
+          "text": "はい、どうぞ。",
+          "romanization": "Hai, dōzo.",
+          "meaning": "Here you are.",
+          "note": "Station staff"
+        },
+        {
+          "text": "何番線ですか。",
+          "romanization": "Nanban-sen desu ka.",
+          "meaning": "Which platform is it?",
+          "note": "You"
+        },
+        {
+          "text": "二番線です。",
+          "romanization": "Niban-sen desu.",
+          "meaning": "Platform two.",
+          "note": "Station staff"
+        },
+        {
+          "text": "何分かかりますか。",
+          "romanization": "Nanpun kakarimasu ka.",
+          "meaning": "How many minutes does it take?",
+          "note": "You"
+        },
+        {
+          "text": "十分ぐらいです。",
+          "romanization": "Juppun gurai desu.",
+          "meaning": "About ten minutes.",
+          "note": "Station staff. ぐらい (gurai) means about."
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask for a ticket to Tokyo Station?",
+          "answer": "東京駅までの切符をください。(Tōkyō eki made no kippu o kudasai.)",
+          "hint": "Station is eki."
+        },
+        {
+          "question": "You are on the platform and not sure. Ask if this train stops at Shibuya.",
+          "answer": "この電車は渋谷に止まりますか。(Kono densha wa Shibuya ni tomarimasu ka.)"
+        },
+        {
+          "question": "Someone tells you 三番線です (sanban-sen desu). What do they mean?",
+          "answer": "It is platform three."
+        },
+        {
+          "question": "How would you ask how many minutes it takes?",
+          "answer": "何分かかりますか。(Nanpun kakarimasu ka.)",
+          "hint": "It takes is kakarimasu."
+        }
+      ],
+      "say_aloud": "Pick a station you know and ask for a ticket out loud: 〜までの切符をください (... made no kippu o kudasai). Then ask 何番線ですか (nanban-sen desu ka).",
+      "resource": {
+        "title": "Riding the Rails 1 (Survival Phrases, Season 2)",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/survival-phrases-s2-23-riding-the-rails-1?lp=210",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It teaches how to buy a ticket at the window with made no kippu o kudasai."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-10T03:09:40Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Fifteenth pack. After feelings, it moves to getting around by train. It reuses sumimasen, made, ikura and kudasai. The listening link was found by search and opened in this run."
+}

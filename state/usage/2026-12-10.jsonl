@@ -1,0 +1,23 @@
+{"t": "2026-12-10T02:43:54+00:00", "run": "daily", "event": "start"}
+{"t": "2026-12-10T02:43:54+00:00", "run": "daily", "read": "runbook and prompts", "chars": 78475}
+{"t": "2026-12-10T02:53:16+00:00", "run": "daily", "read": "polls list --open", "chars": 3}
+{"t": "2026-12-10T03:08:13+00:00", "run": "daily", "read": "papers stage1 batches (Haiku)", "chars": 1819371}
+{"t": "2026-12-10T03:08:13+00:00", "run": "daily", "read": "papers stage1 --date", "chars": 4806}
+{"t": "2026-12-10T03:08:18+00:00", "run": "daily", "read": "papers stage1 batches (Haiku)", "chars": 1819371}
+{"t": "2026-12-10T03:08:18+00:00", "run": "daily", "read": "papers stage1 --date", "chars": 4806}
+{"t": "2026-12-10T03:08:58+00:00", "run": "daily", "read": "context youtube_shorts --date", "chars": 15692}
+{"t": "2026-12-10T03:09:02+00:00", "run": "daily", "read": "candidates youtube --date", "chars": 198916}
+{"t": "2026-12-10T03:09:08+00:00", "run": "daily", "read": "period", "chars": 226}
+{"t": "2026-12-10T03:09:52+00:00", "run": "daily", "read": "history rebuild", "chars": 95}
+{"t": "2026-12-10T03:10:42+00:00", "run": "daily", "read": "period", "chars": 226}
+{"t": "2026-12-10T03:10:48+00:00", "run": "daily", "read": "candidates news --date", "chars": 329737}
+{"t": "2026-12-10T03:10:51+00:00", "run": "daily", "read": "candidates news --date", "chars": 329737}
+{"t": "2026-12-10T03:10:52+00:00", "run": "daily", "read": "candidates news --date", "chars": 329737}
+{"t": "2026-12-10T03:16:02+00:00", "run": "daily", "read": "papers merge --date", "chars": 4881}
+{"t": "2026-12-10T03:27:38+00:00", "run": "daily", "read": "papers stage2 --date", "chars": 943156}
+{"t": "2026-12-10T03:28:29+00:00", "run": "daily", "read": "reading show --week", "chars": 11632}
+{"t": "2026-12-10T03:28:32+00:00", "run": "daily", "read": "reading show --week", "chars": 11632}
+{"t": "2026-12-10T03:28:32+00:00", "run": "daily", "read": "context arxiv --date", "chars": 96232}
+{"t": "2026-12-10T03:28:52+00:00", "run": "daily", "read": "history rebuild", "chars": 95}
+{"t": "2026-12-10T03:29:15+00:00", "run": "daily", "read": "history rebuild", "chars": 95}
+{"t": "2026-12-10T03:29:53+00:00", "run": "daily", "event": "end"}

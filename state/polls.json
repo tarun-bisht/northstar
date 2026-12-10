@@ -95,6 +95,31 @@
       ],
       "status": "closed",
       "choices": []
+    },
+    {
+      "kind": "weekly",
+      "period": "2026-W51",
+      "ts": "1796873449.568549",
+      "options": [
+        {
+          "key": "1",
+          "topic": "On-policy self-distillation"
+        },
+        {
+          "key": "2",
+          "topic": "Recurrent-depth and looped transformers"
+        },
+        {
+          "key": "3",
+          "topic": "Exploration in LLM reinforcement learning"
+        },
+        {
+          "key": "4",
+          "topic": "Benchmarking recursive self-improvement"
+        }
+      ],
+      "status": "open",
+      "choices": []
     }
   ]
 }

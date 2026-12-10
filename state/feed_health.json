@@ -181,14 +181,14 @@
  },
  "https://indianexpress.com/section/explained/feed/": {
   "checked": "2026-12-10",
-  "fails": 6,
+  "fails": 8,
   "items": 200,
   "name": "Indian Express Explained",
   "status": "403"
  },
  "https://indianexpress.com/section/india/feed/": {
   "checked": "2026-12-10",
-  "fails": 6,
+  "fails": 8,
   "items": 200,
   "name": "Indian Express India",
   "status": "403"
@@ -691,7 +691,7 @@
  },
  "https://old.reddit.com/r/MachineLearning+LocalLLaMA+LocalLLM+computervision+LanguageTechnology+reinforcementlearning+deeplearning+StableDiffusion/top/.rss?t=week": {
   "checked": "2026-12-10",
-  "fails": 60,
+  "fails": 62,
   "name": "reddit papers",
   "status": "ParseError"
  },
@@ -703,7 +703,7 @@
  },
  "https://old.reddit.com/r/worldnews+geopolitics+science+economics/top/.rss?t=day": {
   "checked": "2026-12-10",
-  "fails": 64,
+  "fails": 66,
   "name": "Reddit world and science",
   "status": "ParseError"
  },
@@ -948,7 +948,7 @@
  "https://www.reddit.com/r/MachineLearning+LocalLLaMA+LocalLLM+computervision+LanguageTechnology+reinforcementlearning+deeplearning+StableDiffusion/top/.rss?t=week": {
   "checked": "2026-12-10",
   "dead_since": "2026-11-26",
-  "fails": 14,
+  "fails": 16,
   "name": "reddit papers",
   "status": "404"
  },
@@ -962,7 +962,7 @@
  "https://www.reddit.com/r/worldnews+geopolitics+science+economics/top/.rss?t=day": {
   "checked": "2026-12-10",
   "dead_since": "2026-11-26",
-  "fails": 12,
+  "fails": 14,
   "name": "Reddit world and science",
   "status": "404"
  },

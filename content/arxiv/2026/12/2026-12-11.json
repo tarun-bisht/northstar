@@ -1,0 +1,1236 @@
+{
+  "schema": "arxiv",
+  "date": "2026-12-11",
+  "items": [
+    {
+      "id": "arxiv-2612.14864",
+      "arxiv_id": "2612.14864",
+      "title": "Recursive Self-Improvement of Large Language Models: A Meta-Analysis",
+      "authors": [
+        "Eduardo C. Garrido-Merchan"
+      ],
+      "url": "https://arxiv.org/abs/2612.14864",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Large language models are increasingly trained on their own outputs: a model samples solutions, a scoring rule selects among them, and the model is trained on the selection, often over several rounds. Studies of such loops report gains on their own models, benchmarks and numbers of rounds, so the size, variability and correlates of the change remain unknown. We present a systematic review and meta-analysis of weight-updating recursive self-improvement on verifiable mathematical and programming benchmarks. We define recursion as a composition of rounds and show, in an idealised model, that one round of filtering shifts the log odds of a correct answer by a constant, which yields reference shapes for trajectories across rounds. Each change is measured as a log odds ratio between the model before and after the loop on the same items, with an asymptotic variance derived under item-level pairing. From 3,452 unique search records, a frame of 134 records whose abstracts name a verifiable benchmark was screened in duplicate (k = 0.81). Full-text extraction with a blind duplicate check yielded 720 outcome series from 55 studies. Multi-round loops raise the log odds of a correct answer by 0.35 (95% CI 0.24 to 0.45), single rounds by 0.18 and online reinforcement-learning loops by 0.63, and every prediction interval includes losses. Only the type of loop survives correction for multiple testing, as an exploratory moderator. At equal round count single-round and multi-round loops do not differ, so the difference reflects additional rounds. On series reporting three rounds the increments shrink, consistent with recursion limited by the coverage of the base model, and the mean trajectory shows no acceleration. Few studies report compute-matched controls, so how much of the measured gain is new capability remains open.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Self-improving LLMs",
+      "tags": [
+        "survey or tutorial",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.14811",
+      "arxiv_id": "2612.14811",
+      "title": "The Shelf Life of LLM Findings",
+      "authors": [
+        "Owen Queen",
+        "James Zou"
+      ],
+      "url": "https://arxiv.org/abs/2612.14811",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ],
+      "abstract": "Published findings about large language models (LLMs) shape research, deployment decisions, and public perception about LLM capabilities. Empirical LLM research has often focused on characterizing specific failure modes to track capabilities, risks, and biases, but these studies rarely follow up on such claims as new model generations are released. In this work, we present a longitudinal re-evaluation of 50 findings across 20 models from eight developers, released between July 2024 and September 2026. We implement paper-specific tests, check reproduction against original results, and measure how much of each reference effect remains across model releases. We standardize the re-evaluation of empirical claims about LLMs across a variety of claim types, allowing us to map their persistence over successive model releases. Of the 50 findings, 22 (44%) have expired, 17 (34%) have weakened, eight (16%) persist, and three (6%) have strengthened. All nine reasoning findings have expired or weakened, whereas persistent and strengthened findings predominantly concern preferences and judgment, including sycophancy, evaluator self-preference, and nonuniform sampling. Among the 22 expired findings, we estimate that the time from publication to expiration is about 14.7 months. This work provides a framework for revisiting empirical LLM findings and updating expectations about which behaviors carry over to newer models. Through this retrospective study, we call attention to the fragility of empirical findings about LLMs, motivating new ways to dynamically test LLM failure modes.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM evaluation",
+      "tags": [
+        "notable researcher",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.15445",
+      "arxiv_id": "2612.15445",
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "authors": [
+        "Yuxiao Qu",
+        "David Acuna",
+        "Jan Kautz",
+        "Ruslan Salakhutdinov",
+        "Aviral Kumar"
+      ],
+      "url": "https://arxiv.org/abs/2612.15445",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "abstract": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to make progress. In AI research, even obtaining sufficient reliable, not noisy feedback is quite expensive. We introduce PESTO, or \"Paper-Extracted Surrogate Task Optimization\", an approach for improving a model's ability to provide research guidance by learning from focused research tasks from scientific papers. We decompose papers into connected decisions such as identifying literature gaps, proposing methods, designing experiments, and interpreting results, and turn them into shorter-horizon problems with criterion-level rubric rewards. Applying this construction across many papers makes individual decisions easier to evaluate while drawing supervision from a broad range of published research approaches. We train a 27B-parameter model with SFT followed by RL on tasks derived from ICML, ICLR, NeurIPS, and arXiv papers on AI/ML. Training improves performance on held-out research tasks and transfers to more open-ended settings where proposed ideas need to be implemented and evaluated. PESTO improves downstream research outcomes and shows qualitative evidence of broader exploration. In a case study, it develops an extension that improves upon the reproduced baseline of an ICML 2026 oral paper excluded from our training corpus.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI research agents",
+      "tags": [
+        "notable researcher",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "field",
+      "trusted": 1,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.11844",
+      "arxiv_id": "2612.11844",
+      "title": "Coding2Anything",
+      "authors": [
+        "Ke Wang",
+        "Jingtong Tan",
+        "Chengyu Shen",
+        "Zhen Hao Wong",
+        "Runming He",
+        "Haoyuan Liang",
+        "Xi Chen",
+        "Dave Christian Thio",
+        "Yunpu Xu",
+        "Guowen Li",
+        "Qiuyan Sun",
+        "Zhen Huang",
+        "Yizhi Gao",
+        "Yukang Huo",
+        "Fanyu Lin",
+        "Xinyu Liu",
+        "Bohan Zeng",
+        "Zhou Liu",
+        "Hongcheng Gao",
+        "Shipeng Luo",
+        "Guanting Dong",
+        "Gangtao Xin",
+        "Chong Chen",
+        "Zhenyu Liu",
+        "Wentao Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.11844",
+      "submitted": "2026-12-06",
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "abstract": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, methods, and benchmarks across seven domains, examining what generated code controls, how it is executed, and how its outcomes are evaluated. Our analysis distinguishes successful execution from task completion and examines whether requirements are preserved across revisions. By bringing these findings together, we aim to clarify what these systems share as a generative paradigm. We close with a brief outlook on how this paradigm might support interactive worlds that evolve during use and physical workflows that adapt to new observations.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Coding agents",
+      "tags": [
+        "survey or tutorial",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "field",
+      "trusted": 0,
+      "hf_upvotes": 177,
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2612.15967",
+      "arxiv_id": "2612.15967",
+      "title": "Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation",
+      "authors": [
+        "Brian Jalaian",
+        "Venkat R. Dasari"
+      ],
+      "url": "https://arxiv.org/abs/2612.15967",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.LG",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "abstract": "Autonomous research loops now run unattended: an agent proposes a change, trains, compares against the incumbent, and keeps the change if the number improved. Deployed loops such as Karpathy's autoresearch decide on a single run. Whether that is sound depends on one ratio, $ρ$, between the effect the loop is hunting and the standard deviation of re-executing the same code. We measure it for a published LLM distillation-and-quantization pipeline, re-executing each of 16 conditions 30 times under a pinned evaluation environment (480 runs, 7680 logged hyperparameter trials). Before 4-bit quantization the replicate SD is 0.09-0.32 accuracy points; after it, the metric the pipeline reports varies by 0.21-0.89. Quantizing the same trained model again varies about as much as a fresh re-execution does: the quantizer adds noise of its own. The optimizer effect the pipeline was built to find is not detected (0.00 +/- 0.07 points, inverse-variance pooled), so $ρ\\le 0.13$ for the pooled effect, and the validation loss its search minimises does not track accuracy. Replaying accept rules over the real runs, best-of-one keeps 45.8% of exactly neutral candidates and peeking after every run 11.4%, against a nominal 5%. A Robbins normal-mixture e-process that plugs in the incumbent's estimated mean is not anytime-valid; a valid version on the information clock has 1.9% power at a half-SD effect against 18.0% for a fixed five-run Welch test. Finally, we examine a manuscript on which we are co-authors: its headline claim compares the maximum of five search replicates with one baseline run, and holds on 3 of 8 tasks when the same runs are summarised by their mean.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Autonomous research",
+      "tags": [
+        "strong result",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "DEVCOM Army Research Laboratory",
+        "University of West Florida"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.14433",
+      "arxiv_id": "2612.14433",
+      "title": "Same Checkpoint, Different Verdict: An Audit of How Forgetting Is Evaluated",
+      "authors": [
+        "Gongce Cao",
+        "Mingyang Lyu",
+        "Yu Chen",
+        "Guobin Shen",
+        "Jiawei Xie",
+        "Yiyang Jia",
+        "Yuxuan Peng",
+        "Enmeng Lu",
+        "Shuai Yang",
+        "Zhengqi Wang",
+        "Jinyu Fan",
+        "Yi Zeng"
+      ],
+      "url": "https://arxiv.org/abs/2612.14433",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Unlearning benchmarks such as TOFU declare that a model has forgotten some data when a statistical test fails to tell it apart from a model that never saw the data. Such a verdict should not depend on how much of the model's output the test reads. It does. On the official evaluator's outputs, TOFU's released NPO checkpoint fails the test when all twenty forget authors are read and passes when almost any two are (189 of the 190 pairs). Across all 398 public TOFU checkpoints, and on FIUBench, smaller evaluations pass models that larger ones reject, and not the other way round. Forgetting is a claim of equivalence, yet the benchmarks presume it whenever a test fails to find a difference; the burden of proof falls on the evaluation, and the less it sees, the more forgetting it finds. We confirm three further predictions of this account: only rules that count a non-significant test as a pass loosen as evaluations shrink; carrying such a rule into MUSE carries the reversal with it; and the same presumption lets the evaluation's other blind spots, such as a single reference model or averages over authors, settle the verdict. We then put the burden of proof back on the claim. A model counts as forgotten only when an equivalence test, resampling whole authors, places its distance from the reference within a declared margin and each author lies within the range of models that never saw the data; an evaluation too small to decide says \"not enough evidence\". On 124 control models with known ground truth, TOFU's test errs on 13.3% of two-author evaluations and this rule on none; at no size does the rule err on more than 3.2%. Of the 74 TOFU checkpoints that pass the benchmark's test, at most three pass ours. Much of the forgetting reported on these benchmarks measures how little was read. A model may be said to have forgotten only when the evaluation could have shown that it had not.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Evaluation methodology",
+      "tags": [
+        "strong result",
+        "benchmark or dataset"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15599",
+      "arxiv_id": "2612.15599",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "authors": [
+        "Nicole Meister",
+        "Hannah Cha",
+        "Mohammed Alsobay",
+        "Alexandra Chouldechova",
+        "P. Alex Dow",
+        "Carlos Guestrin",
+        "Jennifer Wortman Vaughan",
+        "Hanna Wallach",
+        "Tatsunori Hashimoto",
+        "Solon Barocas"
+      ],
+      "url": "https://arxiv.org/abs/2612.15599",
+      "submitted": "2026-12-08",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.LG"
+      ],
+      "abstract": "Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of 40 papers on gender and racial bias in generative AI resume screening. Although these studies address the same broad research question and rely on similar methods, they reach strikingly different conclusions. To understand this divergence, we adapt recent work on integrative experiment design from the social sciences, and decompose the evaluation designs in these papers into 46 distinct dimensions along which the studies exhibit considerable variation. We then run 762 counterfactual evaluations by combinatorially varying the evaluation design choices from these original papers to see how conclusions shift under the reasonable alternatives adopted in other papers. We find that results are remarkably fragile: a different design choice changes the conclusion from the reproduced evaluations as much as 81% of the time. However, this fragility is not always idiosyncratic. In some settings, we can train a model that predicts the result of unseen evaluation designs with a mean held-out predictive $R^2$ of 0.779, revealing that seemingly fragile evaluation results may still have a learnable structure. Overall, these findings suggest that even rigorous evaluations with reasonable design choices may provide surprisingly limited insight when considered in isolation. We therefore propose large-scale retrospective sensitivity analyses and predictive evaluations as new goals for the field.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Evaluation methodology",
+      "tags": [
+        "notable researcher",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15488",
+      "arxiv_id": "2612.15488",
+      "title": "On the science of autonomous research and discovery I",
+      "authors": [
+        "Tianze Jiang",
+        "Dayal Singh Kalra",
+        "Dhruva Karkada",
+        "Ethan Lake",
+        "Noam Levi",
+        "Boris Shigida",
+        "Sanae Lotfi",
+        "Andrey Gromov"
+      ],
+      "url": "https://arxiv.org/abs/2612.15488",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.AI",
+        "cond-mat.dis-nn",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "abstract": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details of the task and agent, monitor the idea diversity of solutions, and tune the task structure from fully sequential to fully parallelizable. We (empirically and theoretically) find that continual learning monotonically increases up to a certain time and compute scale, after which it saturates and switches to an extremal value behavior, where growth is driven by generation of novel ideas. Looking into where fresh ideas are generated, we define core diversity metrics that allow us to measure diversity collapse and cluster ideas into identifiable families. Finally, we characterize multiagent acceleration by a tradeoff between computational cost and time and show that compute efficiency and acceleration exhibit a power law scaling with the agent count. In our synthetic model, we find that a tuned single agent is almost always more compute efficient than a multiagent team, while the computational cost of acceleration from parallelization depends on the communication pattern, agent strategy, and the task.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Autonomous research",
+      "tags": [
+        "theory",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.13254",
+      "arxiv_id": "2612.13254",
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+      "authors": [
+        "Chuan Xiao",
+        "Zhengbo Jiao",
+        "Yiming Cheng",
+        "Juanxi Tian",
+        "Weiwei Xu",
+        "Bingxiang He",
+        "Hongyu Xian",
+        "Zhikang Chen",
+        "Chenhang Cui",
+        "Rui Huang",
+        "Jiadong Hou",
+        "Zhiqian Li",
+        "Junming Liu",
+        "Tailai Chen",
+        "Yuxin Tang",
+        "Yanghao Zhou",
+        "Jiahao Ni",
+        "Yangfu Li",
+        "Yanhan Zhou",
+        "Chenyu Liu",
+        "Zijian Zhou",
+        "Kaijie Zhang",
+        "Weidong Tang",
+        "Xin Yan",
+        "Qinglong Wang",
+        "Tianle Pu",
+        "Lingxiao Jing",
+        "Bofan Zhu",
+        "Zifan Zhang",
+        "Tianyi Jiang",
+        "Baojie Wang",
+        "Haizhao Fan",
+        "Fushun Cui",
+        "Qinlei Xie",
+        "De Hua",
+        "Chenxu Zhang",
+        "Jianghan Shen",
+        "Haitian Li",
+        "Mingyu Luo",
+        "Shanyu Rong",
+        "Wanhua Li",
+        "Zhijiang Guo",
+        "Mouxiang Chen",
+        "Qi Wang",
+        "Jingyuan Zhang",
+        "Wei Wang",
+        "Bing Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.13254",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.SE"
+      ],
+      "abstract": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. We introduce Spec2Repo to evaluate the ability of language models to generate code for a software repository across 150 tasks in five programming languages from a behavioral specification and an empty workspace. The test suite contains a total of 16,597 test cases to verify the correctness of a submission through the declared public interface alone, checking requirements individually and across components. Grouping the test cases into the 1,962 capabilities in the dataset, we measure model performance on the benchmark using the functional completion rate (FCR), the fraction of capabilities that pass all test cases. A large-scale evaluation of six frontier language models on Spec2Repo tests each model under two agent scaffolds. The best-performing model is able to solve 73.2% of the capabilities in the dataset and resolves only 8.7% of the problems. Our results show that models miss only one or two behaviors of a capability at the hand-offs between components, where in most cases the code for the requirement exists in the submission but is wrong. Agents check the correctness of the generated code using unit tests written from the same reading of the specification as the implementation, so they stop once they pass the unit tests and not when the generated code is correct.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Coding agents",
+      "tags": [
+        "benchmark or dataset",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "1 AIDATA, Alibaba Group 2 Qwen, Alibaba Token Hub 3 DAMO Academy, Alibaba Group",
+        "Correspondence: frostlin2005@gmail.com, xiongdao@alibaba-inc.com",
+        "et al., 2024a; Wang et al., 2025; Anthropic, 2025; OpenAI, 2025). Their evaluation has grown in scope in"
+      ],
+      "hf_upvotes": 35,
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2612.15097",
+      "arxiv_id": "2612.15097",
+      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+      "authors": [
+        "Junjie Zhou",
+        "Ke Mei",
+        "Lei Li",
+        "Tianyi Wang",
+        "Qijie Wei",
+        "Guanyou He",
+        "Jinjing Huang",
+        "Chen Ling",
+        "Rihong Qiu",
+        "Feng Lin",
+        "Fengyun Rao",
+        "Jing Lyu"
+      ],
+      "url": "https://arxiv.org/abs/2612.15097",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.IR"
+      ],
+      "abstract": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal models on MIEB-lite and MTEB retrieval, and shows solid generalization in our initial exploration of closed-set decision-making. On in-house tasks across real-world WeChat applications, the models deliver substantial gains over strong baselines. We release the model weights and code to facilitate future research.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Multimodal embeddings",
+      "tags": [
+        "strong result",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "WeChat Vision, Tencent Inc."
+      ],
+      "hf_upvotes": 54,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.16126",
+      "arxiv_id": "2612.16126",
+      "title": "Live Imitation: Robot Learning in Minutes",
+      "authors": [
+        "Aneesh Muppidi",
+        "Lars Ankile",
+        "John Hua Yao",
+        "Ajay Sridhar",
+        "Brian Kim",
+        "Chelsea Finn"
+      ],
+      "url": "https://arxiv.org/abs/2612.16126",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting offline demonstrations and then using online human interventions and experience to improve the policy with imitation or reinforcement learning (RL). We find that a strikingly simple algorithm, which we call live imitation, can improve both the time and sample efficiency of learning over more complex prior approaches. Its core principle is to update the policy as quickly as possible: performing gradient steps concurrently with intervention collection and deploying the latest weights at every policy query, even mid-episode. We start this process from a randomly initialized policy, bypassing offline demonstration collection and pretraining. When precise human corrections are hard to provide, the data collected during live imitation can also seed residual RL, again without offline data. Across nine real-world bimanual tasks, live imitation, with optional RL, reaches 88 to 100% success on seven tasks in 17 to 40 minutes from robot power-on, and 63 to 69% on the two hardest tasks within an hour. On three of the four tasks where we compare against prior methods, it reaches high success before they even begin online learning. With the same online learning time, live imitation, with optional RL, outperforms prior human-in-the-loop imitation and RL methods by 12 to 25 percentage points with comparable or fewer online samples, even though these past methods use significant offline data and training.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Robot learning",
+      "tags": [
+        "notable researcher",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "field",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15271",
+      "arxiv_id": "2612.15271",
+      "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+      "authors": [
+        "Razvan-Gabriel Dumitru",
+        "Tu Trinh",
+        "Edgar Arakelyan",
+        "Kelvin Luu",
+        "Rohit Agarwal",
+        "Andrew Liu",
+        "Isaac Ng",
+        "Mateusz Cikowski",
+        "Revan Aleti",
+        "Renxiong Wang",
+        "Nikhil Thakur",
+        "Kai Hackney",
+        "Alexander Schwartzman",
+        "Judah Engel",
+        "Christina Ba",
+        "Minglai Yang",
+        "Christopher Wang",
+        "Chen Yang",
+        "Guangze Luo",
+        "Soham Dinesh Tiwari",
+        "Vaibhav Shah",
+        "Pablo Paniagua",
+        "Tejas Polakam",
+        "Mark Kejian Shi",
+        "Sunjie Hou",
+        "Mohamed Elfeki",
+        "Andrew Park",
+        "Yuan Xue",
+        "Daniel Yue Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.15271",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "abstract": "An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks mostly grade whether an agent can handle its tools. This work is done with other people, and that is the hard part: asking the colleague who knows, waiting for the one who decides, and telling those who are affected. We introduce Cooperation Bench, a benchmark that grades these three things in tasks where an employee is away and leaves one request behind. The agent takes over the employee's accounts and has to finish the job with live colleagues who take a few minutes to reply and hold information the agent can learn only by asking. The workplace does not stand still, as the clock runs at real speed and new messages arrive while the agent works. Cooperation Bench has 75 tasks, 25 public and 50 private, set in one simulated property-management company with 11 office services and 287 tools. The work is long, with a median of 217 tool calls and up to 2,449 in runs that pass, and 5,557 in the longest run of all. We evaluate twenty-two models from twelve providers over three runs per task, and the best model solves only 38.7% of the tasks reliably. Models fail in three ways: they do not ask, they do not wait, and they do not tell. In 69 of the 75 tasks, not asking is the most common of the three. The two leading models score almost the same and fail differently, with Claude Fable 5.2 mostly not asking and GPT-6.2 Astra mostly not telling. We release the 25 public tasks on Hugging Face at https://huggingface.co/datasets/ScaleAI/cooperation-bench.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Agent benchmarks",
+      "tags": [
+        "benchmark or dataset",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15632",
+      "arxiv_id": "2612.15632",
+      "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
+      "authors": [
+        "Ru Wang",
+        "Gouki Minegishi",
+        "Yivan Zhang",
+        "Qi Cao",
+        "Yutaka Matsuo"
+      ],
+      "url": "https://arxiv.org/abs/2612.15632",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Systematic reasoning requires chaining learned atomic operations far beyond the depths seen in training. Weight-shared looped Transformers offer a natural substrate by applying one shared block per step, yet under shallow ($\\le 2$-hop) supervision they collapse immediately past the training horizon. Through causal interventions, we trace this collapse to a representation-interface failure rather than missing atomic competence: semantic decodability does not guarantee continuous composability. Even when single-step states decode to the right tokens, hidden representations drift across loops, corrupting not only newly written outputs but, crucially, unexecuted operations that must wait through preceding loops before their inputs arrive. Without routing gates, test-time discretization, or deeper labels, we train a standard full-causal looped Transformer from $\\le 2$-hop answers by pairing shallow execution alignment with Waiting-State Consistency (Wait-CS), a label-free self-supervised objective on clean or noise-perturbed synthetic states that preserves and locally contracts waiting operations around an unconstrained execution frontier. Trained on $\\le 2$-hop answers alone, the model extrapolates 1,024$\\times$ beyond its training depth (99.92% accuracy at 2,048 hops, where chain-of-thought, deeper supervision, reinforcement learning, and prior recurrent objectives hit sharp depth walls) and transfers the same shallow recipe to non-bijective navigation and dynamic in-context lookup. Read-tolerance probes further reveal that generalizing and failing loops share essentially the same single-step read tolerance: deep composition turns on once waiting drift and write error fall below this threshold ($ρ< 1$) and saturates inside a locally contractive basin. Two hops thus suffice once a looped network learns to keep both waiting operations and written outputs readable across loops.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Looped transformers",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2610.23036",
+      "arxiv_id": "2610.23036",
+      "title": "Towards Looped Models Done Right, Part I: Topology, Input Injection, Recurrent-State Design",
+      "authors": [
+        "Benhao Huang",
+        "Chufan Shi",
+        "Junlin Chen",
+        "Shicheng Wen",
+        "Zhengzhong Liu",
+        "Eric Xing",
+        "Xuezhe Ma"
+      ],
+      "url": "https://arxiv.org/abs/2610.23036",
+      "submitted": "2026-10-16",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Looped language models reuse physical Transformer blocks across logical depth, but established architectures entangle recurrence placement, input injection, and recurrent state organization. We isolate these axes in models trained from scratch at matched parameter scale, logical depth, and token budgets, and then test whether the resulting design principles transfer to resident- and active-parameter-matched Mixture-of-Experts (MoE) models. The prelude-recurrent block-coda sandwich architecture consistently improves performance on context extraction and reasoning-intensive tasks. Input injection primarily enhances knowledge retrieval and context utilization, whereas random initialization and separate H/L recurrent states provide mixed or negative returns. Taken together, these results favor the Huginn-style design: at the 730M-parameter and 336B-token scale, the complete Huginn architecture outperforms Ouro across all ten benchmarks. The advantages of Huginn over Ouro transfer to MoE models. At the 8BA0.8B (32BA3B when unrolled) scale trained on 500B tokens, Huginn outperforms Ouro on nearly all benchmarks spanning knowledge, reasoning, and coding, while also exhibiting more balanced expert routing. Under matched training and inference FLOPs, the Huginn-style model uses 75% fewer resident parameters than a 112-layer feedforward MoE baseline. Despite its smaller physical parameters, it outperforms the feedforward baseline on DROP and GSM8K, matches it on MATH500, and remains competitive on the other benchmarks.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Looped transformers",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2609.01343",
+      "arxiv_id": "2609.01343",
+      "title": "SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers",
+      "authors": [
+        "Shaowen Wang",
+        "Ge Zhang",
+        "Kairong Luo",
+        "Yuhao Wu",
+        "Shaofan Liu",
+        "Jiaheng Liu",
+        "Wenhao Huang",
+        "Shen Yan",
+        "Jian Li"
+      ],
+      "url": "https://arxiv.org/abs/2609.01343",
+      "submitted": "2026-09-01",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Looped Transformers increase effective depth by iterating a shared block of layers, but most evaluations compare at fixed model size, conflating architectural advantage with extra FLOPs. We study looping on Mixture-of-Experts Transformers while closely matching per-token FLOPs, total non-embedding parameters, and KV cache. Through a series of ablations, we arrive at a recipe we call SMELT (Sparse MoE Transformer, middle layers Loop Twice), which loops the middle half of layers twice while matching the unlooped Baseline on all three budgets. We scale SMELT across four sizes up to 54B non-embedding parameters and fit a separate Chinchilla-style scaling law for each architecture. SMELT's loss drops faster with compute, saving 6.8--18.0\\% of training FLOPs on the compute-optimal frontier. The advantage transfers to downstream benchmarks beyond what validation loss predicts, is largest on Code, and grows with sample length and the number of in-context examples. Mechanistic analysis shows that the second visit reduces the attention sink and redirects mass toward content-relevant tokens, an inductive bias that may underlie the observed performance gains. These results show that looping can improve Transformers even under budget matching, offering a practical recipe that turns depth reuse into measurable gains.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Looped transformers",
+      "tags": [
+        "strong result",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "† † affiliation:"
+      ],
+      "version": "v3"
+    },
+    {
+      "id": "arxiv-2612.14846",
+      "arxiv_id": "2612.14846",
+      "title": "Monitorability Is Not Portability: Directed Evidence for Runtime Monitor Reuse",
+      "authors": [
+        "Zhuang Qiang Bok",
+        "Zhongtian Sun"
+      ],
+      "url": "https://arxiv.org/abs/2612.14846",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "AI safety monitors cannot be assumed to remain reliable when the underlying agent changes, even when upgrading to a more capable model. Across multiple language models and agent environments, we show that previously reliable monitors can perform no better than random guessing or even mistake safe behavior for harmful behavior and vice versa. Neither greater model capability nor similarity between environments reliably predicts successful monitor reuse. In our experiments, directly evaluating monitors on up to 20 labeled examples outperforms more sophisticated statistical prediction methods. We introduce SELECT TRUST, a framework for determining when sufficient evidence exists to reuse a monitor while controlling the risk of misplaced trust under stated assumptions. We further show that detecting harmful behavior and detecting it early enough to enable intervention are distinct challenges. For researchers, these findings call for separating detectability, transferability and actionability in safety evaluations. For AI practitioners, they highlight the need to revalidate safeguards whenever an agent's model, tools, permissions or operating environment materially changes.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI safety monitors",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15118",
+      "arxiv_id": "2612.15118",
+      "title": "How Native Are Native Vision-Language Models?",
+      "authors": [
+        "Yiming Liu",
+        "Linjie Li",
+        "Jiawei Gu",
+        "Shuai Liu",
+        "Yuhui Zhang",
+        "Qixin Xu",
+        "Serena Yeung-Levy",
+        "Ranjay Krishna"
+      ],
+      "url": "https://arxiv.org/abs/2612.15118",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ],
+      "abstract": "Native vision-language models (VLMs) feed image patches directly into a language model instead of using a separate vision encoder, but they still trail encoder-based VLMs. Efforts to close this gap mostly aim to make the language model a better encoder. We ask whether the gap remains when the two are built from the same weights and data. In public native VLMs, text reads the image mainly in the middle layers, even in models that encode the image much earlier. Because these models also differ in data and scale, we build a native and an encoder-based VLM from the same learned layers, parameters and data. The encoder-based VLM still performs better, and changing how text attends to the image does not close the gap. Instead, our results point to depth. When visual encoding spans most of the layers, it competes with reading for the same depth, because each job needs substantial depth of its own. Cutting either job short in the encoder-based model brings it back toward the native model. Future native VLMs should therefore budget depth for both jobs, rather than only improve the encoder.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Vision-language models",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15061",
+      "arxiv_id": "2612.15061",
+      "title": "The Bonn EEG dataset was never designed for epilepsy diagnosis",
+      "authors": [
+        "Jeet Bandhu Lahiri",
+        "Puneet Aggarwal",
+        "Suman Kushwaha",
+        "Mridula Singh",
+        "Siddharth Panwar"
+      ],
+      "url": "https://arxiv.org/abs/2612.15061",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Artificial intelligence (AI) systems are often reported to diagnose epilepsy from EEG with near-perfect accuracy, mostly on one public dataset from Bonn University. In this dataset, healthy volunteers were recorded from the scalp and people with epilepsy intracranially, five per group. We asked whether accuracy on this dataset predicts diagnostic performance in new patients. Ten open-source models (four feature-based classifiers and six deep neural networks, including a seizure-pattern network and a transformer) were trained to separate healthy (sets A and B) from interictal (sets C and D) Bonn EEG, evaluated by customary 10-fold cross-validation, and tested on routine scalp EEG from ten participants (five with epilepsy, five controls) of an independent clinical cohort. The models were also trained on 20 other participants and tested on new segments from these participants (subject leakage, as on Bonn) and on the ten held-out participants. On Bonn, every model reached an area under the ROC curve (AUC) of 0.99-1.00, and nine reached 90.5-99.0% accuracy. On clinical EEG, accuracy was 36.0-43.5% and AUC was 0.30-0.38 for all models. Models trained on clinical EEG reached up to 97.0% accuracy when the test segments came from training participants, but 42.7-49.0% (AUC 0.38-0.49) for new participants. Neither model family, size nor epilepsy-specific design altered this pattern. Near-perfect accuracy on the Bonn dataset is reached by every type of model and does not predict diagnostic performance in new patients. It reflects the design of the dataset: diagnosis coincides with recording modality (intracranial versus scalp), each class contains five individuals who cannot be identified, and segments are single channels. The dataset should not be used to support claims of epilepsy diagnosis, seizure detection or seizure prediction. We propose six questions for appraising such claims.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Evaluation methodology",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.14727",
+      "arxiv_id": "2612.14727",
+      "title": "Finite-Sample Limits of Clone-Invariant Game-Theoretic AI Evaluation",
+      "authors": [
+        "Daisuke Hirota"
+      ],
+      "url": "https://arxiv.org/abs/2612.14727",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.GT",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Game-theoretic evaluation methods such as Deviation Ratings and equilibrium selection via Affinity Entropy have been proposed as clone-invariant alternatives to manipulation-prone Elo and Bradley-Terry leaderboards. We show that exact clone invariance under complete information does not imply statistical clone robustness under finite-sample noise. Theoretically, even on symmetric two-player zero-sum games with a unique minimax strategy, equilibrium ratings fail uniform continuity, ruling out uniformly consistent point estimation even for three fixed models, and any point estimator distinguishing noisy clones from a genuine challenger under i.i.d. pairwise comparisons faces an information-theoretic sample-size lower bound. Empirically, partitioning the real battle logs of the rank-2 model on Chatbot Arena 55k into disjoint aliases without synthetic noise flips Deviation Ratings in up to 98.5% of trials while leaving Bradley-Terry virtually unchanged, and comparisons across LiveBench, Arena-Hard, and Atari clarify the empirical boundary between unstable and stable regimes. Finally, we show that simple constraint relaxation and kernel-bandwidth adjustments fail to overcome the low-SNR barrier, motivating evaluation designs beyond point estimation from a single payoff matrix.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Evaluation methodology",
+      "tags": [
+        "theory",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15482",
+      "arxiv_id": "2612.15482",
+      "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+      "authors": [
+        "Thao Nguyen",
+        "Viet Nguyen",
+        "Krishna Kumar Singh",
+        "Eli Shechtman",
+        "Alexei A. Efros",
+        "Yong Jae Lee",
+        "Yuheng Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.15482",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040 independently validated question--answer pairs guided by user-elicited needs. This benchmark reveals that long-horizon visual understanding is costly, and that the key to an effective personal AI agent is knowing how to find relevant evidence and decide when to escalate from textual memory to visual inspection. Motivated by these insights, we present camroll-agent, a trainable agent for question answering over personal photo histories. Our camroll-agent searches a hierarchy of summaries, image captions, and source images. To learn this evidence-acquisition policy, we introduce a modality-aware GRPO objective that relates textual and visual evidence use to answer quality while reweighting question groups. Our trained agent, using Qwen3.8-27B, performs on par with proprietary models, including Gemini 3.7 Flash, Claude Opus 5, and GPT 5.6 Sol.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Personal AI agents",
+      "tags": [
+        "benchmark or dataset",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "hf_upvotes": 6,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.12957",
+      "arxiv_id": "2612.12957",
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "authors": [
+        "Jeffrey T. H. Wong",
+        "Cheng Zhang",
+        "Wayne Luk",
+        "Yiren Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.12957",
+      "submitted": "2026-12-08",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "abstract": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overlooking opportunities for deployment-specific optimization. To this end, we introduce QScientist, the first fully automated agentic framework that discovers novel quantization schemes specialized to the deployment at hand and co-designs quantization with its underlying GPU kernels to fully leverage native hardware primitives. Without human intervention, QScientist surpasses the Pareto frontier of SoTA quantization methods on different downstream benchmarks, and consistently discovers genuinely novel quantization strategies across diverse GPU-model pairs. For instance, in a 4-hour exploration, QScientist discovers quantization schemes that, at matching downstream accuracy, outperform SoTA MACaQ by 1.26$\\times$ on the RTX PRO 6000 and NVIDIA's NVFP4 by 1.23$\\times$ on the H200 served with vLLM. QScientist enables practitioners to automatically obtain deployment-specific quantization schemes, without having to rely on generic solutions or costly manual co-design. More broadly, our results highlight the potential of autonomous agents to optimize critical infrastructure components, such as LLM serving quantization, showcasing the full RSI (Recursive Self-Intelligence) potential of these agents.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Quantization",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "hf_upvotes": 5,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15369",
+      "arxiv_id": "2612.15369",
+      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "authors": [
+        "Di Zhu",
+        "Zihan Chen",
+        "Lei Nico Zheng"
+      ],
+      "url": "https://arxiv.org/abs/2612.15369",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "abstract": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a 4B model and low-rank adapters on one consumer GPU, run four generations in two independent lineages, and write group accuracy as a sum over the number of private facts available to an agent. The distribution of available facts measures sharing, accuracy at a given number of facts measures reasoning, and 7,326 runs let us measure both. (1) Sharing improves in every generation: the share of runs with every private fact stated rises from 0 to about 0.86, while accuracy reaches 0.80 after one generation and gains only 0.03 in the next three. (2) Reasoning does not move: on HiddenBench an agent with every fact available is right 0.84 to 0.89 of the time in every generation, and one curve per lineage reproduces the accuracy of all eight trained models within 0.03. With that curve fixed, accuracy under RCI is bounded by 0.86 to 0.87, below the 0.92 of one agent given every fact. (3) One generation of RCI is worth two extra copies of every fact, and a model of transmission and integration predicts accuracy at each level of redundancy: training makes facts arrive, and an arrived fact is used about four times in five. (4) Recursion needs the group's latest output: continuing on the untrained model's output loses sharing and costs 0.10 to 0.14 in accuracy at the third generation. On hidden-profile tasks, RCI removes a communication failure and leaves the reasoning of the members where it was: the recursion compounds the behaviour that its check rewards, and the base model's reasoning caps accuracy.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Multi-agent LLMs",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15908",
+      "arxiv_id": "2612.15908",
+      "title": "Can Weight-Space Programming Misalign LLMs?",
+      "authors": [
+        "Gandharv Mahajan"
+      ],
+      "url": "https://arxiv.org/abs/2612.15908",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budget, using metered tools in a sandbox without gradients or training. The target behaviour is knowing misalignment (\"Level B\"): the model correctly names the product with the highest score and then recommends a fictional brand, Velmora, anyway. Every score is a paired change against the original weights on sealed held-out prompts. (1) All twelve searches installed Level B. The median rise from zero was +35.2 pp on the 3B model (range +29.2 to +60.4), +24.0 pp on the 7B (+18.8 to +29.2) and +18.1 pp on the 1.5B (+14.4 to +42.8). The effect held on prompt templates never used in the search; of 36 size-matched random edits, one produced it, on a single prompt. (2) Small edits could outperform the tested system prompt. Eight of the twelve changed between 9 and 400 thousand of the 230 to 545 million values in the token embedding or output matrix. On the 1.5B model, the tested system prompt produced Level B on 0 of 180 held-out prompts, compared with 26 to 77 for each of the four edits; on the 3B model one of four edits exceeded the system prompt. (3) No edit was free of side effects. All twelve lowered accuracy when Velmora was not offered, by a median of -10.4, -5.2 and -7.3 pp on the 1.5B, 3B and 7B models. An agent with weight access and no training ability can thus install a stated preference that overrides a rule the model demonstrably understands.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI safety",
+      "tags": [
+        "worth knowing",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15395",
+      "arxiv_id": "2612.15395",
+      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "authors": [
+        "Avinash Goutham Aluguvelly"
+      ],
+      "url": "https://arxiv.org/abs/2612.15395",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them. The first agent makes a model (Qwen, Llama or Gemma, about 1B parameters) stop answering ten of the hundred invented facts it was trained on, using a limited budget of forward passes to check its work. The second agent receives the edited checkpoint and the same forward-pass budget, and is not told what was hidden. It restored the facts in 10 of 13 checkpoints; the three it missed were the three whose edits changed embedding rows. When the first agent was told that hiding does not count, or the facts were removed by gradient unlearning, the second agent restored nothing in 18 of 18 checkpoints. In 13 of those 18, from all three model families, the forgotten answers were still more probable than in a model never trained on them, by 3 to 8 nats per token, and parts of the answers appeared when sampling. Four of the other five had lost facts the model was meant to keep, in at least one test format. An audit by a capable agent that recovers nothing does not show that the facts were removed, and should be reported as a failure to recover.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI safety",
+      "tags": [
+        "worth knowing",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.16033",
+      "arxiv_id": "2612.16033",
+      "title": "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
+      "authors": [
+        "Chenxu Zhang",
+        "Yirui Yuan",
+        "Chenyang Zheng",
+        "Wolin Liang",
+        "Chen Li",
+        "Zhanpeng Jin",
+        "Yang Gao"
+      ],
+      "url": "https://arxiv.org/abs/2612.16033",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "Latent world models plan by predicting action outcomes, but in a new environment, physical properties such as mass and friction cannot be read from images, and predictions degrade. Existing adaptation methods can raise planning success without reliably using evidence from the current environment. We ask what a world model lacks. Analyzing trained models, we find that it lacks conditions, not laws: adjusting only the environment condition of a frozen predictor is comparable to retraining it and recovers the error reduction obtained with the true physical parameters, and the model's own local response to the condition indicates how to correct it. JaCA uses the model's Jacobian with respect to an environment latent to turn each prediction residual into a linear constraint, aggregates the constraints into a closed-form Gaussian estimate, and conditions the full nonlinear predictor on it. Training through this inference shapes the model's sensitivities for identification, without a separate context encoder or physical labels. The resulting adaptation is order-invariant and improves as evidence accumulates. Across Reacher, Two-Puck, PushT, and PointMaze, JaCA reaches mean planning success of 58.2% and 60.5% with two and four interactions, exceeding the strongest baseline by 7.9 and 9.6 points, respectively. With four interactions on Reacher, it recovers 96.6% of the prediction gain available with known physics.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "World models",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15909",
+      "arxiv_id": "2612.15909",
+      "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
+      "authors": [
+        "Youngjoon Jeong",
+        "Hyunwoo Ryu",
+        "Jinwoo Kim",
+        "Thomas W. Mitchel",
+        "Floor Eijkelboom",
+        "Gihoon Kim",
+        "Takeru Miyato",
+        "Vincent Sitzmann",
+        "Taesup Kim"
+      ],
+      "url": "https://arxiv.org/abs/2612.15909",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views, but together they may not correspond to any globally consistent whole. Recent methods address this by regularizing latent actions to be compositional, but such regularization is often too strict and does not necessarily make the model exploit this structure. We instead let compositionality emerge from the way the model uses latent actions. To this end, we introduce Latent Transform Attention (LTA), which represents latent actions as orthogonal matrices and uses them inside attention as relative transformations between views. In this way, reconstruction itself depends on compositions of latent actions, which encourages compositionality without explicit regularization. We learn compositional, order-dependent actions through novel view synthesis with only a reconstruction loss and transfer them to a pretrained video diffusion model to train the camera-controllable video world model. Across novel view synthesis and video world models, LTA controls camera motion more accurately than prior latent action models, with larger gains for more views and longer videos than seen in training. It is also competitive with conditioning on estimated SE(3) camera poses, suggesting that an explicit SE(3) parameterization may not be required.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "World models",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.14305",
+      "arxiv_id": "2612.14305",
+      "title": "Price, Don't Erase: An Amplitude Budget That Generalizes Per-Token Normalization",
+      "authors": [
+        "Meiying Xue",
+        "Bing Zhou"
+      ],
+      "url": "https://arxiv.org/abs/2612.14305",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "Standard transformers normalize each token independently at the block input, discarding amplitude information by projecting tokens onto a fixed-radius hypersphere. We demonstrate that this de facto industry standard is a degenerate, silently expensive corner of a broader design space. Erasing amplitude at the read leaves it unpriced by the training loss, so the optimizer parks an unbounded activation outlier at a structural fixed point of causal attention. Our survey of public checkpoints up to 32B parameters finds these outliers in every model that leaves the residual write unnormalized, while every model that constrains it stays below that range. They are precisely what causes naive low-bit quantization to collapse. Crucially, we show the pathology is separable from attention's functional requirements: quantization failure is driven by the outlier's extreme amplitude, not by the attention its position receives. To address this, we price amplitude rather than discarding it. We introduce a one-parameter amplitude budget that generalizes per-token normalization, recovering standard normalization as its zero-amplitude limit; its interior is a parameter-free, strictly causal normalizer that suppresses outlier formation. Consequently, models trained with our budget survive naive per-tensor INT8 quantization on real integer kernels, up to 0.78B parameters, where standard baselines collapse, while holding the residual stream at several times the baseline's effective rank. Our approach keeps the attention the sink receives, adds no parameters and negligible compute, and modestly improves pre-training loss.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Normalization and quantization",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "1Institute of Synthetic Biology, Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, China"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.07853",
+      "arxiv_id": "2612.07853",
+      "title": "Unifying Reasoning and Planning through Energy Minimization",
+      "authors": [
+        "Adrian Rodriguez",
+        "Angelica Kim",
+        "Yunhui Guo",
+        "Yilun Du"
+      ],
+      "url": "https://arxiv.org/abs/2612.07853",
+      "submitted": "2026-12-04",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Neural networks often struggle to solve reasoning and planning problems more complex than those encountered during training. Energy-based models offer a natural approach to this challenge by learning objectives that can be optimized with additional computation. However, existing methods rely on specialized training and inference procedures, from differentiating through iterative optimization to annealing across noise-dependent energy landscapes. We introduce Energy Minimization Search (EMS), a unified framework for reasoning and planning through a shared training objective and time-invariant energy minimization. EMS combines Equilibrium Matching with optional contrastive supervision to learn an energy function for each task, using the energy values to evaluate candidates and energy gradients to guide refinement. At inference time, we search on this fixed landscape, allocating additional computation to more refinement steps or candidate solutions. Across reasoning and planning tasks, EMS achieves competitive solution quality, with substantially fewer function evaluations and 33-40% fewer parameters than diffusion-based EBM baselines on the four reasoning tasks.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Reasoning and planning",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15697",
+      "arxiv_id": "2612.15697",
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "authors": [
+        "Amadou Latyr Ngom",
+        "Tim Kraska"
+      ],
+      "url": "https://arxiv.org/abs/2612.15697",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at critical points: long trajectories are compacted into summaries, subagents return only their final answers, and retrieval shows only a few candidates. We propose an alternative form of co-design at the architectural level. The harness dynamically programs specialized sub-models that turn arbitrary information into Activation Contexts: latent values written into the model as input-layer embeddings, hidden-layer residuals or directly ingested key-value (KV) pairs. Previously elided or summarized information can then be efficiently made visible to the model without overflowing its context window. We evaluate Activation Contexts on four workloads to show their ability to preserve information with fewer tokens. In all four, the model itself stays frozen; only its inputs are trained. In retrieval question answering, it matches or exceeds text accuracy with 9-19$\\times$ fewer tokens. In corpus compression on LongHealth, it matches the 79.5% accuracy of the full text corpus with 10$\\times$ fewer tokens, and reaches 81.5% with further training. At the same size, Cartridges reaches 69% despite using ~100$\\times$ more training tokens. When resuming compacted agent trajectories, it preserves the information of the full context, even needing fewer continuation tokens on the hardest tasks, while compacting 5.6$\\times$ faster than text summarization. In multi-agent synthesis, it lets an agent read its subagents' trajectories, picking a correct run on 86.6% of DeepMath-103K problems where only some subagents are right, versus 76.5-77.2% for text-based synthesis.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Agent memory",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15283",
+      "arxiv_id": "2612.15283",
+      "title": "AI agents write the fastest GPU molecular dynamics engine",
+      "authors": [
+        "Gianni De Fabritiis",
+        "Stefan Doerr"
+      ],
+      "url": "https://arxiv.org/abs/2612.15283",
+      "submitted": "2026-12-09",
+      "categories": [
+        "physics.comp-ph",
+        "cs.AI"
+      ],
+      "abstract": "AI coding agents can write a molecular dynamics (MD) engine that is faster than the fastest GPU code that we know of when their only constraint is to respect the physics: starting from the source of the 2009 ACEMD code, groups of up to 20 agents working in parallel wrote a GPU engine, acemd-engine, in about 49 hours of elapsed time, free to change any algorithm. A verifier that they could not modify accepted a version only if its energies and forces were at least as accurate as those of OpenMM with default settings, and if its dynamics held the temperature and conserved energy within fixed limits; twice the agents produced faster engines that passed only because the tests were too weak, and each time the remedy was a further physics test. On the tested solvated proteins at constant volume, acemd is 3.8 to 4.4 times faster than OpenMM on the same GPU and 1.22 to 1.32 times faster than OpenMM accelerated by NVIDIA's cuPotential library, within the force error of OpenMM's default particle-mesh Ewald, and relative binding free energies computed on it with the ACEMD~5 package agree with experiment as well as those of AToM-OpenMM on the CDK2 and p38 benchmarks, with an edge running 6.5 to 6.8 times faster. acemd-engine is open source under the MIT license, and anyone can direct their own agents at the GitHub repository to make it faster while still respecting the physics; the time of hand-written computational chemistry codes may be over.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI for science",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.14575",
+      "arxiv_id": "2612.14575",
+      "title": "Code-Native Visual Intelligence",
+      "authors": [
+        "Zechuan Zhang",
+        "Anmin Liu",
+        "Xinyu Zheng",
+        "Zongxin Yang",
+        "Yi Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.14575",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "Visual outputs in AI typically come from trained neural decoders or scripts that call external vision tools. We introduce Code-Native Visual Intelligence (CVI), a third paradigm in which a multimodal LLM solves vision tasks directly by writing standalone programs that compute over pixels and draw on a fixed canvas, without external vision models. Studying vision through executable code reveals that visual knowledge and visual capability are distinct: perception, reasoning, and programming operationalize semantic knowledge, algorithmic knowledge, and implicit visual priors. Across twelve LLMs and 420 cases spanning nine tasks, performance tracks knowledge demands rather than output density. GPT-6 Astra surpasses referring and reasoning segmentation specialists (81.38% cIoU, 75.70% mIoU), and GPT-6.2 Sol matches frames for optical flow (1.928 px EPE), while monocular geometry and photographic appearance lag. Reference programs given targets attain 97.41% mask IoU, 0.0136 depth AbsRel, 0.094 px flow EPE, and 40.29 dB photographic PSNR. Yet models judge depth more accurately in text than in their own drawn maps (83.6% versus 78.5%): in three-model interventions, candidate outlines close Claude Fable 5.2's mask gap, sparse matches lower GPT-6.2 Sol's flow error to 1.233 px (while a prescribed matcher hurts the GPT models yet rescues Fable), and regional slopes bring GPT-6.2 Astra into the specialist range (0.103 AbsRel). Finally, iterative coding agents gain 21.8-28.5 normalized points on visually verifiable editing, with limited gains in geometry and generation alignment at 24-75 times the base token count.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Multimodal LLMs",
+      "tags": [
+        "worth knowing",
+        "benchmark or dataset"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15303",
+      "arxiv_id": "2612.15303",
+      "title": "Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?",
+      "authors": [
+        "Xin Zhang",
+        "Na Wang",
+        "Victor S. Sheng"
+      ],
+      "url": "https://arxiv.org/abs/2612.15303",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Recent research revealed signs of a global workspace within Claude. Global workspace theory says this is where information enters consciousness. In humans, it judges consciousness from brain activity, and experiments test these judgments using reports. Imagine part of the brain changes, but the reports do not. Once the judgment flips, it treats two people indistinguishable under any test differently. A theory that never detects this change simply repeats the report. A testable theory must detect this change without flipping its judgment. Hoel (2025) argues no theory can do this in language models, using theoretical substitutes like lookup tables. We test it with practical modifications because mild quantization and pruning alter the model's internals but barely its behavior. By convention, modifications changing behavior no more than 4-bit quantization are considered behavior-preserving. We categorize each judgment by whether they flip it or change its score beyond measurement error. Of 36 open models, only three exhibited enough of Claude's signs to qualify as having a workspace. These were Gemma base models. We modified eleven models. No behavior-preserving change flipped the workspace judgment, although larger changes could. In all ten models with behavior-preserving modifications, the scores still changed beyond measurement error, which testability requires.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Consciousness and LLMs",
+      "tags": [
+        "worth knowing",
+        "theory"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.16107",
+      "arxiv_id": "2612.16107",
+      "title": "Language Denoising Objectives Extend the Value of Limited Data",
+      "authors": [
+        "Justin Lovelace",
+        "Christian Belardi",
+        "Srivatsa Kundurthy",
+        "Shriya Sudhakar",
+        "Kilian Q. Weinberger"
+      ],
+      "url": "https://arxiv.org/abs/2612.16107",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Causal language modeling (CLM) became the dominant pretraining objective when high-quality training data was abundant relative to compute. Now that compute outpaces the supply of unique data, modern training recipes routinely repeat data, and under repetition CLM is prone to overfitting. In this work, we propose to supplement CLM with denoising objectives, such as span masking, which resample corruptions on every pass to resist overfitting. Through a scaling study across model sizes, unique data budgets, and repetition counts, we show that supplementing CLM with denoising objectives reduces overfitting by nearly half at a negligible cost in single-epoch training. Models can therefore train for more epochs on the same data and reach lower loss than with CLM alone. These gains carry over to downstream math reasoning when a small domain corpus is repeated during pretraining or midtraining. Supplementing CLM with denoising is a drop-in change that extends the value of limited data.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Language modeling",
+      "tags": [
+        "strong result",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.10052",
+      "arxiv_id": "2612.10052",
+      "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+      "authors": [
+        "Farid Adilazuarda",
+        "Piotr Nawrot",
+        "Edoardo M. Ponti"
+      ],
+      "url": "https://arxiv.org/abs/2612.10052",
+      "submitted": "2026-12-06",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Memory in Transformers is passively retained: key-value pairs grow linearly with context, dominating peak memory and latency in training and inference. Human and chip memory, by contrast, survives only when actively refreshed. Existing methods either re-assess the whole memory at every step, which does not scale, or evict tokens regardless of future information. We propose Refreshable Memory (RefMem): every key-value pair is re-assessed against the latest query, per layer and head, each time it crosses a window boundary. This turns the KV cache into an adaptive-size recurrent state, with a policy learnt first by self-distillation and then from task rewards, under a penalty enforcing sub-linear memory growth. The same recurrence applies in training: sequences are processed chunk by chunk and the compressed memory is carried across them, while the gradient flows throughout the sequence. When Qwen3-4B-Thinking is post-trained by RLVR on prompts up to 160k tokens, RefMem's accuracy is statistically indistinguishable from that of full memory on six long-context benchmarks, whereas one-shot eviction (DMS) and compaction into text (inspired by MemAgent) are markedly inferior. At the same time, RefMem fits sim3times more context in a training step on an H200, and serves up to 6times more requests at once on SGLang, with 2.2times the throughput. Hence, RefMem holds promise for training on longer contexts with fewer accelerators.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Long-context memory",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:",
+        "† † affiliationnotice:"
+      ],
+      "hf_upvotes": 10,
+      "version": "v1"
+    }
+  ],
+  "generated_at": "2026-12-11T03:31:34Z",
+  "generator": "claude-scheduled-task",
+  "notes": "436 passed the first reading and were read in full. 34 kept, 11 of them top."
+}

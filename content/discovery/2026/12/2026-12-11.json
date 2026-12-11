@@ -1,0 +1,263 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-11",
+  "items": [
+    {
+      "id": "disc-2026-12-11-circuits-zoom-in",
+      "title": "Zoom In: An Introduction to Circuits",
+      "type": "article",
+      "category": "interpretability",
+      "topic": "neural network circuits",
+      "url": "https://distill.pub/2020/circuits/zoom-in/",
+      "url_verified": true,
+      "description": "The essay that framed neural networks as made of features and circuits that can be studied like parts of a cell.",
+      "why_recommended": "Last week's reads were about transformer circuits. This is the idea they grew from.",
+      "what_i_might_get_from_it": "The three claims behind circuits research: features, circuits and universality. A way to judge today's interpretability papers.",
+      "action": "read",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "creator": "Chris Olah and colleagues",
+      "duration": "30 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-11-dwarkesh-internal-external-gap",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "type": "podcast",
+      "category": "AI research",
+      "topic": "AI progress and safety",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "url_verified": true,
+      "description": "An essay read aloud on why the gap between internal and public AI models may grow, and what that means for safety.",
+      "why_recommended": "A short, sharp argument on a live AI debate. It fits a quick listen today.",
+      "what_i_might_get_from_it": "A clear view of the case for and against keeping the best models private, and the questions it raises for safety testing.",
+      "action": "listen",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "creator": "Dwarkesh Patel",
+      "audio_url": "https://api.substack.com/feed/podcast/227563037/a15bd71eb890f0948f07c812a593a50e.mp3",
+      "duration": "25 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-11-wings-of-desire",
+      "title": "Wings of Desire (1987)",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "Wim Wenders",
+      "url": "https://www.criterionchannel.com/wings-of-desire",
+      "url_verified": true,
+      "description": "Angels listen to the thoughts of people in Berlin. One of them wants to become human.",
+      "why_recommended": "Quiet, beautiful and unlike recent picks. Good for a Friday evening.",
+      "what_i_might_get_from_it": "A feel for how a film can show attention and listening, and for Berlin before the wall fell.",
+      "action": "watch",
+      "time_required": "2h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "culture"
+      ],
+      "tier": "exploration",
+      "creator": "Wim Wenders",
+      "cross_domain": {
+        "fields": [
+          "cinema",
+          "cognitive science"
+        ],
+        "connection": "The angels hear every inner voice, a vivid picture of what it means to attend to other minds."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-11-space-time-atom",
+      "title": "This Atom Is About To Change Our Understanding of Physics",
+      "type": "video",
+      "category": "physics",
+      "topic": "precision atomic physics",
+      "url": "https://www.youtube.com/watch?v=mkxTZFecvJU",
+      "url_verified": true,
+      "description": "A PBS Space Time episode on an atom that may test the limits of the standard model.",
+      "why_recommended": "New this week from a channel with strong engagement and a clear, careful style.",
+      "what_i_might_get_from_it": "How precision measurements on one atom can probe new physics, and why small gaps matter.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "tier": "growth",
+      "creator": "PBS Space Time",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-11-truchet-tiles-svg",
+      "title": "Drawing Truchet tiles in SVG",
+      "type": "tool",
+      "category": "creative coding",
+      "topic": "generative pattern art",
+      "url": "https://alexwlchan.net/2025/truchet-tiles/",
+      "url_verified": true,
+      "description": "A hands-on walk through making Truchet tile patterns with a few lines of code.",
+      "why_recommended": "A small make-it-yourself project for the weekend that needs no setup.",
+      "what_i_might_get_from_it": "A working pattern generator and a first taste of how simple rules give rich images.",
+      "action": "build",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "curiosity"
+      ],
+      "tier": "exploration",
+      "creator": "Alex Chan",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-11-in-our-time-cavendish",
+      "title": "Margaret Cavendish",
+      "type": "podcast",
+      "category": "history of science and philosophy",
+      "topic": "Margaret Cavendish",
+      "url": "http://www.bbc.co.uk/programmes/m003417m",
+      "url_verified": true,
+      "description": "Melvyn Bragg and guests on a 17th century thinker who wrote science, philosophy and fiction and visited the Royal Society.",
+      "why_recommended": "A new episode this week on an early scientist and writer you have not met yet.",
+      "what_i_might_get_from_it": "How natural philosophy looked before modern science, and why one woman's ideas were both ignored and ahead of her time.",
+      "action": "listen",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "tier": "growth",
+      "creator": "BBC In Our Time",
+      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmffqz.mp3",
+      "duration": "51 min",
+      "cross_domain": {
+        "fields": [
+          "history of science",
+          "philosophy of science",
+          "literature"
+        ],
+        "connection": "Cavendish argued about matter and mind in both essays and fiction, so science and storytelling meet in one person."
+      }
+    },
+    {
+      "id": "disc-2026-12-11-asianometry-soviet-unix",
+      "title": "The Soviet UNIX Connected a Dying Country",
+      "type": "video",
+      "category": "history of computing",
+      "topic": "Soviet operating systems",
+      "url": "https://www.youtube.com/watch?v=82bDdAJ_UnI",
+      "url_verified": true,
+      "description": "Asianometry on how a UNIX clone spread across the Soviet Union and what it did for its network.",
+      "why_recommended": "New this week and a good follow-up to the earlier Soviet GitHub video.",
+      "what_i_might_get_from_it": "How software copying, hardware limits and politics shaped computing in a closed country.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "tier": "growth",
+      "creator": "Asianometry"
+    },
+    {
+      "id": "disc-2026-12-11-feynman-character-physical-law",
+      "title": "The Character of Physical Law (Feynman's 1964 lectures)",
+      "type": "lecture",
+      "category": "physics",
+      "topic": "how physical laws work",
+      "url": "https://www.openculture.com/2021/12/the-character-of-physical-law-richard-feynmans-legendary-course-presented-at-cornell-1964.html",
+      "url_verified": true,
+      "description": "Seven lectures by Richard Feynman on gravity, quantum behaviour and the shape of physical law. Start with lecture one.",
+      "why_recommended": "A classic for anyone who explains research. Short enough to sample in one sitting.",
+      "what_i_might_get_from_it": "How to explain a deep idea in plain words, and a feel for why physical laws look the way they do.",
+      "action": "watch",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "growth",
+      "creator": "Richard Feynman",
+      "cross_domain": {
+        "fields": [
+          "physics",
+          "explaining research clearly"
+        ],
+        "connection": "Feynman shows how to explain hard ideas without hiding the uncertainty, a skill that helps in research writing."
+      }
+    },
+    {
+      "id": "disc-2026-12-11-99pi-are-they-dead-yet",
+      "title": "Are They Dead Yet?",
+      "type": "podcast",
+      "category": "design and society",
+      "topic": "who gets remembered",
+      "url": "https://99percentinvisible.org/?p=48896",
+      "url_verified": true,
+      "description": "A 27 minute 99% Invisible episode on the surprisingly tricky job of deciding who gets remembered and how.",
+      "why_recommended": "A short, well made story from a show you enjoy, on a topic that is easy to miss.",
+      "what_i_might_get_from_it": "A new way to see obituaries and memorials as design choices, and a good story to retell.",
+      "action": "listen",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "tier": "exploration",
+      "creator": "99% Invisible",
+      "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/c627e39e-a5c6-4f40-920f-59a01e9492bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=c627e39e-a5c6-4f40-920f-59a01e9492bd&feed=BqbsxVfO",
+      "duration": "27 min"
+    },
+    {
+      "id": "disc-2026-12-11-hidden-brain-let-go",
+      "title": "Learning to Let Things Go",
+      "type": "podcast",
+      "category": "psychology",
+      "topic": "why letting go is hard",
+      "url": "https://hiddenbrain.org/",
+      "url_verified": true,
+      "description": "A Hidden Brain episode on why we keep things we never use and why parting with them hurts.",
+      "why_recommended": "A gentle listen that adds to the self-understanding thread and ends the week lightly.",
+      "what_i_might_get_from_it": "A better sense of why we hold on to things, and a simple question to ask before keeping something.",
+      "action": "listen",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "people",
+        "knowledge"
+      ],
+      "tier": "growth",
+      "creator": "Hidden Brain",
+      "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/a2751623-9296-4245-8184-e7369a42f8f3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=a2751623-9296-4245-8184-e7369a42f8f3&feed=kwWc0lhf",
+      "duration": "49 min"
+    }
+  ],
+  "generated_at": "2026-12-11T03:14:44Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos from fetched candidates. Reads, film and project found by web search."
+}

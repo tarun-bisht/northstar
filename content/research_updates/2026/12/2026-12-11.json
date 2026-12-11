@@ -1,0 +1,159 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-11",
+  "items": [
+    {
+      "id": "ru-2026-12-11-risk-report-update",
+      "title": "Anthropic updates its risk view on misalignment and automated AI research",
+      "kind": "lab_announcement",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "AI safety",
+      "what_happened": "Anthropic published two updates to its August Risk Report. They cover catastrophic risk from misalignment and from automated AI research and development. Reuters says it now calls the R&D risk uncertain.",
+      "why_it_matters": "It shows how a lab weighs the risk of AI that speeds up AI research itself.",
+      "what_to_watch": "The evidence behind the changes and whether other labs publish similar updates.",
+      "source": {
+        "name": "Anthropic News",
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "type": "lab_blog",
+        "published": "2026-12-10"
+      },
+      "published": "2026-12-10",
+      "uncertainty": "I read only the summary and a headline. The full report may say more.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-11-alphafold-kinome",
+      "title": "DeepMind releases AlphaFold Kinome to map cell signalling",
+      "kind": "new_method",
+      "priority": "top",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "research_area": "AI for biology",
+      "what_happened": "AlphaFold Kinome uses 3D protein structure to map how cells send signals. It covers six species. DeepMind links it to the goal of a virtual cell.",
+      "why_it_matters": "It extends structure prediction toward how proteins interact, which is a step toward cell-level models.",
+      "what_to_watch": "Independent tests of its signalling predictions against lab results.",
+      "source": {
+        "name": "Google DeepMind Blog",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "type": "lab_blog",
+        "published": "2026-12-10"
+      },
+      "published": "2026-12-10",
+      "uncertainty": "Performance claims are from the lab and not yet independently checked.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-11-aisi-best-practices",
+      "title": "AISI publishes first technical best practices for safer frontier AI",
+      "kind": "resource",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "AI safety",
+      "what_happened": "The UK AI Security Institute released its first technical best practices. They cover monitoring, openness about AI R&D speed-ups and risk records for high-stakes work.",
+      "why_it_matters": "It gives labs and researchers a concrete checklist to compare against.",
+      "what_to_watch": "Which labs say they follow it.",
+      "source": {
+        "name": "AI Security Institute Blog",
+        "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+        "type": "lab_blog",
+        "published": "2026-12-10"
+      },
+      "published": "2026-12-10"
+    },
+    {
+      "id": "ru-2026-12-11-meta-brain-model",
+      "title": "Meta reportedly releases a foundation model for brain signals",
+      "kind": "new_method",
+      "priority": "more",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "research_area": "neuroscience and AI",
+      "what_happened": "News reports say Meta released a brain model trained on 113,000 hours of human recordings. It is said to handle five types of brain signal.",
+      "why_it_matters": "It applies the foundation model recipe to neuroscience data.",
+      "what_to_watch": "The paper, the released weights and results on tasks the model was not trained for.",
+      "source": {
+        "name": "MLQ.ai",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzh2MG9UNzVHbThSSmFHaFhCZm9jX01wZWFLZkFpV3BXdnBZRTYxLVFfanlyREI4T2lyTmtTRFh5X1FBcnNTMmYzR09jZ0VQUDFQc0g5Vkc3YW4xVHJwN0FFczItWlFDVEJWQUtaLVFOZktpZEo0bk5yLVRvd2c4NDdjWVRTTXFpN0Z0djNEeXZRYnJVYXNjYjFqamlRTFJUT05TXzZ4UEtNUmotTnc?oc=5",
+        "type": "news",
+        "published": "2026-12-10"
+      },
+      "published": "2026-12-10",
+      "uncertainty": "Based on news reports. I did not see a Meta post or paper."
+    },
+    {
+      "id": "ru-2026-12-11-cryoanalysisbench",
+      "title": "OpenAI and Ligo Biosciences build a cryo-EM benchmark",
+      "kind": "benchmark",
+      "priority": "more",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "research_area": "AI for science",
+      "what_happened": "CryoAnalysisBench has 100 cryo-EM tasks. OpenAI says GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "why_it_matters": "It tests whether AI can do real structural biology analysis, not just answer questions.",
+      "what_to_watch": "How models do on the harder structures and whether the tasks are released.",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "type": "lab_blog",
+        "published": "2026-12-10"
+      },
+      "published": "2026-12-10",
+      "uncertainty": "Results are reported by the benchmark's builders."
+    },
+    {
+      "id": "ru-2026-12-11-zaya-diffusion",
+      "title": "Zyphra reports a fast 8B diffusion language model for coding",
+      "kind": "new_result",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "language model decoding",
+      "what_happened": "ZAYA1.5-8B-Diffusion scores 61.1% on SWE-bench Verified. Zyphra says it decodes 2.1 times faster.",
+      "why_it_matters": "It suggests diffusion-style decoding can work for coding agents.",
+      "what_to_watch": "Independent reruns and comparison against same-size standard models.",
+      "source": {
+        "name": "Zyphra",
+        "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+        "type": "lab_blog",
+        "published": "2026-12-10"
+      },
+      "published": "2026-12-10",
+      "uncertainty": "Numbers are from the developer and not yet replicated."
+    },
+    {
+      "id": "ru-2026-12-11-microsoft-neurips-orals",
+      "title": "Microsoft highlights seven NeurIPS 2026 oral papers",
+      "kind": "conference",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "machine learning",
+      "what_happened": "Microsoft Research listed its NeurIPS work across frontier capabilities, foundations, efficiency and real-world impact. Seven papers were picked for oral talks.",
+      "why_it_matters": "Oral papers are a quick reading list from the week of the conference.",
+      "what_to_watch": "The oral list itself and any follow-up code releases.",
+      "source": {
+        "name": "Microsoft Research",
+        "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+        "type": "lab_blog",
+        "published": "2026-12-11"
+      },
+      "published": "2026-12-11"
+    }
+  ],
+  "generated_at": "2026-12-11T03:14:46Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Social search for X and LinkedIn found no confirmed posts from today. Podcasts and Hugging Face had nothing new beyond covered items. Many candidates were product or funding news and were dropped. Ai2 Vernier was skipped because its date looks wrong."
+}

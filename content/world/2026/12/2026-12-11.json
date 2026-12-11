@@ -1,0 +1,938 @@
+{
+  "schema": "world",
+  "date": "2026-12-11",
+  "items": [
+    {
+      "id": "world-2026-12-11-eisenkot-pm",
+      "title": "Gadi Eisenkot becomes Israel's prime minister and ousts Netanyahu",
+      "section": "leadership",
+      "topic": "politics",
+      "regions": [
+        "Middle East"
+      ],
+      "what_happened": "Israel's parliament backed Gadi Eisenkot in a confidence vote and he was sworn in. He replaces Israel's longest-serving prime minister.",
+      "why_it_matters": "Israel is at war on several fronts and under world pressure. A new leader may change its policy on Gaza, Iran and ties with the US.",
+      "what_to_watch": "How stable his minority government is, and his first steps on the Gaza ceasefire.",
+      "confirmed_facts": [
+        "Eisenkot is a former military chief.",
+        "He was sworn in on December 10 after winning the Knesset confidence vote.",
+        "Leaders of the US, France, UK, EU and Ukraine welcomed the result.",
+        "Yair Lapid was sworn in as foreign minister."
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZFI4dFBOeUxldVdKRVdFZHRYQ0FVUHNyOXhIS1hzYnNodXc4LXlLUjc4NHhQTVFRWktqUmRVNzUyM3F1MWY4RzAxV0gzTW5UbWlBQ2NjMUhFbnhsTlkxWnJGRWRIS0s3N1p5bHFSOVBCekd6cnJuNGpfaGpuUGRrQVpCeTQ1T1Z0WGdPWnJhcVNpR1U4Wkt5Ul9iODh2Ymg2YVVmZlAxY3hrbThCc2xDeXIwRVhGWHEzT1hCRTBPMW1hMGhzQzlsVw?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "lesson": {
+        "concept": "How a government forms in Israel",
+        "explanation": "The prime minister must win a confidence vote in the Knesset. A minority government can take office if enough members back it. It then stays alive only while it keeps that support, so small parties hold a lot of power."
+      },
+      "published": "2026-12-11",
+      "follows_up": "world-2026-12-10-eisenkot-knesset-vote",
+      "uncertainty": "Reports differ on the exact vote count and the coalition makeup.",
+      "analysis": "A minority government is often fragile, so early decisions may be cautious."
+    },
+    {
+      "id": "world-2026-12-11-eisenkot-gaza-explainer",
+      "title": "Will Eisenkot give the stalled Gaza peace process new life?",
+      "section": "explainers",
+      "topic": "politics",
+      "regions": [
+        "Middle East"
+      ],
+      "what_happened": "An expert piece in The Conversation says Eisenkot has promised to oust Hamas within 18 months. The author finds that hard to imagine, and sees little real progress toward peace.",
+      "why_it_matters": "Gaza's ceasefire and aid depend on who leads Israel. This gives a sober view of what a change of leader can and cannot do.",
+      "what_to_watch": "Whether the new government keeps the Gaza ceasefire. Hamas has urged pressure on it to do so.",
+      "confirmed_facts": [
+        "Eisenkot says he will oust Hamas within 18 months of taking office.",
+        "The author doubts this can happen or that peace will follow.",
+        "Hamas urged pressure on the new government to carry out the Gaza ceasefire."
+      ],
+      "sources": [
+        {
+          "name": "The Conversation (Australia)",
+          "url": "https://theconversation.com/will-new-israeli-leader-gadi-eisenkot-give-the-stalled-gaza-peace-process-renewed-life-298361",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbV9MUTA3cVhqTkxhY3ZaWTlfM1JabjVlMDUxbjdaeV9kbkY5Wk54bF8zdWFJM2xaUVlrS19uY0NmaWVYcDZ1R3JlbVdTTGU3VDZ4bG9ET0ZCRENQcklTbWFWQlVzYWlVYzhWa0kwMFRWMHNhMGFYN1otOUd5WEtUYndCc0pKRVRpcjU4cUR1M3ZybkdoZm5mRzM4RVc?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "lesson": {
+        "concept": "Why a leader change rarely changes a war",
+        "explanation": "Wars are shaped by coalitions, military limits and outside allies, not by one person. A new leader can change tone and timing quickly. Deep shifts in policy usually need the whole coalition to agree."
+      },
+      "published": "2026-12-10",
+      "follows_up": "world-2026-12-11-eisenkot-pm",
+      "analysis": "This is the author's view. The piece argues that the stated 18 month goal is unrealistic."
+    },
+    {
+      "id": "world-2026-12-11-modi-tour-czech-g20",
+      "title": "Modi's tour: a Czech partnership and trade deals still unsigned",
+      "section": "geopolitics",
+      "topic": "international_relations",
+      "regions": [
+        "Europe",
+        "North America",
+        "South Asia"
+      ],
+      "what_happened": "India and the Czech Republic raised ties to a strategic partnership and signed seven agreements. US Secretary of State Rubio said an India-US trade deal is very close but will not be signed at the Miami G20.",
+      "why_it_matters": "Trade deals with the US, EU and Canada would reshape India's export and supply chains. Dates keep slipping, so watch what is actually signed.",
+      "what_to_watch": "The India-EU signing on December 16, and whether Canada and the US deals close.",
+      "confirmed_facts": [
+        "India and Czechia set a goal to triple trade in five years.",
+        "The seven pacts cover nuclear energy, health, sports, defence and mobility.",
+        "Rubio said the US deal is very close but not due at the G20.",
+        "Canada calls India a trusted partner in its new foreign policy framework."
+      ],
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "Indian Express",
+          "url": "https://indianexpress.com/article/india/india-us-eu-canada-trade-deals-narendra-modi-tour-marco-rubio-11000383/",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "Daily Excelsior",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMUYxNTdCNjdwUjB5enhmVHRZOV9UWEJQT2pvUFEteFpjZVBRVklhZGN3TkFGcVlMdWE1QW9wSFdZTWd3MmJSUFVCUXBCR0xKVXNYemZQT3VueWUyY1BnYU5sWDNSZ1Z4ZEx4WDFNSkxZZGVjaEd3eEtYVjh6MUlUOUFXSmtBZUdGQUxCb09GR1NadkdDckpSTkRtMVhaYzAyYWVkMzdkYU5DelBOTlRKZHVzSmFrRDBYYkIyRDVvZlNBVHE1NzVWNDVpZVFwVm9HTHhpQVFOTFXSAdwBQVVfeXFMUGhMblhTdmZsR3JSN0k2RjlWaXJyeF9DRks5c1lnVjU3ZlVGRXhOTE1tdzJuWThFSUhfZEFocGFuVnpJam1XMkNhWWlrSjhCcXNaRUlaV2dEbGcyZW5vLTRQU2Vzd0xVOFBXS3JyQjA3QUh6NFItTWo4NmVab0swQ2lRc2JHbmdvcGZCR0tZaDExUU1Rd2F6Uk5pdFFXU0xVb2FrdlBrS1FmbFVqUFU0bFZVRGpxTHY5UjFkNElhRnpidFlkdzJ4LXk4NElHLWpsVy1SQ185d205Ui1hdA?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "lesson": {
+        "concept": "What a strategic partnership means",
+        "explanation": "It is a label states use for ties that go beyond trade, such as defence, energy and technology. It signals long-term intent and creates regular talks. It does not by itself bind either side to act.",
+        "learn_more": {
+          "title": "Modi's Czechia visit: Why India's ties with the country matter",
+          "url": "https://indianexpress.com/article/explained/explained-global/modi-czechia-visit-india-central-europe-relations-10999005/"
+        }
+      },
+      "published": "2026-12-11",
+      "follows_up": "world-2026-12-07-modi-four-nation-tour"
+    },
+    {
+      "id": "world-2026-12-11-putin-presser-war",
+      "title": "Putin vows to fight on and hints at nuclear risk in his annual press conference",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Europe",
+        "Russia",
+        "Ukraine"
+      ],
+      "what_happened": "Putin said Russia is not going to attack Europe but warned of a wider war. He also invited Zelensky to Moscow for talks. Russian missiles hit Kyiv and Dnipro.",
+      "why_it_matters": "It shows Russia is not softening its demands while strikes go on. The nuclear remarks add pressure on European backers of Ukraine.",
+      "what_to_watch": "Whether Kyiv answers the Moscow invitation, and how Europe responds.",
+      "confirmed_facts": [
+        "Putin spoke at his annual televised news conference on December 10.",
+        "He said he would guarantee Zelensky's safety in Moscow.",
+        "A Ukrainian strike on Taganrog killed 14, local authorities said.",
+        "A court jailed Novaya Gazeta journalist Oleg Roldugin for 5 years and 10 months."
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa19DTVFQczFHS3ZiVTF3SkxLa214ZW5pYkdkZGMtM2daT0VnX3gtMC15bXdVeUFmNjU5R1FFelNwa0o1UFF3cXBING1EM1pmTWN4cW10enhac1JsQ01hMDRzb1VMNDNmcm1pcDR0MUl1cFdiZkVVZUFacm1TTjF0WHNJa3BzYVNrQ2c1UXpXTWQyZDBSOHdwdlJFZ3FweDJWSlB3Y3pCQklzaDB1bFN3bkJmZkFqWVphQnc?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXk2Tmw3T0tMcEVndWtNdjlVOW9sRS1POGJNLWc5ZERNWjNwbjRvQXYyazEtcWFpcDBVaFR5a2dHWXFKSVBUblZHaTlDTEljaVdBVGhZLTFqT0NpbW04SHBfdnJiWXl0NkMzcUlaUk5pdU8tdDFuaTBMdUdTcHhwcjFLbUNwQ0hWY3dmcm5qbnF3UkJxT3NvR00zX25Idk9taTVRbmt2TFBPVFgzWi12MXVLclBEejg?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "lesson": {
+        "concept": "Nuclear signalling",
+        "explanation": "States talk about nuclear weapons to shape how others judge risk. The aim is to make rivals cautious without using force. Words cost little, so analysts watch for real changes in forces, not just speeches."
+      },
+      "published": "2026-12-10",
+      "uncertainty": "Claims from both sides about strikes are hard to verify independently.",
+      "analysis": "Offering talks while threatening escalation fits a pattern of bargaining from strength."
+    },
+    {
+      "id": "world-2026-12-11-iran-war-congress",
+      "title": "US House backs ending the Iran war as shortages bite in Iran",
+      "section": "geopolitics",
+      "topic": "geopolitics",
+      "regions": [
+        "Middle East",
+        "North America"
+      ],
+      "what_happened": "The US House passed a resolution to end the Iran war, with four Republicans joining. In Iran, Tehran is closing some schools and universities to save energy after nine months of war.",
+      "why_it_matters": "It shows rising political cost of the war at home and growing strain on Iran's economy. Both can push the sides toward talks.",
+      "what_to_watch": "Whether the Senate takes up the resolution and if the president would veto it.",
+      "confirmed_facts": [
+        "The House vote was the fourth war powers resolution.",
+        "Four Republicans broke ranks.",
+        "Tehran closed some schools and universities to save energy.",
+        "Canada imposed new sanctions on Iranian officials."
+      ],
+      "sources": [
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZWlWZUlkRkNhN2t3Q3ZxQ1VKaUNyclJha2owQ04tQVZ2LVVuVWMwNm42cFlVei1tUW0wcHJ1NE9kN25INlpZeU9POEMxMVBfRHQ1MXZ2b3pQdGM3Y0FwSEdGalplT2N3RDVFbVU4SFNUQkNNbEVicjFUTGs0V1Z3QTJRaW81dnV1NGVvWWsySldnREpadE9XSmNDSjI5VUFqUUFMaVV2THF5YXRRRVNQZnVEU2VzNHIyYjF2aGdaRXhqamZ5dm9tZ3JHTzZ3WkhjcFZWUklkWTPSAd4BQVVfeXFMTlhlbW1QU2lKLTlVSHJHRlJxei04LTBuX0NROHlxUDdnRG9KbXVBVGtjOGlCaXBzNzllZmlaV1o0Rzduem0wTTlEaXNLRk91WFpSUFJMVmNZNEg3ajVvTzRFb0dDd1o2cXRBbTlDQm1xMVg5eDdJT3N5bFFZcVplQllLSnhFc0Jjc19VWks3d2U5UXllakc2YWE3N2I4a0dYdFJHNno0eXE2N092VlZPT21KeVl1cjQwZWNPYUVzYm5iMzE4WU9TODdDbkl0UTBmMW1uS3pZSnZpYVJteG9B?oc=5",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/iranian-province-closes-schools-universities-to-save-energy/article71800974.ece",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "lesson": {
+        "concept": "War powers resolutions",
+        "explanation": "In the US, Congress holds the power to declare war. A war powers resolution is a way to push the president to stop military action. It usually needs the Senate too and can be vetoed, so passing the House is only one step."
+      },
+      "published": "2026-12-10",
+      "follows_up": "world-2026-12-10-iran-fuel-shutdown",
+      "uncertainty": "Final effect depends on the Senate and a possible veto."
+    },
+    {
+      "id": "world-2026-12-11-markets-fed-ai-rout",
+      "title": "Sensex falls 673 points as the Fed hikes and an AI sell-off deepens",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India",
+        "North America"
+      ],
+      "what_happened": "The Sensex fell 673 points and the Nifty ended a four-day rally after the US Fed raised rates. The rupee closed at 92.75. On Wall Street the S&P 500 fell over 2 percent.",
+      "why_it_matters": "US rate rises pull money out of emerging markets and weaken the rupee. A deeper AI sell-off adds to global risk.",
+      "what_to_watch": "GIFT Nifty points to a weak start Friday. Watch the rupee, foreign flows and crude.",
+      "confirmed_facts": [
+        "The rupee fell 17 paise to close at 92.75 against the dollar.",
+        "The Fed raised rates by a quarter point and signalled more rises.",
+        "The Dow dropped 1,400 points and the S&P 500 fell over 2 percent.",
+        "GIFT Nifty was down 200 points and Asian markets fell."
+      ],
+      "sources": [
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/markets/sensex-tumbles-673-points-nifty-snaps-4-day-rally-as-feds-hawkish-stance-weighs/article71799382.ece",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/Industry/rupee-falls-17-paise-to-close-at-9275-against-us-dollar/article71799336.ece",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-adobe-tesla-nvidia-fed-rate-warsh-hike-treasury-yield-news-10th-december-2026/liveblog/136625923.cms",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "Moneycontrol",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVDV4M2U4TTFLWEZsNDJuSjBTdzJyX2Vwd0dROFJURHpWN2had3RzVldaZzB6a1NjaDFVV00xbVBnNDFqMnVleUU1Qk03QWlFM2d6aE5QZHprN1p5aXl2dGhFR1VXelJiNS1Zc1hXMmlVa2FLYTBJS24tWGNVdWNMZS1OZmFTM255Mk9hU3hTblE0ZTBabGFYTk0yYTY0LVE0RlVsRFM3UWlTUHNVR2pvblJaaGxFcHZjRzlNX1U0LXJJT0JOYWVXNGtnM19vcG9uaWRpbmZoUjBZRHRXOTNwVjlUM0k0b0tueG8wZHh4SEczSFlLTk9SR9IB_gFBVV95cUxQNlZzYkZGR0xEcjMwd3pCdXdnQkpwNlFVZ3dVM3dFLW1ZbzV1V2pUa1A3WHZlSEFnci1XMVEtcjRuVDRDczhSSGJUSmxGX0hEdGEtTUdXaVJiaHh4V280X3FicVRKU3pnQTZuR1cwa2tibGhObUtndVBobFNXMzdqZ0ZXbFg2NURyb2UwbF9UZVZzX2VqUjF1RGlSTWJoMURINWNoTjlkNG1pVHVwejNybVp4R1hzOHNpVlVEc1Q1OWF5a285T2hFU0ZYeW1EbWVBbDQzdVp6dlNCQzdrOVNiQTVjMEtuXzZicXJYeEk2LXJpeWJvSTh4ek9BblgyQQ?oc=5",
+          "type": "news",
+          "published": "2026-12-11"
+        }
+      ],
+      "lesson": {
+        "concept": "Why US rate rises hit India",
+        "explanation": "When US rates rise, US bonds pay more and investors move money home. Emerging markets then see outflows. That weakens the rupee and pulls down shares, and it raises the cost of imports such as oil.",
+        "learn_more": {
+          "title": "More US Fed rate hikes loom: Why this could put pressure on Indian markets, rupee",
+          "url": "https://indianexpress.com/article/explained/explained-economics/us-fed-rate-hike-impact-india-markets-rupee-fpis-11000139/"
+        }
+      },
+      "published": "2026-12-10",
+      "follows_up": "world-2026-12-10-markets-rupee-crude",
+      "uncertainty": "Friday moves are only indicated by GIFT Nifty so far."
+    },
+    {
+      "id": "world-2026-12-11-inflation-poll-63",
+      "title": "India's retail inflation is seen at a 39-month high of 6.3 percent",
+      "section": "economy_markets",
+      "topic": "economics",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "A Mint poll of economists expects November retail inflation at 6.3 percent, the highest in 39 months. The poll cites high food prices and wider price pressure.",
+      "why_it_matters": "High inflation eats into incomes and keeps the RBI in tightening mode. The RBI hiked earlier this month.",
+      "what_to_watch": "The official inflation figure and the RBI's next signal.",
+      "confirmed_facts": [
+        "The poll expects 6.3 percent in November.",
+        "Food inflation is elevated and non-food pressures are widening.",
+        "The World Bank lifted India's growth outlook to 7.1 percent.",
+        "The RBI has signalled calibrated tightening."
+      ],
+      "sources": [
+        {
+          "name": "Mint",
+          "url": "https://www.livemint.com/economy/retail-inflation-likely-hit-39-month-high-of-6-3-in-november-mint-poll-11796897153925.html",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHpRY3prcExzQzFldFlDZkl0azJheVFJcHlDQ1JCdTJidzVPZE51NnlVaU1ab2UzVmlYb3N1MHdOVkxXcTdTeWVOd1ZEYnFicjNoRm9HTzZkVjdieEhmdnVZc3Vuak4tMHh4VkVJd3Vhd080NllrTkRQU3Y0eGtRdXFFTFUzTHhBTU5ORFVKSEFkUHJaNjFYNDFtZlZtYWR0eEhNdFpHS2RJNXVx?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "lesson": {
+        "concept": "Second-round effects",
+        "explanation": "A first round is when a shock, such as dearer food, lifts prices. A second round is when firms and workers then raise prices and wages in response. That can make inflation stick, which is why central banks act early."
+      },
+      "published": "2026-12-11",
+      "follows_up": "world-2026-12-05-rbi-hike-6",
+      "uncertainty": "This is a poll forecast, not the official figure."
+    },
+    {
+      "id": "world-2026-12-11-australia-myefo-cuts",
+      "title": "Australia's midyear budget cuts $13.2 billion, but experts say it is modest",
+      "section": "economy_markets",
+      "topic": "economics",
+      "regions": [
+        "Oceania"
+      ],
+      "what_happened": "Treasurer Jim Chalmers announced $13.2 billion in savings over four years. He pushes infrastructure and defence spending out to the 2030s and trims disability and home battery support.",
+      "why_it_matters": "Governments use budgets to fight inflation as well as central banks. Delaying spending is a way to cool demand now.",
+      "what_to_watch": "Whether the cuts pass and how markets and the central bank react.",
+      "confirmed_facts": [
+        "Only $300 million of savings falls in this financial year.",
+        "$9.3 billion comes from cancelling 22 projects and delaying others.",
+        "$3.8 billion comes from freezing NDIS price caps for a year.",
+        "Chalmers calls fighting inflation the primary focus."
+      ],
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "The Conversation (Australia)",
+          "url": "https://theconversation.com/the-governments-budget-savings-are-modest-it-could-have-done-more-298714",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "The Conversation (Australia)",
+          "url": "https://theconversation.com/chalmers-says-13-2-billion-in-net-savings-in-budget-update-targets-infrastructure-home-batteries-and-ndis-298504",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "lesson": {
+        "concept": "Fiscal and monetary policy",
+        "explanation": "Central banks use interest rates to steer inflation. Governments can help by spending less or taxing more, which cools demand. When both push the same way, the effect is stronger."
+      },
+      "published": "2026-12-11",
+      "analysis": "An expert piece argues the savings are modest and the budget could have done more."
+    },
+    {
+      "id": "world-2026-12-11-nvidia-huang-hearing",
+      "title": "Nvidia's Huang apologises in a closed US hearing and unveils chip safeguards",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "North America",
+        "East Asia"
+      ],
+      "what_happened": "Jensen Huang faced a nearly three-hour closed hearing and said he should have been more careful. Nvidia will keep ownership of AI systems in a new safeguard against diversion to China. Lawmakers were still angry.",
+      "why_it_matters": "AI chips are a tool of national power. How firms stop smuggling will shape US export controls and Nvidia's business.",
+      "what_to_watch": "Possible penalties, the DOJ probe and new rules on chip sales.",
+      "confirmed_facts": [
+        "The hearing was before US lawmakers and was classified.",
+        "Nvidia plans to retain ownership of AI systems it ships.",
+        "Huang's pay was cut to $1 a year.",
+        "Colette Kress is reported as CEO for 11 days."
+      ],
+      "sources": [
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZFhoMWRhSlZTdlBtRTg1RXdobDFtSmMzNG5lTk5Tb3owSjdfaDVrZ0EyYnN3czk3bWR5bjh4cXlPLXc2cWV2cXhLZDVfYVdOR1BFaFFWNUZ3eEtRZTVhZGxlYTZzSm9DclcyVkc2OGk1czl2R2VFN1ViVlFvbVNkanR4YXdPc2l3MkpJMHNmY0xJRTRyVENGUUFWa3h2R2ljbXExbnd3aHVPdVlpRHEtLTdiN0hDTUxHV0HSAb8BQVVfeXFMUE5zQXJWQnZySXUxQmtrQkpIejZsRV9wZ0lWUHozV0lzblVWLXZqRXJuNUROemo2X1JROG5iVHdKNzJwZ2FVWWhNQ1hDX2ZiTlp4ZU9kRTV2QTFRUmNRd0REdFFKdURyd3IwVWxVOW9lUThPcU4xZ2U3UEZGYjZCWUR4SHNnVG1YUnJxRWVwT3AtOFFSSW14WXNPa195anBPWElGSXdYV0NEMWx0T3dwNGtUQjlCTThoTWI4RlctM0E?oc=5",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+          "type": "news",
+          "published": "2026-12-11"
+        }
+      ],
+      "lesson": {
+        "concept": "Export controls and diversion",
+        "explanation": "Governments limit sales of advanced chips to some countries. Diversion means chips reach them anyway through middlemen. A fix is to keep ownership and lease the chips, so the seller can track and switch them off.",
+        "learn_more": {
+          "title": "Why Jensen Huang's salary has been cut to $1",
+          "url": "https://indianexpress.com/article/explained/explained-economics/nvidia-crisis-sec-filing-jensen-huang-us-probe-china-risks-10999445/"
+        }
+      },
+      "published": "2026-12-11",
+      "follows_up": "world-2026-12-10-nvidia-penalties",
+      "uncertainty": "The hearing was closed, so accounts come from lawmakers and the company."
+    },
+    {
+      "id": "world-2026-12-11-rbi-ai-framework",
+      "title": "RBI sets rules for AI in finance, including kill switches",
+      "section": "technology",
+      "topic": "policy",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "The RBI issued a framework for responsible use of AI in the financial sector. Firms with autonomous AI must install kill switches. Banks must also explain decisions that AI influenced.",
+      "why_it_matters": "Banks use AI for loans and fraud checks. Clear rules protect customers and set an early model for India.",
+      "what_to_watch": "Deadlines for firms and how strictly the RBI enforces the framework.",
+      "confirmed_facts": [
+        "The RBI issued the framework on December 10.",
+        "Financial firms must add kill switches for autonomous AI systems.",
+        "Banks must explain decisions influenced by AI."
+      ],
+      "sources": [
+        {
+          "name": "News On AIR",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlEyM3JtR2I0LVdma2t3MEhESzA3OENYZmJGYkZfSW03Nk9Kb2xkWGZKelNtdmxWSjhNcl9lTDZrOFdlM3pEenRGb2lCeWw0bExDWnhpYWlVYldKMW5LY1BOMHhmNmZhall0dlAzQmpaXzBnQmxoMkJqZ0dqUUN0N3NPNWJPY2VtUWl3bnlhS2pGWFJ5YmNBSGJNU181QQ?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzVfYU4ySFVkTC1WSmF6dzAzYUdVOVZtTENTMXlack1qcE5qMXdvUEtUVUkxLXd0YWMydWdrYWtIcnAtUVBfVlFIbmoxUUFwNXRBeEQ1eDdvMkREQnJnOTNkRldNS0o1b1ZpRnpkWXdoMW95VnlSY3dkeGJTSzJNQ0REZjdnZXJkSk5VSGNTbFBWUEFhUzBfRkNYVVQwdlZ0WDZmYjl3Rkg?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "PRESS Insider",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjB3ZWs2Z3VLanBPSFI5QndwSzEyTURWVWVObWpsRU0zMXhSTlJPenZFX1dER3hpdGhncnNXTmUteWJhSE12MmpjV0lIMEQxTzNocmJhVWJzVVZnREs3NHNwRXlfcDQ1UmloX0tFSm84eWt0SldWcEV1OGxCcUFIZnVpNkNSTGZB?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "lesson": {
+        "concept": "Kill switch and human oversight",
+        "explanation": "A kill switch lets people stop an AI system fast if it misbehaves. Explainability means a person can be told why a decision was made. Together they keep humans in charge of automated choices."
+      },
+      "published": "2026-12-10"
+    },
+    {
+      "id": "world-2026-12-11-tess-tno2-dwarf-planet",
+      "title": "A new dwarf planet beyond Neptune is found with help from AI",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "North America"
+      ],
+      "what_happened": "Astronomers found Tess TNO-2, a dwarf planet about one-third the width of Pluto. Teams at MIT and a University of Toronto student using Claude found it independently in public data.",
+      "why_it_matters": "It shows AI can help find hidden objects in data we already have. It also adds to our map of the outer solar system.",
+      "what_to_watch": "Orbit confirmation and a formal name from astronomers.",
+      "confirmed_facts": [
+        "Tess TNO-2 is estimated at 700 to 900 kilometres across.",
+        "It was found by two groups working independently.",
+        "The Toronto student used Anthropic's Claude on public data."
+      ],
+      "sources": [
+        {
+          "name": "The Guardian Science",
+          "url": "https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai",
+          "type": "news",
+          "published": "2026-12-09"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZEhPcTl4NVM3bjFlVTBkZ3o4UHhOV25RYlBQdVVHbUx3WHRqVnRNQ1ltWTZrWVpmUkgyQkVCR29jSHpEOVNNZjZ2Y2E0OGdVdHVSMnJ1WFRDUHBpMndlLWV4TkpMRi1kcWJGUjd3TFhVc1dsZVBjVk1MeFBTOWE2anN5RnhNTDVWZi1Zd1FqQ1psdUVjcDFGZzMtLXJwQUxnN2dhbGJCUW9ldkhwVnQxVFM1dTlHLWFXWUE?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "lesson": {
+        "concept": "What is a dwarf planet",
+        "explanation": "A dwarf planet orbits the Sun and is round, but has not cleared other objects from its path. Pluto is the best known. Many sit in the Kuiper belt beyond Neptune and are very faint, so surveys of old data can still find new ones."
+      },
+      "published": "2026-12-09"
+    },
+    {
+      "id": "world-2026-12-11-november-2c-record",
+      "title": "November 2026 is the first month on record above 2C of warming",
+      "section": "climate_energy",
+      "topic": "climate",
+      "regions": [
+        "Global",
+        "South Asia"
+      ],
+      "what_happened": "Copernicus says November 2026 was the first month on record more than 2 degrees C above pre-industrial levels. The Met Office says 2027 is virtually certain to be the hottest year on record.",
+      "why_it_matters": "A super El Nino is adding heat on top of long-term warming. India has had a weak monsoon and faces heat risks.",
+      "what_to_watch": "Monthly data from Copernicus and how El Nino fades in 2027.",
+      "confirmed_facts": [
+        "Copernicus reported the November record on December 10.",
+        "India's monsoon rain was about 13 percent below normal.",
+        "A University of Chicago estimate puts extra heat deaths at about 55,000 for October to March."
+      ],
+      "sources": [
+        {
+          "name": "Copernicus Climate Change Service",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX05Qa1VTU2JfMzJPcW5uR3lHdVJDaDdSM0t1b0NRMVk1QWJDVXdTZU40eGxTYVdyQXd2RHBlakpaNzRYLWhOaFQ5dUZoVW9GbkRsQnhMclRwYzl4dFFtcG5hNHE4c0l5N2lqaWxpdXVvbGRSRlRWb0plYkRKckttSUxWNlhfN3JadEtQOGNHZGVaVW5DZ3kxS3JaNy02VGhTMXctRm9pM25CZmE0R25PTnR0OXc?oc=5",
+          "type": "data",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0hlX0hkOUdyV2VWaGRFMEJtWDBpV2I2aUJMMEZBX3AtclpGbE5VdGtxNGVGNG9idUo5Z1p4LVFjWm5rY2psVUVzd3dyN1BhYWZqdFlCMjFTZk9La0ZFbF96UjkwYzFBNmQ5RDdzUGJjbWdpTVBfRHo2VEtCREJsbG9ESk1RZlRvZUh1Z25KdzZxRWpaYU9xR1AydXBLUm40X2NzYmFB0gGrAUFVX3lxTE1GT1E3UDlNVUdodFJYSzlGa3F0WDZfQkFMcHJrN2hHVWNUZlpQUzNGVGVrc1JVVGYwS0YxOVlBZkRMMVpub3lFeXZ6bTAzVGZLN216U1VVdmF0SnZWaWFLek45RllwUG9sbHNRa2gybWN1Z01CcHltaHVqczh5UWFXaFl6dEI2U044bXEtbTBhd2ZuYV9JVlVUdUhmdjFjRUp2aEozUDdPcnhjZw?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "The Hindu Sci-Tech",
+          "url": "https://www.thehindu.com/opinion/op-ed/the-hindus-parley-podcast-is-india-ready-for-a-super-el-nino/article71801244.ece",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "lesson": {
+        "concept": "A single month versus the Paris goal",
+        "explanation": "The Paris goal of 1.5 degrees is about long-term averages over about 20 years. One hot month does not break it. But El Nino adds a short-term spike, and months like this show how close the world is to the limit."
+      },
+      "published": "2026-12-10",
+      "follows_up": "world-2026-12-10-met-office-2027-hottest",
+      "uncertainty": "El Nino is a short-term boost, so later months may be cooler."
+    },
+    {
+      "id": "world-2026-12-11-flu-hospital-record",
+      "title": "England's flu hospital numbers hit the highest since 2021",
+      "section": "health",
+      "topic": "health",
+      "regions": [
+        "Europe"
+      ],
+      "what_happened": "A total of 5,793 patients with flu were in English hospitals, the highest since 2021. The NHS warns of a tough winter.",
+      "why_it_matters": "Flu waves strain hospitals and show how respiratory viruses return after quiet years. It is a prompt to check vaccination.",
+      "what_to_watch": "Weekly hospital figures and any change to NHS advice.",
+      "confirmed_facts": [
+        "The number of flu patients in hospital is 5,793.",
+        "It is the highest for this time of year since 2021."
+      ],
+      "sources": [
+        {
+          "name": "BBC Health",
+          "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "lesson": {
+        "concept": "Why flu peaks in winter",
+        "explanation": "People spend more time indoors and close together in cold months. Dry cold air may help the virus survive. If a new strain appears or fewer people are vaccinated, the winter wave can grow larger."
+      },
+      "published": "2026-12-10",
+      "follows_up": "world-2026-12-04-england-flu"
+    },
+    {
+      "id": "world-2026-12-11-delimitation-14-states",
+      "title": "14 states ratify the delimitation bill and Kerala rejects it",
+      "section": "india",
+      "topic": "politics",
+      "regions": [
+        "South Asia"
+      ],
+      "what_happened": "The count of states ratifying the delimitation amendment reached 14, with Odisha, West Bengal and Uttarakhand voting on December 10. Kerala's assembly became the first to reject it. The Centre plans a Delimitation Commission this month.",
+      "why_it_matters": "The change redraws India's electoral map and links to a women's quota. It touches how power is shared between states.",
+      "what_to_watch": "The President's assent and the setup of the Delimitation Commission.",
+      "confirmed_facts": [
+        "Kerala's assembly passed a resolution rejecting the bill.",
+        "Odisha, West Bengal and Uttarakhand ratified the 132nd Amendment.",
+        "A Delimitation Commission is to be formed this month, NDTV reports.",
+        "The President's assent is likely soon, the Times of India reports."
+      ],
+      "sources": [
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTVBpM2t0dERGZ28tRlp4SHBnMmktcXFjdHphaTNudDlGdERubWczS3JINW40VERQQ3JfcmpkWXFfNWRDcVpWNW81blVXaVRHX00yLVNFX3BQcTRCSnpoOFhORDVLdFdsOXd0LUZlMW1hRERwSUd2RmJaXzJPdG0yQ1F3TTJpR1AzMktNaVJGMWRNLXEwT0psM3Bqc2VKSzVYYzRIOUJyckxMQWNfRWdLc2tpMFZCMW5PaXJpSDdseVRBNnpwYzJVYmF1TjFIOExjTnIzS3VIbVNneTVsT1VJVk1XOGhRNFBvS25kZDFxbjFscEh2Wm0wN093YVI1ZElQR092MzFjeUU?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/odisha-west-bengal-and-uttarakhand-assemblies-ratify-bill-linked-to-delimitation/article71800139.ece",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "Indian Express",
+          "url": "https://indianexpress.com/article/india/keralam-assembly-passes-resolution-rejecting-centres-delimitation-bill-10999793/",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSzItLXRMZUJzQk9EOWZvUE5RbVVUbV82VHhiZ2NCX21uRF9udG1vNHhkZFJnMEVSNmwyS3QyM2pQVXhQMFFhUGkwYTlfb0pCLU95dUh6aE11Y2VJVDh0X1FJaUNSMXZzWDItZzgxOFEtdnJuUmNfZWY2NWhzM1hmdzljb0gyN09lRTRTcEJhVk4tLVlKMGxlSDJpZlpBRGwwQ3BfVnF5eE5mTGlkc0VlV1pmeXZwa1lWMWp5U1V4alVMODdOalJIUHl0TWJPVDN1RG9WeTlIRmpDNHMxUURGazVfWUVCdEls?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "lesson": {
+        "concept": "Why states must ratify",
+        "explanation": "Some changes to the Constitution affect the balance between the Centre and states. For these, half of the state legislatures must also approve. That gives states a voice before the change becomes law."
+      },
+      "published": "2026-12-10",
+      "follows_up": "world-2026-12-09-delimitation-five-states"
+    },
+    {
+      "id": "world-2026-12-11-maharashtra-paper-leak-bill",
+      "title": "Maharashtra passes a bill against organised exam paper leaks",
+      "section": "india",
+      "topic": "policy",
+      "regions": [
+        "South Asia"
+      ],
+      "what_happened": "The Maharashtra Assembly passed a bill with a minimum fine of 10 crore rupees and up to 10 years in prison for organised paper leaks.",
+      "why_it_matters": "Paper leaks hurt millions of job and exam candidates. Heavy penalties aim at the organisers, not the students.",
+      "what_to_watch": "The Governor's assent and how courts handle the first cases.",
+      "confirmed_facts": [
+        "The bill amends the Competitive Examination Prevention of Unfair Means Act.",
+        "The minimum fine is 10 crore rupees.",
+        "The maximum jail term is 10 years."
+      ],
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-passes-bill-against-organised-exam-paper-leaks/article71801321.ece",
+          "type": "news",
+          "published": "2026-12-11"
+        }
+      ],
+      "lesson": {
+        "concept": "Targeting organised crime",
+        "explanation": "Past exam laws often hit candidates and small helpers. New bills aim at the networks that sell papers. Higher penalties are meant to deter, but enforcement and fast trials decide whether they work."
+      },
+      "published": "2026-12-11"
+    },
+    {
+      "id": "world-2026-12-11-icecube-halzen-explainer",
+      "title": "Nobel laureate Francis Halzen on turning Antarctic ice into a cosmic telescope",
+      "section": "explainers",
+      "topic": "science",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "In a podcast, Francis Halzen explains the work of building the IceCube Neutrino Observatory at the South Pole. He says a detector ten times larger is needed to do real astronomy.",
+      "why_it_matters": "Neutrinos pass through almost everything, so they can show events light cannot. Bigger detectors would open a new way to see the universe.",
+      "what_to_watch": "Funding and plans for a larger IceCube.",
+      "confirmed_facts": [
+        "Halzen spoke on The Conversation Weekly podcast.",
+        "IceCube sits in Antarctic ice at the South Pole.",
+        "He says a detector ten times larger is needed."
+      ],
+      "sources": [
+        {
+          "name": "The Conversation (Global)",
+          "url": "https://theconversation.com/nobel-laureate-francis-halzen-on-turning-antarctic-ice-into-a-cosmic-telescope-298629",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zRlU2eDhLdHRGX0Z1TXBhc3FjQnpFMXVzRERjYzR5RVVsRFAzbTc5dUdRd3ZUZ05EMnBKQm1kMzhwTWlXU1pLUUpObHpwTkNsRU53VEQ0S3ZlWmc?oc=5",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "lesson": {
+        "concept": "Why use ice to catch neutrinos",
+        "explanation": "Neutrinos rarely interact, so you need a huge amount of material to catch a few. Clear Antarctic ice is a big cheap detector. When a neutrino hits it, a tiny flash of light shows its path."
+      },
+      "published": "2026-12-10"
+    }
+  ],
+  "generated_at": "2026-12-11T03:18:03Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Sweep used the shortlist only. Reddit feeds failed, so social signals were thin. Business, society and health had little beyond briefs. Latest items on Nipah and Nscale were already covered on December 10, so they appear as briefs. Several summaries were empty, so those items use headline facts only.",
+  "briefs": [
+    {
+      "title": "Ukraine central bank governor Pyshnyi resigns, cites lack of trust By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdjBTRVVoZHlRNDNTS3ZXQm5ZVVdZQlpUeHpYazhDd05hTDA2STdDcWtYLWVXOFNqSVhsQmdPaXFEMXpwd29OTm1aUGQ5cXQzSzYyYlZ6RWdpOXV0a3JybDZOMkwyNU9mN19mNl9rS2R5cnk1NFlhOWcxY2daUmRYcjZoWDU5dlpzVFRiTDQ2d3pEUW4tRFRoQ1cwZFZDb3FESUNvQ3Z0RTlKblJDcy15RUFLdFBWZmhzbEpnWk11LWRvdVNX?oc=5",
+      "source": "Investing.com India",
+      "section": "leadership",
+      "line": "Ukraine's central bank governor resigned, citing lack of trust.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Pavan Kapoor Appointed as India’s Next Foreign Secretary",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fcl82Zl82cjBFUTlBRjI5aTJsdnJTaE82cWFMQ3VYNnhwbXV4dEt3cmNKOUEzb0hrSkU4UkhVeHNORFZQeGdNVmdWamZqMGpoTXE4NEhoLWp6MTZydFUxeFNUQVhUMWdoME01UE80YVA?oc=5",
+      "source": "Sarkaritel.com",
+      "section": "leadership",
+      "line": "Reported by smaller outlets only.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Colette Kress gets $20 million for 11 days as Nvidia CEO. Tim Teter gets $15 million more to stay",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNko4UVk1aE9SM1lDUVBCXzMwSGZoQndSNEdKdExqaEtLSTB6SHVEUHl3V0IyX09mTElLMnVDZndoN0x6Tld4M2dybWxxdjhPYlB2dGZaWGxDRk5KR0lQWlBVZGVDdXc3MngxZXhJbWh2TE1yNVE4OUJseTI4bVNVYUZzejdSTU54Rm5hZWdVYjctbjZBWnpGTHdPTkJoaUlTVTFQUjhn?oc=5",
+      "source": "Fortune",
+      "section": "leadership",
+      "line": "Pay terms for Nvidia's interim and incoming leaders.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Nepal’s Deadly Flood Is a Warning for Himalayan Valleys Below Unstable Slopes, UN Scientists Say",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWi04d0lNVjlTY0hGNUJSM0M5elZsc0ZiYlplWkl5a0JmMk51dmxqeTFxX0hrMklVOGE4aXV2Q0tYY05TSzZpakxFb1dGUEJVRnpnZmdFQUdHY3Q1YkN1aE9iMlVUMjk2WWN5WHJsSDVYajIxa05fdE1TX255dFlxRGxzOV9WcnNBNEp4ckVsTjA0bHJjcFVTRGlfRE1IdDA1bUptMGdlcGZLYVFQQXcxSFN3?oc=5",
+      "source": "UNU | United Nations University",
+      "section": "conflict_disaster",
+      "line": "Scientists warn of risks below unstable Himalayan slopes.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Infant dies of hypothermia in Gaza as storms flood tents, wreck buildings",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeEtNam5GV3NtWDN2ZmJQd0RwS0U0enlfYWlVdW1WNUJ3TWt2QzkyVGlncWptWEZ2Wlowb1Z3VWFEZ2dEYjRMRUhnOE9meEl6cmU0UG1yN1Q3cVZET0w3RkxiRzQ5d2ctdGdDMGM1VDJaZ29CYXFmRWZnVDE0MnRSQnhSU1N4QnVkOGduRnF2d041YVh4bjUxS250SlpjWWtja01sZDZ4c2tXMTdxRWU4MzY5VVdGdFZBREw2TWMwUElFUVhyU0g5RVI2SzM?oc=5",
+      "source": "Reuters",
+      "section": "conflict_disaster",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+      "url": "https://www.thehindu.com/news/international/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/article71801185.ece",
+      "source": "The Hindu International",
+      "section": "conflict_disaster",
+      "line": "The Houthis hit a Riyadh skyscraper and wounded 13.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Cyclone Kaani: Maldives declares national disaster, issues orange alert nationwide",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2NHcmRzMVd1QS13b3N4c29zOWhyR1ZxZ3ZiaS1TOXRrYWcweG9mMHBNMUtWb0ExdXdabGp0RlFucExiQXdqQkZVLVM2SkFwWXVFcFl1TEhfckxzUjBReThpc1FlLVZOUFpuN0p4WExUalZiYTVwMzgyaC15UnZ5Nm5uU3ZXeGkxLUFsbTNsenZKb3psa3I1cnZDTW05MjdrRmVOeHJDcjVVZw?oc=5",
+      "source": "News On AIR",
+      "section": "conflict_disaster",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+      "source": "The Guardian World",
+      "section": "conflict_disaster",
+      "line": "A report says starvation is used as a weapon of war.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0xzcTFHRmdEZkhWZ1F2REpjQXJqSDgwaUNzamhTQTdLSkVUYjZraXFZanFFSzVzQVpodnotRGhURE5wQ0hOMHR2YmRFMC1INkZFWGkwQmw2ZEtkUGM3MHYxOWR4SFczLVhwMnlQdlhhUURGSHRoWWRjNEpkems3QTNYaDFYLXpHc1BV?oc=5",
+      "source": "The New York Times",
+      "section": "conflict_disaster",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "North Korea fires ballistic missiles into sea for second straight day",
+      "url": "https://www.thehindu.com/news/international/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article71799482.ece",
+      "source": "The Hindu International",
+      "section": "geopolitics",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Trump says will extend China trade truce",
+      "url": "https://www.thehindu.com/news/international/trump-says-will-extend-china-trade-truce/article71801264.ece",
+      "source": "The Hindu International",
+      "section": "geopolitics",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Pakistan ‘very close’ to tariff deal with US, Aurangzeb says",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5WkJoc05qSHdOYnVkQWVGU3pybGJqazRJSUV6dFB0SUJsQ3FZQV9zZEcwZGtqR0tqN0J1U1VZUjBmYU0wd2VERmFuaC1qNzFXRTBF0gFTQVVfeXFMUHlaQmhzTmpId05idWRBZUZTenJsYmprNElJRXp0UHRJQmxDcVlBX3NkRzBka2pHS2o3QnVTVVlSMGZhTTB3ZURGYW5oLWo3MVdFMEU?oc=5",
+      "source": "Aaj English TV",
+      "section": "geopolitics",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+      "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "geopolitics",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5",
+      "source": "Yahoo Finance",
+      "section": "economy_markets",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Fitch Raises 2027 Brent Forecast To $80 On Geopolitical Risks",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSnp2RW55QmdYcURiQUQ3OFI3RWs4bjdGS012Vk92cnliWTNOMVR0dzgteW0yN29mOWRJUURSeUtSSTQ4V21lYnN6eWhCT1JyWE5EOFRiM0l6Z0xKSklzWHBJd2dLUUZtVGEtZS05bjVRNlEtS1FNcDVwRE5BZV9nWFNhRmpxWVpxT0JaSnVhalhYTVlWTmd6MDZYOGMtSnBDSFNwRHRnLWdHcEhUUHBHdlRsRVk3UQ?oc=5",
+      "source": "Forbes Middle East",
+      "section": "economy_markets",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "BOJ Seen to Raise Policy Rate to 1.5 Pct Next Week",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pbDdfWnlVSlB4S3ZyS2NLcWV5ZHU1TTRvWnNOaExCR0FtQk1mTGFTNmhsS25EZkpvWHpVZnZ0NFBnM3l4Z0htMEVGQTg1NFFwdFI0UA?oc=5",
+      "source": "Nippon.com",
+      "section": "economy_markets",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5",
+      "source": "Reuters",
+      "section": "economy_markets",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "IMF approves $105 million in emergency financing for flood-hit Nepal",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdFFHSTN4c3dNaEVJSllkdWhPQ0M0UUl2aTlFUnN2QmNfNTA0d2ZkR0FWNEdvdkJrTUlITE9yOTNVTVpqc3UzdVh0dUhJMTdMalNuTWFpd2NtTnkwNE9idTJlSkdsNGpwQTdnTktib1NPT3h6MjlqMFNXMHJKLXJsNDhiVnZnOGs3YUExMVgwNUE1ejZlTHJZWHg2RGpqTENFODVhRkZQYUlNQjA1VDd3UGNrTDI3OUZGUXhwdHgwbHFjLWVaalQ0NE90NzJFUHdUdDJn?oc=5",
+      "source": "TradingView",
+      "section": "economy_markets",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Anthropic IPO six times oversubscribed: what retail investors can realistically expect",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM1RGSnFrb3dsbnFwaUZ1cV92UzVHbjlsV1UweExVNThXYVl1TUpITjFacTNJUVZQbTc0NVRBU3MySVNYdWlNSGdzLWplTXpHbGZGamVoWkRmR0NEM3AwSmxSSV9QZ3o1UWdpWWdQSG1QM19BM3JJdUJsZ0hjTmkyMmlHUHRPMUZKRDY4YlpqWGtmVGQydF81V1pVS09lMUVZcmpxYlFnMFVOcjZxNnM2WDFzakpRTUg3UnN3?oc=5",
+      "source": "investingLive",
+      "section": "business",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Musk's SpaceX And Tesla End Merger Talks",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1temM1QktQaHdLckUyQjU1dnJBdTRtUllwejhVV1R1M0wtd1RpQU9fTDdVYzVoc09ZczdtNlJUbzFCdFJTQmV0by1YWTBudTNZWnVVLXdQYmxSa3Y1NlJMTTJFVWVXRGxpdHQtUEZ5OVBhZVVqWDR1WXJtUQ?oc=5",
+      "source": "Barron's",
+      "section": "business",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0dSUl82eEN2UnQ1VFBTOUVGV3o5ZHh1cjZWOGMxbzJVQ3hXTzczWEllZ1NWVzZ1NEU4OUtiZmJFWTlMbFdOV1Fzbi1yN0RzcVg1N21BSW92VHVlTVlHQkVRbHlBaVloX3ZDaTdZTGtYcENLSmdyRGU4b1FYZS13Ujh5MXc3YWhzNDdWdVRFY1Z4LTJtZl8wQmZ5enlCa3hNQVVWVy1IMllKMUl5cGI3enNZcFdRZnVUOTZxNmdkSzFqUC1MeGhzaDZrRnVzSlppLVEwUFk4MzdXUkVkRUVMbXBVMTIyZw?oc=5",
+      "source": "MarketWatch",
+      "section": "technology",
+      "line": "Nscale paused work on a data centre tied to Anthropic.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVjJDV0dCeWc2QVpzRldnUEdMZlY4dWJPVWx5R1BUXzBXQmt2VFowSUp1S3VuSWNnaDBjLTZkNm9tSDhCTHpGSDhydUhKWm5IbjI2NDEwOFNENVVCTk1wa04zZ3p2b0FNOWU4SXpTaVRnU09vZ1RjNnRyQmU3TzJ4aURqTS1ZM2xVUlNJRXNlVDhoSHlxM1ZvbFdXdVZnWXh1bXN5dGNLalFSR3ZkdTNBTUNVZFItaWFBWm5UaTNlWkk5ZXJQTnM0?oc=5",
+      "source": "Scientific American",
+      "section": "science_space",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "NASA’s Voyager 1 Sending Data to Earth Again",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORThidmplTUZ4X1VueDRIQTdGS1pRQ2dTbEo0QVRNMlFaODRNTVpuSk9LY052ZWRZa1JjZkRoazBKQThlQURvX3ZtMk9HSGxJbF90OU1RSFZ4V3JRQmJfbzdzbzBYeTR0RTdqd2cwdjQ5d0swdTVNOURVdlBSbTEzTHg2X081OEdBemUyUWFnWC12LXBuYU0yUUZR?oc=5",
+      "source": "NASA Science (.gov)",
+      "section": "science_space",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "In an image from NASA’s Roman telescope, an astronomer discovers a new galaxy",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTlA5cV9WUllldTB4RkRuX3VlNi1wdUhXckR4VVI3M0k1TFdwVHk3S21zcDJsODgzLTJtOFdwNlYzbUpseTEzQ2tlTFowY2p0NnA5YU5lbkV6MkRROHlDYlZQdERqX2IwSkF4cjljZG5PZkNxeGZNbWxuajAyQ3dQY2RDRFhuQWFyeHhsbHljRkxxYWxOLVJ3?oc=5",
+      "source": "NBC News",
+      "section": "science_space",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+      "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+      "source": "CNBC World Markets",
+      "section": "health",
+      "line": "Explains why Nipah is so deadly.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHpMYkhfRnV1RE5jT1phcTBHQnhSMzdXZ2N4QkVaY0RFMzVTOExQc1RyaHZGTE1VVTdyZkZibXFjQzlDc2JTVHZuRTZzU01GbzVhbmp3ZHQwRmQ0ZkdUNl80MDVJam1na1UxT3pJNngtTUZQR3BKNEk1MldiaWJJSS1pRWlvQzliaGduOG9R?oc=5",
+      "source": "The New York Times",
+      "section": "health",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Germany approves renewable energy reform package",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclpiQngzbE5VZzBRY2t4TXpLcmFYZnBGc2JGLVVNLWt1cGlhaE1fYVN0T1ptYksta19rQ3EwQWw4T21mV3J1X2t3R3E2VUM4MUZiekNlSUJ3X1JmMTk0QzdyS1RkSS1fMFQ0M2pRQ1ZqM2dXa3NLSWo0ZWIyVzFGLVRBR3JTSjRfU3NfOFF2UEkzZWMzVmtUcjF4Y1laNGQ5Rmc?oc=5",
+      "source": "Reuters",
+      "section": "climate_energy",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Ganga, Indus, Brahmaputra projected to carry more water, and more risk",
+      "url": "https://indianexpress.com/article/india/ganga-indus-brahmaputra-basins-face-risks-rising-temperatures-snow-rainfall-11000232/",
+      "source": "Indian Express India",
+      "section": "climate_energy",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Kenya’s femicide crisis: When home is no longer safe",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "society",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Why India wants to mine uranium in the Aravallis, despite ecological dangers",
+      "url": "https://indianexpress.com/article/explained/why-india-wants-to-mine-uranium-in-aravallis-11000356/",
+      "source": "Indian Express Explained",
+      "section": "explainers",
+      "published": "2026-12-11"
+    }
+  ]
+}

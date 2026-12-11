@@ -1,0 +1,120 @@
+{
+  "schema": "language",
+  "date": "2026-12-11",
+  "items": [
+    {
+      "id": "lang-2026-12-11",
+      "language": "japanese",
+      "title": "Leaving work on a Friday",
+      "theme": "end of the work week: thanking colleagues, leaving before others, wishing a good weekend and saying see you Monday",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "お疲れ様です",
+          "romanization": "otsukaresama desu",
+          "meaning": "thanks for your hard work",
+          "note": "A friendly greeting between colleagues. You can say it when you pass someone at work."
+        },
+        {
+          "text": "お先に失礼します",
+          "romanization": "osaki ni shitsurei shimasu",
+          "meaning": "excuse me for leaving before you",
+          "note": "Say this when you go home while others are still working. 先 (saki) means ahead."
+        },
+        {
+          "text": "お疲れ様でした",
+          "romanization": "otsukaresama deshita",
+          "meaning": "thanks for your hard work today",
+          "note": "The usual reply to someone who is leaving. It is the past form of otsukaresama desu."
+        },
+        {
+          "text": "週末は何をしますか",
+          "romanization": "shūmatsu wa nani o shimasu ka",
+          "meaning": "what will you do at the weekend?",
+          "note": "On Monday you used shimashita for the past. Here shimasu looks ahead."
+        },
+        {
+          "text": "よい週末を",
+          "romanization": "yoi shūmatsu o",
+          "meaning": "have a good weekend",
+          "note": "A short, warm wish. 週末 (shūmatsu) is the weekend."
+        },
+        {
+          "text": "また月曜日に",
+          "romanization": "mata getsuyōbi ni",
+          "meaning": "see you on Monday",
+          "note": "また (mata) means again. You know 月曜日 (getsuyōbi) from the days of the week."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "お先に失礼します。",
+          "romanization": "Osaki ni shitsurei shimasu.",
+          "meaning": "Excuse me for leaving before you.",
+          "note": "You"
+        },
+        {
+          "text": "お疲れ様でした。週末は何をしますか。",
+          "romanization": "Otsukaresama deshita. Shūmatsu wa nani o shimasu ka.",
+          "meaning": "Thanks for your hard work. What will you do at the weekend?",
+          "note": "Colleague"
+        },
+        {
+          "text": "友達と映画を見ます。",
+          "romanization": "Tomodachi to eiga o mimasu.",
+          "meaning": "I will watch a film with a friend.",
+          "note": "You. 友達と (tomodachi to) means with a friend."
+        },
+        {
+          "text": "いいですね。よい週末を。",
+          "romanization": "Ii desu ne. Yoi shūmatsu o.",
+          "meaning": "That sounds nice. Have a good weekend.",
+          "note": "Colleague"
+        },
+        {
+          "text": "ありがとうございます。また月曜日に。",
+          "romanization": "Arigatō gozaimasu. Mata getsuyōbi ni.",
+          "meaning": "Thank you. See you on Monday.",
+          "note": "You"
+        }
+      ],
+      "practice": [
+        {
+          "question": "You are going home and your colleagues are still working. What do you say?",
+          "answer": "お先に失礼します。(Osaki ni shitsurei shimasu.)"
+        },
+        {
+          "question": "A colleague says お先に失礼します to you. How do you reply?",
+          "answer": "お疲れ様でした。(Otsukaresama deshita.)",
+          "hint": "Use the past form of otsukaresama desu."
+        },
+        {
+          "question": "How would you wish someone a good weekend and say see you Monday?",
+          "answer": "よい週末を。また月曜日に。(Yoi shūmatsu o. Mata getsuyōbi ni.)"
+        },
+        {
+          "question": "How would you ask a colleague what they will do at the weekend?",
+          "answer": "週末は何をしますか。(Shūmatsu wa nani o shimasu ka.)",
+          "hint": "Weekend is shūmatsu."
+        }
+      ],
+      "say_aloud": "Imagine you are leaving work today. Say お先に失礼します (osaki ni shitsurei shimasu), then よい週末を、また月曜日に (yoi shūmatsu o, mata getsuyōbi ni).",
+      "resource": {
+        "title": "Leaving Your Japanese Office At the End of the Day (Business Japanese for Beginners, Lesson 8)",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/business-japanese-for-beginners-8-leaving-your-japanese-office-at-the-end-of-the-day",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It teaches osaki ni shitsurei shimasu and the reply otsukaresama deshita. Some notes need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-11T03:14:37Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Sixteenth pack. After the train, it moves to Friday work chat. It reuses getsuyōbi, shimasu and ii desu ne. The listening link was found by search and opened in this run."
+}

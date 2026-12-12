@@ -1,0 +1,120 @@
+{
+  "schema": "language",
+  "date": "2026-12-12",
+  "items": [
+    {
+      "id": "lang-2026-12-12",
+      "language": "japanese",
+      "title": "Talking about your family",
+      "theme": "small talk about family: how many people are in your family, brothers and sisters, and being an only child",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "ご家族は何人ですか",
+          "romanization": "go-kazoku wa nannin desu ka",
+          "meaning": "how many people are in your family?",
+          "note": "家族 (kazoku) is family. The ご (go) makes it polite because it is their family."
+        },
+        {
+          "text": "四人家族です",
+          "romanization": "yonin kazoku desu",
+          "meaning": "there are four of us in my family",
+          "note": "Count the people, then add kazoku. Three is sannin. Five is gonin."
+        },
+        {
+          "text": "兄弟はいますか",
+          "romanization": "kyōdai wa imasu ka",
+          "meaning": "do you have any brothers or sisters?",
+          "note": "います (imasu) means there is, for people and animals."
+        },
+        {
+          "text": "兄が一人います",
+          "romanization": "ani ga hitori imasu",
+          "meaning": "I have one older brother",
+          "note": "Older sister is ane. Younger brother is otōto. Younger sister is imōto."
+        },
+        {
+          "text": "一人っ子です",
+          "romanization": "hitorikko desu",
+          "meaning": "I am an only child",
+          "note": "A useful answer if you have no brothers or sisters."
+        },
+        {
+          "text": "そうなんですか",
+          "romanization": "sō nan desu ka",
+          "meaning": "oh, is that so?",
+          "note": "A soft way to show interest. It keeps the talk going."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "ご家族は何人ですか。",
+          "romanization": "Go-kazoku wa nannin desu ka.",
+          "meaning": "How many people are in your family?",
+          "note": "New friend"
+        },
+        {
+          "text": "四人家族です。父と母と妹と私です。",
+          "romanization": "Yonin kazoku desu. Chichi to haha to imōto to watashi desu.",
+          "meaning": "There are four of us. My father, my mother, my younger sister and me.",
+          "note": "You. と (to) means and between names of people."
+        },
+        {
+          "text": "そうなんですか。私は一人っ子です。",
+          "romanization": "Sō nan desu ka. Watashi wa hitorikko desu.",
+          "meaning": "Oh, is that so? I am an only child.",
+          "note": "New friend"
+        },
+        {
+          "text": "週末は家族と映画を見ます。",
+          "romanization": "Shūmatsu wa kazoku to eiga o mimasu.",
+          "meaning": "At the weekend I watch films with my family.",
+          "note": "You. Yesterday you said tomodachi to. Today it is kazoku to."
+        },
+        {
+          "text": "いいですね。",
+          "romanization": "Ii desu ne.",
+          "meaning": "That sounds nice.",
+          "note": "New friend"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask someone how many people are in their family?",
+          "answer": "ご家族は何人ですか。(Go-kazoku wa nannin desu ka.)"
+        },
+        {
+          "question": "How would you say there are three people in your family?",
+          "answer": "三人家族です。(Sannin kazoku desu.)",
+          "hint": "Three people is sannin."
+        },
+        {
+          "question": "Someone asks 兄弟はいますか. Say you have one younger sister.",
+          "answer": "妹が一人います。(Imōto ga hitori imasu.)",
+          "hint": "Younger sister is imōto. One person is hitori."
+        },
+        {
+          "question": "A friend says they are an only child. How do you show interest?",
+          "answer": "そうなんですか。(Sō nan desu ka.)"
+        }
+      ],
+      "say_aloud": "Say how many people are in your family, for example 四人家族です (yonin kazoku desu). Then say one brother or sister, or 一人っ子です (hitorikko desu).",
+      "resource": {
+        "title": "How to Talk About Your Parents and Siblings (Can-Do Japanese, Lesson 16)",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/listen-learn-speak-audio-can-do-japanese-16-how-to-talk-about-your-parents-and-siblings",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It teaches chichi, haha and the words for brothers and sisters. Some notes need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-12T03:27:23Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Seventeenth pack. After Friday work chat, a Saturday topic: family small talk. It reuses tomodachi to, mimasu and ii desu ne. The listening link was found by search and opened in this run."
+}

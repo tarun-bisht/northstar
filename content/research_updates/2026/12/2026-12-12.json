@@ -1,0 +1,488 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-12",
+  "items": [
+    {
+      "id": "ru-2026-12-12-gpt-6-3-astra",
+      "title": "OpenAI releases GPT-6.3 Astra",
+      "kind": "lab_announcement",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "frontier models",
+      "what_happened": "OpenAI released GPT-6.3 Astra, its new flagship model. It reports a higher Terminal-Bench 4.1 score than Gemini 4 Neon and Claude Fable 5.2. Artificial Analysis still ranks Fable 5.2 Max one point ahead.",
+      "why_it_matters": "It changes the baseline for agent and coding research. The reported cost per task is much lower than Fable's.",
+      "what_to_watch": "Independent evaluations and the safety documentation.",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "type": "lab_blog",
+        "published": "2026-12-11"
+      },
+      "published": "2026-12-11",
+      "uncertainty": "Most benchmark figures are self-reported.",
+      "additional_sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "type": "researcher_blog"
+        }
+      ],
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-12-arc-mechanistic-estimation",
+      "title": "ARC lays out its plan for mechanistic estimation",
+      "kind": "researcher_post",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "AI safety and interpretability",
+      "what_happened": "The Alignment Research Center published a long account of its alignment approach. It aims to use a network's internal mechanisms to estimate and limit its behaviour, including a scheme for frontier training.",
+      "why_it_matters": "It proposes safety guarantees that do not need explanations a human can read.",
+      "what_to_watch": "Whether the training scheme works on real models at scale.",
+      "source": {
+        "name": "AI Alignment Forum",
+        "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
+        "type": "forum",
+        "published": "2026-12-11"
+      },
+      "published": "2026-12-11",
+      "uncertainty": "A research proposal. I read only the opening.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-12-math-ai-avalanche",
+      "title": "Quanta: AI keeps resolving open maths questions",
+      "kind": "new_result",
+      "priority": "top",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "research_area": "AI for mathematics",
+      "what_happened": "Quanta reports that since early December, AI models have resolved major open questions in analysis, topology, algebraic geometry and number theory.",
+      "why_it_matters": "Verified AI proofs would change how research problems are chosen and checked.",
+      "what_to_watch": "Expert review and formal proofs of the individual results.",
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+        "type": "news",
+        "published": "2026-12-11"
+      },
+      "published": "2026-12-11",
+      "uncertainty": "Based on the article's summary. Individual results may still be under review."
+    },
+    {
+      "id": "ru-2026-12-12-anthropic-acceleration",
+      "title": "Anthropic asks whether AI progress will keep accelerating",
+      "kind": "lab_announcement",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "AI forecasting",
+      "what_happened": "Anthropic published research on when the current speed-up in AI capabilities could continue, and where it might lead.",
+      "why_it_matters": "It bears on how much AI may speed up AI research itself.",
+      "what_to_watch": "The assumptions behind its scenarios and outside critiques.",
+      "source": {
+        "name": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+        "type": "lab_blog",
+        "published": "2026-12-10"
+      },
+      "published": "2026-12-10",
+      "uncertainty": "I read only the summary."
+    },
+    {
+      "id": "ru-2026-12-12-trace-act",
+      "title": "US House bill would require ID checks for some model downloads",
+      "kind": "debate",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "AI policy and open models",
+      "what_happened": "The bipartisan TRACE Act would make platforms such as Hugging Face verify who uploads or downloads certain models. Commerce would set which models are covered.",
+      "why_it_matters": "It could change how researchers get and share open weights.",
+      "what_to_watch": "Which models Commerce would cover and whether the bill advances.",
+      "source": {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+        "type": "news",
+        "published": "2026-12-12"
+      },
+      "published": "2026-12-12",
+      "uncertainty": "A proposal, not law. Details come from news coverage.",
+      "additional_sources": [
+        {
+          "name": "DiarioBitcoin",
+          "url": "https://www.diariobitcoin.com/regulacion/ee-uu-propone-verificar-quien-descarga-modelos-de-ia-de-alto-riesgo/",
+          "type": "news",
+          "published": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "ru-2026-12-12-crypto-researchers-statement",
+      "title": "Cryptography researchers publish a statement on AI limits",
+      "kind": "debate",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "cryptography and AI",
+      "what_happened": "Researchers posted a public statement on AI and cryptography. Scientific American reports scientists warn that blocking AI from code breaking is riskier in the long term.",
+      "why_it_matters": "Access rules decide whether outside researchers can check and fix what lab models find.",
+      "what_to_watch": "Whether OpenAI and Anthropic open access to researchers.",
+      "source": {
+        "name": "cryptography-letter.ai",
+        "url": "https://cryptography-letter.ai",
+        "type": "other",
+        "published": "2026-12-11"
+      },
+      "published": "2026-12-11",
+      "uncertainty": "I could not open the statement. The summary rests on headlines.",
+      "additional_sources": [
+        {
+          "name": "Scientific American",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUxhZmR3bzZXa0F3MXlOZUFVekdxbUZNa1BpdUlyUG1mS24tUm5BeFRKejJ5WHBrU2ZMYXdhSC04S0RBcHVjVFpJMWZlVVdsSGN6ek9yZ19rYmZTbWJLcm91cU5QR1MtYUoyeVRkTFp1bVFCLXpubmNTYm1EZGhoT2x0dFJtMHFPdER1U3hSbkFLMTZvWExzRGo3U3oxT2JDRTQ2anpyb29zSkNZZ09MMGYtTzNrTjJSYktVSnQtZ0pzRjk2cnMxVkZRcG5RVUpOSEVfSDRDRFJDbFMyWGxuZw?oc=5",
+          "type": "news",
+          "published": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "ru-2026-12-12-orjson-flaws",
+      "title": "Trail of Bits finds unpatched flaws in the orjson library",
+      "kind": "tool",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "research software security",
+      "what_happened": "Trail of Bits found critical vulnerabilities in orjson, a widely used Python JSON parser, with no patch released. vLLM and DSPy are among the projects that depend on it.",
+      "why_it_matters": "Many ML stacks may parse untrusted JSON with it. Check your dependencies.",
+      "what_to_watch": "A patched release, or projects moving to the meteorjson fork.",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+        "type": "researcher_blog",
+        "published": "2026-12-11"
+      },
+      "published": "2026-12-11"
+    },
+    {
+      "id": "ru-2026-12-12-california-ai-order",
+      "title": "California governor signs a new AI safety order",
+      "kind": "other",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "AI policy",
+      "what_happened": "California's governor signed an executive order to prepare for new AI safety laws. His press office says it covers an emergency shutoff, limits on recursive self-improvement and stronger encryption.",
+      "why_it_matters": "Limits on self-improving AI would touch how frontier research is run.",
+      "what_to_watch": "The order's text and the rules that follow.",
+      "source": {
+        "name": "California Governor's Press Office",
+        "url": "https://bsky.app/profile/govpressoffice.gov.ca.gov/post/3n4fxygdpsk26",
+        "type": "official",
+        "published": "2026-12-11"
+      },
+      "published": "2026-12-11",
+      "uncertainty": "Based on short social posts."
+    },
+    {
+      "id": "ru-2026-12-12-vernier",
+      "title": "Ai2 releases Vernier for 100 metre weather maps",
+      "kind": "new_method",
+      "priority": "more",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "research_area": "AI for science",
+      "what_happened": "Vernier is an open model that sharpens NOAA's 3 km forecasts to 100 metres. The authors report lower errors for wind, temperature and dew point at unseen stations.",
+      "why_it_matters": "It shows Earth observation embeddings adding local detail to weather forecasts.",
+      "what_to_watch": "Independent tests in other regions and seasons.",
+      "source": {
+        "name": "Ai2 News",
+        "url": "https://allenai.org/blog/weather-downscaling",
+        "type": "lab_blog",
+        "published": "2026-12-07"
+      },
+      "published": "2026-12-07",
+      "uncertainty": "Results are the authors' own. It is a research model, not an operational forecast.",
+      "additional_sources": [
+        {
+          "name": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/ai2-releases-vernier-to-downscale-noaa-forecasts-to-100-mete-d3e2b13e",
+          "type": "news"
+        }
+      ]
+    },
+    {
+      "id": "ru-2026-12-12-canos-grid",
+      "title": "DeepMind models aim to ease power grid congestion",
+      "kind": "new_method",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "deep learning for optimization",
+      "what_happened": "DeepMind describes CANOS-PST and CANOS-Switch, models that help grid operators relieve congestion in milliseconds.",
+      "why_it_matters": "It is a concrete test of learned solvers on hard grid optimization.",
+      "what_to_watch": "Comparisons with standard solvers and use by grid operators.",
+      "source": {
+        "name": "Google DeepMind Blog",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "type": "lab_blog",
+        "published": "2026-12-11"
+      },
+      "published": "2026-12-11",
+      "uncertainty": "I read only the summary."
+    },
+    {
+      "id": "ru-2026-12-12-psival",
+      "title": "Meta releases a long-horizon benchmark for personal agents",
+      "kind": "benchmark",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "agent evaluation",
+      "what_happened": "Meta introduced PSIVal to measure personal AI agents over long horizons. Coverage says the best agent passes 27.6% of it.",
+      "why_it_matters": "Long-running tasks show memory and planning failures that short tests miss.",
+      "what_to_watch": "The task design and results from other labs' agents.",
+      "source": {
+        "name": "Meta AI",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZQ1VRVWhwaU45U29aeElkeXd2THluSFUtVXIxVkMxMDgzVE96TkVaOGtDZ2NSZkxZU0hBazFWeVZmcHpsZlpHVldDMGo?oc=5",
+        "type": "lab_blog",
+        "published": "2026-12-11"
+      },
+      "published": "2026-12-11",
+      "uncertainty": "The pass rate comes from news coverage.",
+      "additional_sources": [
+        {
+          "name": "Superpower Daily",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRXBxYkEzUUdiNG9yMGlyLXBKSDRSLXNpVlEzVVRvMDc3Sml2V1BZVVBORmdpZ0lLMUpoTUxJLVZBdUVCeDV6bGFWTFBWVzRSZkRYYTg5OWRLNWc0c1Y1bHFNM2RPVDRSZGQ4T29rMGNaYmQwZUpOaVdFZjdkNGtiWmZHcEJWUmFHbEwtbkt1MTdFaFNxY2tTREdidnp3WmVsUTBNcGZoang?oc=5",
+          "type": "news"
+        }
+      ]
+    },
+    {
+      "id": "ru-2026-12-12-qwen-svg",
+      "title": "Qwen-SVG generates images, motion and sound as code",
+      "kind": "new_method",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "multimodal generative models",
+      "what_happened": "Alibaba's Qwen team presented Qwen-SVG, research that represents pictures, animation, text and audio as editable code.",
+      "why_it_matters": "One code format could make generated media easier to edit and inspect.",
+      "what_to_watch": "Released weights and quality against pixel-based models.",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5",
+        "type": "news",
+        "published": "2026-12-11"
+      },
+      "published": "2026-12-11",
+      "uncertainty": "Based on news headlines."
+    },
+    {
+      "id": "ru-2026-12-12-gemini-transcribe-1",
+      "title": "Google releases Gemini Transcribe speech-to-text models",
+      "kind": "lab_announcement",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "speech and multimodal",
+      "what_happened": "Google announced Gemini Transcribe 1 and Transcribe Live 1 for voice agents and long recordings.",
+      "why_it_matters": "It adds another strong baseline for speech recognition work.",
+      "what_to_watch": "Independent accuracy tests, especially on noisy and multilingual audio.",
+      "source": {
+        "name": "Google Blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "type": "lab_blog",
+        "published": "2026-12-11"
+      },
+      "published": "2026-12-11",
+      "uncertainty": "Accuracy claims are from Google."
+    },
+    {
+      "id": "ru-2026-12-12-instructed-retriever-2",
+      "title": "Databricks introduces Instructed-Retriever-2 for search",
+      "kind": "new_method",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "information retrieval",
+      "what_happened": "Databricks announced Instructed-Retriever-2, a single model built for agentic search over company data.",
+      "why_it_matters": "It points to retrieval being trained as an agent task.",
+      "what_to_watch": "Published evaluations against general frontier models.",
+      "source": {
+        "name": "Databricks",
+        "url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
+        "type": "lab_blog",
+        "published": "2026-12-11"
+      },
+      "published": "2026-12-11",
+      "uncertainty": "I read only the summary."
+    },
+    {
+      "id": "ru-2026-12-12-evaleval-manipulation",
+      "title": "Open reporting format for EU manipulation evaluations",
+      "kind": "resource",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "evaluation methodology",
+      "what_happened": "A Hugging Face post introduces open, standard reporting for the EU AI Office's harmful manipulation evaluations.",
+      "why_it_matters": "Shared formats make safety evaluations easier to compare and repeat.",
+      "what_to_watch": "Which developers report in this format.",
+      "source": {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+        "type": "lab_blog",
+        "published": "2026-12-10"
+      },
+      "published": "2026-12-10",
+      "uncertainty": "Based on the post title."
+    },
+    {
+      "id": "ru-2026-12-12-recall-eval",
+      "title": "recall-eval tests whether agent memory finds answers",
+      "kind": "benchmark",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "agent memory",
+      "what_happened": "A Hugging Face post introduces recall-eval, which checks whether an agent's memory can find the answer it needs.",
+      "why_it_matters": "Memory is often the weak part of long-running agents.",
+      "what_to_watch": "Its task set and which memory systems do well.",
+      "source": {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/recall-eval",
+        "type": "lab_blog",
+        "published": "2026-12-09"
+      },
+      "published": "2026-12-09",
+      "uncertainty": "Based on the post title."
+    },
+    {
+      "id": "ru-2026-12-12-algopilot",
+      "title": "AlgoPilot helps language models pick a solving strategy",
+      "kind": "new_method",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "reasoning and planning",
+      "what_happened": "MIT researchers describe AlgoPilot, which helps models choose a problem-solving strategy for tasks such as robot planning and supply chains.",
+      "why_it_matters": "Choosing the method well may matter as much as more reasoning.",
+      "what_to_watch": "Gains on standard reasoning benchmarks.",
+      "source": {
+        "name": "MIT News: Machine learning",
+        "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+        "type": "news",
+        "published": "2026-12-10"
+      },
+      "published": "2026-12-10"
+    },
+    {
+      "id": "ru-2026-12-12-memory-power-design",
+      "title": "MIT designs models that need less memory and power",
+      "kind": "new_method",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "efficient AI",
+      "what_happened": "MIT News reports a technique for developing models suited to their tasks while cutting training time, cost and electricity.",
+      "why_it_matters": "It targets efficiency at design time rather than after training.",
+      "what_to_watch": "The paper's numbers against current compression and search methods.",
+      "source": {
+        "name": "MIT News: Machine learning",
+        "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+        "type": "news",
+        "published": "2026-12-09"
+      },
+      "published": "2026-12-09",
+      "uncertainty": "Based on a news summary."
+    },
+    {
+      "id": "ru-2026-12-12-iceberg",
+      "title": "ICEBERG model helps identify unknown molecules",
+      "kind": "new_method",
+      "priority": "more",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "research_area": "AI for science",
+      "what_happened": "MIT News reports ICEBERG, a deep learning model for identifying unknown molecules.",
+      "why_it_matters": "It could help drug discovery, diagnosis and pollution monitoring.",
+      "what_to_watch": "Blind tests on new compounds.",
+      "source": {
+        "name": "MIT News: Machine learning",
+        "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+        "type": "news",
+        "published": "2026-12-09"
+      },
+      "published": "2026-12-09"
+    },
+    {
+      "id": "ru-2026-12-12-lambert-new-in-ml",
+      "title": "Nathan Lambert shares advice for people new to ML",
+      "kind": "resource",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "research practice",
+      "what_happened": "Nathan Lambert published advice from his talk at the New in ML workshop at NeurIPS 2026.",
+      "why_it_matters": "It is practical guidance on research direction from an open model researcher.",
+      "what_to_watch": "Nothing to track. Worth a short read.",
+      "source": {
+        "name": "Interconnects (Nathan Lambert)",
+        "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+        "type": "researcher_blog",
+        "published": "2026-12-11"
+      },
+      "published": "2026-12-11"
+    },
+    {
+      "id": "ru-2026-12-12-anthropic-ai-wishes",
+      "title": "Anthropic reports what people want from AI",
+      "kind": "new_result",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "research_area": "AI and society",
+      "what_happened": "Anthropic says it interviewed nearly 500,000 people in October 2026 about what they want from AI.",
+      "why_it_matters": "It is a large source of evidence on public expectations.",
+      "what_to_watch": "The sampling method and whether the data is shared.",
+      "source": {
+        "name": "Anthropic Institute",
+        "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+        "type": "lab_blog",
+        "published": "2026-12-10"
+      },
+      "published": "2026-12-10",
+      "uncertainty": "I read only the summary."
+    }
+  ],
+  "generated_at": "2026-12-12T03:26:25Z",
+  "generator": "claude-scheduled-task",
+  "notes": "No fetch sources failed. X and LinkedIn searches found no confirmed posts. The cryptography statement page could not be opened. Product, funding and company news was dropped."
+}

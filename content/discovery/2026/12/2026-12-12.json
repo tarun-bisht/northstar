@@ -1,0 +1,261 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-12",
+  "items": [
+    {
+      "id": "disc-2026-12-12-great-silence",
+      "title": "The Great Silence",
+      "type": "article",
+      "tier": "exploration",
+      "category": "literature and science",
+      "topic": "animal communication and the search for aliens",
+      "url": "https://electricliterature.com/the-great-silence-by-ted-chiang/",
+      "url_verified": true,
+      "description": "Ted Chiang's very short story, told by a Puerto Rican parrot who wonders why humans search space for other minds and miss the ones nearby.",
+      "why_recommended": "A six minute read for a Saturday that stays with you.",
+      "what_i_might_get_from_it": "You will see the Fermi paradox from an animal's side and ask what counts as a mind.",
+      "action": "read",
+      "time_required": "15m",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "creator": "Ted Chiang",
+      "cross_domain": {
+        "fields": [
+          "astronomy",
+          "animal cognition",
+          "literature"
+        ],
+        "connection": "The story puts the search for alien intelligence beside the way we overlook talking birds on Earth."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-12-attention-tax",
+      "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
+      "type": "podcast",
+      "tier": "established",
+      "category": "efficient AI",
+      "topic": "efficient attention for video generation",
+      "url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
+      "url_verified": true,
+      "description": "Mohsen Ghafoorian of Qualcomm AI Research on why self-attention takes most of the compute in video models and how to cut that cost.",
+      "why_recommended": "A concrete new talk on inference cost, on a day with more time to listen.",
+      "what_i_might_get_from_it": "You will understand why attention cost grows with the square of tokens and how a mixed design reduces it.",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "research"
+      ],
+      "creator": "TWIML AI Podcast",
+      "audio_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN7229781978.mp3",
+      "duration": "64 min",
+      "overview": true
+    },
+    {
+      "id": "yt-Lw1S_6aQRqE",
+      "title": "Stories of Art: Alberto Giacometti - The Boy from the Mountains - Part 1",
+      "type": "video",
+      "tier": "growth",
+      "category": "art history",
+      "topic": "Giacometti and modern sculpture",
+      "url": "https://www.youtube.com/watch?v=Lw1S_6aQRqE",
+      "url_verified": true,
+      "description": "HENI Talks on the Swiss sculptor Giacometti, his strange world and his break with the Surrealists.",
+      "why_recommended": "A warm, well-regarded art history talk that is easy to watch.",
+      "what_i_might_get_from_it": "You will learn who Giacometti was and why his thin figures matter in modern art.",
+      "action": "watch",
+      "time_required": "1h",
+      "dimensions": [
+        "culture"
+      ],
+      "creator": "HENI Talks",
+      "duration": "52 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-12-millennium-actress",
+      "title": "Millennium Actress (2001)",
+      "type": "anime",
+      "tier": "exploration",
+      "category": "animation",
+      "topic": "Satoshi Kon and memory on film",
+      "url": "https://www.criterionchannel.com/millennium-actress",
+      "url_verified": true,
+      "description": "Satoshi Kon's film follows a retired actress whose life story blends into the roles she played.",
+      "why_recommended": "A weekend film with bold editing that shows what animation can do.",
+      "what_i_might_get_from_it": "You will see how cuts can fold memory, cinema and Japanese history into one chase.",
+      "action": "watch",
+      "time_required": "2h",
+      "dimensions": [
+        "culture"
+      ],
+      "creator": "Satoshi Kon",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-12-black-pen",
+      "title": "Chromatography: how black is a black pen?",
+      "type": "experience",
+      "tier": "exploration",
+      "category": "home chemistry",
+      "topic": "paper chromatography",
+      "url": "https://edu.rsc.org/outreach/chromatography-how-black-is-a-black-pen/1612.article",
+      "url_verified": true,
+      "description": "Dot a black felt pen on a coffee filter, add a drop of water and watch hidden colours spread out.",
+      "why_recommended": "A tiny hands-on test with things you likely have at home.",
+      "what_i_might_get_from_it": "You will see that black ink is often a mix and how different dyes travel at different speeds.",
+      "action": "try",
+      "time_required": "15m",
+      "dimensions": [
+        "curiosity"
+      ],
+      "creator": "Royal Society of Chemistry",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-12-human-data",
+      "title": "Thinking about High-Quality Human Data",
+      "type": "article",
+      "tier": "established",
+      "category": "data-centric AI",
+      "topic": "human annotation quality",
+      "url": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
+      "url_verified": true,
+      "description": "Lilian Weng surveys how to get good human labels, from rater agreement to methods that find noisy examples.",
+      "why_recommended": "Data quality decides a lot in evaluation and training, and this is a solid map of it.",
+      "what_i_might_get_from_it": "You will know practical ways to check annotators and spot mislabelled data.",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "creator": "Lilian Weng"
+    },
+    {
+      "id": "disc-2026-12-12-decision-models-security",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "type": "article",
+      "tier": "established",
+      "category": "AI agents and safety",
+      "topic": "blocking hijacked tool calls",
+      "url": "https://latent.space/p/decision-models-security/",
+      "url_verified": true,
+      "description": "A test of which decision model best blocks hijacked tool calls by agents without blocking the good ones.",
+      "why_recommended": "A fresh, concrete look at guarding agents that use tools.",
+      "what_i_might_get_from_it": "You will see the trade-off between catching attacks and getting in the way of real work.",
+      "action": "read",
+      "time_required": "15m",
+      "dimensions": [
+        "research"
+      ],
+      "creator": "Latent Space"
+    },
+    {
+      "id": "disc-2026-12-12-fork-guest-memory",
+      "title": "A Host Syscall That Forks Guest Memory Without A Trip To Disk",
+      "type": "podcast",
+      "tier": "established",
+      "category": "AI systems",
+      "topic": "agent sandboxes",
+      "url": "https://podcasters.spotify.com/pod/show/mlops/episodes/A-Host-Syscall-That-Forks-Guest-Memory-Without-A-Trip-To-Disk-e3tntkm",
+      "url_verified": true,
+      "description": "Laurentiu Ciobanu of boxd on rebuilding the low-level stack so sandboxes for agents start and fork very fast.",
+      "why_recommended": "Short systems episode on the machinery that agents run on.",
+      "what_i_might_get_from_it": "You will understand what an agent sandbox is underneath and why forking memory is hard.",
+      "action": "listen",
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "creator": "MLOps.community",
+      "audio_url": "https://anchor.fm/s/174cb1b8/podcast/play/130856022/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438652136-44100-2-69964fb71a17c8.mp3",
+      "duration": "30 min"
+    },
+    {
+      "id": "disc-2026-12-12-disagree-better",
+      "title": "Ways to keep talking and find a way forward amid riven times",
+      "type": "article",
+      "tier": "growth",
+      "category": "people skills",
+      "topic": "disagreeing well",
+      "url": "https://news.harvard.edu/gazette/story/2026/03/ways-to-keep-talking-and-maybe-find-way-forward-amid-riven-times",
+      "url_verified": true,
+      "description": "An excerpt from Julia Minson's How to Disagree Better with small wording changes that keep a hard talk open.",
+      "why_recommended": "Small phrases you can use in the next disagreement.",
+      "what_i_might_get_from_it": "You will be able to hedge, name common ground and restate the other view before replying.",
+      "action": "practise",
+      "time_required": "15m",
+      "dimensions": [
+        "people"
+      ],
+      "creator": "Julia Minson"
+    },
+    {
+      "id": "yt-y1KipwEoRBA",
+      "title": "The Rise and Fall of the Concorde",
+      "type": "video",
+      "tier": "growth",
+      "category": "history of technology",
+      "topic": "supersonic flight",
+      "url": "https://www.youtube.com/watch?v=y1KipwEoRBA",
+      "url_verified": true,
+      "description": "Real Engineering tells the story of the supersonic airliner, from its design to its end.",
+      "why_recommended": "A well-liked engineering history for free time.",
+      "what_i_might_get_from_it": "You will learn what made supersonic passenger flight possible and why it stopped.",
+      "action": "watch",
+      "time_required": "1h",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "creator": "Real Engineering",
+      "duration": "40 min"
+    },
+    {
+      "id": "yt-E3y3MvEebzo",
+      "title": "Snarky Puppy & Metropole Orkest: The Making of SOMNI",
+      "type": "documentary",
+      "tier": "exploration",
+      "category": "music making",
+      "topic": "recording a large ensemble",
+      "url": "https://www.youtube.com/watch?v=E3y3MvEebzo",
+      "url_verified": true,
+      "description": "A short film by Jep Jorba on a band and an orchestra building an album over seven sessions in Utrecht.",
+      "why_recommended": "Viewers respond strongly to it for its size, and it is a nice weekend watch.",
+      "what_i_might_get_from_it": "You will see how 74 musicians shape one sound together in a room.",
+      "action": "watch",
+      "time_required": "30m",
+      "dimensions": [
+        "culture"
+      ],
+      "creator": "GroundUP Music",
+      "duration": "30 min"
+    },
+    {
+      "id": "disc-2026-12-12-ten-year-rate",
+      "title": "The most important number in the economy is acting weird right now",
+      "type": "podcast",
+      "tier": "exploration",
+      "category": "economics",
+      "topic": "the 10-year Treasury rate",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069798/10-year-treasury-interest-rates",
+      "url_verified": true,
+      "description": "Planet Money on the benchmark rate behind long-term borrowing and why it has behaved oddly this year.",
+      "why_recommended": "A short, clear way into something that shapes everyday money.",
+      "what_i_might_get_from_it": "You will understand what the 10-year rate is and why loans follow it.",
+      "action": "listen",
+      "time_required": "30m",
+      "dimensions": [
+        "world"
+      ],
+      "creator": "Planet Money",
+      "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427",
+      "duration": "22 min"
+    }
+  ],
+  "generated_at": "2026-12-12T03:12:10Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos from the candidate files fetched 2026-12-11, the latest available. Reads, film and activity found by web search."
+}

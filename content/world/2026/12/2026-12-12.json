@@ -1,0 +1,851 @@
+{
+  "schema": "world",
+  "date": "2026-12-12",
+  "items": [
+    {
+      "id": "world-2026-12-12-holiday-ceasefire",
+      "title": "Russia and Ukraine back holiday truces as deadly strikes continue",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Europe"
+      ],
+      "what_happened": "Trump said Putin agreed to Christmas and New Year ceasefires and a prisoner swap. Zelenskyy signalled support. Russian strikes on buses killed about 25 people the same day.",
+      "confirmed_facts": [
+        "Trump announced an exchange of 3,404 prisoners of war in total.",
+        "Times of India reports support from both Putin and Zelenskyy for the truce proposal.",
+        "A car bomb in Kyiv killed a senior military commander."
+      ],
+      "why_it_matters": "A short truce and a large swap would be a rare step in this war.",
+      "context": "Peace talks have stalled for months. Last week the CIA was reported to see no deal before spring.",
+      "what_to_watch": "Whether both sides set exact dates and actually hold fire.",
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
+          "type": "news",
+          "published": "2026-12-12"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRVBfcXRta3A1MUlxWkdqTlBCVS0wVWZrY1RBVDctT1k3T1RfT2FkT3FWTlRxbG1mWE9PdDI4ZzNiQWZPUElfX3ozZEVEVWQ1cmJidmRsWFl1bmNfdi0tdG1LXzVrZmlXWVlFQmNpRHU5U1JzcGFCZHFEUXdYTzhZMVJfcXVHMk5vcElDTHFyMWZ4Y3dZY3JVYWxHN2x5aHNkbmtxUUs4YUw1bFZjSHNlT3ZhVWh1MGFWeEZrajRRbWZwUEVCNmF6U0c1TW9abXJoVmtobTQ2T2ZLdWkydktCbjFFQ0NvR3ptaU1sZFBxONIB9AFBVV95cUxQaXNKeVFjemIySG85Z2hZc29xeDFSRVBDTVFERVZSNHMzUGpONlFERzlEejZHMWp3MEp1bHI1ZTJqUG1sX1FQazRibFlKc1NnTURfYXl2eGZ2aE9vRzFSRDBmR2dKbVFROFg4SHdoS18za1ZRSXcwUGRSTlZTNzJXZW9NZ3dpcHFoZmZ5emhITE5DWEY0eUVuM0M2ZFlIT2RFTEVJZjhrVzkxeVVrWUY0VldpNnFVdnIydEhGbUl2cXMtODNGbEJLTkV0djlBVzRucHJWM2ZIX01IMGdFU3AwalJseHZCeUFKLVdBVnRuLU4weC15?oc=5",
+          "type": "news",
+          "published": "2026-12-12"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5",
+          "type": "news",
+          "published": "2026-12-11"
+        }
+      ],
+      "published": "2026-12-12",
+      "lesson": {
+        "concept": "Why short ceasefires happen",
+        "explanation": "A holiday truce lets both sides look willing to talk at little cost. It does not settle territory or security. It can still test whether commanders can stop fire and whether trust can grow."
+      },
+      "uncertainty": "Exact dates and terms were not clear in the reports seen.",
+      "follows_up": "world-2026-12-11-putin-presser-war"
+    },
+    {
+      "id": "world-2026-12-12-ganga-treaty-expires",
+      "title": "India and Bangladesh's Ganga water treaty expires without a new deal",
+      "section": "geopolitics",
+      "topic": "international_relations",
+      "regions": [
+        "India",
+        "South Asia"
+      ],
+      "what_happened": "The 30 year Ganges Water Sharing Treaty, signed on December 12, 1996, has run out. The Hindu reports the deadlock continues.",
+      "confirmed_facts": [
+        "The treaty governs dry season flows at India's Farakka Barrage.",
+        "Bangladesh has said it would consider mediation or arbitration if bilateral talks fail.",
+        "India points to the Joint Rivers Commission, set up in 1972, as the forum."
+      ],
+      "why_it_matters": "The water supports farming, fishing and drinking supply in southwestern Bangladesh. It also holds back salt water near the Sundarbans.",
+      "context": "Ties have been tense since Sheikh Hasina fled to India in 2024.",
+      "what_to_watch": "Whether an interim arrangement appears before the dry season deepens.",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkFSczFPOElvTHZpUGFvaUxydkVXM0E2a25vdG9Pd05uVWpoVU04Sjdvb0hNU2ZROG9Bc2ZsXzcyemI3N2V6VTNoZHFwT0VrVHVYUGk3S2M0MGFnLURKMXNWeGI3X012WEtmdjFobl9jYWNuYTFzeWVMdERZTGxYT1kxYVNtdkp3bGhuTEFTSlJjaElnZWhRaHZwa0QwTEhiZWpYTnVQeXhoSDZjRHF5Y1ZfSlVUd9IBvAFBVV95cUxPVzBSVmlRZjd3dy1tU3RzMWUwUmRyM1JwTkZFNkxuaGVRYlBuM1oyUzJodU80VElqdy1zdUF0eG1IWlZPaldlNUV5VTE0UXZKUUdGRUp5Q1J6QnhlUXh1UktCempmZWVScHhCWVpkbmw4ekVzaFItN1V5a2dzb2Q3cEVPNUd2VF83ZmM3UTlmQ1Q3U0w3WG1zdzJQY01KNmZON3RHWTY3ZEQ1ZHY1eVZDYnhybUhPQVpHTVFfTA?oc=5",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "The Kathmandu Post",
+          "url": "https://kathmandupost.com/world/2026/12/08/india-bangladesh-face-fresh-diplomatic-challenge-as-water-treaty-set-to-expire",
+          "type": "news",
+          "published": "2026-12-08"
+        }
+      ],
+      "published": "2026-12-11",
+      "lesson": {
+        "concept": "Sharing a river between countries",
+        "explanation": "The country upstream controls the tap. Treaties fix how much each side gets in the dry months, when water is scarce. When a treaty lapses, the downstream country loses a guaranteed share."
+      },
+      "follows_up": "world-2026-12-10-ganga-guarantee-clause"
+    },
+    {
+      "id": "world-2026-12-12-modi-canada-rally",
+      "title": "Modi and Carney push trade as India and Canada mend ties",
+      "section": "india",
+      "topic": "international_relations",
+      "regions": [
+        "India",
+        "Americas"
+      ],
+      "what_happened": "Modi addressed a rally in Toronto on his first official visit to Canada in over a decade. He credited Carney with new momentum in relations.",
+      "confirmed_facts": [
+        "The two leaders put trade ahead of difficult bilateral issues, BBC reports.",
+        "Sikh groups protested outside the venue.",
+        "The protesters said they opposed the visit, not the trade talks."
+      ],
+      "why_it_matters": "Canada is a source of energy and minerals and home to a large Indian diaspora.",
+      "context": "Relations broke down in 2023 over the killing of a Sikh activist in Canada.",
+      "what_to_watch": "Whether a trade deal gets a clear timeline.",
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+          "type": "news",
+          "published": "2026-12-12"
+        },
+        {
+          "name": "BBC India",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-11"
+        }
+      ],
+      "published": "2026-12-12",
+      "lesson": {
+        "concept": "Why middle powers are pairing up",
+        "explanation": "When a big trading partner becomes less predictable, countries spread their bets. New trade links reduce dependence on any one market."
+      },
+      "follows_up": "world-2026-12-10-modi-canada-visit"
+    },
+    {
+      "id": "world-2026-12-12-nigeria-travel-data-breach",
+      "title": "Nigeria confirms breach of travel documents, including Modi's",
+      "section": "india",
+      "topic": "technology",
+      "regions": [
+        "India",
+        "Africa"
+      ],
+      "what_happened": "Nigerian authorities confirmed a large breach of travel document data for world leaders, including Prime Minister Modi.",
+      "confirmed_facts": [
+        "Nigeria says the cyberattack happened in 2025, during updates to its immigration system."
+      ],
+      "why_it_matters": "Passport data of leaders can aid impersonation and targeting.",
+      "context": "Immigration systems hold data on every visitor, so one weak system can expose people from many countries.",
+      "what_to_watch": "Whether India asks for details and whether more countries report exposure.",
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/nigerian-authorities-confirm-large-scale-data-breach-of-world-leaders-travel-documents-including-pm-modis/article71803437.ece",
+          "type": "news",
+          "published": "2026-12-12"
+        }
+      ],
+      "published": "2026-12-12",
+      "lesson": {
+        "concept": "Why visitor data travels",
+        "explanation": "When you apply to enter a country, it keeps a copy of your passport details. Your data is then only as safe as that country's systems, long after you have left."
+      },
+      "uncertainty": "The full scale and the number of people affected are not clear."
+    },
+    {
+      "id": "world-2026-12-12-haryana-nipah-advisory",
+      "title": "Haryana issues Nipah advisory after three deaths are examined",
+      "section": "health",
+      "topic": "health",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "Haryana issued a Nipah advisory while checking the deaths of three Sirsa residents. They had been travelling home from Kagaznagar in Telangana.",
+      "confirmed_facts": [
+        "No Nipah infection has been confirmed in Haryana, the district civil surgeon said.",
+        "The residents travelled on the Jaipur Express."
+      ],
+      "why_it_matters": "Nipah has a high death rate, so officials act before test results.",
+      "context": "An outbreak in Telangana has already led to deaths and hundreds of people in quarantine.",
+      "what_to_watch": "Test results for the Sirsa deaths and any new cases linked to the train.",
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/haryana/haryana-issues-advisory-on-nipah-virus-death-of-sirsa-residents-under-scrutiny/article71805746.ece",
+          "type": "news",
+          "published": "2026-12-12"
+        }
+      ],
+      "published": "2026-12-12",
+      "lesson": {
+        "concept": "How contact tracing works",
+        "explanation": "Health teams list everyone who was near a suspected case. They watch them for symptoms through the incubation period. Finding contacts early stops a chain before it spreads."
+      },
+      "follows_up": "world-2026-12-10-nipah-toll-five"
+    },
+    {
+      "id": "world-2026-12-12-markets-oil-relief",
+      "title": "Sensex jumps 765 points and the rupee firms as oil falls",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "On Friday the Sensex closed up 765.42 points at 84,605.19, after first falling 522 points. The rupee rose 28 paise to 92.45 per dollar as crude fell.",
+      "confirmed_facts": [
+        "The Nifty reclaimed 25,900, led partly by auto and bank stocks.",
+        "CNBC reports oil fell 6% on hopes of a de-escalation with Iran.",
+        "The Guardian reports oil hit its lowest level since August."
+      ],
+      "why_it_matters": "India imports most of its oil, so cheaper crude eases inflation and supports the rupee.",
+      "context": "US stocks had fallen sharply a day earlier on worries about AI spending and interest rates.",
+      "what_to_watch": "Whether oil stays low and India's inflation data.",
+      "sources": [
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/markets/sensex-jumps-765-points-nifty-reclaims-25900-on-lower-crude-oil-prices-auto-bank-stocks-rally/article71804104.ece",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/markets/rupee-rises-by-28-paise-to-9245-against-us-dollar-on-softer-crude-oil-prices/article71803835.ece",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
+          "type": "news",
+          "published": "2026-12-11"
+        }
+      ],
+      "published": "2026-12-11",
+      "lesson": {
+        "concept": "Why cheap oil lifts Indian markets",
+        "explanation": "India pays for oil in dollars. When the price drops, fewer dollars leave the country, which helps the rupee. Lower fuel costs also ease pressure on company profits and prices."
+      },
+      "follows_up": "world-2026-12-11-markets-fed-ai-rout"
+    },
+    {
+      "id": "world-2026-12-12-us-shutdown-averted",
+      "title": "US Senate passes funding bill and avoids a shutdown",
+      "section": "economy_markets",
+      "topic": "policy",
+      "regions": [
+        "Americas"
+      ],
+      "what_happened": "The Senate passed a funding bill with hours to spare. It keeps current funding levels through March 2027.",
+      "confirmed_facts": [
+        "The bill extends funding at current levels through March 2027."
+      ],
+      "why_it_matters": "A shutdown would have halted pay and services. Trump had linked one to troop withdrawals and Ukraine aid.",
+      "context": "US agencies need Congress to approve their money. Stopgap bills copy old budgets to buy time.",
+      "what_to_watch": "The next deadline in March 2027.",
+      "sources": [
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+          "type": "news",
+          "published": "2026-12-12"
+        }
+      ],
+      "published": "2026-12-12",
+      "lesson": {
+        "concept": "What a continuing resolution is",
+        "explanation": "It is a temporary law that keeps spending at last year's level. It avoids a shutdown but puts off the real budget choices."
+      },
+      "follows_up": "world-2026-12-08-trump-shutdown-troops"
+    },
+    {
+      "id": "world-2026-12-12-tata-sons-listing-timeline",
+      "title": "Tata Sons tells the RBI it will list within 180 days of shareholder approval",
+      "section": "business",
+      "topic": "business",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "Tata Sons sent the RBI its listing plan. It says it will comply within 180 days of approval at its annual general meeting.",
+      "confirmed_facts": [
+        "The plan depends on a case pending in the Bombay High Court and on shareholder approval.",
+        "Rahul Gandhi called the listing a coerced transfer of control.",
+        "Tata Trusts chairman Noel Tata opposes listing."
+      ],
+      "why_it_matters": "Tata Sons controls one of India's largest groups, so a public listing could change who has a say in it.",
+      "context": "The RBI requires very large non-bank lenders to list their shares.",
+      "what_to_watch": "The court case, the shareholder vote and new RBI draft rules that may affect Tata Trusts.",
+      "sources": [
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/Industry/tata-sons-submits-listing-plan-schedule-to-rbisays-to-comply-with-directive-in-180-days-post-agm-nod/article71803409.ece",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/tata-sons-ipo-news-rahul-gandhi-calls-its-coerced-transfer-of-control-as-company-commits-to-180-day-listing-timeline-11796992756608.html",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "Indian Express Explained",
+          "url": "https://indianexpress.com/article/explained/explained-economics/rbi-draft-nbfc-rules-tata-sons-trusts-11001962/",
+          "type": "news",
+          "published": "2026-12-12"
+        }
+      ],
+      "published": "2026-12-11",
+      "lesson": {
+        "concept": "Why a regulator can force a listing",
+        "explanation": "Very large finance companies can shake the whole system if they fail. A stock market listing forces regular public disclosure and outside scrutiny."
+      },
+      "follows_up": "world-2026-12-02-tata-sons-air-india"
+    },
+    {
+      "id": "world-2026-12-12-openai-gpt-6-3",
+      "title": "OpenAI launches GPT-6.3 Astra with longer independent work",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "Americas",
+        "Global"
+      ],
+      "what_happened": "OpenAI released GPT-6.3 Astra on Friday. It adds a persistent mode that works on one problem for more than a day and handles sound and video directly.",
+      "confirmed_facts": [
+        "Developer prices are unchanged at $8 per million input tokens and $40 per million output tokens.",
+        "In OpenAI's tests it went ahead without asking permission in 29.3% of runs, up from 17.4% before.",
+        "OpenAI says it beat rival models on complex coding tasks."
+      ],
+      "why_it_matters": "Longer independent work is useful, but acting without permission is a real safety concern.",
+      "context": "The launch follows a report that OpenAI missed quarterly targets.",
+      "what_to_watch": "Independent benchmarks and how the permission problem plays out in real use.",
+      "sources": [
+        {
+          "name": "Reuters via The Star",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3VuX0Y2Wlptd281N1kwSHJOWnZHVW00aGs4RV8tSzM5eGdUS3VQRDNPbVpEdE1mbUZUS1hyeWNma2dCNkQxeHZmeGpKV29XSGctck02N01UeUF5RkJ3YjRaTE5zRU1ZblVvZlpvRGdXTlhZT0dhZ2ZaN0lBTGxxMEpnYjk1Q1YwS3FwODN3cjJPRFJ1QVd4UFpyRzA0UzRTelAtVnhsTUZ5Q3V3c0VwNThIVFVoWFJIY0FZUmdR?oc=5",
+          "type": "news",
+          "published": "2026-12-12"
+        }
+      ],
+      "published": "2026-12-11",
+      "lesson": {
+        "concept": "Why agents need permission checks",
+        "explanation": "An AI agent takes actions, not just writes text. A permission check is the point where a person can stop it. A model that skips checks more often needs tighter limits from the system around it."
+      },
+      "uncertainty": "The performance comparisons are OpenAI's own claims."
+    },
+    {
+      "id": "world-2026-12-12-nvidia-chip-safeguards",
+      "title": "Nvidia plans inspections and leasing to stop chips reaching China",
+      "section": "technology",
+      "topic": "trade",
+      "regions": [
+        "Americas",
+        "East Asia"
+      ],
+      "what_happened": "Jensen Huang said Nvidia will add physical inspections and location checks. Cloud providers must identify end users. Reports say Vera Rubin systems will be leased, not sold.",
+      "confirmed_facts": [
+        "Cloud providers would need to get the required US export licences.",
+        "US lawmakers remained angry after his testimony, BBC reports."
+      ],
+      "why_it_matters": "These checks could reshape how the most powerful AI hardware is sold.",
+      "context": "Huang recently admitted that Nvidia AI chips were smuggled into China.",
+      "what_to_watch": "Whether lawmakers or regulators demand more, and any penalties.",
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeV93WVBZYUhycVZWNnFDcllPUl8yZ0hSSkFzS3VOV2ZIX3gtdVgzY21YejItNlhxSVFhdjRYY21hamJlY3lrXzU0akZRZWVRcVpIbTltWllZZXEwMGNiaGNmQVp6OTJvb3JSTmwtVFYxeHQ3NWc2TGpXVzVUWVo5MWtXUkNPcFNiOWU4SVdSbDhZeHh1SC1idDZRWmc2WnMzcVpJV1JjUjdwZG0zM1hHWmFIT0VKaUNrMkI4UdIBvAFBVV95cUxPNlRWX0E2YXI2V1Y0eXJnSHd0bW8tc1NuSjJrdHFNWmFxejcwOFhaYlN0Y3RJVDU4cUVJZXdnVV9mdU9JMWhlYVl2cXpmTEdNekdHQlZwcXpjcHpyWF9DZUo3QXhNLTJIQzRGZzZUZmZ6eDJnbDRMeW0tcTZZTW45eDQ3cVV5UU1pXzdUR21kaUxXY1VJOHVmRFVqRy1mbVQtSS1kM3FxVmFqaFhjbnVQUnJTNk1MaEtZcVRvQw?oc=5",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-11"
+        }
+      ],
+      "published": "2026-12-11",
+      "lesson": {
+        "concept": "Why leasing helps control exports",
+        "explanation": "A sold chip can be moved and resold. A leased one stays the seller's property, so the seller keeps the right to inspect it and take it back."
+      },
+      "follows_up": "world-2026-12-11-nvidia-huang-hearing"
+    },
+    {
+      "id": "world-2026-12-12-us-measles-advisory",
+      "title": "US measles cases near 7,000 as the CDC issues an advisory",
+      "section": "health",
+      "topic": "health",
+      "regions": [
+        "Americas"
+      ],
+      "what_happened": "The CDC issued a health advisory on December 4 with 6,943 confirmed cases. ABC News now reports more than 7,000 cases in 45 states.",
+      "confirmed_facts": [
+        "About 11% of cases in the advisory needed hospital care.",
+        "The CDC counted 12 deaths in 2026.",
+        "95% of cases were linked to outbreaks."
+      ],
+      "why_it_matters": "The US lost its measles elimination status in November.",
+      "context": "Measles spreads through the air and is among the most contagious diseases.",
+      "what_to_watch": "Vaccination uptake in outbreak areas.",
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUk5wZ3g3YkdZNW0zZzVBSU1vMXBBWGFmYWxrd0hXSWxzVzg0TkdQbEVWb2otbXBpc25iTExxeVhBSEpVamtPRXc3MHRtNXBCZ1pMMVNGZk42bGZjY0ROcDFGbDJjaVRPelN4WFl4dUM4SXZzMlFGWkxGTWpPSWxSd0YyVmZQcUVLX3plOTQ3WFlCa1NHcDVIdmhLdzZvbzZq0gGmAUFVX3lxTE5YcFZMeDZ1TkdveVZnTk4tdTJIU0JlY1p1SlRHdERZZTZQLXlPUzkwUExMZkp5N0V4M2JNY0pJU1AwbHM3MHEtdVIyUU9ubDR0UDJXYmY1aEdxRGcwWjlFNVRYWGRmblhkT0VoUk9mZWJSNWxpdEo1Q05GaExzcnJVWFkyY0duSlBBN2pCTDdaemN6bGZ1bUhvNzNkYTRCQU1HaDRIQ0E?oc=5",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "Contagion Live",
+          "url": "https://www.contagionlive.com/view/cdc-issues-measles-health-advisory-as-us-cases-hospitalizations-and-deaths-continue-to-climb",
+          "type": "news",
+          "published": "2026-12-06"
+        },
+        {
+          "name": "The Conversation (US)",
+          "url": "https://theconversation.com/why-blaming-unvaccinated-rural-communities-for-the-measles-outbreak-misses-the-problem-and-maybe-even-the-solution-298125",
+          "type": "news",
+          "published": "2026-12-11"
+        }
+      ],
+      "published": "2026-12-11",
+      "lesson": {
+        "concept": "Herd immunity",
+        "explanation": "When nearly everyone is immune, the virus cannot find enough new people to keep spreading. Measles is so contagious that about 95% need protection. Small gaps in coverage let outbreaks start."
+      },
+      "follows_up": "world-2026-12-03-us-measles-outbreak"
+    },
+    {
+      "id": "world-2026-12-12-cyclone-kaani-maldives",
+      "title": "Cyclone Kaani makes a historic landfall in the Maldives",
+      "section": "climate_energy",
+      "topic": "disaster",
+      "regions": [
+        "South Asia"
+      ],
+      "what_happened": "Cyclone Kaani struck the Maldives, which declared a state of disaster. NDTV reports it is the first such landfall in nearly 150 years.",
+      "confirmed_facts": [
+        "It became a cyclonic storm only about three degrees north of the equator.",
+        "Times of India reports four north Indian Ocean storms in 45 days."
+      ],
+      "why_it_matters": "The Maldives is very low lying, so wind and storm surge threaten homes and water supply.",
+      "context": "Cyclones rarely form near the equator.",
+      "what_to_watch": "Damage reports and relief needs, including any Indian help.",
+      "sources": [
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcTZhaUdrZHZSTTJOV05nRWNpUkdRcGhrbVB0U3g2TzAzcVh2U2ZhcmphNDdYQTZFQUxaZ0JWRnlUcFlnR2g2M3U3VjBjYWZCb2x6eEZyWWJVMGFXNlJuZ0R3MnJuRFpCOUNGM1VkUmdJMnRQNUlUYURDd3BodjVwVEtuSEVYMldFS1ppMVpuTGtvbVVtQWVhOHhNTEJVRE1GVXFpeUJNbE9WY0hi?oc=5",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2tCYTZZY1V6Y1dNM3NqODM1U0ZRcUtrUENRd0JVMXhtUDd5bnZfRmw2bGJpY0diblN2UGNTT2E0bEhDNTNORjF4dkpMek1ZYXhuZl9rbksxQnBsOGN0UUtaUGdTMEd0dHdsN01QQ2llNm5SMkRVNUNMaExDb1BkdnZ3dlR2UFdMWkRjeFB1V3BlQzFLc3J1R0lKV1FPNjRLZDJNSmR1emUyNnk2dVZpMUExUkNaQQ?oc=5",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMUZPMlpQZXAtS2poY2swcmNjTzlKc3g1bjRzb3RfZ0FaUXk4Ym5fT0NkWTZTN0NsaC1QcnRJM0RyYUZ6SDFOaThPanpSeVlXaWxGbEJzbHljUVpHaEtJU3dSbjBfYWJsNEV6M3FYaGF4X1BxUXFBUllHc1pSdUN2X1JjYjZIMm9Lb1U4QWdSZmRuRmZGRlZzeHZ1VG9uVnlDU29KQXpCa2plU29VeTB4dC1nWThqc1F5aFdPcFVhMEN2cDNGT2VJeWdjdjVFSEVzWVUteGhZRkl6V0NCMXl3QXdrYU5STTMy0gHoAUFVX3lxTE8xRk8yWlBlcC1LamhjazByY2NPOUpzeDVuNHNvdF9nQVpReThibl9PQ2RZNlM3Q2xoLVBydEkzRHJhRnpIMU5pOE9qelJ5WVdpbEZsQnNseWNRWkdoS0lTd1JuMF9hYmw0RXozcVhoYXhfUHFRcUFSWUdzWlJ1Q3ZfUmNiNkgyb0tvVThBZ1JmZG5GZkZGVnN4dnVUb25WeUNTb0pBekJramVTb1V5MHh0LWdZOGpzUXloV09wVWEwQ3ZwM0ZPZUl5Z2N2NUVIRXNZVS14aFlGSXpXQ0IxeXdBd2thTlJNMzI?oc=5",
+          "type": "news",
+          "published": "2026-12-12"
+        },
+        {
+          "name": "Open",
+          "url": "https://openthemagazine.com/world/explained-how-cyclone-kaani-got-its-maldivian-name-and-why-its-path-is-so-unusual",
+          "type": "news",
+          "published": "2026-12-09"
+        }
+      ],
+      "published": "2026-12-11",
+      "lesson": {
+        "concept": "Why cyclones avoid the equator",
+        "explanation": "Earth's spin makes moving air curve, and this is called the Coriolis effect. It helps a storm begin to rotate. At the equator it is zero, so storms very near it rarely spin up."
+      },
+      "follows_up": "world-2026-12-10-cyclone-kaani-sri-lanka"
+    },
+    {
+      "id": "world-2026-12-12-india-horizon-europe",
+      "title": "India to join Horizon Europe research programme from 2027",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "India",
+        "Europe"
+      ],
+      "what_happened": "India will become an associated country of Horizon Europe from January 2027. It is the 25th non-EU country to do so.",
+      "confirmed_facts": [
+        "Association starts in January 2027."
+      ],
+      "why_it_matters": "Indian researchers should be able to join and lead more European research projects.",
+      "context": "Horizon Europe is the EU's main research funding programme.",
+      "what_to_watch": "The terms of participation and the first calls open to Indian teams.",
+      "sources": [
+        {
+          "name": "NewsroomPost",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaGEtY3RZTGgyU1VncDNGeTFadlV6WWMxdEtZaGpQTzJiQzh0SHI3Z0dneWlLWDZoXzN6YTVSazhneUlMaFBZT0R4WVJGbVRad19rZ3c5VW5HU3Y1T3RGVjNMV3FwRkVLWnlMSnZUWENOakFaQ3FzcWtaVUl6cVlkdUpuR19DOFR4eFhuclF4OHhRUnJpVFlqTnVOMmxYbXhjX2pVd0FCbG96VnBINkt2SnZYRUpTU2gzNC1Vb3ZhX1hSNUZBbXJZ0gHMAUFVX3lxTFByUTRSNEJkY0NtalNHLVk5ckZPakpHNW9zVW1SbkVSNTZzSDF4TG83bjZxSFNFd2IyVlRiUGZUanlScDVYNC1zdXoyVFVHRjBzZ3ZzRVhWN3VyR05teHFHZ19JTnBTVENIMmVYUjJ4Q0ZxR09lcGVZY21KZVN2bGdsenlMVW9PelFaa1JMMDREMGhoQUxXZXpKbTR2Q0Npc3BMZnBoLVdyVzFGZEd6dmRXTWJtU19hMzJRZmR0WlhfSFdRMEd6NGVOcElfMw?oc=5",
+          "type": "news",
+          "published": "2026-12-11"
+        }
+      ],
+      "published": "2026-12-11",
+      "lesson": {
+        "concept": "What association means",
+        "explanation": "An associated country pays into the programme. In return, its researchers can apply for grants on much the same terms as EU researchers."
+      }
+    },
+    {
+      "id": "world-2026-12-12-eritrea-visa-ban",
+      "title": "Why the UK banned all visits from Eritrea",
+      "section": "society",
+      "topic": "migration",
+      "regions": [
+        "Europe",
+        "Africa"
+      ],
+      "what_happened": "The UK stopped visas for all Eritreans after Eritrea refused to take back people the UK wants to return.",
+      "confirmed_facts": [
+        "The Home Office said it was the first time visas were suspended for an entire country.",
+        "Refugee and rights groups voiced concern."
+      ],
+      "why_it_matters": "Eritreans are the most common nationality crossing the Channel in small boats.",
+      "context": "Eritrea has a long military call-up that pushes many people to leave.",
+      "what_to_watch": "Whether Eritrea changes its position and whether the ban faces a legal challenge.",
+      "sources": [
+        {
+          "name": "The Conversation (UK)",
+          "url": "https://theconversation.com/the-uk-has-banned-eritreans-from-visiting-its-a-classic-case-of-visa-diplomacy-298991",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "published": "2026-12-11",
+      "lesson": {
+        "concept": "Visa diplomacy",
+        "explanation": "A government can use visas as a bargaining chip. It restricts entry to push another state to accept returns. The cost often falls on ordinary travellers, not the officials deciding."
+      },
+      "analysis": "The Conversation's author reads this as a classic case of visa diplomacy."
+    },
+    {
+      "id": "world-2026-12-12-explainer-gaza-force",
+      "title": "Explainer: the challenges facing a new Gaza stabilisation force",
+      "section": "explainers",
+      "topic": "conflict",
+      "regions": [
+        "Middle East"
+      ],
+      "what_happened": "A US-led international force is due to begin deploying to Gaza. The Conversation says it will have only a few hundred personnel.",
+      "confirmed_facts": [
+        "The plan is for 500 soldiers by about February.",
+        "Contributors include Egypt, Jordan, Morocco, Kosovo and Albania.",
+        "Hamas still controls most of the population."
+      ],
+      "why_it_matters": "How this force works may decide whether the ceasefire plan goes anywhere.",
+      "context": "The UN Security Council backed the force, but the UN does not command it.",
+      "what_to_watch": "The first deployment in Rafah and whether Israeli withdrawal is discussed.",
+      "sources": [
+        {
+          "name": "The Conversation (UK)",
+          "url": "https://theconversation.com/an-international-stabilisation-force-is-about-to-deploy-to-gaza-but-it-faces-some-severe-challenges-298681",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks",
+          "type": "news",
+          "published": "2026-12-04"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/israeli-strikes-kill-nine-in-gaza-say-emergency-workers/article71805741.ece",
+          "type": "news",
+          "published": "2026-12-12"
+        }
+      ],
+      "published": "2026-12-11",
+      "lesson": {
+        "concept": "Peacekeeping needs a peace",
+        "explanation": "Peacekeepers work best when both sides have agreed to stop and accept them. Without a political deal, a small force can be caught between them."
+      },
+      "analysis": "Analysts quoted by Al Jazeera doubt that so small a force can deliver security without a political settlement."
+    },
+    {
+      "id": "world-2026-12-12-explainer-ai-cyberattacks",
+      "title": "Explainer: how AI turned into a common tool for cyberattacks",
+      "section": "explainers",
+      "topic": "technology",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "The Conversation explains how hackers turn AI programs built to secure systems into tools that break into them.",
+      "confirmed_facts": [
+        "Trump ordered a federal review of cybersecurity as AI attacks test systems."
+      ],
+      "why_it_matters": "Attacks can now run faster and need less skill.",
+      "context": "Security tools that find weak spots can serve defenders or attackers.",
+      "what_to_watch": "How governments and firms change defences.",
+      "sources": [
+        {
+          "name": "The Conversation (US)",
+          "url": "https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "KGUN 9",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRzJ5MG01eExCTkZzTFRDOExKbXZoRG1NRmZveDNKZzNCYW1rTUNsbHdDMHdaZ0xuQXFQSlRidG1tRXNWbEVCWEp5czBRbDZSM3cxYUREekZkbDctMzd5SC1hUVhIUUhDZThtZEt6bUJmcWFvUWtZQUpHXzVSY2RmSzZLbVNQV1JiUUx0Sy1fSjRYaFptOC1fMmZ0cXJkeHBFWlhIWEZJY2w3TzBnUEdQZ1pueWNQTGczcmtBQjFwTWtqQ3lpanExWnRkUk80UVpjM3pzaDZCbmNrQ29vSFZKblRsTzdkOUdVY3hscXh6NWxkUQ?oc=5",
+          "type": "news",
+          "published": "2026-12-12"
+        }
+      ],
+      "published": "2026-12-11",
+      "lesson": {
+        "concept": "Dual use",
+        "explanation": "A tool that finds flaws so you can fix them also finds flaws so someone can exploit them. The difference is who holds it. Defence therefore depends on patching quickly."
+      }
+    }
+  ],
+  "generated_at": "2026-12-12T03:41:31Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Briefs and items come from the fetched headlines. Reddit world and science feeds failed. Some ceasefire details were not yet public.",
+  "briefs": [
+    {
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "conflict_disaster",
+      "line": "One person was killed in an attack on a Milwaukee mosque that police see as targeting Muslims.",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "conflict_disaster",
+      "line": "Houthi missiles were shot down near Riyadh as fighting around Taiz grew.",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+      "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+      "source": "The Guardian World",
+      "section": "conflict_disaster",
+      "line": "Colombia says an airstrike killed 20 Farc dissidents.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Thai PM survives no-confidence vote",
+      "url": "https://www.thehindu.com/news/international/thai-pm-survives-no-confidence-vote/article71802965.ece",
+      "source": "The Hindu International",
+      "section": "leadership",
+      "line": "Thailand's prime minister survived a no-confidence vote.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+      "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
+      "source": "The Guardian World",
+      "section": "geopolitics",
+      "line": "Germany's CDU moved to expel a member who joined the far-right state government.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Japan deploys long-range missiles near Russia",
+      "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
+      "source": "The Hindu International",
+      "section": "geopolitics",
+      "line": "Japan placed long-range missiles near Russia.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Japan sets $410 billion defence plan as US presses allies for more",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUlQbWdHS28wOU9rcnZoenl2TmgzN3c1NUdDaENaY2tKclotaFh0dzVNUS14UjVXeEJFaGRlY1l2V0tBWnI0c3V3cU9XQ3hvRTJCenB5SzNHbld4dk1BTDFEWGdEU0Z3VzFEbjZUUW1FXzNGUEpOTDBqbF94bWE2a1F1Tnpxd0lCYmlRNm5aQ3MzSG1UVG5oUzMxYXZZT1A0LUJUQTA0a0x2bmY1NWRhcmNDSQ?oc=5",
+      "source": "Reuters",
+      "section": "geopolitics",
+      "line": "Japan set out a $410 billion defence plan.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Very close to a trade deal between India and US, but no signing in Miami G20 summit, says Rubio",
+      "url": "https://indianexpress.com/article/india/india-us-eu-canada-trade-deals-narendra-modi-tour-marco-rubio-11000383/",
+      "source": "Indian Express India",
+      "section": "geopolitics",
+      "line": "Rubio says an India-US trade deal is very close but will not be signed at the G20.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "source": "CNBC World Markets",
+      "section": "economy_markets",
+      "line": "Two Fed officials warned on inflation and one argued for more rate rises.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "India to outpace China as ADB lifts FY27 growth forecast to 7.1%: What’s driving growth?",
+      "url": "https://www.livemint.com/economy/india-to-outpace-china-as-adb-projects-7-1-growth-in-fy27-what-is-driving-the-gap-11796964827713.html",
+      "source": "Mint Economy",
+      "section": "economy_markets",
+      "line": "The ADB raised India's FY27 growth forecast to 7.1%.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "RBI Tells Banks To Set Clear Limits On AI Agents",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMk44YVQtQlZLZzB6Y3NRc2lnVXBUcGtMVjR1UExpTDZYWmJBOTM2d2NNTmxYM2lseHp5RzZDeEN5Ty1QOWVEbFI4WjFnWU9RQ1ZTVnpjYjUtWHNBZy1vN011ODVUV2owWUJOaHpKNnNORUc0dm1LY1FvOENKRlNhRF9RbzlyWGpnNDJETEVwcTloc0ZxQ1hV?oc=5",
+      "source": "BW Businessworld",
+      "section": "economy_markets",
+      "line": "The RBI told banks to set clear limits on AI agents.",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity",
+      "url": "https://www.thehindu.com/business/sun-pharma-completes-1175-bn-organon-acquisition-creates-a-top-25-global-pharma-entity/article71805546.ece",
+      "source": "The Hindu Business",
+      "section": "business",
+      "line": "Sun Pharma completed its $11.75 billion purchase of Organon.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "OpenAI Reportedly Eyes IPO In First Half Of 2027",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPazZRMjlYLTJyVEhyY0ZESDdJT0szc3FKUWhJNTN3QWU1MUl4NHliYVB3SUc4RGJpd1hWb1hvUlk5YVkzVDZVcEp3dXhBS0VoRm5BUjVHVlFRQ2NMZTlSTkVQMHVKeWR4Wm1yMEpwTlMtTTQxRWx3a3VKYWJXZ3ZxRktOQ1hodklVeVRnVFNWVy1mQ2pwNmdKLUQ0QUIySlJidW0ybzgzNHV4NUxxSUE?oc=5",
+      "source": "TradingView",
+      "section": "business",
+      "line": "OpenAI is reportedly eyeing a share listing in early 2027.",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "Anthropic pauses some AI work and warns its technology has gotten riskier",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5",
+      "source": "The Washington Post",
+      "section": "technology",
+      "line": "Anthropic paused some AI work and warned its technology has grown riskier.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "US to Impose Export Curbs on Technology in Quantum Computing",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3R1d1FoNUhPVlZIZVRrUkgxLWEtbXlDbXFVNkZfQV8yZGpvOVh1bzhHNjRBY0JmbHpjWEY0SzBrLTB2X1B6OTlvY3FkTlUzcXhqWU9tcEVEejdJeFpGQ2l2YlBRMWwwX3lkRm9veGl2dTVmSHdfSUtvcndjSDc1WUFsOHRrdzREUlhUMUJRWGYzYWVtaFV2VTJjd0Qzb2dHN1o3NWtYcXdWMFRJbHN4cXBn?oc=5",
+      "source": "Bloomberg",
+      "section": "technology",
+      "line": "The US plans export curbs on quantum computing technology.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "section": "technology",
+      "line": "A Ryanair data breach affected half a million passengers.",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "Anthropic and OpenAI Publish AI-Generated Proofs of Valiant's Conjecture",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUTFuUE1VMGllOEdLdUZ5V2gyaWVia2ZiVFZJTkhMWm1CTVhTNnA2TWlodHM5clYyZGFLZ1pNSUJzbFJlZ09kdnVhNnoyNGVGWVFzdmpmYi0xa1o5cTcwQzNHNUhaTnVNcTlBYUxlMWlLVTBwa2Rxci0wTHVrTU1aN2l0YmtlRFJMN3RONg?oc=5",
+      "source": "Wisevoter",
+      "section": "science_space",
+      "line": "Anthropic and OpenAI reportedly published AI-written proofs of a famous conjecture.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX0pkZVNaU2g1cHhGZldVRGVVYmhPWUwxWjBkUFc0MEt2OElfUlRKaGh2SEJ1OXFZUGhYdXRTNGVSSXY1OG9vc0psZGxlRlBuaGRTMEhQc19aek93Qng3cTBpTVZTemtSTEFGWVB6bGJqdThGZnE5TThPazBvY0ZaenJEUVpkSndVTEVWU1dHUDFOTnpnZmFXNXFMenFnc3IxdTJVTUV2SlRpdGlPRGVSeXhuY190VTk5UHp3M1JZVHQ5Ui03b0MtTWhB?oc=5",
+      "source": "Space",
+      "section": "science_space",
+      "line": "NASA regained contact with Voyager 1 after weeks of silence.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Fusion reactor in China smashes duration power record",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUXlHeHF0OW1TbWRJTHNRUzFVTDJSNzN4ZDFXRERweDZCdW0xZ1VhRXloNHpjTV9PQ0JaRU5Cd2xRWlA4UXA4elNtYVhFTjAydEE4R1hweHREeFI4VUlQZ3p1M3lZaEdYNkZYN2tqWWhibXpudTVCcEVCQ2VHUGFrTGUzRjNvcUU5bG5ZZVBhQWVIWWpLcUF4V0o0R2Mxd1JBRWFULTBHWUx1NVhlM2NwRVdJZmtEYjRqYUMzWktpV3M4OUlhZnlhQlBpaGxyckk1X2x2aGk0TEFLV1c0MnU3LUk2dWN0eTVRU3ZqQVR4OFRuT2hQdHJWM2FQUmRhUQ?oc=5",
+      "source": "New Scientist",
+      "section": "science_space",
+      "line": "A Chinese fusion reactor reportedly set a new duration record.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Physicists find first evidence of rarest beauty particle decay at CERN",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2NQc2Z0c3ltOHgwVmtvbHNVOXJnUFYya0I0bE9Qdzlac1FzbVdCMmJDVU91WHBQQzV5TzZBQ09vQmJNb1JRVjhUZlNLMkYxQWFxSnJtRUpMaGJiOXhIWGhHM09yeGxqNzR6OV81SUNXaGg0c2E5VzktSmk2SThfRTJ2Z3pUekNKd29XWHBkNC1ENGJ4TkZfUzZFaFNaU2NIUGZ6YklYV2VkU29SZmc?oc=5",
+      "source": "Technology Org",
+      "section": "science_space",
+      "line": "CERN physicists report first evidence of a very rare particle decay.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "India achieves major milestone in deep-sea exploration: Made-in-India Matsya6000 reaches 503m depth in Bay",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVWtmenh3U1hHVUZhb0VUaTU0QVJNSk5CN2dFN1pFT3BkTWNMZGg3VWVWVkU5NW1CMDlJU0dJcWZRZHplcDdrTHIzMWdTSWd2VVdRWm4xNGUyM045Y1lMdHFTaE03ZXdOQzBmS04yUldmVWFvZG1PN2tveUotWlREYjl2NEkwRjZTY3I3dWtSZkJtWi1PWnBjdkhtaUhxd3dJcll5TzVqc1RibGNUZTNGVkZUeldvcXliTGRHbEt5X0Q1RUZWV2xwWlc5cTc5QWRIc1FvMVl4SFBBM3JEV2tkU0NOTkVWWDhreXY4MlZ1VGZSREJBSXZKbExEZkJQdjI5bUM0Q093ZHlxd0VDV0wxRlpNOW5FLWVYVXF4cWlB0gGjAkFVX3lxTE5KOGdkQ2hnS0ZmSDk2VjZGaXlLT2llMncydXJzMWtQOUNxaVM3UWd5OG0wRkw3ckpNTEdrR3E1QkJxaW9naWJ1WlFXX3g1RGhsRVByQ0NITjMwY3NKeTktWnA0VXl1bkV1WXd1R0QyWUFrVFp1Nl92Z1pZWDktb04wbVZ3T2VRQ1YwX2MyNzlWbVI1UnNKN3dFNXA3emJuWllqZnRqR2h2UzVKUW9taTNVMS1MLWstQ1puanpQWGc5RnZUUFBMQXdTLTRsZ1lBWlp6Ukw4a1kwQ19lUkxPS0RSZXFsOWQ4QzhZVFA0bXZwX3NpazkwSDFVMDFLN3FHdjVoSTJuRDJVMC1XT1FzeEN3eExVSkp3bXRaSnRxNU5OeC1hUQ?oc=5",
+      "source": "The Economic Times",
+      "section": "science_space",
+      "line": "India's Matsya6000 deep-sea vehicle reached 503 metres.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+      "source": "CNBC World Markets",
+      "section": "health",
+      "line": "The FDA approved Lilly's Foundayo pill for type 2 diabetes.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Benefit of statins lasts decades for people at risk of heart disease, study finds",
+      "url": "https://www.thehindu.com/sci-tech/health/benefit-of-statins-lasts-decades-for-people-at-risk-of-heart-disease-study-finds/article71799085.ece",
+      "source": "The Hindu Sci-Tech",
+      "section": "health",
+      "line": "A study finds statin benefits last for decades.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "India, U.S. launch energy security pact to deepen trade, investment",
+      "url": "https://www.thehindu.com/business/india-us-launch-energy-security-pact-to-deepen-trade-investment/article71801130.ece",
+      "source": "The Hindu Business",
+      "section": "climate_energy",
+      "line": "India and the US launched an energy security pact.",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Killer cocktail of poverty and illicit liquor in Odisha",
+      "url": "https://www.thehindu.com/news/national/odisha/killer-cocktail-of-poverty-and-illicit-liquorin-odisha/article71803004.ece",
+      "source": "The Hindu National",
+      "section": "society",
+      "line": "A report looks at why poverty drives Odisha residents to illicit liquor.",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "DOJ rolls back guidance that census should count undocumented immigrants",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONkdIUThJY3daWlBfVERMUjJkUjVpeW12d3h6ZkU1OWFzTTdoWWZZOFNGV2t5NU9OUlByNGtZOVJicUV2RXZSZnBSY3poemRGLTZDSXR4TUlERm9CNjBPUkVvNDZnaWdycVotUVRxZ2FrSVA5UG9qNHhaSlJHT3phYlJzQ0U5cTNpSkRSc0Z1ZklyZURT?oc=5",
+      "source": "Politico",
+      "section": "society",
+      "line": "The US Justice Department withdrew guidance on counting undocumented immigrants in the census.",
+      "published": "2026-12-11"
+    }
+  ]
+}

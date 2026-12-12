@@ -11,3 +11,10 @@
 {"t": "2026-12-12T01:23:08+00:00", "run": "weekly", "read": "history rebuild", "chars": 95}
 {"t": "2026-12-12T01:23:21+00:00", "run": "weekly", "read": "history rebuild", "chars": 95}
 {"t": "2026-12-12T01:23:34+00:00", "run": "weekly", "event": "end"}
+{"t": "2026-12-12T02:44:43+00:00", "run": "daily", "event": "start"}
+{"t": "2026-12-12T02:44:43+00:00", "run": "daily", "read": "runbook and prompts", "chars": 78475}
+{"t": "2026-12-12T02:54:13+00:00", "run": "daily", "read": "status --date 2026-12-12", "chars": 320}
+{"t": "2026-12-12T03:10:05+00:00", "run": "daily", "read": "papers stage1 batches (Haiku)", "chars": 1453451}
+{"t": "2026-12-12T03:10:05+00:00", "run": "daily", "read": "papers stage1 --date", "chars": 3911}
+{"t": "2026-12-12T03:29:39+00:00", "run": "daily", "read": "papers merge --date", "chars": 3539}
+{"t": "2026-12-12T03:44:34+00:00", "run": "daily", "event": "end"}

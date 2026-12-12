@@ -1,0 +1,13 @@
+{"t": "2026-12-12T01:16:45+00:00", "run": "weekly", "event": "start"}
+{"t": "2026-12-12T01:16:45+00:00", "run": "weekly", "read": "runbook and prompts", "chars": 108887}
+{"t": "2026-12-12T01:16:47+00:00", "run": "weekly", "read": "polls list --open", "chars": 528}
+{"t": "2026-12-12T01:16:52+00:00", "run": "weekly", "read": "polls close --kind", "chars": 476}
+{"t": "2026-12-12T01:16:55+00:00", "run": "weekly", "read": "context weekly --period", "chars": 46119}
+{"t": "2026-12-12T01:17:12+00:00", "run": "weekly", "read": "candidates arxiv --trending-week", "chars": 9369}
+{"t": "2026-12-12T01:17:13+00:00", "run": "weekly", "read": "candidates arxiv --trending-week", "chars": 9369}
+{"t": "2026-12-12T01:17:16+00:00", "run": "weekly", "read": "candidates arxiv --trending-week", "chars": 7802}
+{"t": "2026-12-12T01:17:19+00:00", "run": "weekly", "read": "candidates arxiv --ids", "chars": 69}
+{"t": "2026-12-12T01:17:19+00:00", "run": "weekly", "read": "candidates arxiv --ids", "chars": 69}
+{"t": "2026-12-12T01:23:08+00:00", "run": "weekly", "read": "history rebuild", "chars": 95}
+{"t": "2026-12-12T01:23:21+00:00", "run": "weekly", "read": "history rebuild", "chars": 95}
+{"t": "2026-12-12T01:23:34+00:00", "run": "weekly", "event": "end"}

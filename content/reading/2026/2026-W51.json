@@ -1,0 +1,226 @@
+{
+  "schema": "reading",
+  "week": "2026-W51",
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-20",
+  "papers": [
+    {
+      "id": "rl-chess-platonic",
+      "title": "All Strong Chess AIs Are Alike: Evidence for the Platonic Representation Hypothesis",
+      "arxiv_id": "2612.09309",
+      "authors": [
+        "David Litman",
+        "Terrence J. Sejnowski"
+      ],
+      "url": "https://arxiv.org/abs/2612.09309",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "theory",
+        "notable researcher"
+      ],
+      "note": "Tests whether chess models trained in very different ways end up with similar internal representations.",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "rl-platos-key-stress-test",
+      "title": "Stress-Testing Plato's Key Across Training Corpora",
+      "arxiv_id": "2612.12233",
+      "authors": [
+        "Maxwell Fung",
+        "Arman Omidvar"
+      ],
+      "url": "https://arxiv.org/abs/2612.12233",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work"
+      ],
+      "note": "Asks whether representation convergence between language models survives when they are trained on different languages.",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "rl-research-loop-noise",
+      "title": "Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation",
+      "arxiv_id": "2612.15967",
+      "authors": [
+        "Brian Jalaian",
+        "Venkat R. Dasari"
+      ],
+      "url": "https://arxiv.org/abs/2612.15967",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "useful for your work",
+        "strong result"
+      ],
+      "note": "Measures run-to-run noise in an ML pipeline and asks when an automated keep-if-better rule can be trusted.",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "rl-opd-recovery-forgetting",
+      "title": "Recovery, Transfer and Forgetting with On-Policy Distillation",
+      "arxiv_id": "2612.13544",
+      "authors": [
+        "Ashutosh Adhikari",
+        "Florian Strub",
+        "Tom Hosking"
+      ],
+      "url": "https://arxiv.org/abs/2612.13544",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "note": "A careful study of what a student gains and loses when distilled on its own samples.",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "rl-linear-representation-hypothesis",
+      "title": "Linear? Representation? Hypothesis?",
+      "arxiv_id": "2612.06321",
+      "authors": [
+        "Benjamin Heinzerling",
+        "Kentaro Inui"
+      ],
+      "url": "https://arxiv.org/abs/2612.06321",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "theory",
+        "survey or tutorial"
+      ],
+      "note": "Sorts the many claims made under the linear representation hypothesis into seven kinds and checks the evidence for each.",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "rl-trace-contamination",
+      "title": "A Randomized Framework for Validating Benchmark Contamination Claims",
+      "arxiv_id": "2612.13256",
+      "authors": [
+        "Amine Lbath",
+        "Massih-Reza Amini"
+      ],
+      "url": "https://arxiv.org/abs/2612.13256",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "useful for your work",
+        "benchmark or dataset"
+      ],
+      "note": "Separates seeing a test item in training from actually scoring higher because of it.",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "rl-recurloop",
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "arxiv_id": "2612.03907",
+      "authors": [
+        "Wenjun Feng",
+        "Yifei Shen",
+        "Hao Liu",
+        "Jinbo Sun",
+        "Haoxiang Guan",
+        "Guang Liang"
+      ],
+      "url": "https://arxiv.org/abs/2612.03907",
+      "source": "huggingface",
+      "kind": "trending",
+      "alphaxiv_votes": 21,
+      "hf_upvotes": 133,
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "note": "Reuses weights both across depth and across tokens, with matched-FLOP gains over looped baselines.",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "rl-rsi-exam",
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "arxiv_id": "2612.12838",
+      "authors": [
+        "Xinyu Ye",
+        "Kaiwen Xiong",
+        "Haoqin Tu",
+        "Siwei Han",
+        "Haonian Ji",
+        "Junlin Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.12838",
+      "source": "huggingface",
+      "kind": "trending",
+      "hf_upvotes": 77,
+      "tags": [
+        "benchmark or dataset",
+        "worth knowing"
+      ],
+      "note": "80 research tasks where an agent improves a working method and is scored once on hidden inputs.",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "rl-ecos-self-distillation",
+      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "arxiv_id": "2612.09310",
+      "authors": [
+        "Chengxiang Huang",
+        "Haopeng Zhang",
+        "Rui Dai",
+        "Kaikui Liu",
+        "Xiangxiang Chu",
+        "Piotr Koniusz"
+      ],
+      "url": "https://arxiv.org/abs/2612.09310",
+      "source": "huggingface",
+      "kind": "trending",
+      "hf_upvotes": 86,
+      "tags": [
+        "new method or architecture"
+      ],
+      "note": "Finds that extrapolated self-distillation targets can collapse entropy, and recalibrates them.",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "rl-zgcm-benchmaxxing",
+      "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+      "arxiv_id": "2612.09708",
+      "authors": [
+        "ZGCM Team"
+      ],
+      "url": "https://arxiv.org/abs/2612.09708",
+      "source": "huggingface",
+      "kind": "trending",
+      "hf_upvotes": 79,
+      "tags": [
+        "worth knowing",
+        "benchmark or dataset"
+      ],
+      "note": "An open model post-trained on tasks built from benchmark failures, with an honest look at what transfers.",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "rl-time-to-ground",
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "arxiv_id": "2611.41659",
+      "authors": [
+        "Chenhao Dang",
+        "Jiahe Song",
+        "Tonghan Wang",
+        "Xiaoce Wang",
+        "Li Meng",
+        "Chuang Wang"
+      ],
+      "url": "https://arxiv.org/abs/2611.41659",
+      "source": "huggingface",
+      "kind": "trending",
+      "hf_upvotes": 275,
+      "tags": [
+        "benchmark or dataset"
+      ],
+      "note": "Scores GUI agents on accuracy and time against human expert completion times.",
+      "added": "2026-12-12"
+    }
+  ],
+  "generated_at": "2026-12-12T01:19:18Z"
+}

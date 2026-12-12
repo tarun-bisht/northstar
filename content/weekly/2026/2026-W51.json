@@ -1,0 +1,1215 @@
+{
+  "schema": "weekly",
+  "week": "2026-W51",
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-20",
+  "generated_at": "2026-12-12T01:40:00Z",
+  "generator": "claude-weekly",
+  "load": "normal",
+  "intro": "Do different models end up seeing the world the same way? This week's AI thread follows that question, with a hands-on exercise to measure it. Then a reactor that switched itself on two billion years ago, Arvo Pärt's quiet music, a Tokyo toilet cleaner's perfect days, and the old anthropology of gifts. Pick anything, or nothing.",
+  "reflection_prompt": "Optional: which item this week made you curious enough to look further?",
+  "notes": "No reply to the W51 poll, so New in AI uses the top trending paper of the week, Platonic Reasoning by Balestriero and LeCun, together with the Platonic Representation Hypothesis. The second research exercise comes from the trending RSI-Exam benchmark and a radar paper on noise in research loops. Subjects rotate to ones missing recently: chemistry, earth science, art, economics via anthropology, and the world. The Ising model connects this week's physics to Hopfield networks. The probability question moves from pattern races to the birthday problem.",
+  "items": [
+    {
+      "id": "w-2026-W51-platonic-representations",
+      "origin": "system",
+      "status": "suggested",
+      "title": "New in AI: do all models converge on one picture of the world? The Platonic Representation Hypothesis and Platonic Reasoning",
+      "category": "ai_study",
+      "section": "research_reading",
+      "dimensions": [
+        "research"
+      ],
+      "tier": "established",
+      "mode": "learn",
+      "topic": "representation convergence and unpaired multimodal alignment",
+      "time_estimate": "few_hours",
+      "description": "The Platonic Representation Hypothesis says that as models get stronger, their internal representations converge, even across architectures, objectives and modalities. This week's most voted paper on alphaXiv, Platonic Reasoning by Randall Balestriero and Yann LeCun, turns that idea into a tool. It aligns a frozen encoder of any modality with a small text JEPA trained on text alone, using one linear map and only a few pairs. Their 109M model trained on Wikipedia aligns with DINOv2 better than language models of up to 284B parameters.",
+      "why": "If representations really converge, you can connect modalities that have almost no paired data, such as brain recordings or physics simulations. If they do not, a lot of current alignment work rests on a weak assumption. Knowing how convergence is measured lets you judge both claims.",
+      "explain": {
+        "what": "A claim and a method. The claim: good models of the same world learn similar similarity structure, so which inputs sit close together looks alike across models. The method: if that is true, a text-only model can be trained to match a frozen encoder of another modality, and then a language model can reason about that modality.",
+        "why": "Most modalities in science will never have large paired text datasets. Alignment without pairs would let language models describe and reason about them anyway.",
+        "how": "Convergence is measured by comparing kernels, for example mutual nearest neighbours or CKA, on the same inputs passed through two models. Platonic Reasoning proves that the frozen encoder, the anchor, bounds how well any text encoder can align with it. It then searches for text views, Platonic views, that let a small text JEPA reach that bound, and fits one linear map between the two spaces.",
+        "components": [
+          "a frozen modality encoder, the anchor",
+          "unpaired text about the modality",
+          "a small JEPA trained on text alone with searched views",
+          "one linear map fitted on a few pairs",
+          "a language model that decodes the aligned embeddings or uses them in context"
+        ],
+        "limitations": "Alignment scores depend on the metric, the number of neighbours and the dataset, so convergence can look stronger or weaker than it is. Radar papers this week test it in chess and across training languages, with mixed results. A shared kernel also does not prove a shared world model. It may reflect shared data or shared biases.",
+        "research_relevance": "Touches representation learning, interpretability, evaluation and world models at once. A good question to carry: when two models agree on neighbours, which part comes from the world and which from the data they both saw?"
+      },
+      "steps": [
+        "Read sections 1 to 3 of The Platonic Representation Hypothesis. Note how they define alignment with mutual nearest neighbours",
+        "Read the abstract and the main theorem statement of Platonic Reasoning. Write in two sentences why the anchor bounds any text encoder's alignment",
+        "Skim Harnessing the Universal Geometry of Embeddings for a second take: translating between embedding spaces with no paired data at all",
+        "Read the abstract of All Strong Chess AIs Are Alike, from this week's papers. Does chess support or weaken the claim?",
+        "Write one experiment that would separate shared world structure from shared training data"
+      ],
+      "resources": [
+        {
+          "title": "The Platonic Representation Hypothesis",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2405.07987v5",
+          "creator": "Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola",
+          "year": 2024
+        },
+        {
+          "title": "The Platonic Representation Hypothesis (talk)",
+          "type": "video",
+          "url": "https://cbmm.mit.edu/video/platonic-representation-hypothesis",
+          "creator": "MIT Center for Brains, Minds and Machines"
+        },
+        {
+          "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/2611.41696",
+          "creator": "Randall Balestriero, Yann LeCun",
+          "year": 2026,
+          "note": "the most voted paper on alphaXiv this week"
+        },
+        {
+          "title": "Harnessing the Universal Geometry of Embeddings",
+          "type": "paper",
+          "url": "https://arxiv.org/html/2505.12540",
+          "creator": "Rishi Jha, Collin Zhang, Vitaly Shmatikov, John X. Morris",
+          "year": 2025
+        },
+        {
+          "title": "All Strong Chess AIs Are Alike: Evidence for the Platonic Representation Hypothesis",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2612.09309",
+          "creator": "David Litman, Terrence J. Sejnowski",
+          "year": 2026
+        }
+      ],
+      "then": "Explain to a friend, in one minute, why two models can agree without copying each other."
+    },
+    {
+      "id": "w-2026-W51-measure-representation-similarity",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Measure it yourself: CKA and mutual nearest neighbours on two small networks",
+      "category": "research_fundamentals",
+      "section": "research_practice",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "representation similarity metrics",
+      "time_estimate": "1-2h",
+      "difficulty": "medium",
+      "description": "A small derivation plus an implementation. First prove what linear CKA is invariant to. Then train two small networks with different seeds and widths, and compare their hidden layers with linear CKA and with mutual k-nearest-neighbour alignment. Add baselines that should score low and transforms that should not change the score.",
+      "why": "Every convergence claim this week rests on a similarity metric. Building one and breaking it yourself is the quickest way to know when to trust a number like 0.7.",
+      "steps": [
+        "Write linear CKA for centred feature matrices X and Y: CKA = ||YT X||F^2 / (||XT X||F ||YT Y||F)",
+        "Prove that it does not change if X is multiplied by an orthogonal matrix or by a positive scalar. Then show it can change under a general invertible linear map",
+        "Train two small MLPs on MNIST or Fashion-MNIST with different seeds and hidden widths. Extract one hidden layer on the same 1,000 test images",
+        "Compute linear CKA and mutual 10-nearest-neighbour overlap between them. Also compare each with an untrained network and with features whose rows are shuffled",
+        "Rotate one feature matrix by a random orthogonal matrix and check that CKA stays the same. Then fit the best rotation back with Procrustes, linked from this week's maths topic"
+      ],
+      "hints": [
+        "For orthogonal Q, (XQ)T(XQ) = QT XT X Q, and the Frobenius norm does not change under multiplication by Q.",
+        "Shuffling rows breaks the pairing between inputs, so a good metric should drop close to the random baseline.",
+        "An untrained network can still score surprisingly high CKA with a trained one. Think about what both inherit from the input pixels."
+      ],
+      "solution_available_on_request": true,
+      "resources": [
+        {
+          "title": "Similarity of Neural Network Representations Revisited",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/1905.00414",
+          "creator": "Simon Kornblith, Mohammad Norouzi, Honglak Lee, Geoffrey Hinton",
+          "year": 2019,
+          "note": "defines CKA and the invariances to check"
+        },
+        {
+          "title": "The Platonic Representation Hypothesis",
+          "type": "paper",
+          "url": "https://arxiv.org/html/2405.07987v5",
+          "creator": "Minyoung Huh et al.",
+          "year": 2024,
+          "chapters": "the appendix on the mutual nearest-neighbour metric"
+        }
+      ],
+      "then": "Keep the script. Next time a paper reports a similarity score, rerun your baselines in your head."
+    },
+    {
+      "id": "w-2026-W51-self-improvement-noise",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Design a self-improvement loop that cannot fool itself",
+      "category": "research_fundamentals",
+      "section": "research_practice",
+      "dimensions": [
+        "research"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "evaluation methodology and adaptive overfitting",
+      "time_estimate": "1-2h",
+      "difficulty": "medium",
+      "description": "An experiment-design exercise. An agent improves a method in a loop. It proposes a change, runs it once, and keeps it if the validation score goes up. After 50 tries it reports a big gain. Before reading anything, work out how much of that gain could be pure noise, and design an accept rule and an evaluation that would catch it. Then compare with RSI-Exam, a trending benchmark that scores agents once on hidden inputs.",
+      "why": "Agents that run research loops are arriving fast. The same trap catches human researchers who tune on a test set. Knowing the size of the trap is a core evaluation skill.",
+      "steps": [
+        "Assume the true effect of every change is zero, and one run has noise with standard deviation s. Estimate the best observed gain after 50 one-shot comparisons",
+        "Write an accept rule that controls false accepts. Think about repeated runs, a margin, or a held-out set used only once",
+        "Design the final evaluation. What must the agent never see, and how often may it be queried?",
+        "Read the RSI-Exam abstract. Which of your safeguards does it use?",
+        "Read the abstract of Your Research Loop Is Measuring Noise. Compare its ratio between effect size and rerun noise with your estimate",
+        "Skim the reusable holdout blog post for a principled way to query a holdout many times"
+      ],
+      "hints": [
+        "The difference between two noisy runs has standard deviation s times the square root of 2.",
+        "The largest of 50 standard normal draws is usually a bit above 2.",
+        "A holdout that answers every query exactly leaks information each time. Adding noise or only answering when the result differs a lot limits the leak."
+      ],
+      "solution_available_on_request": true,
+      "resources": [
+        {
+          "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2612.12838",
+          "year": 2026,
+          "note": "trending this week, read after your own plan"
+        },
+        {
+          "title": "Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2612.15967",
+          "creator": "Brian Jalaian, Venkat R. Dasari",
+          "year": 2026
+        },
+        {
+          "title": "The reusable holdout: Preserving validity in adaptive data analysis",
+          "type": "blog",
+          "url": "https://research.google/blog/the-reusable-holdout-preserving-validity-in-adaptive-data-analysis/",
+          "creator": "Google Research",
+          "year": 2015
+        },
+        {
+          "title": "Do ImageNet Classifiers Generalize to ImageNet?",
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/1902.10811",
+          "creator": "Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt, Vaishaal Shankar",
+          "year": 2019,
+          "note": "what happens to a reused test set after years of tuning"
+        }
+      ],
+      "then": "Write your accept rule on one card and use it in your next ablation."
+    },
+    {
+      "id": "w-2026-W51-procrustes",
+      "origin": "system",
+      "status": "suggested",
+      "title": "The Procrustes problem: the best rotation between two clouds of points",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "subject": "maths",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "established",
+      "mode": "learn",
+      "topic": "linear algebra: SVD and orthogonal alignment",
+      "time_estimate": "1-2h",
+      "description": "You have two sets of matched points, A and B. Which rotation R makes RA as close as possible to B? The answer is short and beautiful. Take the SVD of B AT = U S VT. Then R = U VT. The same trick aligns word embeddings across languages, superimposes protein structures and registers 3D scans.",
+      "why": "It is the one-line map behind many alignment results this week, and a perfect example of the SVD turning an optimisation problem into a formula.",
+      "steps": [
+        "Write the loss ||RA - B||F^2 and expand it. Show that minimising it is the same as maximising trace(RT B AT)",
+        "Substitute the SVD and show the maximum is reached at R = U VT",
+        "Watch Gilbert Strang's lecture on distance matrices and Procrustes",
+        "In NumPy, rotate a random point cloud, add noise, and recover the rotation. Check what happens when a reflection sneaks in, and how the determinant fixes it"
+      ],
+      "resources": [
+        {
+          "title": "Lecture 34: Distance Matrices, Procrustes Problem (MIT 18.065)",
+          "type": "lecture",
+          "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/resources/lecture-34-distance-matrices-procrustes-problem-first-project/",
+          "creator": "Gilbert Strang, MIT OpenCourseWare",
+          "year": 2018
+        },
+        {
+          "title": "Orthogonal Procrustes problem",
+          "type": "article",
+          "url": "https://www.wikipedia.org/wiki/Orthogonal_Procrustes_problem",
+          "creator": "Wikipedia"
+        },
+        {
+          "title": "Linear Algebra and Learning from Data",
+          "type": "book",
+          "creator": "Gilbert Strang",
+          "chapters": "Part IV, the sections on distance matrices and the Procrustes problem"
+        }
+      ],
+      "then": "Show someone the 2D case with two hand-drawn triangles."
+    },
+    {
+      "id": "w-2026-W51-ising-model",
+      "origin": "system",
+      "status": "suggested",
+      "title": "The Ising model: how a magnet decides, and why it led to a Nobel Prize for neural networks",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "subject": "physics",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "growth",
+      "mode": "learn",
+      "topic": "statistical physics: phase transitions",
+      "time_estimate": "1-2h",
+      "description": "Put tiny arrows, spins, on a grid. Each wants to point the same way as its neighbours, while heat shakes them at random. Below a critical temperature the whole grid suddenly picks a direction and becomes a magnet. Above it, order dissolves. Ernst Ising solved the one-dimensional case in 1924 and found no transition at all. Lars Onsager solved the two-dimensional case exactly in 1944 and found a sharp one. John Hopfield later wrote a memory network with the same energy, which was part of the 2024 Nobel Prize in Physics.",
+      "why": "It is the simplest model where local rules create global order. It also sits under Hopfield networks, Boltzmann machines and energy-based models.",
+      "steps": [
+        "Read the introduction and definition sections of the Ising model article. Write the energy in one line",
+        "Explain in your own words why one dimension has no transition. Think about the cost of one broken bond",
+        "Read the Nobel popular information page, the part on Hopfield's network and its energy landscape",
+        "Play with the interactive simulation below. Find the temperature where the patches stop growing"
+      ],
+      "resources": [
+        {
+          "title": "Ising model",
+          "type": "article",
+          "url": "https://en.wikipedia.org/wiki/Ising_model",
+          "creator": "Wikipedia"
+        },
+        {
+          "title": "The Nobel Prize in Physics 2024: popular information",
+          "type": "article",
+          "url": "https://nobelprize.org/prizes/physics/2024/popular-information/",
+          "creator": "The Nobel Foundation"
+        },
+        {
+          "title": "Ising Model interactive simulation",
+          "type": "tool",
+          "url": "https://physics.weber.edu/schroeder/software/demos/isingmodel.html",
+          "creator": "Daniel V. Schroeder"
+        },
+        {
+          "title": "An Introduction to Thermal Physics",
+          "type": "book",
+          "creator": "Daniel V. Schroeder",
+          "chapters": "Section 8.2, the Ising model of a ferromagnet"
+        }
+      ],
+      "cross_domain": {
+        "fields": [
+          "statistical physics",
+          "machine learning"
+        ],
+        "connection": "A Hopfield network is an Ising model whose couplings are learned from stored patterns. Remembering a pattern means sliding downhill to a low-energy state, just like a magnet settling into order."
+      },
+      "then": "Explain to a friend how a crowd can agree with no leader, using the spin picture."
+    },
+    {
+      "id": "w-2026-W51-chirality",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Chirality: why your left hand and right hand can be different medicines",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "subject": "chemistry",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "tier": "exploration",
+      "mode": "learn",
+      "topic": "stereochemistry",
+      "time_estimate": "30-60m",
+      "description": "Some molecules come in two mirror-image forms that cannot be overlaid, like a pair of hands. The two forms share almost every physical property, yet living things tell them apart. One form of carvone smells of spearmint, its mirror image of caraway. Louis Pasteur first separated mirror-image crystals by hand in 1848. Thalidomide, sold from 1957, became the tragic lesson: one form was linked to severe birth defects, and the body converts each form into the other.",
+      "why": "A simple idea about symmetry with large consequences for medicine, smell and the origin of life. It also explains why modern drug approval cares so much about which mirror image you make.",
+      "steps": [
+        "Read the Monash page on chiral compounds. Learn how to spot a chiral carbon",
+        "Read the thalidomide case study. Note why making only the safe form would not have solved the problem",
+        "Read the chiral drugs article for two modern examples",
+        "Wonder about one open question: why does life use almost only left-handed amino acids?"
+      ],
+      "resources": [
+        {
+          "title": "Chiral compounds",
+          "type": "article",
+          "url": "https://www.monash.edu/student-academic-success/chemistry/medicinal-chemistry/chiral-compounds",
+          "creator": "Monash University"
+        },
+        {
+          "title": "Thalidomide: A Chirality Crisis",
+          "type": "article",
+          "url": "https://synopsis.mcmaster.ca/thalidomide-a-chirality-crisis-copy/",
+          "creator": "Synopsis, McMaster University"
+        },
+        {
+          "title": "Chiral drugs",
+          "type": "article",
+          "url": "https://en.wikipedia.org/wiki/Chiral_drugs",
+          "creator": "Wikipedia"
+        }
+      ],
+      "then": "Show someone the two-hands trick with your own hands and a pen as the extra group."
+    },
+    {
+      "id": "w-2026-W51-wegener-plate-tectonics",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Wegener and the moving continents: right about the answer, wrong about the cause",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "subject": "earth_science",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "exploration",
+      "mode": "learn",
+      "topic": "plate tectonics and the history of science",
+      "time_estimate": "30-60m",
+      "description": "In 1912 Alfred Wegener argued that the continents had once been joined and had drifted apart. He had matching coastlines, fossils and rock layers on both sides of the Atlantic. Most geologists rejected him, mainly because he had no believable force to move continents. He died on a Greenland expedition in 1930. In the 1960s, magnetic stripes on the sea floor revealed seafloor spreading, and plate tectonics was accepted within a few years.",
+      "why": "One of the best case studies in research taste: good evidence with a bad mechanism, a community that was partly right to be sceptical, and a new kind of data that settled it.",
+      "steps": [
+        "Read the NASA Earth Observatory pages on Wegener's evidence and its reception",
+        "Read the USGS page on how the theory was finally confirmed",
+        "Write two sentences: what should a fair reviewer in 1925 have said about Wegener?"
+      ],
+      "resources": [
+        {
+          "title": "Alfred Wegener (1880-1930)",
+          "type": "article",
+          "url": "https://earthobservatory.nasa.gov/features/Wegener/wegener_5.php",
+          "creator": "NASA Earth Observatory"
+        },
+        {
+          "title": "Historical perspective: Alfred Wegener",
+          "type": "article",
+          "url": "https://pubs.usgs.gov/gip/dynamic/wegener.html",
+          "creator": "USGS, This Dynamic Earth"
+        },
+        {
+          "title": "This Month in Physics History: Alfred Wegener's theory of continental drift",
+          "type": "article",
+          "url": "https://www.aps.org/apsnews/2019/01/alfred-wegener-theory-continental-drift",
+          "creator": "APS News"
+        }
+      ],
+      "cross_domain": {
+        "fields": [
+          "geology",
+          "philosophy of science"
+        ],
+        "connection": "Wegener's story shows that evidence for a pattern and a mechanism that explains it are judged separately. Kuhn's paradigm shifts and today's debates about empirical results without theory in ML have the same shape."
+      }
+    },
+    {
+      "id": "w-2026-W51-mauss-the-gift",
+      "origin": "system",
+      "status": "suggested",
+      "title": "The Gift: why no present is ever free, from the Kula ring to holiday season",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "subject": "economics",
+      "dimensions": [
+        "knowledge",
+        "people",
+        "culture"
+      ],
+      "tier": "exploration",
+      "mode": "learn",
+      "topic": "anthropology of gift exchange",
+      "time_estimate": "30-60m",
+      "description": "In 1925 Marcel Mauss argued that gifts create obligations in three steps: to give, to receive and to give back. His key example was the Kula ring of the Trobriand Islands, described by Bronisław Malinowski in 1922. Shell necklaces travel around a ring of islands in one direction and armbands in the other. Nobody keeps them for long. Their value lies in the relationships they build.",
+      "why": "It is the founding text of economic anthropology and a sharp lens on everyday life. Gift seasons, favours at work and open-source software all run partly on gift logic, not market logic.",
+      "steps": [
+        "Read the summary of The Gift and the Kula ring article",
+        "Read Stanford's short page on Mauss and exchange",
+        "List three gifts in your own life that created an obligation. Which of them felt good, and why?"
+      ],
+      "resources": [
+        {
+          "title": "The Gift (essay)",
+          "type": "article",
+          "url": "https://en.wikipedia.org/wiki/The_Gift_(essay)",
+          "creator": "Wikipedia"
+        },
+        {
+          "title": "Kula Ring",
+          "type": "article",
+          "url": "https://en.wikipedia.com/wiki/Kula_Ring",
+          "creator": "Wikipedia"
+        },
+        {
+          "title": "The Pioneer Sociologist Marcel Mauss on Gifts and Exchange",
+          "type": "article",
+          "url": "https://web.stanford.edu/class/ihum54/odyssey/mauss_gift.htm",
+          "creator": "Stanford University"
+        },
+        {
+          "title": "The Gift: Forms and Functions of Exchange in Archaic Societies",
+          "type": "book",
+          "creator": "Marcel Mauss",
+          "year": 1925,
+          "url": "https://archive.org/stream/giftformsfunctio00maus/giftformsfunctio00maus_djvu.txt",
+          "chapters": "Introduction and Chapter 1"
+        }
+      ],
+      "cross_domain": {
+        "fields": [
+          "anthropology",
+          "economics"
+        ],
+        "connection": "Markets settle a debt at once. Gifts leave it open on purpose, and the open debt is what keeps a relationship going. Game theorists call the same thing repeated reciprocity."
+      }
+    },
+    {
+      "id": "w-2026-W51-great-wave",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Hokusai's Great Wave: a cheap print, an imported blue, and a world-famous image",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "subject": "art",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "tier": "growth",
+      "mode": "experience",
+      "topic": "Japanese woodblock prints",
+      "time_estimate": "30-60m",
+      "description": "Katsushika Hokusai made Under the Wave off Kanagawa around 1831, when he was about 70, as part of Thirty-six Views of Mount Fuji. It was a woodblock print, sold cheaply and printed in large numbers. Its striking blue is Prussian blue, a synthetic pigment newly imported into Japan. In Europe it fed the craze for Japanese art and later appeared on the cover of Debussy's La Mer.",
+      "why": "A single image that connects art, chemistry, trade and Japanese culture. Learning to look at it slowly is a small exercise in attention.",
+      "steps": [
+        "Read the Met's essay on the Great Wave",
+        "Look at the British Museum's high-resolution copy. Find Mount Fuji, the three boats and the claw-like foam",
+        "Read the artnet piece for three things most viewers miss",
+        "Look at it for five full minutes and write down three details you missed at first"
+      ],
+      "resources": [
+        {
+          "title": "Hokusai's Iconic Great Wave",
+          "type": "article",
+          "url": "https://www.metmuseum.org/articles/great-wave",
+          "creator": "The Metropolitan Museum of Art"
+        },
+        {
+          "title": "Under the Wave off Kanagawa (museum object)",
+          "type": "artwork",
+          "url": "https://www.britishmuseum.org/collection/object/A_2008-3008-1",
+          "creator": "Katsushika Hokusai, British Museum"
+        },
+        {
+          "title": "Three things you might not know about Hokusai's Great Wave",
+          "type": "article",
+          "url": "https://news.artnet.com/art-world/three-things-hokusai-great-wave-2367449",
+          "creator": "artnet News"
+        }
+      ],
+      "then": "Say one sentence about the print in Japanese: これはほくさいのえです (kore wa Hokusai no e desu, this is Hokusai's picture)."
+    },
+    {
+      "id": "w-2026-W51-antarctic-treaty",
+      "origin": "system",
+      "status": "suggested",
+      "title": "The Antarctic Treaty: how a continent was set aside for science",
+      "category": "world_understanding",
+      "section": "knowledge",
+      "subject": "world",
+      "dimensions": [
+        "world",
+        "knowledge"
+      ],
+      "tier": "growth",
+      "mode": "learn",
+      "topic": "international governance",
+      "time_estimate": "30-60m",
+      "description": "Twelve countries signed the Antarctic Treaty in December 1959, at the height of the Cold War. It bans military activity and nuclear explosions, keeps the continent for peaceful science, and freezes the seven territorial claims without settling them. A 1991 protocol added a ban on mining. Decisions are made by consensus of the consultative parties, which include India since 1983.",
+      "why": "A rare example of rivals agreeing to leave a whole continent alone. It shows how a treaty can work by freezing a dispute instead of solving it, and what pressures it faces from fishing, tourism and resources.",
+      "steps": [
+        "Read the NTI summary of what the treaty bans and how it is verified",
+        "Read the encyclopedia article on its governance for science and the environment",
+        "Find out what the mining ban review from 2048 does and does not mean",
+        "Write one sentence: what makes a freeze more stable than a solution here?"
+      ],
+      "resources": [
+        {
+          "title": "Antarctic Treaty",
+          "type": "article",
+          "url": "https://www.nti.org/education-center/treaties-and-regimes/antarctic-treaty/",
+          "creator": "Nuclear Threat Initiative"
+        },
+        {
+          "title": "The Antarctic Treaty: a unique governance for the environment and science",
+          "type": "article",
+          "url": "https://www.encyclopedie-environnement.org/en/society/antarctic-treaty-unique-governance-for-environment-and-science/",
+          "creator": "Encyclopédie de l'environnement"
+        },
+        {
+          "title": "Antarctic Treaty System",
+          "type": "website",
+          "url": "https://scar.org/?p=1352",
+          "creator": "Scientific Committee on Antarctic Research"
+        }
+      ]
+    },
+    {
+      "id": "w-2026-W51-q-birthday-yours",
+      "origin": "system",
+      "status": "suggested",
+      "title": "How many people before someone shares your birthday?",
+      "category": "question",
+      "section": "questions",
+      "subject": "probability",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "birthday problem",
+      "time_estimate": "10-30m",
+      "difficulty": "easy",
+      "description": "With 23 people in a room, there is about a 50 percent chance that two of them share a birthday. How many other people do you need before there is a 50 percent chance that one of them shares your own birthday? Ignore leap years and assume all days are equally likely.",
+      "why": "The gap between the two answers trains the intuition for collisions, which shows up in hashing, deduplication and memorisation tests.",
+      "hints": [
+        "Work with the complement: the chance that nobody shares your birthday.",
+        "Each other person misses your birthday with probability 364/365, independently.",
+        "Solve (364/365)^n < 1/2 with a logarithm. Then compare with 23 and explain the gap."
+      ],
+      "solution": "The chance nobody among n people shares your birthday is (364/365)^n. Set it below one half: n > ln 2 / ln(365/364), which is about 252.7. So you need 253 people. With 23 people the question is about any pair, and 23 people form 253 pairs. That is why the two numbers match.",
+      "source": "Classic birthday problem",
+      "source_url": "https://www.wikipedia.com/wiki/Birthday_theorem"
+    },
+    {
+      "id": "w-2026-W51-q-handshakes",
+      "origin": "system",
+      "status": "suggested",
+      "title": "At any party, the number of people who shook an odd number of hands is even. Why?",
+      "category": "question",
+      "section": "questions",
+      "subject": "maths",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "graph theory proofs",
+      "time_estimate": "10-30m",
+      "difficulty": "easy",
+      "description": "At a party some pairs of guests shake hands, each pair at most once. Prove that the number of guests who shook an odd number of hands is even. Then use it: can 7 people each shake hands with exactly 3 others?",
+      "why": "A two-line double-counting proof. Double counting is one of the most useful tricks in combinatorics and in sanity-checking code.",
+      "hints": [
+        "Count the total number of handshakes from each person's point of view, then add up.",
+        "Each handshake is counted exactly twice in that sum.",
+        "If a sum of numbers is even, how many of them can be odd?"
+      ],
+      "solution": "Add up the number of hands each person shook. Every handshake involves two people, so it is counted twice, and the sum is twice the number of handshakes, which is even. A sum of whole numbers is even only if an even number of them are odd. For 7 people with 3 handshakes each, the sum would be 21, which is odd, so it is impossible.",
+      "source": "Handshaking lemma, Euler 1736",
+      "source_url": "https://en.wikipedia.org/wiki/Handshaking_lemma"
+    },
+    {
+      "id": "w-2026-W51-q-iceberg",
+      "origin": "system",
+      "status": "suggested",
+      "title": "How much of an iceberg is under water?",
+      "category": "question",
+      "section": "questions",
+      "subject": "physics",
+      "dimensions": [
+        "knowledge"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "buoyancy",
+      "time_estimate": "10-30m",
+      "difficulty": "easy",
+      "description": "Ice has a density of about 917 kg per cubic metre and sea water about 1025. What fraction of a floating iceberg is below the surface? Bonus: if an ice cube floats in a full glass of fresh water and melts, does the glass overflow?",
+      "why": "Archimedes in two lines, and a good check against the common belief that melting sea ice raises sea level.",
+      "hints": [
+        "A floating object pushes aside water whose weight equals its own weight.",
+        "Write the weight of the whole iceberg and the weight of the displaced water, and set them equal.",
+        "For the bonus, compare the volume of displaced water with the volume of water the ice becomes when it melts."
+      ],
+      "solution": "Let V be the iceberg volume and f the fraction under water. Floating means 917 V = 1025 f V, so f = 917/1025, about 0.89. Close to 90 percent is hidden. In the bonus, the floating cube displaces exactly its own weight of water, and melting turns it into exactly that much water, so the level stays the same and the glass does not overflow.",
+      "source": "Archimedes' principle"
+    },
+    {
+      "id": "w-2026-W51-q-straight-rope",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Why can no one pull a heavy rope perfectly straight?",
+      "category": "question",
+      "section": "questions",
+      "subject": "physics",
+      "dimensions": [
+        "knowledge"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "statics and tension",
+      "time_estimate": "10-30m",
+      "difficulty": "easy",
+      "description": "Two people hold the ends of a rope at the same height and a 1 kg bag hangs from its middle. Each end of the rope makes an angle with the horizontal. Find the tension in terms of that angle. What happens as they try to pull the rope perfectly straight? Why does even a rope with no bag still sag?",
+      "why": "A small free-body diagram with a surprising answer. The same geometry explains why power lines sag and how a slackline can carry a person.",
+      "hints": [
+        "Draw the bag and the two rope forces. Only their vertical parts hold up the weight.",
+        "Each side gives T times the sine of the angle upward.",
+        "What does sine do as the angle goes to zero?"
+      ],
+      "solution": "Vertical balance gives 2 T sin(a) = m g, so T = m g / (2 sin a). As the angle a goes to zero, sin a goes to zero and T grows without limit. A perfectly straight rope would need infinite tension. A rope with no bag has its own weight spread along it, so the same argument says it must sag a little too.",
+      "source": "Classic statics problem",
+      "source_url": "https://physics.uci.edu/~demos/entries/1J30.28.html"
+    },
+    {
+      "id": "w-2026-W51-oklo-reactor",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Oklo: a nuclear reactor that switched itself on two billion years ago",
+      "category": "talking_point",
+      "section": "curiosities",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "tier": "exploration",
+      "mode": "learn",
+      "topic": "strange science",
+      "time_estimate": "10-30m",
+      "description": "In 1972 French scientists noticed that uranium from the Oklo mine in Gabon had slightly too little uranium-235. The missing atoms had been used up in natural chain reactions about two billion years ago. Back then natural uranium was rich enough to sustain fission when groundwater slowed the neutrons. The reactors seem to have pulsed on and off for hundreds of thousands of years as the water boiled away and returned.",
+      "why": "A real story that sounds invented. It is also a precise natural experiment: physicists use it to check whether constants of nature have changed over billions of years.",
+      "steps": [
+        "Read the Scientific American article on how the reactor worked",
+        "Listen to the Disappearing Spoon episode if you want the human side of the discovery"
+      ],
+      "resources": [
+        {
+          "title": "The Workings of an Ancient Nuclear Reactor",
+          "type": "article",
+          "url": "https://www.scientificamerican.com/article/ancient-nuclear-reactor/",
+          "creator": "Alex P. Meshik, Scientific American"
+        },
+        {
+          "title": "The World's Only Natural Nuclear Reactor",
+          "type": "podcast",
+          "url": "https://sciencehistory.org/stories/disappearing-pod/the-worlds-only-natural-nuclear-reactor",
+          "creator": "The Disappearing Spoon, Science History Institute"
+        }
+      ],
+      "then": "Question to discuss: what other natural experiments has the Earth already run for us?"
+    },
+    {
+      "id": "w-2026-W51-wow-signal",
+      "origin": "system",
+      "status": "suggested",
+      "title": "The Wow! signal: 72 seconds in 1977, and a new explanation",
+      "category": "talking_point",
+      "section": "curiosities",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "tier": "exploration",
+      "mode": "learn",
+      "topic": "astronomy mysteries",
+      "time_estimate": "10-30m",
+      "description": "On 15 August 1977 the Big Ear radio telescope in Ohio recorded a strong, narrow signal near the frequency of hydrogen. Astronomer Jerry Ehman circled it on the printout and wrote Wow! It lasted about 72 seconds and was never seen again. In 2024 a team searching the Arecibo archive proposed that a cold hydrogen cloud suddenly brightened, perhaps lit by a flare from a magnetar. It is a strong idea, not a settled answer.",
+      "why": "A good story about how science handles a single unrepeatable observation, and about the gap between a possible explanation and a confirmed one.",
+      "resources": [
+        {
+          "title": "The Wow! Signal Might Not Have Been Aliens, But a Weird Cosmic Outburst",
+          "type": "article",
+          "url": "https://scientificamerican.com/article/the-wow-signal-seti-mystery-might-at-last-be-solved",
+          "creator": "Scientific American"
+        },
+        {
+          "title": "Arecibo Wow! I: An Astrophysical Explanation for the Wow! Signal",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2408.08513v1",
+          "creator": "Abel Méndez et al.",
+          "year": 2024
+        }
+      ],
+      "then": "Question to discuss: what evidence would it take to accept a one-off signal as real?",
+      "steps": [
+        "Read the Scientific American article on the new explanation",
+        "Skim the abstract of the Arecibo Wow! paper and note what new observation would confirm or rule it out"
+      ]
+    },
+    {
+      "id": "w-2026-W51-christmas-truce",
+      "origin": "system",
+      "status": "suggested",
+      "title": "The Christmas truce of 1914: when soldiers stopped the war for a day",
+      "category": "talking_point",
+      "section": "curiosities",
+      "dimensions": [
+        "curiosity",
+        "people"
+      ],
+      "tier": "growth",
+      "mode": "learn",
+      "topic": "history",
+      "time_estimate": "10-30m",
+      "description": "Around Christmas 1914, along parts of the Western Front, British and German soldiers stopped fighting on their own. They sang carols across the lines, met in no man's land, swapped food and buttons, and buried their dead. Some kicked a ball around. Commanders disapproved, and nothing like it happened on that scale again.",
+      "why": "Timely, true and moving. It is also a case study in how trust can form between enemies through small, reciprocal steps.",
+      "resources": [
+        {
+          "title": "The real story of the Christmas truce",
+          "type": "article",
+          "url": "https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce",
+          "creator": "Imperial War Museums"
+        },
+        {
+          "title": "The Christmas Truce: What really happened in the trenches in 1914?",
+          "type": "video",
+          "url": "https://www.worldhistory.org/video/3227/the-christmas-truce--what-really-happened-in-the-t/",
+          "creator": "World History Encyclopedia"
+        }
+      ],
+      "then": "Question to discuss: why did it start from the bottom, and why could it not last?",
+      "steps": [
+        "Read the Imperial War Museums piece on what really happened",
+        "Watch the short World History Encyclopedia video and note one detail that surprised you"
+      ]
+    },
+    {
+      "id": "w-2026-W51-perfect-days",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Perfect Days (2023): a Tokyo toilet cleaner, cassette tapes and the light through leaves",
+      "category": "culture",
+      "section": "culture",
+      "dimensions": [
+        "culture",
+        "people"
+      ],
+      "tier": "exploration",
+      "mode": "experience",
+      "topic": "Japanese cinema",
+      "time_estimate": "few_hours",
+      "description": "Wim Wenders follows Hirayama, played by Kōji Yakusho, who cleans public toilets in Tokyo. He waters his plants, plays old rock on cassette, reads paperbacks, and photographs sunlight through trees on film. Almost nothing happens, and that is the point. Yakusho won Best Actor at Cannes for it.",
+      "why": "A film about paying attention to ordinary days, which is close to what Northstar is for. It is also a quiet, detailed portrait of everyday Tokyo, good for your Japanese.",
+      "steps": [
+        "Watch it in one sitting, with Japanese audio and English subtitles",
+        "Listen for small phrases you know, such as おはようございます and ありがとう",
+        "Read the BFI review afterwards. It discusses the ending"
+      ],
+      "resources": [
+        {
+          "title": "Perfect Days",
+          "type": "film",
+          "creator": "Wim Wenders",
+          "year": 2023
+        },
+        {
+          "title": "Perfect Days: Wim Wenders captures the beauty of the everyday",
+          "type": "article",
+          "url": "https://www.bfi.org.uk/sight-and-sound/reviews/perfect-days-wim-wenders-captures-beauty-everyday-his-best-fiction-film-since-wings-desire",
+          "creator": "BFI Sight and Sound"
+        },
+        {
+          "title": "Perfect Days review",
+          "type": "article",
+          "url": "https://www.rogerebert.com/reviews/perfect-days-film-review-2024",
+          "creator": "RogerEbert.com"
+        }
+      ],
+      "then": "Take one photo this week of something you pass every day and never look at."
+    },
+    {
+      "id": "w-2026-W51-arvo-part",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Arvo Pärt: eight years of near silence, then three pieces made of almost nothing",
+      "category": "culture",
+      "section": "culture",
+      "dimensions": [
+        "culture"
+      ],
+      "tier": "growth",
+      "mode": "experience",
+      "topic": "music appreciation",
+      "time_estimate": "30-60m",
+      "description": "Estonian composer Arvo Pärt hit a creative crisis in the late 1960s and wrote very little for years, studying early church music instead. In 1976 he returned with Für Alina, a short piano piece, and a new method he called tintinnabuli, from the Latin for little bells. One voice moves step by step. The other voice only plays notes of a single chord, like a bell ringing around the melody. Listen to Für Alina, Spiegel im Spiegel (1978) and Fratres (1977).",
+      "why": "Music built from two simple rules that still moves people deeply. It shows how a strict constraint can open up a style.",
+      "steps": [
+        "Listen to Für Alina in the dark, once, with no other task",
+        "Listen to Spiegel im Spiegel and follow only the piano's three-note figures",
+        "Read the tintinnabuli article, then listen to Fratres and try to hear the two voices",
+        "Write one sentence on what the silence between notes does"
+      ],
+      "resources": [
+        {
+          "title": "Tintinnabuli",
+          "type": "article",
+          "url": "https://en.wikipedia.org/wiki/Tintinnabuli",
+          "creator": "Wikipedia"
+        },
+        {
+          "title": "Spiegel im Spiegel",
+          "type": "article",
+          "url": "https://en.wikipedia.org/wiki/Spiegel_im_Spiegel",
+          "creator": "Wikipedia"
+        },
+        {
+          "title": "Alina",
+          "type": "album",
+          "creator": "Arvo Pärt",
+          "year": 1999,
+          "url": "https://www.deutschegrammophon.com/de/komponisten/arvo-paert/pressestimmen/arvo-paert-alina-67493",
+          "note": "the ECM album with Für Alina and Spiegel im Spiegel"
+        }
+      ],
+      "cross_domain": {
+        "fields": [
+          "music",
+          "algorithms"
+        ],
+        "connection": "Tintinnabuli is close to an algorithm: given the melody note, a fixed rule picks the bell note. Pärt shows how a tiny generative rule can produce music people hear as deeply human."
+      }
+    },
+    {
+      "id": "w-2026-W51-invisible-cities",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Italo Calvino, Invisible Cities: 55 cities that may all be one",
+      "category": "culture",
+      "section": "culture",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "tier": "growth",
+      "mode": "experience",
+      "topic": "literary fiction",
+      "time_estimate": "30-60m",
+      "description": "Marco Polo describes impossible cities to the emperor Kublai Khan. A city built on stilts, a city that exists only as threads between houses, a city where the dead outnumber the living. Each city is one or two pages long, grouped under themes like memory, desire and signs. Late in the book Polo hints that every city he describes is really Venice.",
+      "why": "A short book you can read one city at a time, ten minutes each. It is a poem about cities and also about models: how many descriptions can a single place have?",
+      "steps": [
+        "Read the first chapter, the first ten cities",
+        "Pick your favourite city and reread it slowly",
+        "Read the LA Review of Books piece on the book"
+      ],
+      "resources": [
+        {
+          "title": "Invisible Cities",
+          "type": "book",
+          "creator": "Italo Calvino",
+          "year": 1972,
+          "chapters": "Chapter 1, the first ten cities"
+        },
+        {
+          "title": "Invisible Cities: Where Travelers Go Everywhere and Nowhere",
+          "type": "article",
+          "url": "https://lareviewofbooks.org/blog/reviews/invisible-cities-travelers-go-everywhere-nowhere/",
+          "creator": "Los Angeles Review of Books"
+        }
+      ],
+      "cross_domain": {
+        "fields": [
+          "literature",
+          "representation learning"
+        ],
+        "connection": "Calvino gives 55 different descriptions that may all point to one city. It is the Platonic Representation question in story form: many views, one underlying world."
+      },
+      "then": "Write a half-page invisible city of your own, based on a place you know."
+    },
+    {
+      "id": "w-2026-W51-gratitude-letter",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Write a specific thank-you, then say it out loud",
+      "category": "people",
+      "section": "people_self",
+      "dimensions": [
+        "people"
+      ],
+      "tier": "growth",
+      "mode": "practise",
+      "topic": "expressing appreciation",
+      "time_estimate": "real_world_practice",
+      "description": "Pick one person who helped you this year and never got a real thank-you. Write a short letter of about 200 words: what they did, exactly, and how it changed something for you. Then read it to them, in person or on a call, or send it if that is not possible.",
+      "why": "Studies of this exercise find that it lifts both people's mood, and that writers underestimate how much the receiver will value it. Being specific is the skill: it shows you actually noticed.",
+      "steps": [
+        "Read the Greater Good practice page",
+        "Write the letter. Name one concrete moment, not a general quality",
+        "Read it aloud to them this week. Do not apologise for it being awkward"
+      ],
+      "resources": [
+        {
+          "title": "Gratitude Letter",
+          "type": "website",
+          "url": "https://ggia.berkeley.edu/practice/gratitude_letter",
+          "creator": "Greater Good in Action, UC Berkeley"
+        }
+      ],
+      "then": "Notice how you felt just before reading it. That feeling is what courage feels like in small doses."
+    },
+    {
+      "id": "w-2026-W51-ask-for-advice",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Ask for advice, not feedback: one question, one person",
+      "category": "people",
+      "section": "people_self",
+      "dimensions": [
+        "people",
+        "research"
+      ],
+      "tier": "growth",
+      "mode": "practise",
+      "topic": "asking for feedback",
+      "time_estimate": "real_world_practice",
+      "description": "After a talk, a piece of writing or a meeting this week, ask one person a single question: What is one thing I could do differently next time? Then listen, say thanks, and do not defend yourself.",
+      "why": "Asking for advice instead of feedback tends to get more specific, useful answers. Asking for just one thing makes it easy for the other person to be honest.",
+      "steps": [
+        "Read the short article on advice versus feedback",
+        "Choose the moment and the person before the week starts",
+        "Ask the question, listen fully, and write down their answer word for word",
+        "Try the suggestion once, then tell them you did"
+      ],
+      "resources": [
+        {
+          "title": "Why Top Performers Ask for Advice, Not Feedback",
+          "type": "article",
+          "url": "https://www.inc.com/jeff-haden/why-top-performers-ask-for-advice-not-feedback.html",
+          "creator": "Jeff Haden, Inc."
+        },
+        {
+          "title": "One Question, One Minute, One Idea for Better Feedback",
+          "type": "article",
+          "url": "https://www.kenan-flagler.unc.edu/perspectives/one-question-one-minute-one-idea-for-better-feedback/",
+          "creator": "UNC Kenan-Flagler Business School"
+        }
+      ]
+    },
+    {
+      "id": "w-2026-W51-code-ising",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Code a tiny magnet: watch 10,000 spins decide in 40 lines",
+      "category": "making",
+      "section": "curiosity_making",
+      "dimensions": [
+        "curiosity",
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "mode": "create",
+      "topic": "creative coding and simulation",
+      "time_estimate": "1-2h",
+      "description": "Write a Metropolis simulation of the 2D Ising model on a 100 by 100 grid. Pick a random spin, compute the energy change of flipping it, and flip it with probability exp(-dE/T) if the change is uphill. Animate it at three temperatures: cold, near 2.27, and hot. Then store one pattern as couplings and watch it act as a Hopfield memory.",
+      "why": "Ten minutes of watching domains grow and dissolve makes phase transitions and energy-based models feel real in a way no equation does.",
+      "steps": [
+        "Try Schroeder's interactive version first to know what to expect",
+        "Write the update loop in NumPy and show the grid with matplotlib",
+        "Plot the average magnetisation against temperature",
+        "Bonus: set couplings from a small black and white image, start from a noisy copy, and watch it recover"
+      ],
+      "resources": [
+        {
+          "title": "Ising Model interactive simulation",
+          "type": "tool",
+          "url": "https://physics.weber.edu/schroeder/software/demos/isingmodel.html",
+          "creator": "Daniel V. Schroeder"
+        },
+        {
+          "title": "Hopfield networks lecture notes (MIT 8.334)",
+          "type": "lecture",
+          "url": "https://web.mit.edu/8.334/www/lectures/Hopfieldi.pdf",
+          "creator": "MIT"
+        }
+      ],
+      "cross_domain": {
+        "fields": [
+          "physics",
+          "creative coding",
+          "machine learning"
+        ],
+        "connection": "The same 40 lines are a magnet, a memory and a sampler. Change the couplings and a physics toy becomes a content-addressable memory."
+      },
+      "then": "Show the animation to someone and ask them what they think is happening."
+    },
+    {
+      "id": "w-2026-W51-furoshiki",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Wrap a gift with furoshiki, the Japanese cloth that replaces paper",
+      "category": "making",
+      "section": "curiosity_making",
+      "dimensions": [
+        "curiosity",
+        "culture"
+      ],
+      "tier": "exploration",
+      "mode": "create",
+      "topic": "Japanese culture and craft",
+      "time_estimate": "30-60m",
+      "description": "Furoshiki is a square cloth used in Japan for centuries to wrap and carry things. With a few knots it becomes gift wrap, a bag or a bottle carrier, and it can be used again and again. Japan's Ministry of the Environment published a wrapping guide to encourage it. Any square scarf or cloth about 70 cm wide works.",
+      "why": "A cheap, hands-on craft that ties together this week's gift anthropology, Japanese culture and less waste. It takes ten minutes to learn the basic wrap.",
+      "steps": [
+        "Find a square cloth or scarf",
+        "Follow the Ministry of the Environment diagram for the basic box wrap, otsukai tsutsumi",
+        "Try the bottle wrap next",
+        "Use it to wrap one real gift this season"
+      ],
+      "resources": [
+        {
+          "title": "Furoshiki wrapping guide",
+          "type": "website",
+          "url": "https://www.env.go.jp/en/focus/attach/060403-5.html",
+          "creator": "Ministry of the Environment, Japan"
+        },
+        {
+          "title": "Furoshiki",
+          "type": "article",
+          "url": "https://en.wikipedia.org/wiki/Furoshiki",
+          "creator": "Wikipedia"
+        }
+      ],
+      "then": "When you give the gift, tell the person they can keep the cloth and pass it on."
+    }
+  ],
+  "language": {
+    "lessons": [
+      {
+        "language": "japanese",
+        "title": "This one, that one: これ・それ・あれ and いくらですか",
+        "explanation": "Japanese has three words for this and that, based on distance. これ (kore) is near me. それ (sore) is near you. あれ (are) is far from both of us. Add は (wa) and いくらですか (ikura desu ka) to ask a price. To ask for something, say the word plus をください (o kudasai). Before a noun, use この, その, あの instead, as in このかばん (kono kaban), this bag.",
+        "examples": [
+          {
+            "text": "これはいくらですか。",
+            "romanization": "kore wa ikura desu ka.",
+            "meaning": "How much is this?"
+          },
+          {
+            "text": "それはごひゃくえんです。",
+            "romanization": "sore wa gohyaku en desu.",
+            "meaning": "That one is 500 yen."
+          },
+          {
+            "text": "あれはなんですか。",
+            "romanization": "are wa nan desu ka.",
+            "meaning": "What is that over there?"
+          },
+          {
+            "text": "これをください。",
+            "romanization": "kore o kudasai.",
+            "meaning": "This one, please."
+          },
+          {
+            "text": "そのかばんはいくらですか。",
+            "romanization": "sono kaban wa ikura desu ka.",
+            "meaning": "How much is that bag (near you)?"
+          },
+          {
+            "text": "ちょっとたかいですね。",
+            "romanization": "chotto takai desu ne.",
+            "meaning": "It's a bit expensive, isn't it."
+          }
+        ],
+        "questions": [
+          {
+            "question": "The shop assistant is holding a cup. How do you ask its price?",
+            "answer": "それはいくらですか。(sore wa ikura desu ka.)"
+          },
+          {
+            "question": "You point at a sign far away. Ask what it is.",
+            "answer": "あれはなんですか。(are wa nan desu ka.)"
+          },
+          {
+            "question": "Say: This one, please.",
+            "answer": "これをください。(kore o kudasai.)"
+          },
+          {
+            "question": "Fill the gap: ___ かばん (this bag)",
+            "answer": "この (kono): このかばん"
+          },
+          {
+            "question": "Someone says それは1000えんです. How much is it?",
+            "answer": "1000 yen. 1000 is せん (sen), so せんえん (sen en)."
+          }
+        ],
+        "practice": [
+          "Point at three objects around you and say これは…です, それは…です, あれは…です aloud",
+          "Role-play a shop with Claude: ask two prices, say ちょっとたかいですね once, then buy one item with これをください",
+          "Shadow the six example lines three times, slowly, then at normal speed"
+        ],
+        "resources": [
+          {
+            "title": "Asking what something is in Japanese (Absolute Beginner 3)",
+            "type": "video",
+            "url": "https://www.japanesepod101.com/lesson/learn-japanese-grammar-video-absolute-beginner-3-asking-what-something-is-in-japanese",
+            "creator": "JapanesePod101"
+          },
+          {
+            "title": "これ それ あれ どれ (Genki I, Chapter 2)",
+            "type": "website",
+            "url": "https://wp.stolaf.edu/japanese/grammar-index/genki-i-ii-grammar-index/kore-sore-are-dore-genki-i-chapter-2/",
+            "creator": "St. Olaf College"
+          }
+        ]
+      },
+      {
+        "language": "telugu",
+        "title": "Talking about family: నాకు ఒక అక్క ఉంది",
+        "explanation": "Telugu says I have with నాకు (nāku), to me, plus the person plus is there. For a woman or a thing, use ఉంది (undi). For a man, use ఉన్నాడు (unnāḍu). For several people, or to be respectful, use ఉన్నారు (unnāru). Older and younger siblings have different words: అన్న (anna) older brother, అక్క (akka) older sister, తమ్ముడు (tammuḍu) younger brother, చెల్లెలు (cellelu) younger sister.",
+        "examples": [
+          {
+            "text": "మీ ఇంట్లో ఎంత మంది ఉన్నారు?",
+            "romanization": "mī iṇṭlō enta mandi unnāru?",
+            "meaning": "How many people are in your family? (literally, in your house)"
+          },
+          {
+            "text": "మా ఇంట్లో నలుగురు ఉన్నారు.",
+            "romanization": "mā iṇṭlō naluguru unnāru.",
+            "meaning": "There are four of us at home."
+          },
+          {
+            "text": "అమ్మ, నాన్న, అక్క, నేను.",
+            "romanization": "amma, nānna, akka, nēnu.",
+            "meaning": "Mother, father, older sister and me."
+          },
+          {
+            "text": "నాకు ఒక అక్క ఉంది.",
+            "romanization": "nāku oka akka undi.",
+            "meaning": "I have one older sister."
+          },
+          {
+            "text": "నాకు ఒక తమ్ముడు ఉన్నాడు.",
+            "romanization": "nāku oka tammuḍu unnāḍu.",
+            "meaning": "I have one younger brother."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Say: I have one older brother.",
+            "answer": "నాకు ఒక అన్న ఉన్నాడు. (nāku oka anna unnāḍu.)"
+          },
+          {
+            "question": "Say: I have one younger sister.",
+            "answer": "నాకు ఒక చెల్లెలు ఉంది. (nāku oka cellelu undi.)"
+          },
+          {
+            "question": "Ask a new friend politely how many people are in their family.",
+            "answer": "మీ ఇంట్లో ఎంత మంది ఉన్నారు? (mī iṇṭlō enta mandi unnāru?)"
+          },
+          {
+            "question": "Why does తమ్ముడు take ఉన్నాడు but అక్క takes ఉంది?",
+            "answer": "ఉన్నాడు (unnāḍu) is for a man. ఉంది (undi) is for a woman or a thing."
+          }
+        ],
+        "practice": [
+          "Say who is in your family aloud with నాకు … ఉంది or ఉన్నాడు, one line per person",
+          "Role-play with Claude: greet with నమస్కారం, ask మీది ఏ ఊరు? from last week, then ask about family",
+          "Say the sibling words aloud and point to an imaginary family tree: అన్న, అక్క, తమ్ముడు, చెల్లెలు"
+        ]
+      }
+    ]
+  }
+}

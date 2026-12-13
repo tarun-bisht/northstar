@@ -1,0 +1,126 @@
+{
+  "schema": "language",
+  "date": "2026-12-13",
+  "items": [
+    {
+      "id": "lang-2026-12-13",
+      "language": "japanese",
+      "title": "At the convenience store",
+      "theme": "at the convenience store: having your bento heated, saying no to a bag, and asking for chopsticks",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "お弁当、温めますか",
+          "romanization": "o-bentō, atatamemasu ka",
+          "meaning": "shall I heat up your bento?",
+          "note": "The staff ask this when you buy a boxed meal. 温める (atatameru) means to warm up."
+        },
+        {
+          "text": "はい、お願いします",
+          "romanization": "hai, onegai shimasu",
+          "meaning": "yes, please",
+          "note": "The easy polite way to say yes to an offer."
+        },
+        {
+          "text": "これを温めてください",
+          "romanization": "kore o atatamete kudasai",
+          "meaning": "please heat this up",
+          "note": "Use this if the staff do not ask first."
+        },
+        {
+          "text": "袋はいりますか",
+          "romanization": "fukuro wa irimasu ka",
+          "meaning": "do you need a bag?",
+          "note": "Bags usually cost a few yen. You met irimasu ka with the receipt."
+        },
+        {
+          "text": "大丈夫です",
+          "romanization": "daijōbu desu",
+          "meaning": "no thank you, I'm fine",
+          "note": "A soft, polite no. You already know it from paying."
+        },
+        {
+          "text": "お箸をください",
+          "romanization": "o-hashi o kudasai",
+          "meaning": "chopsticks, please",
+          "note": "箸 (hashi) is chopsticks. The お (o) makes it sound polite."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "いらっしゃいませ。",
+          "romanization": "Irasshaimase.",
+          "meaning": "Welcome.",
+          "note": "Staff. You do not need to reply. A small nod is fine."
+        },
+        {
+          "text": "お弁当、温めますか。",
+          "romanization": "O-bentō, atatamemasu ka.",
+          "meaning": "Shall I heat up your bento?",
+          "note": "Staff"
+        },
+        {
+          "text": "はい、お願いします。",
+          "romanization": "Hai, onegai shimasu.",
+          "meaning": "Yes, please.",
+          "note": "You"
+        },
+        {
+          "text": "袋はいりますか。",
+          "romanization": "Fukuro wa irimasu ka.",
+          "meaning": "Do you need a bag?",
+          "note": "Staff"
+        },
+        {
+          "text": "大丈夫です。お箸をください。",
+          "romanization": "Daijōbu desu. O-hashi o kudasai.",
+          "meaning": "No thank you. Chopsticks, please.",
+          "note": "You"
+        },
+        {
+          "text": "かしこまりました。",
+          "romanization": "Kashikomarimashita.",
+          "meaning": "Certainly.",
+          "note": "Staff. A very polite way to say I understand. You will hear it in shops, but you do not need to say it."
+        }
+      ],
+      "practice": [
+        {
+          "question": "The staff ask お弁当、温めますか. Say yes, please.",
+          "answer": "はい、お願いします。(Hai, onegai shimasu.)"
+        },
+        {
+          "question": "The staff ask 袋はいりますか. Politely say no.",
+          "answer": "大丈夫です。(Daijōbu desu.)",
+          "hint": "The soft no you used for the receipt."
+        },
+        {
+          "question": "How would you ask for chopsticks?",
+          "answer": "お箸をください。(O-hashi o kudasai.)",
+          "hint": "Chopsticks is hashi. Add o in front to be polite."
+        },
+        {
+          "question": "The staff did not offer to heat your food. How do you ask?",
+          "answer": "これを温めてください。(Kore o atatamete kudasai.)"
+        }
+      ],
+      "say_aloud": "Play both parts out loud. Ask お弁当、温めますか (o-bentō, atatamemasu ka), then answer はい、お願いします (hai, onegai shimasu).",
+      "resource": {
+        "title": "Heat This Please (Survival Phrases, Lesson 50)",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/survival-phrases-50-heat-this-please",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It covers atatamete kudasai, atatamemasu ka and saying no with daijōbu desu. Some notes need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-13T03:13:11Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Eighteenth pack. A Sunday errand: the convenience store. It reuses daijōbu desu, irimasu ka, kudasai and onegai shimasu. The listening link was found by search and opened in this run."
+}

@@ -1,0 +1,273 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-13",
+  "items": [
+    {
+      "id": "disc-2026-12-13-geminids-tonight",
+      "title": "Tonight: the Geminid meteors at their best",
+      "type": "experience",
+      "category": "nature observation",
+      "topic": "Geminid meteor shower",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity"
+      ],
+      "action": "try",
+      "time_required": "1h",
+      "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+      "url_verified": true,
+      "description": "The Geminids peak tonight into Monday, best around 3 a.m. but worth a look before midnight. The crescent Moon sets around 9 p.m.",
+      "why_recommended": "Only tonight has the peak. Skip it freely if it is cloudy or you need sleep.",
+      "what_i_might_get_from_it": "Seeing meteors with your own eyes. Allow 30 minutes for dark adaptation and watch a wide patch of sky.",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-13-leakage-reproducibility",
+      "title": "Leakage and the Reproducibility Crisis in ML-based Science",
+      "type": "article",
+      "category": "evaluation methodology",
+      "topic": "data leakage",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "action": "read",
+      "time_required": "30m",
+      "url": "https://reproducible.cs.princeton.edu/",
+      "url_verified": true,
+      "description": "A Princeton project page on data leakage errors: a taxonomy of eight types, affected fields, and a model info sheet to catch them.",
+      "why_recommended": "A compact checklist for doubting a strong result, including your own.",
+      "what_i_might_get_from_it": "How leaks inflate results, and why complex civil war models stopped beating logistic regression once fixed.",
+      "creator": "Sayash Kapoor and Arvind Narayanan",
+      "cross_domain": {
+        "fields": [
+          "machine learning",
+          "political science"
+        ],
+        "connection": "A case study on predicting civil wars shows how an ML pipeline error can create a false finding in social science."
+      },
+      "overview": true
+    },
+    {
+      "id": "yt-pCfEFTrddj0",
+      "title": "Towards a causal mechanistic understanding of language models",
+      "type": "lecture",
+      "category": "interpretability",
+      "topic": "causal interpretability",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "action": "watch",
+      "time_required": "30m",
+      "url": "https://www.youtube.com/watch?v=pCfEFTrddj0",
+      "url_verified": true,
+      "description": "Zhijing Jin's summer school talk on the internal mechanisms of language models, seen through a causal lens.",
+      "why_recommended": "Joins two of your threads, causality and interpretability, in a half hour.",
+      "what_i_might_get_from_it": "What a causal question about a model's internals looks like, and methods used to answer it.",
+      "creator": "Zhijing Jin, Max Planck Institute for Intelligent Systems",
+      "duration": "31 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-13-lovable-vibe-coding",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+      "type": "podcast",
+      "category": "AI agents",
+      "topic": "choosing among agent outputs",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "action": "listen",
+      "time_required": "1h",
+      "url": "https://latent.space/p/lovable/",
+      "url_verified": true,
+      "description": "Latent Space asks Lovable's CTO how to build with swarms of coding agents, including what to do when every answer compiles.",
+      "why_recommended": "A practical version of a hard evaluation problem. About 36 minutes.",
+      "what_i_might_get_from_it": "How a product team judges many agent answers once a compile check can no longer tell them apart.",
+      "creator": "Latent Space",
+      "duration": "36 min",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-13-embrace-of-the-serpent",
+      "title": "Embrace of the Serpent (2015)",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "Amazon, memory and knowledge",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "action": "watch",
+      "time_required": "2h",
+      "url": "https://www.bfi.org.uk/film/ddf3b2e0-f984-58f8-974e-476baae79c5a/embrace-of-the-serpent",
+      "url_verified": true,
+      "description": "Ciro Guerra's black and white river journey follows an Amazonian shaman and two foreign scientists, decades apart.",
+      "why_recommended": "Beautiful and unsettling, and told from a side that explorer stories usually leave out.",
+      "what_i_might_get_from_it": "A sense of what is lost when knowledge is collected without the people who hold it.",
+      "creator": "Ciro Guerra",
+      "cross_domain": {
+        "fields": [
+          "cinema",
+          "anthropology"
+        ],
+        "connection": "The film turns the scientific expedition around and asks who is studying whom."
+      },
+      "overview": true
+    },
+    {
+      "id": "yt-v7PUWJPqXWo",
+      "title": "Linear Discriminant Analysis (LDA): Concepts and Code",
+      "type": "video",
+      "category": "machine learning foundations",
+      "topic": "linear discriminant analysis",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "action": "watch",
+      "time_required": "1h",
+      "url": "https://www.youtube.com/watch?v=v7PUWJPqXWo",
+      "url_verified": true,
+      "description": "StatQuest walks through linear discriminant analysis with both the ideas and the code.",
+      "why_recommended": "A foundation worth rebuilding slowly, with code to check yourself.",
+      "what_i_might_get_from_it": "How LDA picks directions that separate classes, and how to run it yourself.",
+      "creator": "StatQuest with Josh Starmer",
+      "duration": "38 min"
+    },
+    {
+      "id": "disc-2026-12-13-zero-trust-agents",
+      "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+      "type": "podcast",
+      "category": "AI safety",
+      "topic": "agent security",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "action": "listen",
+      "time_required": "1h",
+      "url": "https://share.transistor.fm/s/0c5ed172",
+      "url_verified": true,
+      "description": "Practical AI on bringing agents into real workflows without new security risks or lost control, using zero-trust ideas.",
+      "why_recommended": "The engineering side of agent safety, which research talk often skips.",
+      "what_i_might_get_from_it": "What zero trust means for an agent that can act, and where to put limits and checks.",
+      "creator": "Practical AI",
+      "duration": "46 min",
+      "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/0c5ed172/d96f8855.mp3"
+    },
+    {
+      "id": "yt-sVKWlEq09tQ",
+      "title": "Wittgenstein's Contribution to Philosophy",
+      "type": "lecture",
+      "category": "philosophy",
+      "topic": "language and mind",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge"
+      ],
+      "action": "watch",
+      "time_required": "2h",
+      "url": "https://www.youtube.com/watch?v=sVKWlEq09tQ",
+      "url_verified": true,
+      "description": "Wittgenstein scholar Peter Hacker on the life and thought of Ludwig Wittgenstein.",
+      "why_recommended": "Questions about meaning are back in the air with language models.",
+      "what_i_might_get_from_it": "A clearer view of what Wittgenstein argued about language and why it still matters for talk of machine understanding.",
+      "creator": "Peter Hacker, via Philosophy Overdose",
+      "duration": "79 min",
+      "cross_domain": {
+        "fields": [
+          "philosophy of language",
+          "AI"
+        ],
+        "connection": "Asking what gives words meaning is a useful test for claims that a model understands."
+      }
+    },
+    {
+      "id": "disc-2026-12-13-liking-gap",
+      "title": "First meeting? People like you more than you think",
+      "type": "article",
+      "category": "conversation",
+      "topic": "the liking gap",
+      "tier": "growth",
+      "dimensions": [
+        "people"
+      ],
+      "action": "read",
+      "time_required": "5m",
+      "url": "https://news.yale.edu/2018/09/04/first-meeting-people-you-more-you-think",
+      "url_verified": true,
+      "description": "Yale News on research into how much people think a new conversation partner liked them, compared with what the partner felt.",
+      "why_recommended": "A small, kind fact to carry into your next conversation with someone new.",
+      "what_i_might_get_from_it": "Why we tend to underrate how well a first chat went, so you can follow up with less hesitation."
+    },
+    {
+      "id": "disc-2026-12-13-officium",
+      "title": "Officium (1994)",
+      "type": "album",
+      "category": "music",
+      "topic": "early music and improvisation",
+      "tier": "growth",
+      "dimensions": [
+        "culture"
+      ],
+      "action": "listen",
+      "time_required": "1h",
+      "url": "https://ecmrecords.com/product/officium-jan-garbarek-the-hilliard-ensemble/",
+      "url_verified": true,
+      "description": "Jan Garbarek's saxophone improvises around the Hilliard Ensemble's four voices singing centuries-old sacred music.",
+      "why_recommended": "A quiet Sunday record where old and new meet without either giving way.",
+      "what_i_might_get_from_it": "A feel for how one free line can change the way you hear strict vocal harmony.",
+      "creator": "Jan Garbarek and the Hilliard Ensemble"
+    },
+    {
+      "id": "disc-2026-12-13-johnny-appleseed",
+      "title": "100 Objects #28: Original Johnny Appleseed Tree",
+      "type": "podcast",
+      "category": "history and design",
+      "topic": "Johnny Appleseed",
+      "tier": "exploration",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "action": "listen",
+      "time_required": "30m",
+      "url": "https://99percentinvisible.org/?p=48743",
+      "url_verified": true,
+      "description": "99% Invisible on the real man behind the folk hero, and a tree he planted that may still be alive.",
+      "why_recommended": "A short story where a legend turns out stranger than the cartoon.",
+      "what_i_might_get_from_it": "Why the real Johnny Appleseed planted apple trees, and how the legend drifted from him.",
+      "creator": "99% Invisible",
+      "duration": "31 min",
+      "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/d94a45d2-8d3a-4628-ab75-842c80f44023/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=d94a45d2-8d3a-4628-ab75-842c80f44023&feed=BqbsxVfO"
+    },
+    {
+      "id": "yt-Dntd9OgkRSo",
+      "title": "Detail Diatribe: GOOD DOME",
+      "type": "video",
+      "category": "architecture",
+      "topic": "domes",
+      "tier": "exploration",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "action": "watch",
+      "time_required": "2h",
+      "url": "https://www.youtube.com/watch?v=Dntd9OgkRSo",
+      "url_verified": true,
+      "description": "A long, playful hunt for the best dome, with architecture history along the way.",
+      "why_recommended": "A relaxed free-time watch. Dip into any chapter.",
+      "what_i_might_get_from_it": "An eye for what makes one dome work better than another, to use the next time you stand under one.",
+      "creator": "Overly Sarcastic Productions",
+      "duration": "2 h 18 min"
+    }
+  ],
+  "generated_at": "2026-12-13T03:18:33Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos come from candidates fetched 12 December. One page (a Gottman article) was not opened because the fetch permission was not answered, so it was left out."
+}

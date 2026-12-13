@@ -1605,6 +1605,87 @@
         "world"
       ]
     },
+    "discovery:disc-2026-12-13-embrace-of-the-serpent": {
+      "date": "2026-12-13",
+      "title": "Embrace of the Serpent (2015)",
+      "url": "https://www.bfi.org.uk/film/ddf3b2e0-f984-58f8-974e-476baae79c5a/embrace-of-the-serpent",
+      "category": "world cinema",
+      "type": "film",
+      "dimensions": [
+        "culture"
+      ]
+    },
+    "discovery:disc-2026-12-13-geminids-tonight": {
+      "date": "2026-12-13",
+      "title": "Tonight: the Geminid meteors at their best",
+      "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+      "category": "nature observation",
+      "type": "experience",
+      "dimensions": [
+        "curiosity"
+      ]
+    },
+    "discovery:disc-2026-12-13-johnny-appleseed": {
+      "date": "2026-12-13",
+      "title": "100 Objects #28: Original Johnny Appleseed Tree",
+      "url": "https://99percentinvisible.org/?p=48743",
+      "category": "history and design",
+      "type": "podcast",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ]
+    },
+    "discovery:disc-2026-12-13-leakage-reproducibility": {
+      "date": "2026-12-13",
+      "title": "Leakage and the Reproducibility Crisis in ML-based Science",
+      "url": "https://reproducible.cs.princeton.edu/",
+      "category": "evaluation methodology",
+      "type": "article",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-13-liking-gap": {
+      "date": "2026-12-13",
+      "title": "First meeting? People like you more than you think",
+      "url": "https://news.yale.edu/2018/09/04/first-meeting-people-you-more-you-think",
+      "category": "conversation",
+      "type": "article",
+      "dimensions": [
+        "people"
+      ]
+    },
+    "discovery:disc-2026-12-13-lovable-vibe-coding": {
+      "date": "2026-12-13",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+      "url": "https://latent.space/p/lovable/",
+      "category": "AI agents",
+      "type": "podcast",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-13-officium": {
+      "date": "2026-12-13",
+      "title": "Officium (1994)",
+      "url": "https://ecmrecords.com/product/officium-jan-garbarek-the-hilliard-ensemble/",
+      "category": "music",
+      "type": "album",
+      "dimensions": [
+        "culture"
+      ]
+    },
+    "discovery:disc-2026-12-13-zero-trust-agents": {
+      "date": "2026-12-13",
+      "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+      "url": "https://share.transistor.fm/s/0c5ed172",
+      "category": "AI safety",
+      "type": "podcast",
+      "dimensions": [
+        "research"
+      ]
+    },
     "discovery:yt-0r6DrlY6Yqw": {
       "date": "2026-12-02",
       "title": "Dot matrix printers could print in full color. Sort of.",
@@ -1733,6 +1814,17 @@
       "type": "video",
       "dimensions": [
         "knowledge"
+      ]
+    },
+    "discovery:yt-Dntd9OgkRSo": {
+      "date": "2026-12-13",
+      "title": "Detail Diatribe: GOOD DOME",
+      "url": "https://www.youtube.com/watch?v=Dntd9OgkRSo",
+      "category": "architecture",
+      "type": "video",
+      "dimensions": [
+        "culture",
+        "curiosity"
       ]
     },
     "discovery:yt-Dzh95P_UQXo": {
@@ -2063,6 +2155,16 @@
         "culture"
       ]
     },
+    "discovery:yt-pCfEFTrddj0": {
+      "date": "2026-12-13",
+      "title": "Towards a causal mechanistic understanding of language models",
+      "url": "https://www.youtube.com/watch?v=pCfEFTrddj0",
+      "category": "interpretability",
+      "type": "lecture",
+      "dimensions": [
+        "research"
+      ]
+    },
     "discovery:yt-pOSSpd8mb4Y": {
       "date": "2026-11-27",
       "title": "Taking turns isn't fair. We fixed it.",
@@ -2094,6 +2196,16 @@
       "dimensions": [
         "knowledge",
         "curiosity"
+      ]
+    },
+    "discovery:yt-sVKWlEq09tQ": {
+      "date": "2026-12-13",
+      "title": "Wittgenstein's Contribution to Philosophy",
+      "url": "https://www.youtube.com/watch?v=sVKWlEq09tQ",
+      "category": "philosophy",
+      "type": "lecture",
+      "dimensions": [
+        "knowledge"
       ]
     },
     "discovery:yt-smdGqiV2oyk": {
@@ -2145,6 +2257,16 @@
       "title": "Lilian Weng on Recursive Self-Improvement and the Future of AI Research",
       "url": "https://www.youtube.com/watch?v=un-SX0Egcb8",
       "category": "AI research",
+      "type": "video",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:yt-v7PUWJPqXWo": {
+      "date": "2026-12-13",
+      "title": "Linear Discriminant Analysis (LDA): Concepts and Code",
+      "url": "https://www.youtube.com/watch?v=v7PUWJPqXWo",
+      "category": "machine learning foundations",
       "type": "video",
       "dimensions": [
         "research"

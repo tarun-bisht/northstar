@@ -1,0 +1,204 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-13",
+  "items": [
+    {
+      "id": "ru-2026-12-13-gitlab-agent-instructions",
+      "title": "GitLab pages carried hidden instructions for AI agents",
+      "kind": "debate",
+      "what_happened": "A user reported a hidden block on GitLab work item pages telling AI agents to follow project files and use GitLab's command line tool. GitLab then softened the wording on 11 December.",
+      "why_it_matters": "Text that people cannot see can steer agents that read web pages. This matters for agent security and evaluation.",
+      "what_to_watch": "Whether GitLab makes the block visible or lets administrators turn it off.",
+      "source": {
+        "name": "dera blog",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+      },
+      "published": "2026-12-10",
+      "research_area": "AI agents and security",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "The follow-up report says the block is still hidden and has no off switch.",
+      "additional_sources": [
+        {
+          "name": "wpnews follow-up",
+          "url": "https://wpnews.pro/news/gitlab-s-hidden-ai-context-block-what-it-tells-agents-what-changed-overnight-and"
+        }
+      ],
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-13-astra-independent-score",
+      "title": "Independent test puts GPT-6.3 Astra just behind Claude Fable 5.2",
+      "kind": "benchmark",
+      "what_happened": "After yesterday's GPT-6.3 Astra release, Artificial Analysis scored it one point behind Claude Fable 5.2 at about a quarter of the cost per task.",
+      "why_it_matters": "It is an outside check on the launch claims. Cost per task now separates top models more than score does.",
+      "what_to_watch": "Results from other independent benchmarks, especially long agent tasks.",
+      "source": {
+        "name": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+      },
+      "published": "2026-12-11",
+      "research_area": "Evaluation methodology",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "One aggregate index. A one point gap may not be meaningful.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-13-safe-ai-act-draft",
+      "title": "US House members draft a frontier AI oversight bill",
+      "kind": "other",
+      "what_happened": "Three House members from both parties circulated a discussion draft of the SAFE AI Act. It would require safety frameworks and independent evaluation of frontier models under government oversight.",
+      "why_it_matters": "Independent evaluation could become a legal requirement, which would shape evaluation and safety research.",
+      "what_to_watch": "A formal bill in the next Congress and the minimum standards NIST's AI centre would write.",
+      "source": {
+        "name": "Nextgov",
+        "url": "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/"
+      },
+      "published": "2026-12-04",
+      "research_area": "AI policy and evaluation",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "A discussion draft, not an introduced bill."
+    },
+    {
+      "id": "ru-2026-12-13-flood-local-gauges",
+      "title": "Local river data sharpens Google's AI flood forecasts",
+      "kind": "new_result",
+      "what_happened": "In a four-country pilot with the World Meteorological Organization, adding national river records raised median forecast skill (NSE) from 0.51 to 0.64.",
+      "why_it_matters": "It shows how much local data can improve a global model, a useful case for generalisation and data quality.",
+      "what_to_watch": "Tests with live gauge data and on flash floods and dammed rivers.",
+      "source": {
+        "name": "Google Research",
+        "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+      },
+      "published": "2026-12-08",
+      "research_area": "AI for science",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-13-mozilla-firefox-bugs",
+      "title": "Mozilla reports 146 Firefox bugs found with GPT-6 Cyber",
+      "kind": "lab_announcement",
+      "what_happened": "OpenAI says Mozilla found 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Mozilla engineers assess the findings and review fixes.",
+      "why_it_matters": "It is a concrete case of models finding flaws in mature software, with humans checking the results.",
+      "what_to_watch": "How many were serious security flaws and how many reports were false alarms.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      },
+      "published": "2026-12-11",
+      "research_area": "AI and security",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "A vendor customer story."
+    },
+    {
+      "id": "ru-2026-12-13-claude-code-review",
+      "title": "Anthropic describes how code review kept up with agent output",
+      "kind": "researcher_post",
+      "what_happened": "Anthropic says it landed over seven times as many changes on Claude Code and its apps while reverts fell by about two thirds. The post explains which changes need a human reviewer.",
+      "why_it_matters": "Deciding what humans must check is a central problem as agents write more code.",
+      "what_to_watch": "Whether other teams see the same drop in reverts.",
+      "source": {
+        "name": "Claude blog",
+        "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+      },
+      "published": "2026-12-08",
+      "research_area": "AI agents and research methodology",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Internal figures from the company that sells the tool."
+    },
+    {
+      "id": "ru-2026-12-13-hijacked-tool-calls",
+      "title": "A test compares models that block hijacked agent tool calls",
+      "kind": "benchmark",
+      "what_happened": "Latent Space tested Gemini, Jev and Clef as decision models that stop hijacked tool calls while allowing normal ones. Its headline says Gemini led, Jev leaked and Clef cost double.",
+      "why_it_matters": "Guard models are one practical defence against prompt injection in agents.",
+      "what_to_watch": "A public test set and results against attackers who adapt to the guard.",
+      "source": {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/decision-models-security/"
+      },
+      "published": "2026-12-10",
+      "research_area": "AI agents and security",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "A newsletter's own test. Only its summary was read."
+    },
+    {
+      "id": "ru-2026-12-13-synthid-content-credentials",
+      "title": "SynthID Detector now also checks Content Credentials",
+      "kind": "tool",
+      "what_happened": "Google updated SynthID Detector to check C2PA Content Credentials and launched a Verify AI API.",
+      "why_it_matters": "Combining watermarks and provenance records gives researchers another way to test where media came from.",
+      "what_to_watch": "Who can access the API and how well checks survive editing.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+      },
+      "published": "2026-12-10",
+      "research_area": "Trustworthy AI",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-13-km-scale-weather",
+      "title": "NVIDIA reports much cheaper kilometre-scale weather simulation",
+      "kind": "new_method",
+      "what_happened": "NVIDIA describes running global weather simulations at kilometre scale with 50 times more energy efficiency.",
+      "why_it_matters": "Kilometre scale captures storms that drive much extreme rain, and could give better data for AI weather models.",
+      "what_to_watch": "Which baseline the 50 times figure uses and whether forecast skill holds.",
+      "source": {
+        "name": "NVIDIA Technical Blog",
+        "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"
+      },
+      "published": "2026-12-08",
+      "research_area": "AI for science and efficient computing",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Vendor figure. Only the summary was read."
+    },
+    {
+      "id": "ru-2026-12-13-breathing-antidepressant",
+      "title": "MIT model detects antidepressant use from breathing in sleep",
+      "kind": "new_result",
+      "what_happened": "MIT researchers report an AI model that detects signs of antidepressant use from breathing patterns during sleep.",
+      "why_it_matters": "It could help spot lapses in treatment. It also shows how much passive sensors can reveal, a privacy question.",
+      "what_to_watch": "Accuracy across wider groups and rules on consent for this kind of sensing.",
+      "source": {
+        "name": "MIT News",
+        "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"
+      },
+      "published": "2026-12-09",
+      "research_area": "Privacy and machine learning",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-13T03:13:39Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Sources: today's update, Hugging Face and podcast files, fetched 12 December, plus 5 X and LinkedIn searches that found no post fit to include. No new podcast episode added. Items with title only, such as the Hugging Face swarm training part 2 post, were left out."
+}

@@ -220,7 +220,66 @@
       ],
       "note": "Scores GUI agents on accuracy and time against human expert completion times.",
       "added": "2026-12-12"
+    },
+    {
+      "id": "rl-post-training-arithmetic",
+      "title": "The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient",
+      "url": "https://arxiv.org/abs/2612.17722",
+      "authors": [
+        "Yufa Zhou",
+        "Yu Li"
+      ],
+      "arxiv_id": "2612.17722",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "note": "Tests how updates from reinforcement learning or distillation carry over to another model that has kept training.",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "rl-h-jepa",
+      "title": "H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning",
+      "url": "https://arxiv.org/abs/2610.06805",
+      "authors": [
+        "Wancong Zhang",
+        "Basile Terver",
+        "Michael Rabbat",
+        "Yann LeCun",
+        "Randall Balestriero"
+      ],
+      "arxiv_id": "2610.06805",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "note": "Trains a hierarchy of world models so planning can work across short and long timescales.",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "rl-public-private-latent-planning",
+      "title": "Distinguishing Public and Private Routes in Latent Planning",
+      "url": "https://arxiv.org/abs/2612.17960",
+      "authors": [
+        "Anthony J. DeCostanzo",
+        "Jeffrey Seely",
+        "Lorenzo Fontolan"
+      ],
+      "arxiv_id": "2612.17960",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "note": "Separates effects that pass through a written token from plans that stay inside the model.",
+      "added": "2026-12-14"
     }
   ],
-  "generated_at": "2026-12-12T01:19:18Z"
+  "generated_at": "2026-12-14T03:33:47Z"
 }

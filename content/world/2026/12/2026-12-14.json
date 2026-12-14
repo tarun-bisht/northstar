@@ -1,0 +1,777 @@
+{
+  "schema": "world",
+  "date": "2026-12-14",
+  "items": [
+    {
+      "id": "world-2026-12-14-asansol-mine-blast",
+      "title": "Coal mine explosion in Asansol traps dozens",
+      "section": "india",
+      "topic": "other",
+      "regions": [
+        "India",
+        "West Bengal"
+      ],
+      "what_happened": "A powerful explosion hit an underground coal mine near Asansol on Sunday evening. Rescuers were still trying to reach trapped workers on Monday morning.",
+      "confirmed_facts": [
+        "The Hindu reported 48 workers still trapped early on December 14.",
+        "Ventilation has been restored, which improved access.",
+        "Local media reported two deaths."
+      ],
+      "why_it_matters": "It is a major industrial accident, and it will test safety rules in India's coalfields.",
+      "context": "Asansol sits in one of India's oldest coal belts, where underground mining carries gas and collapse risks.",
+      "what_to_watch": "The rescue, the final toll and any finding on the cause.",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-explosion-rescue-operations-updates/article71812627.ece",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Why coal mines explode",
+        "explanation": "Coal seams hold methane gas. When it mixes with air in the right amount, one spark can ignite it. Fine coal dust can then carry the blast further. Fans that keep air moving are the main defence."
+      },
+      "uncertainty": "The cause and the casualty count are not yet confirmed."
+    },
+    {
+      "id": "world-2026-12-14-rbi-swaps-peak",
+      "title": "Traders bet the RBI is done raising rates",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "Prices in India's interest rate swap market suggest traders see this month's large rate rise as possibly the last of the cycle.",
+      "confirmed_facts": [
+        "The RBI raised its key rate by half a point to 6% on December 4.",
+        "Policymakers have left room for further increases."
+      ],
+      "why_it_matters": "Expected rates feed into what companies and home buyers pay to borrow.",
+      "context": "Not everyone agrees: one NDTV Profit analysis argues the rate could still reach 6.25%.",
+      "what_to_watch": "November inflation data and how bond yields react.",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-rate-swaps-signal-traders-see-end-to-rbi-s-hiking-cycle",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT09MM2JFc3Blb2hrc1gwbzR2cHJtV1Z6dVR5QXJqRGJSbWdJaUtOZjJWb3hYNjRDOEhkaG5HVlNGSDQ1MmVMMVZqTjBZdnpmWXIwazRISjVrNk96VFA3MmN5eHNTblZ0a2xjc0VpSU9VWVBaZTBuMVNnUkdhY0FFUU44eHI3TGd0NVdvcEtpMTcyc1EtQm16d2RUT1VuVHg2c1V6dFJOMEVoTHg3VWNyYl80azFGMkwxb0Npd040dlU5U0xHR1HSAc4BQVVfeXFMTnNadURfWmpzU2VrLTR3bkd3cTJDRk5ZWnRWRW9ub2tPZjF5SldvYm54dFp4N2tCaVJta19FUXo0UWdJUmo5bHdhSGFIdnJrOWR5UkpqTTFJMVdrRHFaSUZ3Tl9QVjQ2eEZiX296b0U3Y3JiTVdPLW9XdmhQN192ckREZmFBdEpNU1pJM0JwZlBVczZRdk9MRVdkUHJaMGtZRGNTNEtnU0tLTDc2a1BJaDA1SW1TTUZaeEdxSTBpSk1EQVNnREpkTjM4MVFYT0E?oc=5",
+          "type": "news",
+          "published": "2026-12-13"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Interest rate swaps",
+        "explanation": "In a swap, one side pays a fixed rate and the other pays a rate that moves with policy. The fixed rate people accept shows where they think rates are heading. That makes swaps a live poll of expectations, though the poll can be wrong."
+      },
+      "follows_up": "world-2026-12-05-rbi-hike-6"
+    },
+    {
+      "id": "world-2026-12-14-rbi-nbfc-ownership",
+      "title": "RBI proposes tighter checks on who can own shadow lenders",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "The Reserve Bank released draft rules that widen when buyers of non-bank finance companies need its approval.",
+      "confirmed_facts": [
+        "The key stake threshold would fall from 26% to 25%.",
+        "Direct and indirect holdings would be counted together.",
+        "Acquirers would face fit and proper checks."
+      ],
+      "why_it_matters": "These lenders are a large source of credit, and control through layered holdings can hide who really runs them.",
+      "context": "Non-bank finance companies lend much like banks but mostly cannot take ordinary deposits. The draft also reaches trusts that control such lenders.",
+      "what_to_watch": "Industry comments and the final rules.",
+      "sources": [
+        {
+          "name": "Vinod Kothari Consultants",
+          "url": "https://vinodkothari.com/2026/12/rbi-steps-up-controls-on-nbfc-acquisitions/",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNSEVxYm9iRDAxSThIYVJJRjN5eEtkZmlTbU1tMmJlY3VGc0tnRGhTem4yb3VkZk52OV84aEYxRk1VcFFhVkFQbFVtMUEtajR5R1BBZUVFbHBpRndCR0doLUJOTENXWWR2bnVnRmN6MU1CWjdOU0JZWXJudDZES09Ya2RZYkhyb0xOLU1RZUdaM3NDUXRNUWlHR1NvbUxJOGw3WnJzYlpweld6b2xxRDc2V2lVdWwtb1prS2dVTGV0TGlqWk1POWFRWUd5a21wVktSaHhOajB2S001TTc3OHQ2R1g5OWNUbUszYm1JSU83alJoY2t0UnV5VTNGZ1RCc1MtQmtyaDJXSk1YV1dZRmZ4YzJidm84UTBzOGNyT2NNekZCZWl1dUl5NUJnS3RzdlJYVFhKWWk0OTQ0Zm91UlU4ZE1LNWhxOGhnLWtGRnNJc0l3M0N2VmhCbXlfSmIyM2YyNVBlWERBVG9Eb2xmNVFPMHFyQVFCWE5UMVcxYdIBmAJBVV95cUxPYjJ5ZEFoNlV5ZVEtblNOaUVIUG5EVkRpanplcEJ2U1NWR2RLTmdOLUJ5UThEdXZPU2pNOURhcVJuNUQ3TVZlVTliT3NHZlg1RTRsX0VSaHVsVlZGMmZ2ZW5lTFpIbkpNdldMVzlEeWpsTzNhN2ZrUGpHYUpHTnhsQ0hWN2RpX2NMWXlta2puZEFpbGxUR3NXXzBIaE56NnFrd3E0VGhjNHhQZUhtbDhFa1Blc2pwdG5NYnpVdmR1ZDdmVzRRM1pXd25GaHFKTk5VM0ZlV3FqV2dmdEV0MzhOdk52R0JjSXFUN2ZtdTJGZURRbF9uNU01Um5UYUh5ZUtNYlVGNHp5TFlUaXF0OXRtdWxwY2VLbkY0?oc=5",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-10",
+      "lesson": {
+        "concept": "Shadow banking",
+        "explanation": "A shadow bank lends money without being a full bank. It often borrows from banks and markets, so trouble can spread quickly. India saw this when IL&FS defaulted in 2018. Regulators therefore watch who controls these firms."
+      }
+    },
+    {
+      "id": "world-2026-12-14-sun-pharma-organon",
+      "title": "Sun Pharma completes its purchase of Organon",
+      "section": "business",
+      "topic": "business",
+      "regions": [
+        "India",
+        "United States"
+      ],
+      "what_happened": "India's Sun Pharma closed its all-cash acquisition of US drugmaker Organon.",
+      "confirmed_facts": [
+        "Organon shareholders get 14 dollars a share.",
+        "The combined company ranks among the top 25 drugmakers, the company says."
+      ],
+      "why_it_matters": "It is a very large overseas deal for an Indian company and moves it further into branded medicines.",
+      "context": "Organon brings women's health, dermatology and established brand portfolios.",
+      "what_to_watch": "How Sun manages the integration and its new debt.",
+      "sources": [
+        {
+          "name": "Macau Business (company release)",
+          "url": "https://macaubusiness.com/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company/",
+          "type": "news",
+          "published": "2026-12-11"
+        },
+        {
+          "name": "eHealth Magazine",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcGlfbnNPOXBBTDNLOE5GdzdSZ2g1TWh3LW9UN3U5a2pFaXdsblZrVGRDbWZqaW53MTZ4Q19CLXBNUWRuaV82NkNXemkxdnRVWXhoYUZBdGw4WUtraFQ4VmdtTElQVDRlRkZmYlhqaXJzT0d2NVo3RWx6ZWROZTR2blljb3A4a2s?oc=5",
+          "type": "news",
+          "published": "2026-12-13"
+        }
+      ],
+      "published": "2026-12-11",
+      "lesson": {
+        "concept": "Generics and brands",
+        "explanation": "A generic is a copy of a medicine whose patent has ended. Many firms can make it, so prices and margins are low. Established brands and specialist products earn more. That is why generic makers often buy brand portfolios."
+      }
+    },
+    {
+      "id": "world-2026-12-14-nvidia-lutnick-scrutiny",
+      "title": "Nvidia chip scandal turns to the US commerce secretary",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "United States",
+        "China"
+      ],
+      "what_happened": "Scrutiny over Nvidia's chip shipments to China is now focused on Commerce Secretary Howard Lutnick. A predecessor accused him of dereliction of duty.",
+      "confirmed_facts": [
+        "The Washington Post reports the accusation came from the Biden-era commerce secretary.",
+        "Reports say the Senate may seek testimony from Rubio and Bessent."
+      ],
+      "why_it_matters": "The Commerce Department enforces chip export limits, so doubts about it weaken the whole control system.",
+      "context": "Huang apologised in a closed hearing last week and Nvidia proposed inspections and leasing.",
+      "what_to_watch": "Senate requests for testimony and any new law on chip tracking.",
+      "sources": [
+        {
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWmwydnZOVGdKLXhRMmo5bThmU0RUQURsaEZZWDhNTUlKdFNaMnM4c1BLTURNcnpXOFJQUEJ4U2JNTVpwOEF5ZFJIcV81b3paUHkwcV9tQ3E3bEVFQTFEM1c2Z2Qwd1pFNWZWcWhNaEo4b05DV3pkN2FUNjhDSUY2czQ5VGRfaURDTGVUc1d6SzNUTW5wcDUwRlg1bVY2TWQzb2xfOWFHMDJaVnFDRHJPZnRCdVJ6YmcwWEpxazB2UQ?oc=5",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZHdlRVBqczk4dmFLUUxvbG9PN016eDhqMk51elJVZWxGXzBTc0VGZU1xRDIxVnVxTDdUamVNZWJaaWxLWnBhSDZPc0RvdVFWT0NvLUp5ckRYT0RPby1XZXVfM0s2aEgtaU9ublhIOV9GYWhuM2I2b3FSajBDZ051Ymllcw?oc=5",
+          "type": "news",
+          "published": "2026-12-13"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZDNXR2E1OUJFaW9SbnpSNG1qaE8wNWllTzFzMlpIejZLbUxoa1FsUUpoc1hfNUlUZ25DTkZMekpVRThEZFZEMGxlREktSXNmeVQwellxN3VyTWpqTTFVQ1ZPVzZKZzdLUDM4Vllja1pLMHJ3WDBMNmYyQXQtTWoyUV9QUXk2SV84dXpyU1FYMDI4eE84WUN5alh4emlYOWZmc3MxbmpKRUl3V0dBb3hrZzNoQ2doTHU5Um1GdlNsSnZsV0hIQWc?oc=5",
+          "type": "news",
+          "published": "2026-12-13"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Export controls",
+        "explanation": "A government can require a licence before certain goods go abroad. Chips are small and pass through many middlemen, so enforcement is hard. Controls work only if officials check where goods end up. One new idea is to have chips prove their location by timing signals."
+      },
+      "follows_up": "world-2026-12-12-nvidia-chip-safeguards",
+      "uncertainty": "These are political accusations. No wrongdoing by Lutnick has been established."
+    },
+    {
+      "id": "world-2026-12-14-uidai-pqc",
+      "title": "Aadhaar users are told to upgrade to quantum-safe security",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "ET Government reports that UIDAI has ordered a post-quantum security upgrade for Aadhaar authentication, with a January 15 deadline.",
+      "confirmed_facts": [
+        "The government had already flagged Aadhaar and NPCI for post-quantum upgrades, Inc42 reported on December 4.",
+        "India's existing target for adoption was 2030."
+      ],
+      "why_it_matters": "Aadhaar checks sit behind banking and public services, so its encryption protects a huge number of people.",
+      "context": "Recent AI results against some new encryption designs have added urgency.",
+      "what_to_watch": "CERT-In guidance and whether banks and telecom firms get similar dates.",
+      "sources": [
+        {
+          "name": "ET Government",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOclh6YU5KM21FOFVhX2ZzNGFkUmpFcGRING0zRlluajBKMWxBX2VIQ00yVWg0RDR3a0xBQVMwdGVJaGF4cm92VUpKYlFsUktkek1aOThvSUJpT1lZUTI3ZEJQZjNrYi1NTmtUeGhNRjJHWGEwYTlGVU92ZDRTTHRnUHNDcF9uVFR3eEJvVmlpbkVwUHZGcFo3ekRTczhkSTVibG02Z1htU1h2bThGaTQ1NmlLcG1mc3FleklDTmFNYjg1eG5QNWdZcjNIU0d2RnpucTIwR3BsRndiZ3lNbW5OMXM0NjBrR3BlOVZGVW8tNGpWeHF5RHhQSWRBQTNjZTJXWGpEQ3pqT1VfTkdSQnhpY19wcTZyZC1zQ1Npc1EyV1lNclk0bVdhTWdva1hRU1d3ckVQY21NRUE0ZElV0gGIAkFVX3lxTE5YTFNwM2tIZXFtZ09NVXhDWFNQUTRMS3JaRTNUQ096azJwZHBjY2toZVNhVTE4MXdFYzA0Mlc2Q2QwTEJFU0JVX2JYQXRIN1NWaHU3bllJcmVzdV9oeHV4Z2R3WXozWUF5dXBFRm9tOVFSN2RUT3dUNzl0WkpNWnU1YjdTcHpVaC1uWXhKRmhhUlpHUkhQd2NwS0ZOdUhXM1RtY1hET1ZIUXZFNHMzWi1MeXVORm83U3p0VUt5X2E4U002Z1BxVHBCbm5QQzNydktVbWMwMWhacklxTWg3ZjZmRFBFcHlSd3hpcUxIb09uSjFWTzd6R1V1TU9OSmJHTGx5bW16M2ZURw?oc=5",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption/",
+          "type": "news",
+          "published": "2026-12-04"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Post-quantum cryptography",
+        "explanation": "Much of today's security relies on maths that a large quantum computer could solve. Post-quantum methods use different problems believed to resist it. The switch is urgent because attackers can copy data now and decrypt it years later."
+      },
+      "follows_up": "world-2026-12-09-explainer-q-day",
+      "uncertainty": "The January date rests on a single report."
+    },
+    {
+      "id": "world-2026-12-14-narwhals-greenland",
+      "title": "Narwhals carry sensors into fjords ships cannot reach",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "Greenland",
+        "Arctic"
+      ],
+      "what_happened": "Temperature and salt readings from six tagged narwhals show warm Atlantic water reaching deep basins in front of East Greenland glaciers.",
+      "confirmed_facts": [
+        "The whales gave 2,060 ocean profiles, some deeper than 1,500 metres.",
+        "The study is in Science Advances.",
+        "The warm layer is getting thicker."
+      ],
+      "why_it_matters": "Warm water at the base of glaciers speeds melting, which adds to sea level rise.",
+      "context": "Sea ice keeps research ships out of these fjords for much of the year. The study came out in August and is getting new attention.",
+      "what_to_watch": "Whether ice sheet models now include this deep water.",
+      "sources": [
+        {
+          "name": "University of Copenhagen",
+          "url": "https://www.ku.dk/news/all-news/narwhals-help-researchers-uncover-unique-data-from-the-deepest-east-greenland-fjords",
+          "type": "news",
+          "published": "2026-08-27"
+        },
+        {
+          "name": "Futura, le média qui explore le monde",
+          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNbDItWl9PZzZsQWUwODR0QWFwcmo0N0ZUemlMODVuSzkxNDVUc1JxZUVXWHNvemxUUmQyblhjQnl3VXY5cmdvYzJnX3l2ay1mWlJhNm54bV9PRUR4bFU2Snl4U0JuSG5wVHJNVWl3R1dRVG44b3h3LXQ2SEpWdHREQ2gxVHBEcWtiZDdwYVFWeHBhcGQ2WHpVenFheTVUNVBNTC0wZlh1SVhfU3AxNFRTbmloTENNemJicEo5UUxUZ1R5cUJZZjh1ZlByeEx2bS1LajNreVRpMW9OSFhxR19SV2xDS1VjME5jaTVxa1BOYW8yRmFnNnVEQzhPYzdpanlGVGNpRmh4ZjA0QzY3YmdXZEJXbi13bUx0YVl6Uk5kME80YVljcEQ4VFJESXpaTjIxX2x3Q1pFLTJFN3k2U1BQZWJqZW1oRXFibTRnWE53?oc=5",
+          "type": "news",
+          "published": "2026-12-13"
+        }
+      ],
+      "published": "2026-08-27",
+      "lesson": {
+        "concept": "Why warm water sinks under cold",
+        "explanation": "Seawater density depends on both heat and salt. Atlantic water is warm but very salty, so it is heavy. It slides under the fresher, colder polar water. That lets heat reach glaciers from below."
+      }
+    },
+    {
+      "id": "world-2026-12-14-europe-power-spike",
+      "title": "Fog and cold push European power to the price ceiling",
+      "section": "climate_energy",
+      "topic": "energy",
+      "regions": [
+        "Europe"
+      ],
+      "what_happened": "A windless, foggy cold spell left several European grids short, and emergency power briefly hit the market maximum on December 7.",
+      "confirmed_facts": [
+        "Prices reached 15,000 euros per megawatt hour in Germany, France, Belgium and the Netherlands for 25 minutes.",
+        "French solar output was about 4 GW below forecast."
+      ],
+      "why_it_matters": "It shows that winter supply depends on storage, backup plants and good forecasts.",
+      "context": "Gas plants ran hard while gas is far costlier than a year ago, which Euronews links largely to the Iran war.",
+      "what_to_watch": "More cold, windless days and new battery capacity.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/12/10/dunkelflaute-or-a-fog-casting-fail-why-electricity-prices-hit-record-highs-in-europe-this-",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZlNmVVp3MXVIUFp0M3Fzb0g5YnVnaUpDZndFbUI2OEE2R2NrMkNqUXhUdERkTUdLcUNscnJscm5KenhoSEZ1bWZERjRxdzZxQkdianVNa0pTZ0Y1UFk3VzVhUUF5Z2F2aHpOSy1oWHQ1V2dIUnliT2w5RjJucW9qcXM4TjFlanlrdEI5aE1MSlpGS1RzN3ZNSi1xUF9iX0lVb05femd4c01BcFdveDhqLXAydzAxUlBWRkcxdFVlVHdEU1EwZTdPWFBzYnRfak3SAdQBQVVfeXFMTU5yUzFLb2hTZV81MzluendiRmNJbVhjRnppQWtYM1NrV3VwSy0tbkxzcjBZV0lhNDRYR2h6OFZuWXJZaFhCcUNKRDc3QlAzY09tQVRKU3NDdXpCSzZUNlFydVRTbGRkX1FKTW9rbUF5dTBtamhPQ0dEaDFlUEl6U3RwSzZDTGpVOHgtOU5jNERwQkJqa1JEaFhCQ0Z5TW1tb1E2c01jSHhLNm1ndXd0bUZMYkoteG50Y0dEVGp3eHZrU2VpV0F5a3VzVWRRdmVFUXExZHI?oc=5",
+          "type": "news",
+          "published": "2026-12-13"
+        }
+      ],
+      "published": "2026-12-10",
+      "lesson": {
+        "concept": "Marginal pricing",
+        "explanation": "In most power markets the last, costliest plant needed sets the price for everyone. On a calm, dark winter day that is often an expensive gas plant. Germans call such a stretch a Dunkelflaute, meaning dark doldrums."
+      },
+      "analysis": "One analyst quoted by Euronews blames a forecasting miss more than renewables themselves."
+    },
+    {
+      "id": "world-2026-12-14-gansu-quake",
+      "title": "Earthquake kills dozens in northwest China",
+      "section": "conflict_disaster",
+      "topic": "disaster",
+      "regions": [
+        "China"
+      ],
+      "what_happened": "A magnitude 5.8 earthquake struck Gansu province. State media reported 39 dead early on December 14, with dozens injured.",
+      "confirmed_facts": [
+        "BBC cites Chinese state media for the toll of 39.",
+        "The epicentre was in Gansu province in the northwest."
+      ],
+      "why_it_matters": "A moderate quake can still be deadly where homes are weak and ground is loose.",
+      "context": "Gansu lies near the edge of the Tibetan Plateau, where the Indian plate's push builds up stress.",
+      "what_to_watch": "The final toll and rescue work in freezing winter weather.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "Deshabhimani",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc1FWelNkZVFmUE1DQktXbkVNdmhvY0h1Umt0QktfOGk0bGlDMi1mRXJIdmZyaG9FZUppMk16eVZQQ2tXVTg4aHNKUmRqM1pfNVNHYTRzMF9Yc2NTVnVvTUkzZDRHNmQ4cndRYWxOajFaNnZJR0oxRFVxMVczRHVSdEV5Y1FuUXNMYjhHS2RobjJKNDdTS2hYM2xNUFoxTFlQR0xuZFBVOXh5Y3RuTkQzRGFnU0ZTcmF1akJlYjNBbnlIMElkYU5mMHVidndxTk0?oc=5",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Why size is not everything",
+        "explanation": "Damage depends on depth, distance, soil and buildings, not only magnitude. A shallow quake shakes the surface harder. Much of Gansu has loess, a fine wind-blown soil that can amplify shaking and slide."
+      },
+      "uncertainty": "The toll is early and likely to change."
+    },
+    {
+      "id": "world-2026-12-14-iran-war-offensive",
+      "title": "Trump says the US may go on the offensive against Iran",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Iran",
+        "United States",
+        "Middle East"
+      ],
+      "what_happened": "President Trump said the US may go offensive and finish it off. Iran's foreign minister said there is no military solution and that sanctions and blockade cannot break Iran.",
+      "confirmed_facts": [
+        "Al Jazeera reports the Houthis fired four missiles at Marib in Yemen.",
+        "The US naval blockade near Hormuz continues."
+      ],
+      "why_it_matters": "An escalation would threaten Gulf oil flows, which India depends on heavily.",
+      "context": "The war has spread to tanker attacks in Hormuz and Houthi strikes on Saudi Arabia.",
+      "what_to_watch": "Any move on Pakistan's offer to host talks, and oil prices.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORGZTUklxaHp4V2xJOHhPMGpfTjRhZkRVQTdDcGMtU04wTkc1NExYRU1KR1pGbU1HdUJGUU5kRnJIZmo0VDAtMzZaS3BtTHQ5eHU1Q25pdklEaF9aVmF4WG9uRXBlSFAwRW9teUFoaDN3S0stX3NNWWNKNWFwZnhmdUhzZnZTeUUyRkNsTEZJRHE1WkhjVE1uUXZ0OEZnWEROZ2JTMTdScENpSjJEdEYtQ2RNNFFQVWxBSHVXOUhOV3YwdXNvSGdqZHZCQW04Rlh0aGwwUE9VX1RoOW5GejlpN3h3NGxpbG9ZT3oxemJyMzNIVlhfcXow0gH8AUFVX3lxTFBiSVU1cTEtbUt2VUIxVEh1a3dKeW5hNy0xdEVMeDM5SG1vMWJqeHpJME1vR2lhSkgyLWZZS1JQblRXVko0eEdOS21GdGF6eTY4MFBsbzQ1TWdCYTVSQ1NSbURJN1REel9NeGRCQzlZejRmR1UzMmItUWtCWjV5VXU5NTUzbUJEMjNrZGlaOXNLRk5qSXdtZGxNNmowWnJ2RTFQSVQ5TGZxWG5GR1B3d3V5bzhqQ1VDNFJ4eDRqMTVBWUxFTjR3bFd4U3l0Zm9BU3J0cEFVbjVuQmZoV24tZFJUQjhxMEtHV0lkNUpLZURIRVBkX3dXLVNXaC1mXw?oc=5",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "The Strait of Hormuz",
+        "explanation": "Hormuz is the narrow exit from the Persian Gulf. A large share of the world's seaborne oil passes through it. Even the risk of attack raises insurance and shipping costs, so prices can jump before supply is cut."
+      },
+      "follows_up": "world-2026-12-05-hormuz-f16-mediation"
+    },
+    {
+      "id": "world-2026-12-14-g20-miami-opens",
+      "title": "G20 opens in Miami with a joint statement in doubt",
+      "section": "geopolitics",
+      "topic": "international_relations",
+      "regions": [
+        "United States",
+        "Global"
+      ],
+      "what_happened": "Leaders are gathering in Miami. The South China Morning Post reports the summit may end without a joint declaration, for the first time.",
+      "confirmed_facts": [
+        "South Africa and Ukraine are not attending, and nor are the UN, IMF or World Bank.",
+        "Brazil's Lula has talks set with China and with Canada and Mexico.",
+        "Trump says Putin will join by video."
+      ],
+      "why_it_matters": "The G20 is the main table where rich and large developing economies meet, so a split limits joint action.",
+      "context": "Vice President Vance told business leaders there that the era of globalism is over.",
+      "what_to_watch": "Trump's meetings with Xi and Modi, and whether any statement emerges.",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaXBiT01IdTZLRUgyZHJSQTdYeGpJU1VqUnNiWjVxbmEybWZaSF96MWJxYzNwa081amN5YXpmWUFYSU10emdMeVh0alJDQ0dRcVRqQllNQ1M3V2FDSlFHcVdKRTcybnVfRlNqZ3oxeFdQSGxSMWJPS2t6ZmY5MlMzZjFBM0YyOVJnQjRBY0JyMkZQSmNYN2haLWttSUFpb253ekQzOXBnVlIxOXAwV2ZEWEpvb1JIZVdGY2phbXlvTVVSRzY2M2U5dHJlNUNNX2hwVUpwNS130gHWAUFVX3lxTE5paFZyUHRZY081OW8xM3E3Y2otaEhTOURxUjBRTGxPWG9IY2F3WjNzUzhCQU9WSWZzR0h4d1Z6eWZmWjRmcmxpVkR1ZXB1c3RjbHFSQnRrRTJXeXZZejcyVW9pVVhackhuSkZIeWN3STdJRkhxc1hTSF95SUlZWUhlSzlIWkFGS1M5anpZZldKRW5KTE1lQWVZNzZ2NU9XN2VMUzV1ZW8tV0pXWDh5dU5CaFVkVHUxc29HWmVUeDY3TGlSUnFDeXRqSkJwQ0dLUXVqRndQNGc?oc=5",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "The Conversation (Global)",
+          "url": "https://theconversation.com/trumps-miami-g20-is-changing-who-gets-a-seat-at-the-table-and-on-what-terms-298290",
+          "type": "news",
+          "published": "2026-12-10"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
+          "type": "news",
+          "published": "2026-12-13"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "How the G20 works",
+        "explanation": "The G20 has no treaty, permanent staff or power to enforce. The host sets the agenda and decisions need consensus. Its strength is bringing leaders together, so who is invited matters as much as any statement."
+      },
+      "follows_up": "world-2026-12-13-explainer-g20-miami"
+    },
+    {
+      "id": "world-2026-12-14-india-us-deal-close",
+      "title": "Trump says a trade deal with India is very close",
+      "section": "geopolitics",
+      "topic": "trade",
+      "regions": [
+        "India",
+        "United States"
+      ],
+      "what_happened": "Ahead of meeting Modi at the G20, Trump said the two countries are getting very close on trade.",
+      "confirmed_facts": [
+        "Secretary of State Rubio said on December 10 that a deal would not be announced at the G20.",
+        "Rubio said the remaining issues are not insurmountable."
+      ],
+      "why_it_matters": "A deal would affect tariffs on Indian exports such as textiles, which now pay more than some rivals.",
+      "context": "An understanding was reached in February, but later US policy and legal changes required adjustments, Piyush Goyal has said.",
+      "what_to_watch": "The Modi and Trump meeting and any timeline.",
+      "sources": [
+        {
+          "name": "Open Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcmtHN05fU002aFVLN3RXMFhMS3dZM1BJNmpzN1NTNGpWNVpWdFBIelh5WkswRmpSODB3eDRpM1ljNUlfTEhjYmxVRmotc0ZTSWdaOUV4VVdnbWVTMHlMSU42VHdWT0lZa3lmd0gzQXAydjltTV9jeFNrZ3VuQ3Rwa1NUWUNhRU8wZWdDNkx6MXJsTFNCZ1pHb1JJRk8ydnJJcThhNFlCZ29IRzRuaW40bF9DX20xdDY3bW5aRUJtRm1rSkk?oc=5",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "WION",
+          "url": "https://www.wionews.com/world/rubio-says-india-us-trade-deal-very-close-but-not-likely-to-be-announced-at-g20-1796872613467",
+          "type": "news",
+          "published": "2026-12-10"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Framework first, details later",
+        "explanation": "Trade deals often start with an outline of the main bargain. Lawyers then settle tariff lines, rules of origin and disputes. Very close can still mean weeks of work, and courts or new laws can reopen terms."
+      }
+    },
+    {
+      "id": "world-2026-12-14-spain-eu-migration",
+      "title": "Explainer: how Spain's right turn could reshape EU migration policy",
+      "section": "explainers",
+      "topic": "migration",
+      "regions": [
+        "Spain",
+        "Europe"
+      ],
+      "what_happened": "The Conversation looks at what Spain's new right-wing majority could mean for the EU's approach to migration.",
+      "confirmed_facts": [
+        "Spain's right won a majority in the November 29 election."
+      ],
+      "why_it_matters": "Spain had been a rare large EU voice defending immigration, so its shift changes the balance inside the bloc.",
+      "context": "EU migration rules need agreement among governments and the European Parliament.",
+      "what_to_watch": "The new government's first positions at EU meetings.",
+      "sources": [
+        {
+          "name": "The Conversation",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlE1NDUxd1NxSTFZZFpOeDZNUGpkbXlsMHJKb01YREM2bkFhMjNzeXZybW16MkZVdmVFVnpjTEh4RWxmMnh6TmMtSUdRT0xvX1ptVDE0a0txaFl3ZEN2LVM0Vlk1YmdlZ2NCcmU4Zk9YdzJkSUl4aHJYLVJXUnNIWTVyQTViZl8xQlpYdU1wRWk3Z0xzTk4tc2VHbG0xUXp5MThYa3g1eHF1VzYtVi1ra3NxTVczQQ?oc=5",
+          "type": "news",
+          "published": "2026-12-13"
+        }
+      ],
+      "published": "2026-12-13",
+      "lesson": {
+        "concept": "How EU migration law is made",
+        "explanation": "The European Commission proposes laws. National ministers and the European Parliament must approve them, and most asylum rules pass by qualified majority. So one large country changing sides can shift which coalition wins."
+      },
+      "follows_up": "world-2026-11-30-spain-right-majority"
+    },
+    {
+      "id": "world-2026-12-14-el-nino-peak",
+      "title": "Explainer: a record El Nino nears its peak",
+      "section": "explainers",
+      "topic": "climate",
+      "regions": [
+        "Global",
+        "Pacific",
+        "India"
+      ],
+      "what_happened": "Climate experts set out the science as one of the strongest El Ninos on record nears its peak.",
+      "confirmed_facts": [
+        "The WMO calls it the strongest since records began in 1950.",
+        "It expects a peak in December or January.",
+        "It puts the chance of El Nino lasting through March at near 100%."
+      ],
+      "why_it_matters": "It shifts rain and heat worldwide, affecting crops, floods, fires and food prices.",
+      "context": "El Nino usually returns every two to seven years and lasts nine to twelve months.",
+      "what_to_watch": "Temperature records in 2027 and the move towards La Nina.",
+      "sources": [
+        {
+          "name": "The Conversation",
+          "url": "https://theconversation.com/one-of-the-strongest-el-ninos-on-record-is-about-to-peak-what-can-science-tell-us-about-it-297818",
+          "type": "news",
+          "published": "2026-12-13"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns",
+          "type": "news",
+          "published": "2026-12-03"
+        }
+      ],
+      "published": "2026-12-13",
+      "lesson": {
+        "concept": "El Nino",
+        "explanation": "Trade winds normally push warm water west across the Pacific. When they weaken, that warm water spreads back east. Rain follows the warmth, which moves weather patterns around the globe. In India it tends to weaken the monsoon."
+      },
+      "follows_up": "world-2026-12-06-la-nina-monsoon"
+    },
+    {
+      "id": "world-2026-12-14-india-research-funds",
+      "title": "Centre puts new money into private and biotech research",
+      "section": "india",
+      "topic": "policy",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "The government is rolling out 2,000 crore rupees through the Technology Development Board and 1,000 crore rupees through BIRAC to boost research.",
+      "confirmed_facts": [
+        "BIRAC is the government body that funds biotech innovation.",
+        "DD News reported the move on December 13."
+      ],
+      "why_it_matters": "India's research spending is low for its size, and industry's share is small.",
+      "context": "Such funds usually back companies trying to turn lab work into products.",
+      "what_to_watch": "Who is eligible and how projects are chosen.",
+      "sources": [
+        {
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ0pqRS1XdWZjZEQ1VXlwLVUyRXRLZlJEY2otX1BjYzlSdE9LVFQ5cUZTNmhlV3VicWc3UDB1Y3RvZXp2YjlEWVltczdJVmloMTdfUmFZcHhSeU5PUkpaYXNRUzdySS1HTVN3T0dmUzZpQkppLVBRcDhQTlFCOFdsWHJQMXIwdkxxZkJtNERGUERHU0lvY00tanduUzRxcGlUaVhDUW1CRDRaRDdsV1ZLeWZMc0VjcWROUUE?oc=5",
+          "type": "news",
+          "published": "2026-12-13"
+        }
+      ],
+      "published": "2026-12-13",
+      "lesson": {
+        "concept": "The valley of death",
+        "explanation": "Many ideas work in a lab but never reach the market. Building and testing a product is costly and risky, and private investors often wait. Public funds try to carry projects across that gap."
+      }
+    }
+  ],
+  "generated_at": "2026-12-14T03:24:11Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Indian Express India and Explained feeds and Reddit failed. Markets were closed for the weekend, so the markets item covers rate expectations.",
+  "briefs": [
+    {
+      "title": "Congress questions what Modi's Canada welcome cost",
+      "url": "https://www.thehindu.com/news/national/price-of-modis-canadian-welcome-congress-raises-questions-over-pms-diaspora-event/article71811755.ece",
+      "source": "The Hindu National",
+      "section": "india",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Rahul Gandhi writes an open letter against delimitation",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLTI2cTdrYzRSbGlSd1M0SWRONEttWndYOWY1Y3FlZXF0STFPc3hwMEVpVExkdWZqQU4yLU93d1poVVA5SWZVYWtKV3g2RU9lWlRkX3BMdFBvVWpqMGhFQkttZ1RsRHNiWm9KRkx1SU5ST0tIM2RaZ0J0RkJtQWJOOFUwU3Y0ejBmaUVLWFpfR29RQWZVR1p6ODY3eklvQ1o3Y040MkxCZ3VkZVl4c1lyUjZmbEJXcUd3Vjh5empBUjVXeUMzUHBPeVZrb1RsX096QVM5Z1R30gHbAUFVX3lxTFBicThKLTI4SDhXSDFaMVFKYk5GYVZYcnpxQ2dKeGdvOW5WcXk3VUJ5NnFrUlRWbzVQaklic3ExU3hoV3NIZVIxMjlSNWtTNEp4VWFRVV9aZmNMZEZpRmtEVkxJbFdsXzhXQ0N0UUxBbHAtTEJkUTNEelJpSlhpLV9YLUpwVm5Zd0xPSW02MDZoR2k5WExSUkNvUU9YSnJmSGEydFdHLWJEdTFmTFB3NFRNbzhVZzJUa1RpeG1ZSUlrdk5sbWVsWjF3SUpkTk9KeG5OSUNMa2pXSUdPbw?oc=5",
+      "source": "ThePrint",
+      "section": "india",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Fadnavis orders a probe in the Adani project row, faulting the company",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd3FhR0xSQU1TQzlLU0NicGd1cmU3SFVMY0dnY1U3VFNuNElQcXRsbXJ4ZFVGSHpZak52ZE04VWRxUnloeGxCTllwdXZ2a1EzWlFnRWNhSXJZRkRiLTl3TXBuY1BkS1JXcVBGUG5VbDlfclg4Xy1qS0EwYUtJbmNOZ3Fqbm1WN0dFOXlMNURuVGREY2VJRmU2ZTVaaHVrby1qa01HQVd6Y2pleUJjdG9QeVVYblZQN05aczFUakphMzBsWjR0a3lGNDNPclbSAdMBQVVfeXFMTlhYSUZFcDdXdVlmTmJpVTE3OGxMRExpdXE1dU1RSHBDaTJnWUlpczRiRUFOWk53M1hOMlRqbk9UMzl1YmFveG1JNThiY1M3dkxNWW0xOWo4YkJDRWZuT3JockYwUno0d1R4Y1lhS3duU0p6bFNOVnl5Uk9sTU1veWo3QzU1QmZaMkNFQjhrb0syVVQ1amRabkt3ZlkxRFJDMVV6YWFGYlBVRC1pMk9EckZvRFExblVlN2dxdFlseXFkckEwSjYzMk5KVlRRaExWTXlmYw?oc=5",
+      "source": "The Indian Express",
+      "section": "india",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Former Canadian prime minister Paul Martin dies at 88",
+      "url": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece",
+      "source": "The Hindu International",
+      "section": "leadership",
+      "published": "2026-12-14",
+      "line": "As finance minister and prime minister, he helped create the G20."
+    },
+    {
+      "title": "Indonesia elects Amran Sulaiman as vice president",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNazY1azFCUWlkOVVTaWp6QVBEbG14SEtwZjBjUjhBWDVfZ3ZkdTJqUXJZc1V2RS1BMTlESXJBZnJ4VFdhbGNSWEFaTTN4TGE1REpFWDlnM2NXNE5HY1pqQ3lPckNSRjJGMTI0VGZHQkN2cnc0Z0Y5eVBST0FWekV0TTdQN2RPR3pFblRFLVlINGNzXzBHa3pqNmRiRQ?oc=5",
+      "source": "Asia News Network",
+      "section": "leadership",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "OpenAI's Asia-Pacific head Kiran Mani quits within six months",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdFhVUVQzbHQ2U1pzVHZSQS1jMTgtY1gyZUJDQ25PSUFxb0EwdENwdDBZNUZlTE0weHh2bzBieW04WFdTVGVjMXh4ZnNJV3o2M1dvMjhTbFB0TF9hREFsWUZVUkhYNzJOTFBEb0taYVk5X3NwNF9oYVBoUk9UazhJSlZaRkdmSlVwbWp5Q2tabzdCWnZRNUM3bzR5bGFTUGZSR0dtMHJtZXhuMlRv0gG0AUFVX3lxTE9JXzh3UVhLM1gwa3l0Rm0xMzZQQXJWUEdOTjlXRWhiSU9SZjhLRHk5Zk03dWhjOHdSMlRKMHVGVTRvX2thUGpCWXlDSS1QLV9aX3N1cGFqckdyOG5oamUwRTJPaHZ0U3JlTnN5U2RRczBMUnpQMW8zbV9NWjFlZm01VVZBT1c0V2ZNZDkzZnU0ZnhQMjBUM2w4akxBakh4UF9URmFqcXJ1XzFaWldCSVk5UjdJcg?oc=5",
+      "source": "NDTV",
+      "section": "leadership",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Coalition wins a landslide in Victoria's state election",
+      "url": "https://theconversation.com/coalition-wins-74-of-88-lower-house-seats-at-victorian-election-with-just-three-for-labor-298862",
+      "source": "The Conversation (Australia)",
+      "section": "geopolitics",
+      "published": "2026-12-13",
+      "line": "Labor is projected to hold just three of 88 lower house seats."
+    },
+    {
+      "title": "French Greens back Melenchon for president",
+      "url": "https://www.thehindu.com/news/international/french-greens-back-hard-left-melenchon-for-president/article71811635.ece",
+      "source": "The Hindu International",
+      "section": "geopolitics",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Israel's new foreign minister signals a different line on the Palestinians",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5",
+      "source": "Reuters",
+      "section": "geopolitics",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Cuba bolsters defences as Trump plays down attack reports",
+      "url": "https://www.thehindu.com/news/international/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defences/article71810037.ece",
+      "source": "The Hindu International",
+      "section": "geopolitics",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Serbia factory blast toll rises to 14",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "conflict_disaster",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "UK says Russia is highly likely to intensify the war and attacks on Europe",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOUo3aTFmV3gzdzZ6NEh0MlpuZDhVNk5fXzJqMnY4V2FQTk1UbzVyc21zTzBKMnJ0OHBjcWdqUW1QbUtRQ1hHbnowTC1vQW5nZEpxMUpvSXpsdTFGWEljQUVpVHdaOUhUQUtvUWtobGtTQndlWEpnVlR2ZDVFYjMyR3JEU3A3QVdxN1BJbkZoYzVGWjZLVV80dHYtbndPQVRRTzhOYmNpa2hDakpfeWlxVTM5ZmcyR1E3Vk1SaVl4MS12QQ?oc=5",
+      "source": "Sky News",
+      "section": "conflict_disaster",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Gaza ceasefire under strain as Israel's government signals a policy shift",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZXpEazJBUmVDLXQ2T1gxdWh1VmkzX3RWeVVYN193Y2xnT0hKSjdnUFU0MEJXYVJsalE3Mm1QVVFKVjdHRjUxdTZ1WG5wb2o3MHNwWjU2c20wMGdSbnFWUEZOWDN0bEQzTEhGS3p0b1NDX2NwYUZoenJVYWpHT18wbmR3WGRINHJoa0RzTUFhV3JvQ3V2X05oMUhzbUExdlhPdnRRM0VmZ184MVBZVTRoeTNVREZ2cXMwZmR5Z1dGZmlNTTVfNHc?oc=5",
+      "source": "CGTN",
+      "section": "conflict_disaster",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "The Lisa Cook case now tests new Fed chair Kevin Warsh",
+      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "source": "CNBC World Markets",
+      "section": "economy_markets",
+      "published": "2026-12-13",
+      "line": "It bears on how independent the US central bank is."
+    },
+    {
+      "title": "Gold lenders step up recoveries after a 35% price fall",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPc3RqWUVOQ3dLd05aTkVwcVFEM2JrR0g2bGZmbGNvOWlkLWZERFdTT05GQ05HSi1QNF92dVNUVlBERmZDS3ZOdlY5b0dKeEpOci00aDRVZGszamZDdGZCc3pBQkMxb2VlYlo1SXdGSjZvNmlzTTVRckd6b2hNNThtMWR3b2VrbUlVOUhza3Z5ODdMa0NRazBKWmVUbF9FU2FNYzBhSFd5a09oN2JNNVA5aGplUV9INFlfLUhsT1B0NS15VjNRUFM3dElDS196ZTlQaDYzSVljU19jM3JuUVJjWVpBQXVCUUlVZzhKZEZrRmRCTjVoaHlmd3Y5NjRxb3hIdVFEaVc5LVg0bjd3WThnbW1yRzJwd254eHRFcVJMUGp5Yk9GcFJzZGY1YkUtLXhkbkhoUWh5YnZkZVBfR1JaV3NENnBXaXlka1dCZ0ZEQWpIdllSWG03NkszZWpqR3RzdlFlODI0OXZjYjZIT25mYlNLcXQ3QUR3TlpKNlBzaWtVd3Bk?oc=5",
+      "source": "The Times of India",
+      "section": "economy_markets",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Eight companies line up IPOs this week",
+      "url": "https://www.livemint.com/market/ipo-rush-next-week-carlsberg-india-svatantra-microfin-among-8-companies-launching-public-issues-11797175144297.html",
+      "source": "Mint Markets",
+      "section": "economy_markets",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "AstraZeneca nears a deal for Rhythm worth over 10.5 billion dollars",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSzJQQnhZSV85YTFiQlhiNS1WeW1kSzVBZ0dyUS13R0l6T0VQNnZJVElKQlR1ZEkxTG95cC1tWEUtVkx4elBtTm01RlpRYU1maEZaaExoX3NjQTA4ODJNSWNTV2VnTTE4emJWWG1RNDdpeTBUMTRGVnpXM0tQaVBQRlhiOFVudGgxNGVqMGpLX2FiTTYzSmdRMmY0RkZHY09FakE?oc=5",
+      "source": "WSJ",
+      "section": "business",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "OpenAI tells Australia criminals used Chinese AI models in recent hacks",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUxjR25RMU0zNVFMWGhIMkt5anZETDB3eDdicXNObzE4VjFFOHdUMEE5bTh1UWtERFZRYkViLWNrNGEtNDhudUVBb0VHSDEwdEpOaW9zeVA5WWkzTXI1YlVfRjlOR19NRGZmV2ptLWFlYWdsMTQ4TGM1Z3JsSWVrR0gtV0Jac0FLal9FYmRJS1Y0X2k4Tlo1ZG1uS1lrd1dzLW5yUl9wTFBKSUVtclowTmRCWDJ1Rjg?oc=5",
+      "source": "AFR",
+      "section": "technology",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "US requires export licences worldwide for quantum technologies",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZEJUNVU1UXBZUVp3OU5BTFZaYUlCLUdrMF84MGh4a1lHWTJ0Q1JNRndrcFJwZ2RfNWFpZ1k4R0V0b0xoU3FrbTFPUmE1MnN0R3AzU3ZfOFQ5MXJHY2pJRmJkVVk2UHlIeDRQSFVrMFpWQi1uTXNWOHppTGNUeFQ2WXQ3N0lpQVdzay1PX2Rpam9CRTl5TldRTWdZc2V3allzZDZwWGxQTm04c3VPQTAzTlFIYWpTV2RDQ2ZKSXFVOW9odw?oc=5",
+      "source": "New Electronics",
+      "section": "technology",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Microsoft Azure outage disrupts cloud services",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd0RZZkVmV2k1TUdvVEJDc1JuN2dmZ2plSjlJWDAwNVR2TlhaY2g5bHJ3TjFyemY3X192TUVyN2hOVkt4UjJFWnR4Nkl3aU53eHlDZWtrOFUtelF4OHJCcEtGYmYydmUtQ3FGWkhHZFhCeEZLTGowVVhjaE9aejlVZHlTMk1LbW5HZWJDNEh0SUFEZ21ScDZmQ0FoYw?oc=5",
+      "source": "Beinsure",
+      "section": "technology",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Anthropic chief Dario Amodei discusses AI promise and risk on 60 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREdHZmROYnVfQ1JQek9HQWJNTS05VUhRSEZUOUNtS05YX3ZIYWQyOVdoNlVMQnpvUm4xVWQ5THdMYkZoc2xNT1dPbktnT1p1d3ZidlNxN2NudnVOWnBvQlpfWTU2dVFxTFZnY3hiVGhoaEdoOGdMb2wzZ1ZHamJrS2NsbUZyS0ZyNDF2bWR4TC1DUzRO?oc=5",
+      "source": "CBS News",
+      "section": "technology",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Quanta: AI models have settled several open maths questions this month",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "source": "Quanta Magazine",
+      "section": "science_space",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "ESA astronaut Luca Parmitano will pilot Artemis III",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPN1c3dGNMcmdBZm5Eeld3WkR4a1ZzMm9CVXVBLWQ2emU4OGZoX0dybUpYZElzNGtyc3RWUzB3NzJOQURPVl9TX1hPeUZxMGoyVlNUNVJpVXNYeHZUeGJKLXJxdmR4eFFVVmVmeF9rTkVPRVJLYUliOHdWN0Y0TllkTV9UcU10Yi0zOTYyN1VOZVA1Qnd4NDJQdEdPN2xoVEpKVzdJekdFOEY3ZVAwakV1QWRRMFktMkVUMzBtQ0U3TEtBWlRyMXJaV0Jqd3Y0QjNZZDlOeHJlTlA4MXYtVGRicHVmMTNLMkN2ZTNLQ1hyYXlzTm9jMHdONHpCOA?oc=5",
+      "source": "ESA",
+      "section": "science_space",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Kazakhstan joins the Artemis Accords",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWg5dWZicmN6Xy1LMVZiLXNjN20xdnRoUkQ4T0l4STg3Y2s2azJwZk1lS2NSdnlYd3EtZHdVYXFlUDl3NVpzazdPdWp4TGsyQ3o3elhxNU1WUXBlcFlEMXZSbjgtYU9ELWJrbnJ2am1Sc1ZrTkdWSkVPZEY1WlM4bnNVTFJ1dkFLRVNGZjdhWUJKYzY0RDVoTXdWbTRWWl82ZkJwdW5n?oc=5",
+      "source": "NASA (.gov)",
+      "section": "science_space",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Ohio teenager dies of measles, the state's first such death in decades",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zemFpblMwZFNJYmVfMnVEWmxFZVBHSHFMWlpiWk9yS1A4TV83V2dfSWpQa0VTb29pOE1TdkZiSUJOOEk3QV9WRm92VnVtQ0VldWt4OW91SEw0eGlzTmNGcHdZNHdiSm80RS0xZl9sd1JYTU5nV1E?oc=5",
+      "source": "WLWT",
+      "section": "health",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "A COVID variant called Perijove is driving US cases",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXNreld2Y2lZZjB3aTRKVHpwazFrVjRCYW0yQWtZcUhLMUo2bWp4Z0JoanJ3a2hwYTFYVXFXaGZJUjNIVFphSEdCVmNaX08xMVdaVW5abzV1cVpVTzFTeXZGcTFmcElrN0xsVS0yNnBVVVZ2RmRVTUV6ZE55cThlUXpTREpuaFJmeWlSWjlHMldTQWhtZDZTRnhVbG9pQkIzR0t1LTlfSHJYVjFlVVV3NnJB?oc=5",
+      "source": "Valley News Live",
+      "section": "health",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Carbon emissions linked to fossil fuel producers hit a record last year",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM2JWeldfWlBRWm8xYXdFY0V2RVQtUDhUY181NGhYSVJUZHVkVngzelI1b1plcFNaSElLUjhqYmM2YXVwUDczTzlocktzWlVncTl3N2pGM0xqWUlEdVpsZElYSU10Smx4dUJUWkRCYm83MHJxcDNXZjAzUjZuUUdIYXo3MWlFcFZXS3FhVmtYdXplc2tma3Nub0tKdGRNUmNEdlo5dEY3OFBObmdwb2VfMlhmNTZ5M3VCTHlGdQ?oc=5",
+      "source": "Grist",
+      "section": "climate_energy",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Elephant deaths raise alarm over Kenya's shrinking wildlife habitats",
+      "url": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "society",
+      "published": "2026-12-14"
+    }
+  ]
+}

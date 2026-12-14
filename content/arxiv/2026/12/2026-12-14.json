@@ -1,0 +1,1034 @@
+{
+  "schema": "arxiv",
+  "date": "2026-12-14",
+  "items": [
+    {
+      "id": "arxiv-2612.17722",
+      "arxiv_id": "2612.17722",
+      "title": "The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient",
+      "authors": [
+        "Yufa Zhou",
+        "Yu Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.17722",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Post-training pipelines chain supervised fine-tuning (SFT), reinforcement learning with verifiable rewards (RLVR), and on-policy distillation (OPD), yet how an update learned along one trajectory composes with a model advancing along another remains open. On Qwen3 models from 0.6B to 8B parameters, we transfer a fixed RLVR or OPD update from one source lineage, via merging or distillation, onto successive checkpoints of a peer lineage differing only in random seed. Transferred updates stay portable across lineages and preserve their teacher's problem-level signature across both gained and lost problems. Direct addition, however, depends sharply on recipient progress: the same RLVR or OPD update improves early checkpoints while degrading mature ones as the recipient's retained own update suppresses further gains. Once direct addition turns harmful, weight averaging overtakes same-size peer distillation and matches or exceeds TIES merging, whereas distilling from a larger teacher remains competitive. Decomposing accuracy into teacher-only and recipient-only strata explains this shift: as the recipient matures, teacher-only opportunity shrinks while recipient-only capability grows, and peer distillation forfeits items that weight averaging preserves. Post-training updates thus act as state-dependent operators whose utility depends jointly on the transferred update and the recipient's current capabilities. Code and analysis data are available at https://github.com/MasterZhou1/posttrain-arithmetic",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "post-training composition",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2610.06805",
+      "arxiv_id": "2610.06805",
+      "title": "H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning",
+      "authors": [
+        "Wancong Zhang",
+        "Basile Terver",
+        "Michael Rabbat",
+        "Yann LeCun",
+        "Randall Balestriero"
+      ],
+      "url": "https://arxiv.org/abs/2610.06805",
+      "submitted": "2026-10-05",
+      "categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "abstract": "Long-horizon planning with latent world models requires reasoning across timescales and levels of abstraction. Existing task-agnostic JEPA world models predict and plan in a single latent space, often at a single timescale. We introduce H-JEPA, an end-to-end recipe for training a hierarchy of action-conditioned JEPAs in which each level predicts farther ahead in its own learned latent space. Planning proceeds top-down: the top level optimizes progress toward the goal, and each level's predictions become subgoals for the planner below it. When factors in the data evolve at separated timescales, higher levels discard fast, unpredictable detail and retain slower task-relevant state. Across four simulated navigation and manipulation environments, hierarchical planning improves over a flat JEPA; on Visual AntMaze, a three-level hierarchy raises success from 18% to 73% using less planner compute. Ablations attribute these gains to both temporal decomposition and higher-level goal representations. With inverse-dynamics supervision, the approach extends to diverse real-robot videos from DROID, where hierarchy improves offline planning fidelity at lower planner compute.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "world models",
+      "tags": [
+        "close to your work",
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v2",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.17960",
+      "arxiv_id": "2612.17960",
+      "title": "Distinguishing Public and Private Routes in Latent Planning",
+      "authors": [
+        "Anthony J. DeCostanzo",
+        "Jeffrey Seely",
+        "Lorenzo Fontolan"
+      ],
+      "url": "https://arxiv.org/abs/2612.17960",
+      "submitted": "2026-12-11",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Interventions on a language model's internal state can change later output by changing an intermediate token that the model then reads. A future-token effect therefore does not establish that influence persists internally after the intermediate token is fixed. We introduce a six-cell intervention assay and a four-stage causal-validity ladder to distinguish this public route from private influence that survives token control. In occupation completion, planning nodes selected using noun-related criteria without requiring an article effect in Qwen3 4B-14B act predominantly through the generated article: under a policy conditioned on a/an, article-policy changes reproduce 82-94% of their pooled effect on the planned noun's first-token log probability. An attribution-selected feature set in Gemma 3 270M provides an extreme case: article replay reproduces the intervention's top noun on 20/20 held-out prompts, and restoring the baseline article rescues the baseline noun on 20/20. Private influence remains available: targeted patches move nouns with the article fixed in Gemma 3 270M-27B and Qwen3 8B-32B. A size-normalized assay finds greater private capacity at larger sizes without a consistent decline in public share. In constructed steering vectors, removing a small article-sensitive component largely removes the public shift while preserving private efficacy. Public effects factor into article-policy movement and the difference between continuation branches, explaining amplification near tested article decision boundaries. These results distinguish private capacity from the route an intervention uses and motivate replay, rescue, and fixed-output controls for claims about latent plans.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "latent planning interpretability",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.17704",
+      "arxiv_id": "2612.17704",
+      "title": "Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning",
+      "authors": [
+        "Ramraj Chandradevan",
+        "Sayontan Ghosh"
+      ],
+      "url": "https://arxiv.org/abs/2612.17704",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "Dense language models frequently store two related atomic facts yet fail to combine them within a single forward pass, a discrepancy termed the compositionality gap. A prominent mechanistic hypothesis attributes this failure to insufficient remaining depth: the bridge entity is resolved too late in the forward pass for downstream layers to retrieve the second fact, as evidenced by partial repairs when late hidden states are patched back into earlier layers. Pretrained looped language models repeatedly apply a shared layer stack across R iterations, structurally routing intermediate hidden states back into earlier layers. Testing whether native depth recurrence closes this gap, we find that it does not. Across 52,827 real-fact queries and both public pretrained looped families (Ouro-1.4B/2.6B and Huginn-3.5B), additional loops raise single-hop atomic accuracy while conditioned composability fails to surpass dense baselines and drops near zero on co-occurrence-free queries. Under controlled synthetic fine-tuning on fictional facts, latent accuracy remains zero on unseen test compositions even as per-loop probing shows the bridge entity becoming progressively more decodable across loops. Causal interventions across both Ouro and Huginn establish why: each loop recomputes its prediction from prompt-prefix states rather than reusing the previous loop's last-position state, and that last-position state remains unable to drive second-hop prediction even when source-entity re-reading is masked. We conclude that current looped training recipes do not incentivize cross-loop reuse of intermediate factual states: models continue to recompute from prompt tokens across loops, and latent bridge representations, even when formed, fail to trigger the second hop.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "looped language models",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17821",
+      "arxiv_id": "2612.17821",
+      "title": "Learning Controllable Trade-offs in Language Models",
+      "authors": [
+        "Xuecheng Liu",
+        "Xinyi Yang",
+        "Stefano Viel",
+        "Daman Arora",
+        "Fahim Tajwar",
+        "Andrea Zanette"
+      ],
+      "url": "https://arxiv.org/abs/2612.17821",
+      "submitted": "2026-12-11",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Successful deployment of language models requires balancing competing objectives, such as accuracy and cost, according to user preferences. A natural approach is to use reinforcement learning with a linear combination of rewards, each encoding a desired behavior. In practice, however, this approach can cause models to neglect entire objectives or fail to respond to changes in preference weights. We trace this failure to the incentives induced by the optimization dynamics: linear reward objectives provide no additional incentive to improve an objective as it falls behind. We show that concave power utilities uniquely induce stable, scale-invariant balances within a class of separable objectives. This characterization leads to PowerRL, a family of reinforcement learning methods that adaptively emphasize underperforming objectives through a simple modification of advantage computation. PowerRL supports both binary and continuous rewards and enables a single model to learn multiple preferences in one training run. Across reasoning effort control, code debugging, and agentic search, PowerRL achieves better trade-offs, as measured by Pareto hypervolume, than both general-purpose and task-specific methods on all seven application benchmarks.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "multi-objective RL",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2510.15511",
+      "arxiv_id": "2510.15511",
+      "title": "Language Models are Injective and Hence Invertible",
+      "authors": [
+        "Giorgos Nikolaou",
+        "Tommaso Mencattini",
+        "Donato Crisostomi",
+        "Andrea Santilli",
+        "Yannis Panagakis",
+        "Emanuele Rodolà"
+      ],
+      "url": "https://arxiv.org/abs/2510.15511",
+      "submitted": "2025-10-17",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Transformer components such as non-linear activations and normalization are inherently non-injective, suggesting that different inputs could map to the same output and prevent exact recovery of the input from a model's representations. In this paper, we challenge this view. First, we prove mathematically that transformer language models mapping discrete input sequences to their corresponding sequence of continuous representations are injective and therefore lossless, a property established at initialization and preserved during training. Second, we confirm this result empirically through billions of collision tests on six state-of-the-art language models, and observe no collisions. Third, we operationalize injectivity: we introduce SipIt, the first algorithm that provably and efficiently reconstructs the exact input text from hidden activations, establishing linear-time guarantees and demonstrating exact invertibility in practice. Overall, our work establishes injectivity as a fundamental and exploitable property of language models, with direct implications for transparency, interpretability, and safe deployment.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "representation invertibility",
+      "tags": [
+        "theory",
+        "strong result"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "1EPFL 2Sapienza University of Rome 3Paradigma",
+        "4University of Athens 5Archimedes/Athena RC, Greece"
+      ],
+      "version": "v4"
+    },
+    {
+      "id": "arxiv-2612.17720",
+      "arxiv_id": "2612.17720",
+      "title": "Poisoning Preference Learning through Indirect Behavioral Comparisons",
+      "authors": [
+        "Robin Sieber",
+        "Lukas Fluri",
+        "Xin Chen",
+        "Roberto-Rafael Maura-Rivero"
+      ],
+      "url": "https://arxiv.org/abs/2612.17720",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "Preference data for post-training language models increasingly come from crowdsourced datasets. A malicious actor who wants future models to refuse less could contribute comparisons in which users prefer unsafe answers over refusals, but such an attack is easy to detect and filter. We show that the attacker does not necessarily need to poison these comparisons. Building on recent work that connects post-training with social choice theory, we view preference data as a behavioral tournament, in which behaviors recur across prompts and compete against all other behaviors. In this view, the reward model of reinforcement learning from human feedback (RLHF) ranks behaviors like the Borda count, by their average wins against all others, so adding comparisons against irrelevant alternatives can flip the preference between two behaviors. Nash learning from human feedback (NLHF) instead selects the behavior that wins every direct comparison. In controlled experiments on safety, sycophancy, and response language, reward models reverse the direct preference in all nine settings as predicted by the tournament, while pairwise preference models keep it in eight. We then derive a poisoning attack from this view and study it in its simplest form, label flips in a fixed dataset. Flipping 5% of the labels of HH-RLHF, none of them between a refusal and an unsafe answer, raises the share of unsafe responses of a Qwen3-1.7B policy to harmful requests from 16% to 28% after RLHF and from 16% to 23% after NLHF, and lowers refusals after RLHF from 61% to 42%. Auditing preference data therefore requires checking how each target behavior fares against all others, not only against each other.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "preference data poisoning",
+      "tags": [
+        "useful for your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17604",
+      "arxiv_id": "2612.17604",
+      "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+      "authors": [
+        "Hongye Jin",
+        "Linwei Li",
+        "Xiaotian Han",
+        "Xin Liu",
+        "Haoyang Wen",
+        "Sha Li",
+        "Chia-Yuan Chang",
+        "Qingyu Yin",
+        "Tuo Zhao",
+        "Binxuan Huang"
+      ],
+      "url": "https://arxiv.org/abs/2612.17604",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Sparse mixture-of-experts (MoE) language models can lose functional use of entire lower-layer routed-expert banks during pretraining behind smooth loss curves and balanced steady-state routing---a failure mode we call silent expert death. Observing that these collapsed early layers receive severely weakened learning signals after a brief initial window, we introduce Language Modeling Loss as an Auxiliary Loss (LLAL), which attaches a temporary next-token prediction loss---reusing the primary output head---to the first MoE layer at the start of training and removes it entirely thereafter. Adding less than 0.4% extra training FLOPs at scale and zero permanent parameters or inference cost, LLAL yields a $1.20\\times$ improvement in computation efficiency according to our fitted scaling law, consistently improves downstream accuracy up to 180B parameters, and also significantly improves router load balance without targeting routing directly. We trace both silent expert death and LLAL's effectiveness to attention starvation coupled with Pre-Norm gradient dilution---a mechanism confirmed by sublayer gradient dissections and temporary narrow sliding-window attention probes.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "MoE pretraining",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17769",
+      "arxiv_id": "2612.17769",
+      "title": "CALM: Construct Alignment in Language Models",
+      "authors": [
+        "Jiaee Cheong",
+        "Onur Altay Topaloğlu",
+        "Yusuf Meriç Karadağ",
+        "Gülay Oklan",
+        "İsmail Talaz",
+        "Doruk Berke Yurtsizoglu",
+        "Paul Liang",
+        "Sinan Kalkan"
+      ],
+      "url": "https://arxiv.org/abs/2612.17769",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Evaluation of large language models (LLMs) and vision-language models (VLMs) relies on the assumption that evaluation measures the constructs they claim to assess. Yet, whether these measurements are construct-aligned remains largely un- explored, which may lead to incorrect assumption about model capability. We formalize construct alignment as the consistency between a target construct, model behavior, and its evaluation measurement, and introduce CALM, a framework for evaluating construct alignment across black-box and open-source foundation models. CALM uses atomic semantic interventions that modify a target construct while minimizing changes to non-target content, and evaluates whether model behavior and measurements respond consistently to these interventions. We conduct experiments across multiple constructs (fairness, privacy, robustness, safety and truthfulness), datasets, tasks, models, settings, and metrics. Our results reveal that CALM is effective at detecting construct misalignment and there exists variation in alignment across constructs and models, with alignment often dependent on context and operationalization. We further find that model rankings are largely unpreserved across most settings, suggesting that conclusions about model capability can depend substantially on how constructs are operationalized.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "evaluation validity",
+      "tags": [
+        "useful for your work",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "1Harvard University, 2Middle East Technical University, 3Massachusetts Institute of Technology"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17741",
+      "arxiv_id": "2612.17741",
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "authors": [
+        "William Watson",
+        "Nicole Cho",
+        "Chip Huyen",
+        "Brian Jabarian",
+        "Niloofar Mireshghallah"
+      ],
+      "url": "https://arxiv.org/abs/2612.17741",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.LG"
+      ],
+      "abstract": "We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the course of five weeks up to Election Day. SwingState archives each agent's objective, search query, prediction market quotes, and subsequent forecasts. We then replay selected decision points to understand how counterfactual information influences agentic behavior. Polymarket's prices achieve a lower average Brier loss (lower is better) than every agent across the five weeks, even after agents see its prices. Moreover, we learn that agents frequently fail to construct concrete search plans and execute on them--and cannot always calibrate their forecasts with new information. Interestingly, we find that agents prematurely choose to stop researching, hastily arriving at a decision. Yet requiring them to search one more time reduces their Brier loss by 0.92 points. Finally, agents exhibit large heterogeneity: Claude Opus 5.5 forecasts best but searches poorly, and pairing GPT-6 Luna's search with Opus's reading achieved a lower Brier loss than any model working alone on hard races. Although frontier AI agents fall short of collective human intelligence in forecasting electoral behavior, understanding their decisions offers an opportunity to improve them. As such, we release 121,236 forecasts and 23,465 search records at https://www.swingstatebench.com.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent forecasting",
+      "tags": [
+        "benchmark or dataset",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:",
+        "† † affiliationnotice:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17605",
+      "arxiv_id": "2612.17605",
+      "title": "Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?",
+      "authors": [
+        "Zhengzhou Cai",
+        "Yuxin Chen",
+        "Jiazhou Xu",
+        "Shugui Liu",
+        "Rui Wang",
+        "Xierui Song",
+        "Xiangnan He",
+        "Xiang Wang",
+        "An Zhang",
+        "Tat-Seng Chua"
+      ],
+      "url": "https://arxiv.org/abs/2612.17605",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CE"
+      ],
+      "abstract": "Physics advances through two complementary pillars: theory and experiment. Existing efforts to evaluate large language model (LLM) agents for physical law discovery largely focus on the theoretical pillar, where agents solve textbook problems or infer governing equations from pre-collected data. Those that involve experiments typically rely on idealized simulators accessed through programmatic interfaces, leaving unexamined whether frontier agents can conduct a physics experiment under real-world constraints. To fill this gap, we introduce Physics First Exam (PFE), a benchmark of 110 foundational experiments from five disciplines, each reconstructed as an interactive 3D laboratory driven by code. PFE reconstructs each laboratory with visual, physical, and interaction fidelity: the laboratory reproduces the appearance of real apparatus, evolves under its governing laws with realistic measurement errors, and is operated solely through a unified visual interface without privileged access. Given only an experimental goal, agents must therefore carry out the entire experimental procedure themselves, from designing the experiment to obtaining a reliable measurement. In selected laboratories we further alter known physical constants, so that target quantities must be measured and cannot be recalled from textbook knowledge. Across nine frontier model-harness pairs, even the strongest configuration, GPT-6-Astra with Codex, completes only 50% of the experiments, while all open-weight models remain below 12%. Failure attribution further shows that weaker models fail mainly at visual perception and embodied control, whereas stronger ones fail at experimental practice, most often by leaving measurement errors uncorrected. These results indicate that reliable experimentation under real-world constraints, a prerequisite for discovering physical laws, remains beyond current agents.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "embodied science agents",
+      "tags": [
+        "benchmark or dataset",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17862",
+      "arxiv_id": "2612.17862",
+      "title": "Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?",
+      "authors": [
+        "Oitijhya Hoque",
+        "Tasinul Islam Ahon",
+        "Sheikh Azizul Hakim"
+      ],
+      "url": "https://arxiv.org/abs/2612.17862",
+      "submitted": "2026-12-11",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "Vision-language models (VLMs) are widely deployed with 4-bit weights to satisfy memory constraints, but their safety is typically evaluated on unquantized 16-bit models. We investigate whether 4-bit quantization degrades visual representations or the language backbone's refusal mechanisms, and identify which multimodal inputs are most susceptible to failure. Across four VLMs and two safety benchmarks, post-training 4-bit methods (FP4, NF4, AWQ, and GPTQ) significantly increase unsafe response rates by up to 4.8 percentage points. Moreover, net safety changes obscure severe underlying verdict churn, flipping individual outcomes several times more often than stochastic baseline reruns. Component-level experiments show that safety loss is predominantly localized to the language backbone, while quantizing the vision encoder leaves safety largely unchanged in most models. Activation patching along the prompt agrees with this in Qwen and InternVL, where restoring 16-bit activations at text token positions repairs over 60\\% of safe-to-unsafe flips, more than twice the recovery achieved at image positions. Degradation is also strongly input-dependent: typographic attacks where harmful instructions are embedded as text within image flip to unsafe 1.7 to 3.2 times more frequently than purely depicted visual harm. A residual-stream rotation and a LoRA adapter, fitted to match the 16-bit model without safety labels, bring the unsafe rate of FP4 Qwen back to the 16-bit level or below. Keeping 0.8B parameters of attribution-selected modules in 16-bit brings the unsafe rate close to the 16-bit level. General multimodal capability is preserved after these interventions.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "quantization safety",
+      "tags": [
+        "useful for your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17897",
+      "arxiv_id": "2612.17897",
+      "title": "When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models",
+      "authors": [
+        "Shuyang Zhang",
+        "Zhichen Dong",
+        "Xiangtian Li",
+        "Tianying Ji",
+        "Chao Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.17897",
+      "submitted": "2026-12-11",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "On real-world tasks, large language models (LLMs) often invoke external tools to perform operations within a broader workflow or to retrieve information beyond their parametric knowledge, extending their capabilities without frequent parameter updates. A central question in this setting is whether models can use interaction histories and context to make reachability judgments when a task cannot be completed with the available tools. To investigate this, we develop a controlled framework for evaluating early reachability judgments when required operations are missing or available actions do not fulfill the user's goal. We further estimate a completion direction in the residual stream from complete tool chains alone, and strengthen or suppress it where the model chooses its next action. Our experiments show that local progress in multi-step tool chains leads models to claim completion before the goal is reached, and a successful action with the wrong effect does the same. This direction is an intervenable link in feature space between local success and early completion commitment: local success partly activates it, strengthening it makes models claim completion even when a missing step is in plain view, and suppressing it reduces premature claims in multi-step chains while leaving genuine completion intact.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "tool-calling agents",
+      "tags": [
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17933",
+      "arxiv_id": "2612.17933",
+      "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+      "authors": [
+        "Jiahui Li",
+        "Chenxu Zhang",
+        "Jin Lu",
+        "Fei Dou"
+      ],
+      "url": "https://arxiv.org/abs/2612.17933",
+      "submitted": "2026-12-11",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "The strongest reasoning models are served as black boxes that expose neither token probabilities nor their chains of thought, so distilling them usually means fine-tuning a student on text it did not generate. For a student that already thinks step by step, off-policy imitation disrupts its reasoning process, whereas on-policy self-distillation (OPSD) conditions on a full solution that lies far from the student's own failed attempt. We propose MinCPSD, which turns the black-box teacher into a trajectory-level diagnostician. Reading a failed student chain, the teacher locates where reasoning derails (the earliest wrong step for a calculation error, or the earliest commitment to a dead-end approach for an approach error) and writes a few sentences of non-spoiling guidance. A frozen copy of the student conditioned on this guidance, calibrated against a same-problem placebo note to strip prompt-induced shifts, serves as the self-teacher on unguided rollouts. On AIME and HMMT problems where Qwen3-4B with thinking fails all four unforced runs, one round raises pass@4 from 2 (via forced answering) to 13 of 41 (6 to 14 for Qwen3-8B), while SFT collapses and full-solution OPSD reaches 5 and 11 of 41; further rounds reach up to 17 and 20 of 41, and MinCPSD leads in three of four LiveCodeBench settings. Code: https://github.com/jimmylihui/MinCPSD",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "reasoning distillation",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:",
+        "† † affiliationnotice:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17878",
+      "arxiv_id": "2612.17878",
+      "title": "HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents",
+      "authors": [
+        "Ning Wang",
+        "Zhengxin Zhang",
+        "Maosen Tang",
+        "Sainyam Galhotra",
+        "Claire Cardie"
+      ],
+      "url": "https://arxiv.org/abs/2612.17878",
+      "submitted": "2026-12-11",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Self-training improves a language agent by fine-tuning it on its own trajectories. Questions that the agent fails to solve provide no verified trajectories for self-training. Existing methods obtain verified trajectories for these questions through additional guidance derived from the agent's failed trajectories. However, deriving guidance from failed trajectories faces two challenges: where a trajectory fails and how to correct it. We introduce HARVEST, a self-training framework that guides the agent on each failed question by analogy to similar situations in its verified trajectories on other questions. In each iteration, the agent first attempts the unsolved training questions without guidance. For the questions that it still fails, HARVEST performs analogical rescue: at every step, it guides the agent with actions retrieved from its verified trajectories on other questions, according to the similarity of the question, the previous action, and the previous observation. We retain the guided trajectories that pass verification and remove the guidance before training. The agent is then trained on these trajectories together with the verified trajectories of its attempts. We evaluate HARVEST on five benchmarks with three models. Compared with the strongest baseline for each setting, HARVEST raises average pass@1 by 4.9, 3.7, 2.3, 4.9, and 0.4 percentage points, pass@2 by 6.2, 4.3, 2.4, 3.8, and 0.7 points, and pass@3 by 6.3, 3.9, 1.9, 2.5, and 0.9 points on ToolQA-D, ToolQA, MATH, FinQA, and BIRD, while reducing training compute by 88%.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent self-training",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:",
+        "† † affiliationnotice:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17944",
+      "arxiv_id": "2612.17944",
+      "title": "When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective",
+      "authors": [
+        "Guillaume Braun",
+        "Ichiro Hashimoto",
+        "Masaaki Imaizumi"
+      ],
+      "url": "https://arxiv.org/abs/2612.17944",
+      "submitted": "2026-12-11",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "abstract": "Spectral gradient descent (SpecGD), an idealized version of the Muon optimizer, promotes spectrally balanced updates. However, their row norms can remain highly unequal, allowing a few neurons to dominate the update. This has motivated the addition of row normalization after polar decomposition, whose statistical consequences remain poorly understood. We investigate the effect of row normalization on SpecGD in a binary classification model with matrix-valued inputs, anisotropic noise, and corrupted labels. Comparing gradient descent and spectral gradient descent, with and without row normalization, we characterize the implicit biases of all four algorithms and derive effective signal-to-noise ratios that yield sufficient conditions for benign and catastrophic overfitting. Our results show that spectral normalization can improve generalization when the signal aligns with low-variance columns, whereas row normalization can be beneficial when the signal aligns with low-variance rows. Their combination can exploit both effects, but either normalization may also degrade generalization when the signal aligns with high-variance directions.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "optimizer theory",
+      "tags": [
+        "theory"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17786",
+      "arxiv_id": "2612.17786",
+      "title": "Do Dead Units Stay Dead? A Unit-Level Study of Loss of Plasticity",
+      "authors": [
+        "Yating Fang",
+        "Hao Wang",
+        "Ahmed Aziz Ezzat"
+      ],
+      "url": "https://arxiv.org/abs/2612.17786",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Networks trained on a long sequence of tasks lose plasticity, the ability to learn new ones. A common hypothesis, behind remedies that reset units, is that units die and stay dead. We test it on continual ImageNet, the benchmark of Dohare et al. (2024), by following every unit of the last hidden layer through every task. Surprisingly, we find that under the benchmark's own optimizer, stochastic gradient descent (SGD) with momentum, units that go silent do not stay silent: after 98% of switch-offs, the unit is active again within ten tasks. Past the end of Dohare et al.'s published curve, the network nevertheless collapses, its accuracy suddenly falling to chance level with that layer emptied. However, for most of the run, the network loses plasticity gradually even though its units keep coming back, and the switch-offs themselves do not control the time of the collapse. More specifically, an intervention that halves their number does not delay it. Instead, the timing of the collapse depends on how the output head is reset at each task, and with the head never reset, the network falls to chance more than ten times sooner. Beyond SGD, under Adam, a return still follows most switch-offs, while most of the layer goes silent. We conclude that, under the benchmark's own optimizer, dead units come and go, and the dead-unit hypothesis describes how a run ends rather than the gradual loss of plasticity that precedes it. By contrast, how the head is reset has a large and, to our knowledge, unreported influence on when the network collapses. Dead units should therefore be followed individually rather than summarized by a count, and the reset of the head varied and reported.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "loss of plasticity",
+      "tags": [
+        "worth knowing",
+        "strong result"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17909",
+      "arxiv_id": "2612.17909",
+      "title": "Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models",
+      "authors": [
+        "Mingming Hu"
+      ],
+      "url": "https://arxiv.org/abs/2612.17909",
+      "submitted": "2026-12-11",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "Large language models acquire broad reasoning, knowledge, and safety capabilities during pre-training and are routinely adapted via supervised fine-tuning. However, beneath smoothly decreasing target loss, clean off-policy fine-tuning often triggers abrupt, irreversible drops in safety or math reasoning that persist even after 50,000 samples. Across Qwen2.5, Phi-3.5, and Llama-3.1 from 0.5B to 8B parameters under constant learning rates, we show that fine-tuning undergoes Manifold Recrystallization. Late-layer representations remain metastable initially, hit a critical fluctuation peak in local intrinsic dimension at $N^* \\propto η^{-0.5}$, and abruptly rotate by $41^\\circ$ to $61^\\circ$ into a newly compressed subspace. Prior capability survival tracks subspace overlap $\\cos^2θ$: rotations below $58^\\circ$ preserve GSM8K accuracy while eroding safety, whereas rotations beyond $60^\\circ$ collapse reasoning, and low-rank LoRA suffers severe geometric frustration. Direct linear weight interpolation reveals a weight-flat, geometry-barrier landscape where the final 20% displacement causes up to a 50-point safety cliff at negligible loss gain. Simple barrier-aware retraction restores up to 50 points of safety at under 0.01 NLL cost, while an eight-prompt geometric probe warns 1,500 samples before behavioral collapse.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "fine-tuning geometry",
+      "tags": [
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17696",
+      "arxiv_id": "2612.17696",
+      "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+      "authors": [
+        "Bartłomiej Marek",
+        "Antoni Kowalczuk",
+        "Om Thakkar",
+        "Adam Dziedzic",
+        "Franziska Boenisch"
+      ],
+      "url": "https://arxiv.org/abs/2612.17696",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Large Multimodal Models (LMMs) are commonly trained in several distinct stages, integrating data from diverse modalities. While privacy risks are well studied for unimodal, pre-trained Large Language Models (LLMs), there is a lack of similar analyses for the complex multistage, multimodal training pipelines of modern LMMs. To bridge this gap, we introduce Privacy Measurements for Multistage and Multimodal Models (P4Ms), a benchmark dataset with synthetic PII spanning five training stages and three modalities. We adapt a state-of-the-art membership inference attack and propose a framework for measuring privacy risk across the training pipeline. With this framework, we perform the first empirical privacy audit across training stages and modalities on 158 LMMs trained with P4Ms. We find that privacy risks vary across these dimensions, with the final multimodal adaptation and the vision and speech modalities contributing most to overall leakage. In the cross-modal setup, we find asymmetric leakage, with visual queries exposing speech training data more than the reverse. We then measure whether LMMs can recall and expose PII from training data using greedy extraction. We extract up to 42.0% of PII, with the success increasing sharply once training crosses a threshold. To mitigate these risks, we evaluate both data-level and model-level defenses on the most vulnerable models. Scrubbing can increase observed membership-inference leakage among surviving PII. Model-level defenses provide modest protection at varying utility costs.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "multimodal privacy",
+      "tags": [
+        "benchmark or dataset"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "1CISPA Helmholtz Center for Information Security 2OpenAI 3Technical University of Munich",
+        "4Fraunhofer AISEC 5Munich Center for Machine Learning",
+        "{bartlomiej.marek, antoni.kowalczuk, dziedzic}@cispa.de, om@openai.com, franziska.boenisch@tum.de"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17952",
+      "arxiv_id": "2612.17952",
+      "title": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
+      "authors": [
+        "Ruofan Liu",
+        "Yun Lin",
+        "Jin Song Dong"
+      ],
+      "url": "https://arxiv.org/abs/2612.17952",
+      "submitted": "2026-12-11",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "abstract": "Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs. System-level defenses enforce security outside the model, but decide which data may affect the run in coarse or uncertain ways. Plan-based and policy-based defenses fix the plan or the rules before any data is read, so they block the values and steps that data-dependent tasks need. Alignment-based defenses let the run change, but rely on a model that reads the attacker's text to decide whether each call fits the task. We propose TOAST, which reformulates IPI defense as online trust inference over a compiled security requirement. It builds on two insights. Trust follows who can write the data rather than what it says, and the user request fixes the preconditions of its actions before the values are known. (i) Requirement compilation turns the request, before any tool output is read, into a security requirement in a domain-specific language. (ii) Trust propagation infers the trust of each part of a tool output from the tool spec, and lets only trusted parts refine the requirement. (iii) A security harness checks every state-changing call against the current requirement and returns feedback on violations, so the agent can revise it. No model reads untrusted content when deciding whether a call may run. We evaluate TOAST on AgentDojo and AgentDyn with four agent models, under the important instructions attack, the tool knowledge attack, and adaptive attacks, against six system-level and four prompt-level defenses. On AgentDyn, TOAST retains at least 86% of the undefended agent's utility under attack and lowers the attack success rate from 21.1-44.6% to at most 3.6%, comparable to the most secure baselines. There, its utility under attack exceeds that of the strongest system-level defense on every model, by up to 43.5 points, at a comparable runtime cost.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "prompt injection defense",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17637",
+      "arxiv_id": "2612.17637",
+      "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "authors": [
+        "Suman Nath",
+        "Shilpa Prabandham",
+        "Leonardo de Oliveira Nunes",
+        "Ranveer Chandra",
+        "Gabriel Batista de Almeida",
+        "Anita Rajan",
+        "Prakul Gupta",
+        "Aditi Jain",
+        "Loc Huynh",
+        "Angels de Luis Balaguer",
+        "Khushboo Aggarwal",
+        "Alina Zaieva",
+        "Tusher Chakraborty"
+      ],
+      "url": "https://arxiv.org/abs/2612.17637",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "AI agents increasingly call tools that modify external services. Training, evaluation, and planning often need to execute such calls speculatively: observing their consequences without exposing their side effects. Because live writes can be irreversible, current practice replaces real tools with mocks, which lack live state and drift from real service behavior. We present ToolVisor, which makes live write tools safe for speculative execution by virtualizing tool interfaces rather than the underlying services. Without releasing writes or replicating service state, ToolVisor keeps each write's effects in a session-private log and merges them into live read responses, so dependent calls observe speculative changes. A shared runtime provides stable identities for objects that do not yet exist and controlled release of deferred writes; service-specific handlers define how each write changes later reads. We also characterize when speculative reads can be reconstructed exactly and what handlers do otherwise. ToolVisor is deployed in Microsoft's Copilot Tuning, where it virtualizes 713 tools across 26 tool servers and, in one tenant, served 12.28 million tool calls in November 2026. Tuning with virtualized tools instead of mocks raises task pass rates from 66.7% to 83.3% for model tuning and from 38.2% to 48.0% for skill tuning. In inference-time search, virtualization lets tree search explore alternative writes before committing, raising pass@1 on 600 AutomationBench tasks from 48.6% to 77.0%. In production tuning, virtualization also cuts per-trajectory tool latency by 11% across 548 trajectories. Handlers need a median of 598 lines per tool server, and inspection finds that exact reconstruction is possible for 96.5% of tools; the rest, mostly search tools, depend on service semantics that their interfaces do not expose.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent tool execution",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17753",
+      "arxiv_id": "2612.17753",
+      "title": "Many Accounts, One Malicious Goal: Catching Split-Up LLM Attacks Across Unlinked Accounts",
+      "authors": [
+        "Alan Aqrawi",
+        "Arian Abbasi"
+      ],
+      "url": "https://arxiv.org/abs/2612.17753",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.CR",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "abstract": "Attackers split a harmful task into harmless-looking pieces sent from different accounts, so every request looks fine and blocking them one at a time means refusing many harmless requests. We catch repeated operations after the fact: our detector tags each request by meaning (topic group x rare word) and counts how many different accounts share a rare tag pair within six hours, with no labels, no description of the harm and no account linking. We planted 62 harmful and 59 harmless split-up tasks in 190,876 real chatbot requests (WildChat); a task counts as caught when at least half the requests in one of the day's five top alerts belong to it. With each piece sent three times, 87% of harmful tasks are caught at normal traffic and 81% on four days stacked to 34x traffic, against 19-39% for a per-request guard even at five, and two held-out traffic periods match. Harmless coordinated tasks are caught too (97%): the detector finds coordination, and a small local model reading each alert names the hidden goal far more often than topic labels. The signal survives rewording but not long padding; we report all 29 pre-registered verdicts, including the 13 that failed.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "misuse detection",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17590",
+      "arxiv_id": "2612.17590",
+      "title": "BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving",
+      "authors": [
+        "Xiangchen Li",
+        "Falong Fan",
+        "Saeid Ghafouri",
+        "Farhana Amin",
+        "Mona Moghadampanah",
+        "Harpreet Dhillon",
+        "Dimitrios S. Nikolopoulos"
+      ],
+      "url": "https://arxiv.org/abs/2612.17590",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.DC"
+      ],
+      "abstract": "Multi-agent LLMs repeatedly prefill messages whose KV caches their senders have already computed. Reusing those caches unchanged saves work but can change a receiver's answer under a different context. We present BRACE, built on a read-level distortion model that measures normalized, attention-weighted value error under cross-context KV reuse. We validate the model against executed repairs. Offline, BRACE trains a token scorer from sender-side statistics and fits a read-specific distortion predictor using context signatures and repair profiles. At runtime, it uses these estimates to choose text transfer or selective KV repair for each message read, minimizing estimated communication and recomputation cost under per-read and average predicted-distortion limits. In a Llama-3.1-8B debate, repairing only 10% of message tokens achieves 77.3% accuracy versus 77.7% with text prefill. In a loaded A100 prefill pool with the same model, BRACE raises peak SLO goodput by 1.73x against prefix-cached text and reduces p95 time to first token from 341 to 117 ms at 18.7 offered requests/s, a 66% reduction.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "multi-agent serving",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17776",
+      "arxiv_id": "2612.17776",
+      "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
+      "authors": [
+        "Yi Pan",
+        "Yibo Wu",
+        "Kan Zhu",
+        "Ziming Mao",
+        "Shu Liu",
+        "Hanfei Yu",
+        "Yiyu Liu",
+        "William X. Zheng",
+        "Ziyun Chen",
+        "Xingyang Li",
+        "Hongtao Zhang",
+        "Yichuan Wang",
+        "Yibo Peng",
+        "Kunjun Li",
+        "Baris Kasikci",
+        "Ion Stoica"
+      ],
+      "url": "https://arxiv.org/abs/2612.17776",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.DC",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Prefix caching is essential for serving agentic workloads, yet it remains inefficient for hybrid LLMs, which combine standard attention with linear or sliding-window attention. Reusing a prefix requires the caches of all layers, but existing serving systems manage the key-value (KV) cache and the recurrent state separately, so much of their memory holds data that no request can reuse. Co-scheduling the two is fundamentally harder than managing a single KV cache, because the value of each cached object depends on which other objects are cached. We present Premix, a serving system that co-schedules all caches of a hybrid LLM on RadixGraph to serve agentic workloads efficiently. RadixGraph models the dependencies among different caches and the cost of recovering each of them, which enables provably near-optimal cache eviction. Premix further extends RadixGraph to tiered memory, request scheduling, and data-parallel replicas, closing the gaps between this theory. On three hybrid LLMs and realistic agentic workloads, Premix achieves 2.8--7.1$\\times$ higher throughput, 1.9--2.0$\\times$ lower mean time-to-first-token (TTFT), and 2.2--3.5$\\times$ lower P99 TTFT on average than state-of-the-art LLM serving systems. In terms of cache miss penalty, it closes 59--99\\% of the gap between vLLM and an offline optimal cache.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "hybrid LLM serving",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17844",
+      "arxiv_id": "2612.17844",
+      "title": "ET$^5$: Efficient Initialization for Linearizing Vision Transformers with Test-Time Training",
+      "authors": [
+        "Guangfu Guo",
+        "Xiaoqian Lu",
+        "Linsey Pang",
+        "Weiran Yao",
+        "Haolin Chen",
+        "Long Cheng",
+        "Kunpeng Liu"
+      ],
+      "url": "https://arxiv.org/abs/2612.17844",
+      "submitted": "2026-12-11",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "Converting pretrained Vision Transformers to Test-Time Training (TTT) models allows the pretrained weights to be reused, but the randomly initialized TTT parameters require substantial fine-tuning. The initialization of a TTT layer determines how its inner model adapts to each input sequence, and we show that certain initializations of a Swish-gated linear unit (SwiGLU) inner model restrict this adaptation. We introduce ET$^5$, which matches the post-update output of each TTT layer to the pretrained softmax attention. ET$^5$ differentiates through the inner update and fits layers independently on cached teacher activations. Without end-to-end fine-tuning, converted DeiT models with neighborhood attention stay within one percentage point of their teachers on ImageNet-1K. On Stable Diffusion 3.5, ET$^5$ recovers the teacher's DPG-Bench score in 2.3 H100 GPU-hours, and with 800 low-rank adaptation (LoRA) steps it surpasses the fully fine-tuned T$^5$ conversion using 8.7 instead of 24.6 GPU-hours. ET$^5$ also recovers the architecture choices of T$^5$ at about 0.5% of the training cost per candidate.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "linear-time vision transformers",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:",
+        "† † affiliationnotice:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17524",
+      "arxiv_id": "2612.17524",
+      "title": "Detecting memorization in jet generative models with neural scaling laws",
+      "authors": [
+        "Gregor Kasieczka",
+        "Ian Pang",
+        "Agni Purani",
+        "David Shih"
+      ],
+      "url": "https://arxiv.org/abs/2612.17524",
+      "submitted": "2026-12-10",
+      "categories": [
+        "hep-ph",
+        "cs.LG",
+        "hep-ex",
+        "physics.data-an"
+      ],
+      "abstract": "Given the rapid adoption of generative models across many areas of high energy physics, developing an understanding of their properties and shortcomings, especially in high-dimensional spaces, is of paramount importance. Building on work on scaling laws for neural networks, we introduce a test that identifies memorization of training events by a generative model. This kink test relies on a telltale deviation in the scaling of an additional classifier model when training on synthetic data (over)sampled from a generative model. Applying this test to generative models for jets at the LHC, we find evidence for memorization in models based on the autoregressive GPT architecture, but not models based on conditional flow matching. This confirms previous evidence for memorization and overfitting from earlier studies of the performance gap between state-of-the-art classifiers and the Neyman-Pearson optimal classification score. Our results further underscore how subtle and difficult to detect memorization can be in high-dimensional generative models, and the importance of carefully validating their performance.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "generative model memorization",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17799",
+      "arxiv_id": "2612.17799",
+      "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+      "authors": [
+        "Tianhao Wang",
+        "Yuzhe Ou",
+        "Lance M. Kaplan",
+        "Audun Jøsang",
+        "Dong Hyun Jeong",
+        "Jin-Hee Cho",
+        "Feng Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.17799",
+      "submitted": "2026-12-11",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state. Existing uncertainty quantification methods primarily measure uncertainty at the token, action, or trajectory level. Such uncertainty need not reflect uncertainty in the final outcome: behaviorally different trajectories may be outcome-equivalent, while locally confident decisions may lead to systematic failure. We introduce PMI-Outcome-Entropy (PMI-OE), a training-free framework that propagates decision instability to an explicit distribution over final outcomes. PMI-OE samples complete trajectories, maps them to task-specific, prediction-only outcome buckets, and estimates propagated instability from alternative decisions using PMI-inspired quantities. This evidence is combined with intrinsic uncertainty to estimate how confidently each trajectory supports its realized outcome. Each trajectory then contributes a confidence-dependent mixture of its observed outcome and a reference distribution containing an unobserved-outcome bucket. The entropy of the resulting distribution measures uncertainty over the final result. We evaluate PMI-OE on three multi-step decision-making benchmarks using three LLM backbones and three random seeds. PMI-OE achieves the best failure-detection AUPR in all nine dataset-backbone settings, outperforming the strongest competing baseline by 0.063-0.264 AUPR and empirical outcome entropy by 0.068 macro-average AUPR. Sampling, ablation, and sensitivity studies further show that PMI-OE is sample-efficient, robust, and benefits from combining outcome-level evidence with intrinsic and propagated decision signals.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent uncertainty",
+      "tags": [
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 1,
+      "affiliations": [
+        "1The University of Texas at Dallas, Richardson, TX 75080, USA",
+        "2U.S. Army DEVCOM Army Research Laboratory, Adelphi, MD 20783, USA",
+        "3Department of Informatics, University of Oslo, 0316 Oslo, Norway",
+        "4University of the District of Columbia, Washington, DC 20008, USA"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17801",
+      "arxiv_id": "2612.17801",
+      "title": "How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists",
+      "authors": [
+        "Qinwen Ge",
+        "Tina Memarnishvili",
+        "Tyler Derr"
+      ],
+      "url": "https://arxiv.org/abs/2612.17801",
+      "submitted": "2026-12-11",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ],
+      "abstract": "As AI systems progress from solving researcher-specified problems toward autonomous scientific inquiry, a fundamental challenge emerges: what should an AI scientist choose to work on? More autonomous systems must decide not only how to pursue problems, but which to pursue, what prior knowledge to build on, and how to allocate effort across established and underexplored directions. We study human science as an empirical starting point. Using large-scale publication data, we construct semantic and topological representations of the scientific knowledge landscape from text embeddings and citation networks. We examine where the community concentrates or expands its effort, how researchers navigate this landscape over their careers, and how work in different regions is received and influences future science. We find a systematic tension between conventional attention and disruptive influence. Research entering less-developed semantic regions tends to receive fewer citations while exhibiting slightly greater disruption. Likewise, work drawing on less-connected parts of prior knowledge receives less citation attention but greater disruption. The work receiving the most recognition is thus not necessarily that which most alters subsequent research. For autonomous AI scientists, short-term signals of value may favor established directions, risking convergence on well-developed areas rather than sustaining the exploration that has characterized human scientific progress. Together, we characterize how human science allocates attention, explores knowledge, and reshapes the landscape inherited by future researchers. We argue that these patterns provide an empirical foundation for increasingly open-ended AI scientists deciding what to investigate and what scientific context to draw upon, while establishing a framework for comparing human, hybrid human-AI, and autonomous AI scientific search.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "science of science",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.17336",
+      "arxiv_id": "2612.17336",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "authors": [
+        "Cheng-De Fan",
+        "Mian-Heng Shan",
+        "Ming-Lun Lee",
+        "Kun-Ru Wu",
+        "Yu-Chee Tseng",
+        "Yao-Chih Lee",
+        "Jia-Bin Huang",
+        "Yu-Lun Liu"
+      ],
+      "url": "https://arxiv.org/abs/2612.17336",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-motion-editing.github.io/",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "video motion editing",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "hf_upvotes": 26,
+      "version": "v1"
+    }
+  ],
+  "generated_at": "2026-12-14T03:33:47Z",
+  "generator": "claude-scheduled-task",
+  "notes": "1179 papers fetched, 750 new, 125 passed the first reading and were read, 29 kept."
+}

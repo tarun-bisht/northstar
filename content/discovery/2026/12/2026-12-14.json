@@ -1,0 +1,370 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-14",
+  "items": [
+    {
+      "id": "disc-2026-12-14-nondeterminism",
+      "title": "Defeating Nondeterminism in LLM Inference",
+      "type": "article",
+      "category": "AI systems and reproducibility",
+      "topic": "deterministic LLM inference",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "action": "read",
+      "time_required": "30m",
+      "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/",
+      "url_verified": true,
+      "description": "Horace He shows why temperature 0 still gives different answers. The batch size changes with server load, and that changes the numbers. He then fixes it in the kernels.",
+      "why_recommended": "It overturns the usual floating point and concurrency explanation with a clear experiment.",
+      "what_i_might_get_from_it": "Why 1,000 identical requests gave 80 different answers, what batch invariance means and what the fix costs in speed.",
+      "creator": "Horace He, Thinking Machines Lab",
+      "overview": true
+    },
+    {
+      "id": "yt-eBqSMwp1kRg",
+      "title": "DDIM Explained: Fast and Deterministic Diffusion Models",
+      "type": "video",
+      "action": "watch",
+      "url": "https://www.youtube.com/watch?v=eBqSMwp1kRg",
+      "url_verified": true,
+      "creator": "DeepBean",
+      "duration": "28 min",
+      "category": "generative models",
+      "topic": "DDIM sampling",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "time_required": "30m",
+      "description": "DeepBean recaps diffusion models, shows why the original sampler is slow and then walks through the faster DDIM method.",
+      "why_recommended": "A compact step past the basics of diffusion that pairs well with today's read on nondeterminism.",
+      "what_i_might_get_from_it": "How DDIM generates images in far fewer steps without retraining, and why the same starting noise gives the same result.",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-14-princess-kaguya",
+      "title": "The Tale of the Princess Kaguya (2013)",
+      "type": "film",
+      "category": "animation and Japanese cinema",
+      "topic": "Isao Takahata",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "action": "watch",
+      "time_required": "half_day",
+      "url": "https://www.bfi.org.uk/sight-and-sound/reviews/film-week-tale-princess-kaguya",
+      "url_verified": true,
+      "description": "Isao Takahata's Studio Ghibli film of an old Japanese tale about a girl found inside a bamboo stalk, drawn like a moving brush sketch.",
+      "why_recommended": "Hand-drawn art at its most expressive, chosen for beauty and emotional depth.",
+      "what_i_might_get_from_it": "How loose unfinished lines can carry joy and grief, and one of Japan's oldest stories.",
+      "creator": "Isao Takahata",
+      "duration": "137 min",
+      "overview": true
+    },
+    {
+      "title": "The Irish Unicorn Solving Enterprise AI's Biggest Unsolved Problem | Eoin Hinchy, Tines",
+      "type": "podcast",
+      "action": "listen",
+      "url": "https://aneyeonai.libsyn.com/the-irish-unicorn-solving-enterprise-ais-biggest-unsolved-problem-eoin-hinchy-tines",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/pdst.fm/e/arttrk.com/p/VI4CS/prfx.byspotify.com/e/mgln.ai/e/p58841/pscrb.fm/rss/p/traffic.libsyn.com/secure/aneyeonai/CG_396_LA_V4.mp3?dest-id=727317",
+      "url_verified": true,
+      "creator": "Eye On A.I.",
+      "id": "disc-2026-12-14-wild-code",
+      "category": "AI agents",
+      "topic": "controlling AI-assisted software",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "time_required": "1h",
+      "duration": "46 min",
+      "description": "Eye On A.I. talks with the founder of Tines about what happens when employees build software with AI and nobody oversees it. He calls it wild code.",
+      "why_recommended": "A new episode on a practical risk that comes with coding agents.",
+      "what_i_might_get_from_it": "What goes wrong when AI-written tools spread unchecked, and how one company thinks they should be controlled.",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-14-spectroscope",
+      "title": "Make your own spectroscope from a CD",
+      "type": "project",
+      "category": "scientific experiments",
+      "topic": "light and spectra",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity"
+      ],
+      "action": "build",
+      "time_required": "30m",
+      "url": "https://edu.rsc.org/resources/make-your-own-spectroscope/1289.article",
+      "url_verified": true,
+      "description": "A Royal Society of Chemistry template that turns card and an old CD into a tool that splits light into colours.",
+      "why_recommended": "A cheap evening project that changes how you see ordinary lamps.",
+      "what_i_might_get_from_it": "How a grating separates light, and how different lamps give different patterns. Never point it at the Sun.",
+      "creator": "Royal Society of Chemistry",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-14-why-we-think",
+      "title": "Why We Think",
+      "type": "article",
+      "category": "large language models",
+      "topic": "test-time compute and reasoning",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "action": "read",
+      "time_required": "1h",
+      "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+      "url_verified": true,
+      "description": "Lilian Weng's survey of why extra thinking time helps models: chain of thought, sampling, self-correction, reinforcement learning and faithfulness.",
+      "why_recommended": "One well organised map of reasoning methods, with their open problems.",
+      "what_i_might_get_from_it": "How the main ways of spending test-time compute differ, and why a written chain of thought may not show the real reasoning.",
+      "creator": "Lilian Weng"
+    },
+    {
+      "id": "disc-2026-12-14-kv-cache",
+      "title": "Understanding and Coding the KV Cache in LLMs from Scratch",
+      "type": "article",
+      "category": "efficient AI and inference",
+      "topic": "KV cache",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "action": "build",
+      "time_required": "1h",
+      "url": "https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms",
+      "url_verified": true,
+      "description": "Sebastian Raschka explains the key-value cache and builds it into a small language model in code.",
+      "why_recommended": "A hands-on base for reading work on faster and cheaper inference.",
+      "what_i_might_get_from_it": "What gets reused during text generation, why that saves compute and how to add the cache to your own model.",
+      "creator": "Sebastian Raschka"
+    },
+    {
+      "id": "disc-2026-12-14-modular-manifolds",
+      "title": "Modular Manifolds",
+      "type": "article",
+      "category": "optimization and geometry",
+      "topic": "constrained optimizers",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "action": "read",
+      "time_required": "30m",
+      "url": "https://thinkingmachines.ai/blog/modular-manifolds/",
+      "url_verified": true,
+      "creator": "Jeremy Bernstein, Thinking Machines Lab",
+      "difficulty": "advanced",
+      "description": "Jeremy Bernstein shows how to keep weight matrices on a chosen geometric surface while training, and how to build optimizers that step along it.",
+      "why_recommended": "Connects the linear algebra you use to how training stays stable.",
+      "what_i_might_get_from_it": "What a manifold constraint is, how manifold Muon keeps singular values at one and how layers could be combined.",
+      "cross_domain": {
+        "fields": [
+          "differential geometry",
+          "deep learning"
+        ],
+        "connection": "Ideas about curved surfaces guide how an optimizer should move network weights."
+      }
+    },
+    {
+      "id": "disc-2026-12-14-mit-games-representation",
+      "title": "MIT 14.12, Lecture 2: Representation of Games",
+      "type": "lecture",
+      "category": "game theory",
+      "topic": "strategic and extensive form games",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "action": "watch",
+      "time_required": "2h",
+      "url": "https://www.youtube.com/watch?v=JAib42oAiKE",
+      "url_verified": true,
+      "description": "Ian Ball shows the two standard ways to write down a game, as a tree of moves or as a table of strategies.",
+      "why_recommended": "The natural next step after the first lecture of this course, and useful for thinking about multi-agent systems.",
+      "what_i_might_get_from_it": "How to turn a situation between people or agents into a tree or a table that you can reason about.",
+      "creator": "MIT OpenCourseWare",
+      "duration": "73 min",
+      "difficulty": "medium"
+    },
+    {
+      "id": "disc-2026-12-14-wigner",
+      "title": "The Unreasonable Effectiveness of Mathematics in the Natural Sciences",
+      "type": "article",
+      "category": "philosophy of science",
+      "topic": "mathematics and physical law",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge"
+      ],
+      "action": "think",
+      "time_required": "30m",
+      "url": "https://homepages.physik.uni-muenchen.de/~vondelft/Lehre/15r/Wigner-Unreasonable-Effectiveness-of-Mathematics.pdf",
+      "url_verified": true,
+      "description": "Eugene Wigner's 1960 essay asks why mathematics invented for its own sake describes nature so precisely.",
+      "why_recommended": "The source of a famous puzzle that is worth reading first hand.",
+      "what_i_might_get_from_it": "Three examples where the maths proved far more accurate than the data behind it, and a question to ask about why models generalise.",
+      "creator": "Eugene Wigner",
+      "cross_domain": {
+        "fields": [
+          "mathematics",
+          "physics",
+          "philosophy"
+        ],
+        "connection": "Why abstract structures fit the physical world is a physics fact that raises a philosophy question."
+      }
+    },
+    {
+      "id": "disc-2026-12-14-asking-advice",
+      "title": "Asking Advice Makes a Good Impression",
+      "type": "article",
+      "category": "people skills",
+      "topic": "asking for advice",
+      "tier": "growth",
+      "dimensions": [
+        "people"
+      ],
+      "action": "read",
+      "time_required": "15m",
+      "url": "https://www.scientificamerican.com/article/asking-advice-makes-a-good-impression/",
+      "url_verified": true,
+      "description": "A short account of studies finding that people who ask for advice tend to be seen as more competent, not less.",
+      "why_recommended": "A small thing to try this week if asking for help feels like admitting weakness.",
+      "what_i_might_get_from_it": "Why asking flatters the advisor, and the limit: ask someone who really knows the subject.",
+      "creator": "Scientific American"
+    },
+    {
+      "id": "yt-b2L000Cw1iY",
+      "title": "How Napoleon Changed America Without Invading It",
+      "type": "video",
+      "category": "history",
+      "topic": "Napoleonic wars and the Americas",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "action": "watch",
+      "time_required": "30m",
+      "url": "https://www.youtube.com/watch?v=b2L000Cw1iY",
+      "url_verified": true,
+      "description": "An animated history of how Europe's Napoleonic wars reshaped the young United States from across an ocean.",
+      "why_recommended": "A war usually told as European, seen from its effects elsewhere.",
+      "what_i_might_get_from_it": "How distant conflicts moved borders, trade and politics in early America.",
+      "creator": "Kings and Generals",
+      "duration": "22 min"
+    },
+    {
+      "id": "disc-2026-12-14-mustt-mustt",
+      "title": "Mustt Mustt (1990)",
+      "type": "album",
+      "category": "music",
+      "topic": "qawwali meets studio production",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "action": "listen",
+      "time_required": "1h",
+      "url": "https://realworldrecords.com/releases/mustt-mustt",
+      "url_verified": true,
+      "description": "Nusrat Fateh Ali Khan sings with producer and guitarist Michael Brook, placing a qawwali voice over spare modern arrangements.",
+      "why_recommended": "An easy doorway into qawwali and a voice worth hearing at full length.",
+      "what_i_might_get_from_it": "How one great singer improvises, and what changes when a devotional tradition enters a studio.",
+      "creator": "Nusrat Fateh Ali Khan and Michael Brook"
+    },
+    {
+      "id": "disc-2026-12-14-lalibela",
+      "title": "The Rock-Hewn Churches of Lalibela",
+      "type": "article",
+      "category": "places and history",
+      "topic": "Ethiopian rock-cut architecture",
+      "tier": "exploration",
+      "dimensions": [
+        "culture",
+        "world"
+      ],
+      "action": "read",
+      "time_required": "15m",
+      "url": "https://www.metmuseum.org/essays/the-rock-hewn-churches-of-lalibela",
+      "url_verified": true,
+      "description": "A Met Museum essay on the Ethiopian churches carved downwards out of solid volcanic rock.",
+      "why_recommended": "Architecture made by removing stone instead of stacking it.",
+      "what_i_might_get_from_it": "How the churches were cut and drained, and why their dates are still debated.",
+      "creator": "The Metropolitan Museum of Art"
+    },
+    {
+      "id": "yt-A2jVyZbmw7A",
+      "title": "The Insane Engineering of Nokia 3310",
+      "type": "video",
+      "category": "engineering and technology history",
+      "topic": "mobile phone design",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "action": "watch",
+      "time_required": "15m",
+      "url": "https://www.youtube.com/watch?v=A2jVyZbmw7A",
+      "url_verified": true,
+      "description": "Real Engineering takes apart the design of a phone famous for surviving almost anything.",
+      "why_recommended": "A light and fun watch with real engineering in it.",
+      "what_i_might_get_from_it": "Which design choices made a cheap phone so tough and long lasting.",
+      "creator": "Real Engineering",
+      "duration": "13 min"
+    },
+    {
+      "id": "yt-s74HmD5gonE",
+      "title": "Why Airlines Don’t Make Airplanes",
+      "type": "video",
+      "action": "watch",
+      "url": "https://www.youtube.com/watch?v=s74HmD5gonE",
+      "url_verified": true,
+      "creator": "Asianometry",
+      "duration": "36 min",
+      "category": "economic history",
+      "topic": "airlines and aircraft makers",
+      "tier": "exploration",
+      "dimensions": [
+        "world",
+        "curiosity"
+      ],
+      "time_required": "1h",
+      "description": "Asianometry looks at why the companies that fly aircraft are not the ones that build them.",
+      "why_recommended": "A new upload with strong viewer response for its size.",
+      "what_i_might_get_from_it": "Why an industry splits into makers and operators, and what that says about when firms build things themselves."
+    },
+    {
+      "title": "Beach houses are falling into the ocean. And you’re paying for it",
+      "type": "podcast",
+      "action": "listen",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076356/beach-houses-homes-collapse-sea-level-rise-fema-nfip",
+      "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619",
+      "url_verified": true,
+      "creator": "Planet Money",
+      "id": "disc-2026-12-14-beach-houses",
+      "category": "economics and climate",
+      "topic": "coastal erosion and flood insurance",
+      "tier": "exploration",
+      "dimensions": [
+        "world"
+      ],
+      "time_required": "30m",
+      "duration": "26 min",
+      "description": "Planet Money asks why homeowners let beach houses fall into the sea, and who pays for the clean up.",
+      "why_recommended": "A short new story where incentives explain behaviour that looks strange.",
+      "what_i_might_get_from_it": "How flood insurance rules can shape what owners do with a house that is about to be lost."
+    }
+  ],
+  "generated_at": "2026-12-14T03:22:01Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Videos and podcasts from the 14 December candidate fetch."
+}

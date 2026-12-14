@@ -1,0 +1,114 @@
+{
+  "schema": "language",
+  "date": "2026-12-14",
+  "items": [
+    {
+      "id": "lang-2026-12-14",
+      "language": "japanese",
+      "title": "Saying sorry",
+      "theme": "apologising: sorry I'm late, sumimasen or gomen nasai, and saying it's okay, don't worry",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "遅れてすみません",
+          "romanization": "okurete sumimasen",
+          "meaning": "sorry I'm late",
+          "note": "遅れて (okurete) means being late. すみません (sumimasen) is the everyday polite sorry."
+        },
+        {
+          "text": "ごめんなさい",
+          "romanization": "gomen nasai",
+          "meaning": "I'm sorry",
+          "note": "Softer and more personal. Use it with friends and family. With strangers and at work, sumimasen is safer."
+        },
+        {
+          "text": "電車が遅れました",
+          "romanization": "densha ga okuremashita",
+          "meaning": "the train was late",
+          "note": "A simple reason. 電車 (densha) is train. You met the past tense ending -mashita last Monday."
+        },
+        {
+          "text": "大丈夫ですよ",
+          "romanization": "daijōbu desu yo",
+          "meaning": "it's okay",
+          "note": "The same daijōbu you know. The よ (yo) at the end makes it warm and reassuring."
+        },
+        {
+          "text": "気にしないでください",
+          "romanization": "ki ni shinaide kudasai",
+          "meaning": "please don't worry about it",
+          "note": "A kind reply when someone apologises to you."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "遅れてすみません。",
+          "romanization": "Okurete sumimasen.",
+          "meaning": "Sorry I'm late.",
+          "note": "You"
+        },
+        {
+          "text": "大丈夫ですよ。",
+          "romanization": "Daijōbu desu yo.",
+          "meaning": "It's okay.",
+          "note": "Friend"
+        },
+        {
+          "text": "電車が遅れました。",
+          "romanization": "Densha ga okuremashita.",
+          "meaning": "The train was late.",
+          "note": "You"
+        },
+        {
+          "text": "そうですか。気にしないでください。",
+          "romanization": "Sō desu ka. Ki ni shinaide kudasai.",
+          "meaning": "I see. Please don't worry about it.",
+          "note": "Friend"
+        },
+        {
+          "text": "ありがとうございます。",
+          "romanization": "Arigatō gozaimasu.",
+          "meaning": "Thank you.",
+          "note": "You"
+        }
+      ],
+      "practice": [
+        {
+          "question": "You arrive late to meet someone. What do you say first?",
+          "answer": "遅れてすみません。(Okurete sumimasen.)"
+        },
+        {
+          "question": "Someone apologises to you. Tell them it's okay and not to worry.",
+          "answer": "大丈夫ですよ。気にしないでください。(Daijōbu desu yo. Ki ni shinaide kudasai.)",
+          "hint": "Start with daijōbu, then ki ni shinaide."
+        },
+        {
+          "question": "You bump into a stranger on a busy train. Which sorry fits best, sumimasen or gomen nasai?",
+          "answer": "すみません。(Sumimasen.)",
+          "hint": "Gomen nasai is more for friends and family."
+        },
+        {
+          "question": "How would you say the train was late?",
+          "answer": "電車が遅れました。(Densha ga okuremashita.)"
+        }
+      ],
+      "say_aloud": "Say 遅れてすみません (okurete sumimasen) with a small bow, then answer yourself with 大丈夫ですよ (daijōbu desu yo).",
+      "resource": {
+        "title": "I'm Sorry (Survival Phrases Season 2, Lesson 10)",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/survival-phrases-s2-10-im-sorry",
+        "url_verified": true,
+        "note": "A short audio lesson explained in English. It covers sumimasen, gomen nasai and the polite reply iie, iie. Some notes need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-14T03:19:22Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Nineteenth pack. A Monday theme: saying sorry and accepting an apology. It reuses daijōbu, kudasai and the -mashita past tense. The listening link was found by search and opened in this run."
+}

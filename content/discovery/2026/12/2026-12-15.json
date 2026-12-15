@@ -1,0 +1,306 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-15",
+  "items": [
+    {
+      "id": "disc-2026-12-15-shannon-printed-english",
+      "title": "Prediction and Entropy of Printed English (1951)",
+      "type": "paper",
+      "category": "information theory",
+      "topic": "entropy of language",
+      "tier": "established",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/shannon1951prediction.pdf",
+      "url_verified": true,
+      "description": "Shannon has people guess text one letter at a time and uses the guesses to bound how predictable English is.",
+      "why_recommended": "It is next-token prediction run on humans, decades before language models.",
+      "what_i_might_get_from_it": "How guessing games turn into entropy bounds, and why prediction and compression are the same question.",
+      "creator": "Claude Shannon",
+      "cross_domain": {
+        "fields": [
+          "information theory",
+          "language models"
+        ],
+        "connection": "Human letter guessing measures the same quantity a language model's loss estimates."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-15-automating-ai-rd",
+      "title": "What if automating AI R&D triggers an intelligence explosion? Sören Mindermann, part 2",
+      "type": "podcast",
+      "category": "AI safety",
+      "topic": "automated AI research",
+      "tier": "established",
+      "action": "listen",
+      "time_required": "30m",
+      "dimensions": [
+        "research",
+        "world"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/337-guest-s%C3%B6ren-mindermann-ai-safety-researcher-part-2/id1522945513?i=1000804902172&uo=4",
+      "url_verified": true,
+      "description": "A co-author of the paper on automated AI research talks it through on Artificial Intelligence and You.",
+      "why_recommended": "Automated research is a live question this month, and this is a short way into it from someone who wrote on it.",
+      "what_i_might_get_from_it": "The case for why AI doing AI research could speed up progress sharply, and what one of its authors thinks matters about that.",
+      "creator": "Artificial Intelligence and You",
+      "audio_url": "https://mcdn.podbean.com/mf/web/dz54yn4rry3mrfud/337_AI-and-You.mp3",
+      "duration": "28 min",
+      "overview": true
+    },
+    {
+      "id": "yt-suIkm35DAaM",
+      "title": "Mechanistic interpretability should try to find the \"true features\" (Stefan Heimersheim)",
+      "type": "video",
+      "category": "interpretability",
+      "topic": "features in neural networks",
+      "tier": "established",
+      "action": "watch",
+      "time_required": "1h",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://www.youtube.com/watch?v=suIkm35DAaM",
+      "url_verified": true,
+      "description": "A conference talk arguing that interpretability should aim for the units and abstractions a model really uses.",
+      "why_recommended": "A clear position you can argue with. It has few views but a focused, substantive abstract.",
+      "what_i_might_get_from_it": "What a \"true feature\" would mean, and how that goal differs from other ways of judging interpretability work.",
+      "creator": "ILIAD Conference",
+      "duration": "58 min",
+      "difficulty": "advanced",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-15-close-up",
+      "title": "Close-Up (1990)",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "Iranian cinema",
+      "tier": "exploration",
+      "action": "watch",
+      "time_required": "2h",
+      "dimensions": [
+        "culture",
+        "people"
+      ],
+      "url": "https://www.criterion.com/films/1092-close-up",
+      "url_verified": true,
+      "description": "Kiarostami rebuilds the real case of a man who posed as a famous director, with the real people playing themselves.",
+      "why_recommended": "A landmark that blurs documentary and fiction, and stays gentle with a man others would mock.",
+      "what_i_might_get_from_it": "A feel for why someone might borrow another identity, and how filming a story can change it.",
+      "creator": "Abbas Kiarostami",
+      "duration": "98 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-15-paper-sundial",
+      "title": "Make a paper sundial",
+      "type": "project",
+      "category": "astronomy",
+      "topic": "telling time by shadow",
+      "tier": "exploration",
+      "action": "build",
+      "time_required": "1h",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "url": "https://www.skyatnightmagazine.com/advice/diy/how-to-make-a-paper-sundial",
+      "url_verified": true,
+      "description": "Card, a protractor and a drinking straw make a sundial you align to north.",
+      "why_recommended": "A small build that makes the Sun's daily motion something you can see.",
+      "what_i_might_get_from_it": "Why a shadow moves about 15 degrees an hour, and why sundial time differs from your clock.",
+      "creator": "BBC Sky at Night Magazine",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-15-lora-without-regret",
+      "title": "LoRA Without Regret",
+      "type": "article",
+      "category": "efficient AI",
+      "topic": "fine-tuning",
+      "tier": "established",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://thinkingmachines.ai/blog/lora/",
+      "url_verified": true,
+      "description": "Thinking Machines tests when low-rank adapters match full fine-tuning, in supervised and reinforcement learning.",
+      "why_recommended": "Careful experiments that turn fine-tuning folklore into concrete settings.",
+      "what_i_might_get_from_it": "When LoRA matches full fine-tuning, when it falls short, and why its learning rate should be much higher.",
+      "creator": "John Schulman and Thinking Machines"
+    },
+    {
+      "id": "disc-2026-12-15-extrinsic-hallucinations",
+      "title": "Extrinsic Hallucinations in LLMs",
+      "type": "article",
+      "category": "trustworthy AI",
+      "topic": "hallucination",
+      "tier": "established",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+      "url_verified": true,
+      "description": "A survey post on why models state things the world does not support, how to detect it and how to reduce it.",
+      "why_recommended": "One structured map of causes, detection and fixes. It is from 2024, so read it for the frame.",
+      "what_i_might_get_from_it": "A way to sort hallucination methods into detection and prevention, with the benchmarks used for each.",
+      "creator": "Lilian Weng"
+    },
+    {
+      "id": "disc-2026-12-15-feature-visualization",
+      "title": "Feature Visualization",
+      "type": "article",
+      "category": "interpretability",
+      "topic": "what neurons respond to",
+      "tier": "established",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "research",
+        "curiosity"
+      ],
+      "url": "https://distill.pub/2017/feature-visualization/",
+      "url_verified": true,
+      "description": "An illustrated article on making images that show what parts of a vision network respond to.",
+      "why_recommended": "A good companion to today's talk on features, and you learn it by looking.",
+      "what_i_might_get_from_it": "How optimising an input image reveals what a unit detects, and why regularisation shapes what you see.",
+      "creator": "Chris Olah, Alexander Mordvintsev and Ludwig Schubert"
+    },
+    {
+      "id": "disc-2026-12-15-successful-evals",
+      "title": "Successful language model evals",
+      "type": "article",
+      "category": "evaluation methodology",
+      "topic": "what makes a benchmark last",
+      "tier": "established",
+      "action": "read",
+      "time_required": "15m",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://jasonwei.net/blog/evals",
+      "url_verified": true,
+      "description": "A short opinion post on why a few benchmarks get adopted while most are ignored.",
+      "why_recommended": "A quick, practical checklist to hold any new benchmark against.",
+      "what_i_might_get_from_it": "Common reasons evals fail, such as too few examples, label errors, awkward running or fast saturation.",
+      "creator": "Jason Wei"
+    },
+    {
+      "id": "yt-8NFnOCjDXhg",
+      "title": "2026 Scolnick Prize in Neuroscience Lecture with Liqun Luo",
+      "type": "lecture",
+      "category": "neuroscience",
+      "topic": "neural circuits",
+      "tier": "growth",
+      "action": "watch",
+      "time_required": "1h",
+      "dimensions": [
+        "knowledge"
+      ],
+      "url": "https://www.youtube.com/watch?v=8NFnOCjDXhg",
+      "url_verified": true,
+      "description": "A prize lecture by a Stanford neurobiologist, hosted by the McGovern Institute.",
+      "why_recommended": "A research lecture straight from the lab, a change from popular neuroscience.",
+      "what_i_might_get_from_it": "A working neuroscientist's view of how brain circuits are studied, from someone honoured for that work.",
+      "creator": "McGovern Institute",
+      "duration": "63 min",
+      "difficulty": "medium"
+    },
+    {
+      "id": "yt-1I8ylbyuTss",
+      "title": "Who was Genghis Khan? Secret History of the Mongols",
+      "type": "documentary",
+      "category": "history",
+      "topic": "Mongol empire",
+      "tier": "growth",
+      "action": "watch",
+      "time_required": "1h",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "url": "https://www.youtube.com/watch?v=1I8ylbyuTss",
+      "url_verified": true,
+      "description": "A National Geographic episode on the early life of the boy Temujin on the Mongolian steppe.",
+      "why_recommended": "It starts before the conquests, with family collapse, rivals and alliances.",
+      "what_i_might_get_from_it": "How Temujin went from a fallen family to a leader, through survival and alliance building.",
+      "creator": "National Geographic",
+      "duration": "44 min"
+    },
+    {
+      "id": "disc-2026-12-15-three-funny-things",
+      "title": "Three Funny Things",
+      "type": "experience",
+      "category": "people skills",
+      "topic": "noticing humour",
+      "tier": "growth",
+      "action": "try",
+      "time_required": "15m",
+      "dimensions": [
+        "people"
+      ],
+      "url": "https://ggia.berkeley.edu/practice/three_funny_things",
+      "url_verified": true,
+      "description": "Write down three funny things from your day, how they felt and why they were funny.",
+      "why_recommended": "A light practice that also gives you small stories to tell.",
+      "what_i_might_get_from_it": "A habit of noticing what is funny, and a few moments ready to share in conversation. Try it once and see.",
+      "creator": "Greater Good in Action",
+      "duration": "10 min"
+    },
+    {
+      "id": "disc-2026-12-15-urashima-taro",
+      "title": "Urashima Taro makes no sense",
+      "type": "podcast",
+      "category": "Japanese folklore",
+      "topic": "Urashima Taro",
+      "tier": "exploration",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/urashima-taro-makes-no-sense-jaan-station-240/id1440454968?i=1000802049293&uo=4",
+      "url_verified": true,
+      "description": "Japan Station asks what the lesson of the old tale is and compares its versions. A rebroadcast, in English.",
+      "why_recommended": "A familiar folk tale that gets stranger the closer you look.",
+      "what_i_might_get_from_it": "The story of Urashima Taro, how its versions differ and why its moral is so hard to pin down.",
+      "creator": "Japan Station",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/japanstation/JS_239_-_Urshima_Taro_PR.mp3?dest-id=837902",
+      "duration": "54 min"
+    },
+    {
+      "id": "disc-2026-12-15-heart-of-the-moon",
+      "title": "In the Heart of the Moon (2005)",
+      "type": "album",
+      "category": "music",
+      "topic": "Malian guitar and kora",
+      "tier": "exploration",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://en.wikipedia.org/wiki/In_the_Heart_of_the_Moon",
+      "url_verified": true,
+      "description": "Ali Farka Touré on guitar and Toumani Diabaté on kora, recorded without rehearsal in a Bamako hotel room.",
+      "why_recommended": "Calm, unhurried music that suits reading or a slow evening.",
+      "what_i_might_get_from_it": "An ear for how two players leave each other room, and how kora and guitar lines weave together.",
+      "creator": "Ali Farka Touré and Toumani Diabaté",
+      "duration": "55 min"
+    }
+  ],
+  "generated_at": "2026-12-15T03:12:00Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcast and video candidates were last fetched on 14 December."
+}

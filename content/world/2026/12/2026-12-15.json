@@ -1,0 +1,856 @@
+{
+  "schema": "world",
+  "date": "2026-12-15",
+  "items": [
+    {
+      "id": "world-2026-12-15-asansol-rescue",
+      "title": "Rescuers fight toxic gas to reach miners trapped near Asansol",
+      "section": "india",
+      "topic": "disaster",
+      "regions": [
+        "India",
+        "West Bengal",
+        "Jharkhand"
+      ],
+      "what_happened": "Toxic gas is slowing the search for about 50 workers trapped since Sunday's blast at the Chinakuri coal mine. Families have clashed with police while waiting for news.",
+      "confirmed_facts": [
+        "Carbon monoxide and methane were above safety limits.",
+        "The Air Force flew a mine rescue team in from Nagpur.",
+        "Police banned large gatherings near the mine."
+      ],
+      "why_it_matters": "Lives are at stake, and families accuse the operators of ignoring safety precautions.",
+      "context": "Many of the trapped workers are reported to be from Jharkhand, which has sent its own team.",
+      "what_to_watch": "Whether rescuers reach the workers, the toll and any inquiry into safety lapses.",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/west-bengal/sleepless-night-anxious-wait-families-keep-vigil-as-48-workers-remain-trapped-in-asansol-mine/article71812671.ece",
+          "type": "news",
+          "published": "2026-12-15"
+        },
+        {
+          "name": "The Quint",
+          "url": "https://www.thequint.com/news/breaking-news/bengal-coal-mine-explosion-jharkhand-rescue-team",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-15",
+      "lesson": {
+        "concept": "Why rescue waits for the air",
+        "explanation": "After a mine blast, the air can be full of carbon monoxide and methane. Carbon monoxide poisons people and methane can explode again. So teams restore ventilation and test the air before they move deeper."
+      },
+      "uncertainty": "Reports of the number trapped range from 48 to 57, and the death toll is still changing.",
+      "follows_up": "world-2026-12-14-asansol-mine-blast"
+    },
+    {
+      "id": "world-2026-12-15-protest-capital",
+      "title": "India records more protests than any other country in 2026",
+      "section": "society",
+      "topic": "society",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "India recorded more protests than any other country this year, according to the conflict tracker ACLED. Exam scandals, voter roll checks, fuel prices and jobs drove many of them.",
+      "confirmed_facts": [
+        "ACLED counted 23,709 demonstrations by mid October, up 13.6% on last year.",
+        "Fewer than 4% involved violence by demonstrators.",
+        "Political parties were behind over a third."
+      ],
+      "why_it_matters": "It shows where public pressure is building, from young job seekers to farmers.",
+      "context": "ACLED logs political violence and protests worldwide from news and local reports.",
+      "what_to_watch": "Whether exam, jobs and fuel grievances feed into coming state elections.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-15"
+        },
+        {
+          "name": "The Express Gazette",
+          "url": "https://www.express-gazette.com/world/india-becomes-global-protest-hotspot-in-2026-amidst-diverse-grievances-275424",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-15",
+      "lesson": {
+        "concept": "Reading a protest count",
+        "explanation": "Protest data counts events, not people or anger. A large and politically active country will record many. The trend within one country and the share that turns violent usually tell you more than the ranking."
+      }
+    },
+    {
+      "id": "world-2026-12-15-volkswagen-tax",
+      "title": "Volkswagen loses court bid against a $1.2 billion Indian tax demand",
+      "section": "india",
+      "topic": "policy",
+      "regions": [
+        "India",
+        "Germany"
+      ],
+      "what_happened": "The Bombay High Court ruled against Volkswagen in its fight over a record $1.2 billion import tax bill. It said tax authorities should proceed according to procedure.",
+      "confirmed_facts": [
+        "The disputed bill is about $1.2 billion.",
+        "Volkswagen has called the dispute a matter of life and death for its India business."
+      ],
+      "why_it_matters": "Foreign investors watch cases like this to judge how predictable India's tax system is.",
+      "context": "Carmakers pay different import duty on a nearly complete kit and on separate parts, which is a common source of dispute.",
+      "what_to_watch": "Whether Volkswagen appeals to the Supreme Court and how the tax department proceeds.",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/volkswagen-loses-indian-court-fight-over-record-12-billion-tax-bill/article71815347.ece",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Why kits and parts are taxed differently",
+        "explanation": "Countries often charge low duty on separate parts and high duty on nearly finished goods. This rewards local assembly. The fight is usually about whether imports shipped separately really add up to a whole car."
+      }
+    },
+    {
+      "id": "world-2026-12-15-us-interim-trade-deal",
+      "title": "India and the US finish talks on an interim trade deal",
+      "section": "economy_markets",
+      "topic": "trade",
+      "regions": [
+        "India",
+        "United States"
+      ],
+      "what_happened": "Modi and Trump announced in Miami that talks on an interim trade agreement are substantially concluded. The final text is not yet signed or in force.",
+      "confirmed_facts": [
+        "India intends to buy $500 billion of US goods over five years, with conditions.",
+        "Dairy, meat, GM foods and most cereals are excluded.",
+        "India reports better terms for about $30 billion of labour intensive exports."
+      ],
+      "why_it_matters": "The US is India's key export market, and tariff fights have hung over it all year.",
+      "context": "A February framework was upended when the US Supreme Court struck down Trump's reciprocal tariffs.",
+      "what_to_watch": "The final tariff rate, the signed text and the domestic approvals.",
+      "sources": [
+        {
+          "name": "The Wire",
+          "url": "https://m.thewire.in/article/trade/modi-trump-announce-substantial-conclusion-of-interim-trade-agreement-talks",
+          "type": "news",
+          "published": "2026-12-15"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+          "type": "news",
+          "published": "2026-12-15"
+        }
+      ],
+      "published": "2026-12-15",
+      "lesson": {
+        "concept": "Concluded is not signed",
+        "explanation": "A trade deal moves in steps. Negotiators first agree the substance, then lawyers prepare the text, then leaders sign it. It applies only after each country completes its own legal process."
+      },
+      "uncertainty": "Some headlines say the deal was signed, but only a short joint statement was. No final tariff rate is stated.",
+      "follows_up": "world-2026-12-14-india-us-deal-close"
+    },
+    {
+      "id": "world-2026-12-15-cpi-november",
+      "title": "India's inflation rises to 6.17%, above the RBI's limit again",
+      "section": "economy_markets",
+      "topic": "economics",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "Retail inflation rose to 6.17% in November, above the RBI's 6% upper limit for a second month. It came in below forecasts, so bonds rallied.",
+      "confirmed_facts": [
+        "Inflation was 6.17% in November.",
+        "Traders expect the RBI to raise rates by 0.25 points at a time, not 0.5.",
+        "The RBI raised its key rate to 6% this month."
+      ],
+      "why_it_matters": "Prices and loan rates affect every household budget.",
+      "context": "The RBI targets 4% inflation, with a band of 2% to 6% around it.",
+      "what_to_watch": "The February rate decision and food and oil prices.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "Economic Times",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Why a high number can still cheer bond traders",
+        "explanation": "Markets move on surprise more than on level. Traders had already priced in high inflation. A lower figure than expected means fewer likely rate rises, so existing bonds become more valuable."
+      },
+      "follows_up": "world-2026-12-11-inflation-poll-63"
+    },
+    {
+      "id": "world-2026-12-15-markets-flat-rupee",
+      "title": "Sensex ends flat and the rupee gains as US tech selling spreads",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India",
+        "Global"
+      ],
+      "what_happened": "On Monday the Sensex slipped 3 points to 84,602 and the Nifty rose 10 to 25,931. The rupee gained 32 paise to 92.19 a dollar.",
+      "confirmed_facts": [
+        "IT, consumer goods and state bank shares lagged, while pharma and property held up.",
+        "Brent crude fell to $84.09 on Tuesday on fears of a 2027 glut."
+      ],
+      "why_it_matters": "Cheaper oil helps India's import bill and the rupee, even as AI worries weigh on global shares.",
+      "context": "US shares fell again on Monday on AI concerns, and Korea's chip heavy index dropped on Tuesday.",
+      "what_to_watch": "Whether the US tech sell off reaches Indian IT shares further today.",
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindu.com/business/markets/rupee-rises-32-paise-to-close-at-9219-against-us-dollar/article71813754.ece",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "Economic Times",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output/articleshow/136744395.cms",
+          "type": "news",
+          "published": "2026-12-15"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Why oil moves the rupee",
+        "explanation": "India buys most of its oil abroad and pays in dollars. When oil is cheaper, fewer dollars are needed. That eases pressure on the rupee and on inflation."
+      },
+      "follows_up": "world-2026-12-13-markets-week"
+    },
+    {
+      "id": "world-2026-12-15-g20-ukraine-truce",
+      "title": "Russia confirms holiday truces as G20 leaders press Putin",
+      "section": "geopolitics",
+      "topic": "international_relations",
+      "regions": [
+        "Russia",
+        "Ukraine",
+        "United States"
+      ],
+      "what_happened": "Russia confirmed short ceasefires in Ukraine around New Year and Orthodox Christmas. At Trump's G20, Western leaders denounced Putin, who told the summit by video that the war is not an invasion.",
+      "confirmed_facts": [
+        "The truces would give Ukraine six days of respite if observed.",
+        "Germany's Merz and Britain's Burnham criticised Russia at the summit.",
+        "Putin also attacked Western sanctions."
+      ],
+      "why_it_matters": "A short pause could test whether a wider deal is possible.",
+      "context": "Trump says Putin also agreed to a prisoner swap. Earlier truces in this war were repeatedly broken.",
+      "what_to_watch": "Whether both sides hold their fire and whether talks follow.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-15"
+        },
+        {
+          "name": "DW",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1Vhd1R3ZVBfUXJ0cmpHaUZKSm5qaUZPYTYtTDh3UFNlRXU5TnJUdEg2UTdjV1RPVmZJVFQ5WVhnTW5MSGU2UUVTYjllQ1ZQRXZwSUhnNllhME5UUzNNV0psVnVocjNJYUFWcnBVbTdUSnJhSFV4NXpQRnN3elRERVc3VGpUZnlPcU5FTE9SRjNMRTEySExXTlFB?oc=5",
+          "type": "news",
+          "published": "2026-12-15"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "A truce is not a peace deal",
+        "explanation": "A ceasefire only stops the shooting for a set time. It settles nothing about land or security. Its value is as a test of whether each side can keep a promise."
+      },
+      "follows_up": "world-2026-12-12-holiday-ceasefire"
+    },
+    {
+      "id": "world-2026-12-15-iran-kuwait-tankers",
+      "title": "Iran strikes a US used base in Kuwait and claims tankers hit mines",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Iran",
+        "Kuwait",
+        "Middle East"
+      ],
+      "what_happened": "Iran said its drones hit Ali Al Salem air base in Kuwait, which US forces use. It also said five tankers caught fire on mines in the Strait of Hormuz, which the US denies.",
+      "confirmed_facts": [
+        "The Kuwait strike had no reported casualties.",
+        "US Central Command called the mine claims false.",
+        "Trump warned he may resume action to finish the war."
+      ],
+      "why_it_matters": "The fighting is spreading to a Gulf neighbour and threatens a major oil route.",
+      "context": "The US reimposed a naval blockade on Iran after an interim agreement to end the war stalled in July.",
+      "what_to_watch": "Any US response, and independent checks on the tanker claims.",
+      "sources": [
+        {
+          "name": "The New Arab",
+          "url": "https://www.newarab.com/news/after-iran-hits-kuwait-trump-warns-will-finish-war",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "Iran International",
+          "url": "https://www.iranintl.com/en/202612140760",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Why sea mines are so powerful",
+        "explanation": "Mines are cheap and hard to find. A shipping lane does not need to be full of them to be disrupted. The fear alone raises insurance costs and keeps tankers away."
+      },
+      "uncertainty": "The tanker claims are disputed and not independently confirmed.",
+      "follows_up": "world-2026-12-14-iran-war-offensive"
+    },
+    {
+      "id": "world-2026-12-15-iis-government-hacks",
+      "title": "Hackers use a new Microsoft server flaw against US agencies",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "United States"
+      ],
+      "what_happened": "Security firms say hackers used a flaw in Microsoft's IIS web server software to get into US federal, state and local systems. They describe the campaign as driven by AI.",
+      "confirmed_facts": [
+        "Microsoft disclosed the flaw on December 8.",
+        "One firm counted more than 80 government servers accessed in about 13 hours.",
+        "The patent office says attempts on its data failed."
+      ],
+      "why_it_matters": "Attackers moved within days of disclosure, which leaves defenders little time to patch.",
+      "context": "IIS runs many websites. The flaw can let an attacker run their own code on the server.",
+      "what_to_watch": "Official confirmation of victims, the damage and who is behind it.",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/technology/tech-news/hackers-exploit-microsoft-software-flaw-to-target-us-govt-agencies-126121500089_1.html",
+          "type": "news",
+          "published": "2026-12-15"
+        }
+      ],
+      "published": "2026-12-15",
+      "lesson": {
+        "concept": "The patch window",
+        "explanation": "Once a flaw is announced, attackers study the fix to learn the weakness. The time between the fix and its installation is the danger zone. AI tools that scan and exploit on their own can shrink it from weeks to hours."
+      },
+      "uncertainty": "The AI role and the victim counts come from the firms and are not confirmed."
+    },
+    {
+      "id": "world-2026-12-15-asml-export-curbs",
+      "title": "Dutch prime minister takes ASML chip curbs to the G20",
+      "section": "technology",
+      "topic": "trade",
+      "regions": [
+        "Netherlands",
+        "United States",
+        "China"
+      ],
+      "what_happened": "Prime Minister Rob Jetten plans to press Trump on proposed US curbs that would hit ASML's sales to China.",
+      "confirmed_facts": [
+        "ASML is Dutch and crucial to making advanced chips.",
+        "The proposed US measure is called the MATCH Act."
+      ],
+      "why_it_matters": "One country's export law can reach companies in another and shape who gets to make advanced chips.",
+      "context": "ASML makes the machines that print the finest circuits on chips, including those behind AI.",
+      "what_to_watch": "Whether the US changes or delays the measure.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Chokepoints in the chip supply chain",
+        "explanation": "Some steps in chipmaking rely on very few suppliers. Whoever controls such a step can slow a rival's whole industry. That is why one machine maker becomes a matter for heads of government."
+      },
+      "uncertainty": "The proposal is not yet law."
+    },
+    {
+      "id": "world-2026-12-15-alpoge-proofs-checked",
+      "title": "An MIT mathematician says he verified 41 AI assisted proofs",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "Andrew Sutherland of MIT says he checked all 41 number theory proofs that Anthropic mathematician Levent Alpöge produced with help from Claude.",
+      "confirmed_facts": [
+        "The proofs were checked in Lean, software that tests each logical step.",
+        "Sutherland published the files so others can check them."
+      ],
+      "why_it_matters": "Machine checking offers a way to trust long proofs that few people can yet read.",
+      "context": "OpenAI has announced overlapping results, and the two companies are in a public dispute.",
+      "what_to_watch": "Independent review, and whether mathematicians can understand the arguments.",
+      "sources": [
+        {
+          "name": "Scientific American via Yahoo",
+          "url": "https://www.yahoo.com/news/science/articles/anthropic-game-changing-math-results-192000212.html",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "What a proof checker does and does not do",
+        "explanation": "A checker like Lean confirms that every step follows from the rules. It cannot tell whether the statement written in code matches the problem people meant. Humans still have to read the statement and grasp the idea."
+      },
+      "follows_up": "world-2026-12-13-openai-maths-manuscripts"
+    },
+    {
+      "id": "world-2026-12-15-imap-heliosphere",
+      "title": "NASA's IMAP finds new structures at the edge of the solar system",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "Six months of data from NASA's IMAP probe show a faint filament and a new structure in the tail of the bubble the Sun blows around itself.",
+      "confirmed_facts": [
+        "IMAP maps energetic neutral atoms from a point between Earth and the Sun.",
+        "A known ribbon feature is much narrower than earlier maps suggested.",
+        "The findings were presented on December 7 and 8."
+      ],
+      "why_it_matters": "This bubble screens part of the galaxy's radiation, so its shape matters to life and space travel.",
+      "context": "The bubble is called the heliosphere. The solar wind inflates it against the gas between stars.",
+      "what_to_watch": "Whether the filament moves over time and what made the tail structure.",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+          "type": "official",
+          "published": "2026-12-08"
+        }
+      ],
+      "published": "2026-12-08",
+      "lesson": {
+        "concept": "Seeing the unseen with neutral atoms",
+        "explanation": "Charged particles get bent by magnetic fields, so you cannot tell where they came from. Neutral atoms fly straight. Counting where they arrive from builds a picture of a faraway boundary."
+      },
+      "uncertainty": "The cause of the new tail structure is not yet known."
+    },
+    {
+      "id": "world-2026-12-15-ohio-measles-death",
+      "title": "Ohio reports its first measles death in decades",
+      "section": "health",
+      "topic": "health",
+      "regions": [
+        "United States"
+      ],
+      "what_happened": "An unvaccinated 17 year old in Wayne County, Ohio, died of measles. It is the state's first measles death in decades.",
+      "confirmed_facts": [
+        "The US has reported more than 7,800 cases, according to the CDC.",
+        "At least 18 people have died of measles in the US this year.",
+        "Ohio had nearly 500 cases by December 10."
+      ],
+      "why_it_matters": "A disease once eliminated in the US is killing again where vaccine coverage is low.",
+      "context": "The US lost its measles free status in November, which it had held since 2000.",
+      "what_to_watch": "Spread in Ohio and Wisconsin, and whether vaccination rises.",
+      "sources": [
+        {
+          "name": "STAT",
+          "url": "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Herd immunity",
+        "explanation": "Measles spreads so easily that about 95 in 100 people need to be immune to stop it. Below that, outbreaks find the unprotected. Two doses of vaccine protect most people."
+      },
+      "follows_up": "world-2026-12-12-us-measles-advisory"
+    },
+    {
+      "id": "world-2026-12-15-qatar-lng-petronet",
+      "title": "Qatar will send India a third less gas under its main contract in 2027",
+      "section": "climate_energy",
+      "topic": "energy",
+      "regions": [
+        "India",
+        "Qatar"
+      ],
+      "what_happened": "Petronet LNG expects about 5 million tonnes from QatarEnergy in 2027, not the contracted 7.5 million. It blames damage to Qatar's plants and the Hormuz disruption.",
+      "confirmed_facts": [
+        "Qatar declared force majeure after Iran struck two of its 14 production units in March.",
+        "Petronet has passed force majeure on to BPCL, GAIL and Indian Oil."
+      ],
+      "why_it_matters": "Gas feeds Indian fertiliser, power and city supply, so a shortfall can raise costs.",
+      "context": "Qatar is one of India's biggest LNG suppliers, and its cargoes pass through the Strait of Hormuz.",
+      "what_to_watch": "Replacement cargoes, spot prices and when Hormuz shipping returns to normal.",
+      "sources": [
+        {
+          "name": "Baird Maritime",
+          "url": "https://www.bairdmaritime.com/shipping/tankers/gas/qatarenergy-to-slash-2027-lng-supply-to-indias-top-gas-importer-by-a-third",
+          "type": "news",
+          "published": "2026-12-15"
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindu.com/business/Industry/qatarenergy-to-cut-lng-supplies-to-petronet-by-a-third-in-2027/article71814231.ece",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-15",
+      "lesson": {
+        "concept": "Force majeure",
+        "explanation": "Supply contracts usually have a clause for events nobody can control, such as war. It lets a seller deliver less without paying penalties. The buyer can then pass the same excuse to its own customers."
+      }
+    },
+    {
+      "id": "world-2026-12-15-china-exports-why",
+      "title": "Explainer: why China's exports are booming despite tariffs",
+      "section": "explainers",
+      "topic": "trade",
+      "regions": [
+        "China",
+        "United States",
+        "Global"
+      ],
+      "what_happened": "China's exports rose 30.2% in November. A Conversation article argues the driver is higher value goods and parts, more than cheap products.",
+      "confirmed_facts": [
+        "Exports grew more than 20% for six months in a row.",
+        "The US share has fallen since April 2025 as sales shift to Southeast Asia and elsewhere.",
+        "Retail sales and investment at home stayed weak."
+      ],
+      "why_it_matters": "Factories worldwide increasingly depend on Chinese parts, which gives Beijing leverage.",
+      "context": "Trump and Xi are due to meet again, with a trade truce expiring in early January.",
+      "what_to_watch": "Whether the truce is extended or new tariffs arrive.",
+      "sources": [
+        {
+          "name": "The Conversation",
+          "url": "https://theconversation.com/as-xi-and-trump-prepare-to-meet-again-chinas-exports-to-the-world-are-up-30-heres-why-298724",
+          "type": "news",
+          "published": "2026-12-14"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+          "type": "news",
+          "published": "2026-12-15"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Factory to the factories",
+        "explanation": "A country can sell finished goods, or it can sell the parts and machines others use to make them. The second is harder to replace. Tariffs on one route often just move final assembly elsewhere."
+      },
+      "analysis": "The author argues the aim should be avoiding dependence you cannot escape, not ending trade with China."
+    },
+    {
+      "id": "world-2026-12-15-myanmar-buddhist-far-right",
+      "title": "Explainer: Myanmar's Buddhist far right is mobilising again",
+      "section": "explainers",
+      "topic": "politics",
+      "regions": [
+        "Myanmar",
+        "Southeast Asia"
+      ],
+      "what_happened": "Nationalist Buddhist rallies have spread since late November, after the International Court of Justice ruled that Myanmar committed genocide against the Rohingya.",
+      "confirmed_facts": [
+        "Thousands marched in Mandalay on December 4.",
+        "The military government says it will not fully comply with the ruling.",
+        "Earlier campaigns by nationalist monks fed deadly anti Muslim riots."
+      ],
+      "why_it_matters": "Muslims still in Myanmar face growing risk, and a safe return for Rohingya refugees looks more distant.",
+      "context": "In 2017 the army drove over 700,000 Rohingya into Bangladesh.",
+      "what_to_watch": "Whether slogans shift from the Rohingya to Muslims in general.",
+      "sources": [
+        {
+          "name": "The Conversation",
+          "url": "https://theconversation.com/myanmars-buddhist-far-right-is-mobilising-what-you-need-to-know-298519",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "How an outside ruling can help a regime",
+        "explanation": "A court abroad can give rulers a shared enemy to rally people against. It turns attention from a civil war to defending religion and nation. That can make compliance even less likely."
+      },
+      "uncertainty": "Organisation and funding claims are the author's assessment.",
+      "analysis": "The author argues the unrest appears managed and funded, and serves a military government seeking support."
+    },
+    {
+      "id": "world-2026-12-15-el-nino-australia",
+      "title": "Explainer: how a warm Pacific can dry out Australia",
+      "section": "explainers",
+      "topic": "climate",
+      "regions": [
+        "Australia",
+        "Pacific"
+      ],
+      "what_happened": "A Conversation explainer sets out how this year's very strong El Niño reaches Australia, even though eastern areas had a wet spring.",
+      "confirmed_facts": [
+        "El Niño weakens the trade winds and moves warm water and rain east.",
+        "It often brings hotter and drier conditions to eastern Australia."
+      ],
+      "why_it_matters": "The same pattern shapes harvests, fires and disease across several continents, India included.",
+      "context": "Climate scientists call these long distance effects teleconnections.",
+      "what_to_watch": "Australia's summer rainfall and fire season.",
+      "sources": [
+        {
+          "name": "The Conversation",
+          "url": "https://theconversation.com/heat-with-reach-how-exactly-can-an-el-nino-in-the-pacific-ocean-drive-drought-in-australia-294479",
+          "type": "news",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-14",
+      "lesson": {
+        "concept": "Why El Niño reaches so far",
+        "explanation": "Warm ocean water feeds tall rain clouds. When that water shifts east, the rain goes with it and air sinks over Australia. Sinking air suppresses rain. The shift also bends wind patterns far away.",
+        "learn_more": {
+          "title": "How can the same El Niño cause drought in one part of the world and floods in another?",
+          "url": "https://theconversation.com/how-can-the-same-el-nino-cause-drought-in-one-part-of-the-world-and-floods-in-another-293013"
+        }
+      },
+      "analysis": "The effect raises the odds of drought but does not guarantee it.",
+      "follows_up": "world-2026-12-14-el-nino-peak"
+    }
+  ],
+  "generated_at": "2026-12-15T03:40:04Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Indian Express India, Indian Express Explained and Reddit feeds failed. A COP31 story in the feed was old news from November, so it was left out.",
+  "briefs": [
+    {
+      "title": "Delimitation Law Challenged In Supreme Court For Mandating 50% Increase In Lok Sabha & Assembly Seats To...",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOX0FaTndTa0tHZUlsYkU4ZnRBbkgzcnZOUGtvX09GMF9vRHExekpUR3dBTl8yb2lhNU5BYzE5bmRPSWdfcHBaUzFISmJmVjRuaW15eVp0TkxsYWt5XzRxaTJOd3RETHNDTXdpMmQ2ejl2M1IxNkdGc1FVUzBQRTlwTTNfNXVadFl6cjliaTBHOEwzV3gtWFI1bzM2LUNhWEtMbVdRbXJfSVVfYS0zOHFDWFNlWUlGLTJHWlZZX3dHb05vaWFWcmhmRFBET3JiVmNYakxaclZGaUJtY2ExS0dNSWIwZlZicF9MSEFkVTZ5SmUtdjQ5cEhGeWpxRkd2cXVtRFHSAYcCQVVfeXFMT1NneFpVUlZldGZCRU9QNlpuZWprU2xoakh6bEw2NXN3ckw0d1o0MnhtVzkyVklJaUUtbGVqeEZaZHhIcXJvTWhVeDhPbnNXR0NEMmJJbGhsSmxzVGRPc0w1b2djbHhISUNJQlNyTjhUUjk2dV9sR1NhMDN6cFNXaHo4OHUzdDFla2kzam9XdnFEMVBIVDV4S2RxdXh1WDVuQUlZRWkwRF9iZEQzVGJPeVluSmtPM2ZHLTlmZVYyQkpnMWFYdzRvOW54MVFlSjAzTHZlTEtDNFg0N05haGtlQlc2aEg5R0tSRVhiY3p5LXUxYnhJVmo0aVVPQnBDeTlpblAyZmRrOGM?oc=5",
+      "source": "Live Law",
+      "section": "india",
+      "published": "2026-12-14",
+      "line": "A court challenge to the new seat expansion law."
+    },
+    {
+      "title": "End of era: Nitish hands JDU reins to Sanjay Jha",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjdkQW1jd29sbk1uZGVHam1pZWk3bHRFeEM2ZnpPNHVKQ1lXV3VULWlfWVFfTEdEN0UyMkItZG4yZE5vbHl3WlZNc2NFR0FUemxGLXBxTVd2Y3JqUTVIY2dKUS1vdUM5U2dxMDhYaFBnd0lITUdybTdkRVVVaDhOZGp1dElhUFlDMV9QZ0tWOVZGS0dzcVpxUDcyb0NGWW9kTnJxZFJrT2RaVDg0WDZ1Zy1BVWNGdw?oc=5",
+      "source": "The Times of India",
+      "section": "leadership",
+      "published": "2026-12-13",
+      "line": "Nitish Kumar passes his party's reins to Sanjay Jha."
+    },
+    {
+      "title": "OpenAI APAC managing director Kiran Mani quits within six months",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSHozZlpqbFhfTE1iSHdEY1A5VFRHdUxnV21ZVUZNNXY0VC1BdjFYYTF5ZGU3cXE1cmtQRmwxODUybDM0TUZVTXdNek5hSWNtZnhnMlp0bTJ4N3pSSGtPMmVhNzhiNFloenNXTkJBNWswcFRJd1Z3RlQ1MGVIc3djcmQ4OC11QkR3aFEycXp2UENwT09IdXNSWlI1cW1zQVBrZkQzMGFtMnhMS2FD0gGyAUFVX3lxTE92TDlLSDJHX1RxTTVvcEI0QXFOQldBZ0xBUzJLaV93bGx1X0dWamhCcl9Kazd3R1lmZTVtQW9GemlWOUQxWDBnbjBFdV9RbUVEbDhqb19YRUhhbVdicFF5N1VlcTRaNDgxN3Nuc0lCM1RoeXZXTEtfVDQ4MWVSMGpXN3ZmX2VIUWRuaGI5Q1V6REdYLUZfMGkwbXNWWEowdWRTR2tYN1lpOE94bmxQVnNiWFE?oc=5",
+      "source": "TechGig",
+      "section": "leadership",
+      "published": "2026-12-14",
+      "line": "The company's Asia Pacific managing director leaves within six months."
+    },
+    {
+      "title": "White House holds hearing on Fed Governor Lisa Cook as Trump seeks to fire her",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkxWcFR6V0wtamkyS2d6cTNtd0FkOXdESFY2MldyWXp3ZmprTTNWUm5sbnZUd3ZSbnFYVnFyLVVfeGRVUW5hZWFucENldlZtMzNISEFSYlMwOVNLVmNESnRMa2NJTjFLc0N5OVBwTUljdUoyQklTX2FlazhnWFoyakxQSnR3QXgzSkR6bFVwVkc3OThuQ0xNbWNsX07SAaIBQVVfeXFMT0t3d0N4SHRjS095UHJjNkVZX25qTE9SZktsQjFVT05jem1kX1lvektNUzZObXNFN2djMEtWem5kUHJDMlVrNExldkJ6Sm5MZEQzUEFwRzJUTjZjVU9TSEtpZFBDVG5BRTc5a18tdFNaOUZramVFR1BXZktKRHdqZlU2MW01RjVJRlpXQndqUUQtUVBGUEJ6S21BbG1iYWZxZ2VB?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "section": "leadership",
+      "published": "2026-12-14",
+      "line": "A hearing in Trump's effort to remove a central bank governor."
+    },
+    {
+      "title": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTNYTWNwWlVPX25ydkxWcmw5d3NzUmY0anpmS2Y5Y18wajN4T2poUXN1QnpWTG9qa2ZpQ0NmN1N0aTBBb3I1X0RXOXhUa09ZTDZhMEs4ZDBaZHJkb19mT3ZTalhXNW11WHNKemlSRFhVeHFnNkFDR2NwNjlLM2JZTm9Nd0h6cEdxOHFHOTJMVUxsYUgwT2Y0eDBReVVnclpZdzhnc1c1cw?oc=5",
+      "source": "AP News",
+      "section": "geopolitics",
+      "published": "2026-12-14",
+      "line": "Israel's new government orders a state inquiry."
+    },
+    {
+      "title": "UK's Burnham Puts AI Safety at Heart of 2027 G20 Presidency",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yWWtyY25iYURzR29DblNVQlZ6RTB3dWt0b2UtM1JKTXVXSjgtR042OWhGd1RHLVVuT2UtNGFRbmFYZW44Tkgxb3hVS2RsLU9PXy1McnMyalp0ZF9jVzBuekZLTWpYaGstWnVSUzdjSXNncURSUkE?oc=5",
+      "source": "BigGo Finance",
+      "section": "geopolitics",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Cyber-attacks: Council lists three Iranian individuals and one entity over recent hacks against France and the EU",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQS1FxRTNwTk1ueW5zYlAtT3U1RTFpTUZjVXY2WUZhZWFERGV5TllqMDhfZnZ5c0ZUUWlJNHZSdVBjbW5seGNpV3F1RVlickd1U2ZHRnlScDdFUERVLXNaZm9xX19IOUJjSlo5bFBKUGVQTTNJakQ2aDJoalB1cmpSWGJ2RTBRU3owbFNBdkdqS1h6QlllQVVLM3h3STNzODBFQ3hvWmtLMW1OdWJlMXJkQkFMVFlrc2JER0Z2QWhLdVVyQlMzbGdicGJfMjA5Wl95N19veGtROFVVLVBqajlRUUFiNjBQejladF9rZXdJZ2RGbmlFZkFpR2JwTWdaSmNCeXdmeXZB?oc=5",
+      "source": "Council, European Union",
+      "section": "geopolitics",
+      "published": "2026-12-14",
+      "line": "EU sanctions over hacks against France."
+    },
+    {
+      "title": "Cabinet approves changes in FDI rules for investments from countries sharing land border with India",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVUwya2VHT3VGaUlZOE12bVlHY1NvVTFjSXRiUUtfOFZuaGFXNl9meVFicUh5N3RxbkNtZGhFS0xMUjFsUGI4UGVkQjRiTmpzc2Vpei1vSklpbnVqTGpfZ1RaM29vbUMyVS1LeW9ZdDc2Q09zeXJmeFJFbmU1ajh4RENucW5mV2dseVNhaW1QVGJCM054NjZFOGtTN3ZwczZrUmV5bVIwYUVzR3NZdkhzNGwzcmVpd1J6Smo4Mk9ORFdPZzg?oc=5",
+      "source": "DD News",
+      "section": "economy_markets",
+      "published": "2026-12-14",
+      "line": "Rules change for investment from countries bordering India."
+    },
+    {
+      "title": "India’s overall exports rise 10.22% to $79.48 billion in November; trade deficit widens to $33.54 billion",
+      "url": "https://www.livemint.com/economy/india-overall-exports-rise-10-22-percent-to-79-48-billion-in-november-trade-deficit-widens-to-33-54-billion-11797248598001.html",
+      "source": "Mint Economy",
+      "section": "economy_markets",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNb1JyMFhTOXEyMGFWOFFFdmk4OTVBbG84bWotYWZWS1pRbzNXWUNVVkhIMEtkdDlJaElSTlZvVGxqXzItN0VCMUNRVzl4dkFlbE1BSl93OThVVTRhRjBkNTlyYkFvWXNPQjFScVdWWkVBc21nUVVrUXlQWEU2bW0zZXlnWWJ6bkpaZGR6VTJzR29zSmJjYmxYOEJacmR5N0JDUzdaNndTcFp1bXI0eW1LNE5DUTliSXRoMWExYnprMUozdjZlUl9MRFQwcGJxdXd6TDBDMHhOaWNlMXlRWXIwQkdDVGs5Mzg?oc=5",
+      "source": "MarketWatch",
+      "section": "economy_markets",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "62 killed, 124 injured as strong quake hits northwestern China",
+      "url": "https://www.thehindu.com/news/international/many-people-dead-in-china-earthquake-death-toll/article71812676.ece",
+      "source": "The Hindu International",
+      "section": "conflict_disaster",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+      "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+      "source": "The Guardian World",
+      "section": "conflict_disaster",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "At least 13 killed in armed attack in Colombia, president says",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "conflict_disaster",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Political violence surges 16% in 2026, exposes 1.4 billion people to conflict: ACLED",
+      "url": "https://www.thehindu.com/news/international/political-violence-surges-16-in-2026-exposes-14-billion-people-to-conflict-acled/article71814551.ece",
+      "source": "The Hindu International",
+      "section": "conflict_disaster",
+      "published": "2026-12-14",
+      "line": "The annual ACLED conflict index."
+    },
+    {
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "source": "CNBC World Markets",
+      "section": "business",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "L&T gets ₹219 crore Nvidia investment for 14% stake unit to boost AI infra; Stock may react",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPejZKWkVXZDZrOE1QMFNZb1gweU5Fb25xZndTSENvMnZ6SGRCNGs3amdKd01IX0FyekRUUG9hYmFDQVBELXNZYkt3QkpKLU1wazIyeXB5ZlRTTG52MFRFOXJ1Ym11UDZrLWFlY1IxdzAydW5RRlNwTXVxdmVhRE9rVVdLRnY4YlR4UGNfYVRWRVk2ZllHUWZGZWZWUERyeGtsMFNoWFVfMWUtVkpRWHlVYVZUNmhUM1JTcWxVR0haNWowSzJCSUw1TW9HNXRibVI4RmgyUnBR0gHbAUFVX3lxTE1kMkNSSEt1NHQ2a0lJWUFvcmdEVXJKMDVEcEVmSDRsajQ0b2xuNmx3NDFUY3ljcFBtU2xMZzcxVURadHJROENPTDZDWmJrNkVrMHhNSnN6c2JzcEhOemhOa1dncmJBV3gzVjFOYm9McTFIYW9faHNMaHVBS0J1RkdvbU14a1hqMmwwbFNhTjJoeXRySEZkN091QUN0aG1BSVRaTzFMV1lLSjB5VWVrb1YyNkd0ekJsczhtMFlsNGtDeGh2ZVo5UDd3T0pUTUVkZEhZVmdpU2NuNWd1TQ?oc=5",
+      "source": "CNBC TV18",
+      "section": "business",
+      "published": "2026-12-15"
+    },
+    {
+      "title": "Amazon agrees to acquire Decart’s AI software and talent in $7.5 billion deal",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uWXU1eGdWRmFSLWtKSk9ZSFhFYXdXYTNkQnY1bkcySEMwMlpDdGpvcjktclFudTFNWFp2MER3S3VTY3YyZWJuaDE2cnczaDVHRGhGa3ZJR2VZMDhTLVVJN1dMaXg?oc=5",
+      "source": "radionepalonline.com",
+      "section": "business",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejNaQWptZlNDT3FLcVlWQU9pbURxc2U1RXo3Mzd2OURnZmVVZU1iQkhNaHFWU1lZVHpaSGUxMTJZNTY5clE1a2Q3cDF4ODZHeFd6ODU2eVR2RjFwR2pHblR5ZTJOdWRRajlTWkdabUM0RC1MZG9qbUJLdGFmeVk4UmhpTmdmSzNIR1BDTF95NTJLeEZheVdhT2pwZUNEOVEzVWRj?oc=5",
+      "source": "POLITICO.eu",
+      "section": "technology",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "US set to exempt India from quantum tech curbs",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa2VhZFJBTWd0SWtUWlV4MDl5WEFtOThtUlRnd3FtTVNSQ2E5SVNEdjljdFZtYUZfbGJTTFBBaVJuOFg5N1ZySXZMNGU2WVpKNl9ZZXZiM3pnSkNfOWZFbU9kMG50d2ZTaTVhdTJyY1lCc1NLWDZwU0prZlg5Wk5NdWZ6TDdFZDM4cE5fVkpGa2lwbzhSSGxub3ZpS3lSc3dFOTFvUW15bFU4UjdHVXBoVnhfTHJDNXRGVmVRZGVCR0k3UDBQM2fSAcsBQVVfeXFMTWJCQ3RzRGowMktkd1NlcmtQeDRidS1RSUJYT2JJSUtwTXRLQXNneHBjc1F1SW9WNl9ZS2kzU0NKVVQyaHlobndwV05oWkFidHFrdWQ5Y2lmR3dUQzNJc2dUSWdNWko1LVJkWGd4b2JzeEFnVm5YY19IQk9DQWhtR3FvbHdEeV9qa3g4WGNjX1phbklyaF82X3cyd1hCR3JyZGdaR3FPOENBcDk1SnBPZUJCaGV6SGVKcGNUZlVtbHZYLWdOMi1QSkN6TkU?oc=5",
+      "source": "The Economic Times",
+      "section": "technology",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "India Draft AI Rules Tighten Accountability For High-risk Systems",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON3NPRUpzVThfcVZOVkVfcFhrZmkzTGhCMFFsaWloOTZIajM1ZEwydkFKWXN6dGlqRDN0NVdaeUJSNDhSMG92ZE1vRW1SbHNITTZ3THBiUnZpaWltbVh1NEZrcm5VRDVoanJvb0JnbW54cjhSdlZDQzEyeTl6X2RLUjh0OVZIVFAxNHlyWFI5dWx4TDR0cE1v?oc=5",
+      "source": "Dataconomy",
+      "section": "technology",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+      "url": "https://www.thehindu.com/sci-tech/technology/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic/article71812680.ece",
+      "source": "The Hindu Sci-Tech",
+      "section": "technology",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOamFWRUk1SVFjVmxFM3J5MzRubEtGZ3E1dGhaSDZfT1h5bWJhSmlVU2VrVk91a2lKN19Ud09jcHY1OF9TQXMzYS1mVExlMFVKVVZncVBiOUY2UzhUZU5KWlE5SjJOVWpCWVhYMVZpTmpxcGYtSDJuRklPelFDQWloZjlPTTBtTmJGSGhzVDNTMzhicEpjOE80WWZrY2ZiaDBqTlZBbHBWdl9fU0dsNFVOTGxkZVhiNHVkRXVOcVBB?oc=5",
+      "source": "Space",
+      "section": "science_space",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "SpaceX’s next Starship flight will shut main engines down 1 second earlier",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYk54c3YzMjRmQUpyTzAwN2VXeFBoUm1JTG5FTy1kVmlfRmg4dFBUTVVyajVsMURHT1g4VDhLbVpYNUZYNmRvX3dxREh4UUxLdFdmVVo5MWNKZkVGTlZwdDNsNW1RWXlraXBKenhVcWN3dlJvRkVfNkhHcVBEX05UejYyTVNkMUZjQU1GQlQwWGJKc1hsVkYyV3NFWm93Yk5YNDV2NU5Rck01VnF6WjJfdA?oc=5",
+      "source": "Ars Technica",
+      "section": "science_space",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Peru declares nationwide dengue emergency as El Niño heat fuels outbreak",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjNqWDlCVHdNYXFMclFiUlBHMmZXTHBZWTVBb1VBQmU4dC1kelF2QVZiV0ttX1ZJR29GSXBteEpHbzNJX3JmNkpHRVk0QjMyUEM0cWF1VHZGbzJOSWcwc3RSY0pXejhKTVFzWDdDa3FtbzBKdk1KdDRXZGFQR2dQR1RfY1NtZS1QSWptUy1VNnJBM3BrbklyY2NVVkN4dlRnLXRkT3FJaGhfRTRq?oc=5",
+      "source": "Reuters",
+      "section": "health",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQUN1OUEzUXZOTmpzVGNoUERaWHZpV0lNb0syQlhCQTRUdUtQRWRkSUZ3RWpGOXN5S0plUHN0X3dCSGhTLVA1RzUtU3ZLNXlCalZjUHBMbmpLaEZCUEpTODJBR1VPbXo1MmtIMTY4cmRWT3NMaFVTdG9PeG54SHE3U2xITXBpWVZ3UGV0WVdnVzZHUktpWEU0dmxTMjBibzhXc1YxUmJQUWRwSmcyTHVzcFZNMllPenhKcHBKbUFJazE?oc=5",
+      "source": "NBC News",
+      "section": "health",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "COVID variant perijove is spreading – here is what we know",
+      "url": "https://theconversation.com/covid-variant-perijove-is-spreading-here-is-what-we-know-298404",
+      "source": "The Conversation (UK)",
+      "section": "health",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Germany approves renewable energy support reform. Solar sector welcomes compromise, while industry and environmentalists have reservations",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSE53eDQ2M0k5NkFkUGc5N19kNHNXZW9fNHA3YndNX3FidGliSFVzLW1IcDlXOVZEOWVHb2llTGdWWkxqY0VLX3dRRTZ0SG5uSlRnSVU0M3V4bkZKeHFyYkFaNE1SUDJFOVRZczRONDZ5SXcwZjd2U0J4LWpESEVnc1RDdkNGaldud3lWYWc0eEswdDBjSklRMHdjWnRtRVljblN5ZWx1MVo3T3M0b1R6QlJEeXNiN0lTLUlPelQ5VXVReUI5QkNsdW9tR1JfaElnYUlaLV9sSThKdWNpbFZtbnFxQjJncDlYV1piYkx3djRwMDdSdzcyaUI4ZVNjNHQtOEpjSnFvS0dCc2RMdUtQYg?oc=5",
+      "source": "oEnergetice.cz",
+      "section": "climate_energy",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "BP to leave the British North Sea after 60 years, sell assets for billions",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUtwZGVtZnptSEZ5RVQ1OURDbG8zTFNkOHhIMlVmN21Ta1NqNXZQV3Z0dktqMzl5aWMyM0JUd1h0bGhkWTduZkpyVFlQZGRueXN3b0xldW5BaEZYNHByWmd0ZFJ6TS15a25WMEhJQzZqbEZMRkI0UEplMVdrNkFyRUlROWx0Q2ZYdW40V3A4RjlQN0xzNjlsSVlEaTRuYU1PVy1xVlo2R2tzQXZtanRiLVhB?oc=5",
+      "source": "oEnergetice.cz",
+      "section": "climate_energy",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+      "source": "NPR World",
+      "section": "society",
+      "published": "2026-12-14",
+      "line": "The Kayapó leader who took the Amazon's cause worldwide."
+    },
+    {
+      "title": "AI cheating, from smart glasses to wireless earphones, forces South Korea to redesign national exams",
+      "url": "https://theconversation.com/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams-297036",
+      "source": "The Conversation (Global)",
+      "section": "explainers",
+      "published": "2026-12-13"
+    }
+  ]
+}

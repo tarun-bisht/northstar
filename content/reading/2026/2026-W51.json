@@ -279,7 +279,48 @@
       ],
       "note": "Separates effects that pass through a written token from plans that stay inside the model.",
       "added": "2026-12-14"
+    },
+    {
+      "id": "rl-beyond-loop-escape",
+      "title": "Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing",
+      "url": "https://arxiv.org/abs/2612.19633",
+      "authors": [
+        "Seungki Hong",
+        "Taekwang Jang"
+      ],
+      "arxiv_id": "2612.19633",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "note": "Preregistered tests of what weight edits to a reasoning model really change, beyond the benchmark gain.",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "rl-foba-planning",
+      "title": "Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models",
+      "url": "https://arxiv.org/abs/2612.19224",
+      "authors": [
+        "Yican Zhao",
+        "Haoyu Liu",
+        "Ruizhe Wang",
+        "Bolin Yang",
+        "Miao Xu",
+        "Fuji Yang"
+      ],
+      "arxiv_id": "2612.19224",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "new method or architecture",
+        "strong result"
+      ],
+      "note": "Adds backward planning to frozen hierarchical world models and raises success when the direct route is blocked.",
+      "added": "2026-12-15"
     }
   ],
-  "generated_at": "2026-12-14T03:33:47Z"
+  "generated_at": "2026-12-15T03:38:15Z"
 }

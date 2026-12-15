@@ -1818,6 +1818,122 @@
         "research"
       ]
     },
+    "discovery:disc-2026-12-15-automating-ai-rd": {
+      "date": "2026-12-15",
+      "title": "What if automating AI R&D triggers an intelligence explosion? Sören Mindermann, part 2",
+      "url": "https://podcasts.apple.com/us/podcast/337-guest-s%C3%B6ren-mindermann-ai-safety-researcher-part-2/id1522945513?i=1000804902172&uo=4",
+      "category": "AI safety",
+      "type": "podcast",
+      "dimensions": [
+        "research",
+        "world"
+      ]
+    },
+    "discovery:disc-2026-12-15-close-up": {
+      "date": "2026-12-15",
+      "title": "Close-Up (1990)",
+      "url": "https://www.criterion.com/films/1092-close-up",
+      "category": "world cinema",
+      "type": "film",
+      "dimensions": [
+        "culture",
+        "people"
+      ]
+    },
+    "discovery:disc-2026-12-15-extrinsic-hallucinations": {
+      "date": "2026-12-15",
+      "title": "Extrinsic Hallucinations in LLMs",
+      "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+      "category": "trustworthy AI",
+      "type": "article",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-15-feature-visualization": {
+      "date": "2026-12-15",
+      "title": "Feature Visualization",
+      "url": "https://distill.pub/2017/feature-visualization/",
+      "category": "interpretability",
+      "type": "article",
+      "dimensions": [
+        "research",
+        "curiosity"
+      ]
+    },
+    "discovery:disc-2026-12-15-heart-of-the-moon": {
+      "date": "2026-12-15",
+      "title": "In the Heart of the Moon (2005)",
+      "url": "https://en.wikipedia.org/wiki/In_the_Heart_of_the_Moon",
+      "category": "music",
+      "type": "album",
+      "dimensions": [
+        "culture"
+      ]
+    },
+    "discovery:disc-2026-12-15-lora-without-regret": {
+      "date": "2026-12-15",
+      "title": "LoRA Without Regret",
+      "url": "https://thinkingmachines.ai/blog/lora/",
+      "category": "efficient AI",
+      "type": "article",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-15-paper-sundial": {
+      "date": "2026-12-15",
+      "title": "Make a paper sundial",
+      "url": "https://www.skyatnightmagazine.com/advice/diy/how-to-make-a-paper-sundial",
+      "category": "astronomy",
+      "type": "project",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ]
+    },
+    "discovery:disc-2026-12-15-shannon-printed-english": {
+      "date": "2026-12-15",
+      "title": "Prediction and Entropy of Printed English (1951)",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/shannon1951prediction.pdf",
+      "category": "information theory",
+      "type": "paper",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ]
+    },
+    "discovery:disc-2026-12-15-successful-evals": {
+      "date": "2026-12-15",
+      "title": "Successful language model evals",
+      "url": "https://jasonwei.net/blog/evals",
+      "category": "evaluation methodology",
+      "type": "article",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-15-three-funny-things": {
+      "date": "2026-12-15",
+      "title": "Three Funny Things",
+      "url": "https://ggia.berkeley.edu/practice/three_funny_things",
+      "category": "people skills",
+      "type": "experience",
+      "dimensions": [
+        "people"
+      ]
+    },
+    "discovery:disc-2026-12-15-urashima-taro": {
+      "date": "2026-12-15",
+      "title": "Urashima Taro makes no sense",
+      "url": "https://podcasts.apple.com/us/podcast/urashima-taro-makes-no-sense-jaan-station-240/id1440454968?i=1000802049293&uo=4",
+      "category": "Japanese folklore",
+      "type": "podcast",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ]
+    },
     "discovery:yt-0r6DrlY6Yqw": {
       "date": "2026-12-02",
       "title": "Dot matrix printers could print in full color. Sort of.",
@@ -1838,6 +1954,17 @@
       "dimensions": [
         "research",
         "knowledge"
+      ]
+    },
+    "discovery:yt-1I8ylbyuTss": {
+      "date": "2026-12-15",
+      "title": "Who was Genghis Khan? Secret History of the Mongols",
+      "url": "https://www.youtube.com/watch?v=1I8ylbyuTss",
+      "category": "history",
+      "type": "documentary",
+      "dimensions": [
+        "knowledge",
+        "culture"
       ]
     },
     "discovery:yt-1yzXF5zCArM": {
@@ -1869,6 +1996,16 @@
       "url": "https://www.youtube.com/watch?v=6TW3BTOsS3U",
       "category": "history of technology",
       "type": "video",
+      "dimensions": [
+        "knowledge"
+      ]
+    },
+    "discovery:yt-8NFnOCjDXhg": {
+      "date": "2026-12-15",
+      "title": "2026 Scolnick Prize in Neuroscience Lecture with Liqun Luo",
+      "url": "https://www.youtube.com/watch?v=8NFnOCjDXhg",
+      "category": "neuroscience",
+      "type": "lecture",
       "dimensions": [
         "knowledge"
       ]
@@ -2393,6 +2530,16 @@
       "dimensions": [
         "curiosity",
         "people"
+      ]
+    },
+    "discovery:yt-suIkm35DAaM": {
+      "date": "2026-12-15",
+      "title": "Mechanistic interpretability should try to find the \"true features\" (Stefan Heimersheim)",
+      "url": "https://www.youtube.com/watch?v=suIkm35DAaM",
+      "category": "interpretability",
+      "type": "video",
+      "dimensions": [
+        "research"
       ]
     },
     "discovery:yt-svl_1upFpQo": {

@@ -1,0 +1,120 @@
+{
+  "schema": "language",
+  "date": "2026-12-15",
+  "items": [
+    {
+      "id": "lang-2026-12-15",
+      "language": "japanese",
+      "title": "May I?",
+      "theme": "asking permission: is this seat free, may I take a photo, saying go ahead, and a polite no",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "ここ、いいですか",
+          "romanization": "koko, ii desu ka",
+          "meaning": "is it okay here? / may I sit here?",
+          "note": "ここ (koko) is here. いいですか (ii desu ka) asks if something is okay. Point at the empty seat as you say it."
+        },
+        {
+          "text": "どうぞ",
+          "romanization": "dōzo",
+          "meaning": "go ahead, please",
+          "note": "A short, friendly yes. You can add はい (hai) in front."
+        },
+        {
+          "text": "写真を撮ってもいいですか",
+          "romanization": "shashin o totte mo ii desu ka",
+          "meaning": "may I take a photo?",
+          "note": "The pattern ～てもいいですか (-te mo ii desu ka) means is it okay if I...? 写真 (shashin) is photo. 撮って (totte) comes from 撮る (toru), to take a photo."
+        },
+        {
+          "text": "はい、いいですよ",
+          "romanization": "hai, ii desu yo",
+          "meaning": "yes, that's fine",
+          "note": "The same よ (yo) as in daijōbu desu yo. It sounds warm."
+        },
+        {
+          "text": "すみません、ちょっと…",
+          "romanization": "sumimasen, chotto…",
+          "meaning": "sorry, that's a bit... (a polite no)",
+          "note": "ちょっと (chotto) means a little. People often stop the sentence here. That pause means no."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "すみません、ここ、いいですか。",
+          "romanization": "Sumimasen, koko, ii desu ka.",
+          "meaning": "Excuse me, may I sit here?",
+          "note": "You, at a busy café"
+        },
+        {
+          "text": "はい、どうぞ。",
+          "romanization": "Hai, dōzo.",
+          "meaning": "Yes, go ahead.",
+          "note": "Stranger"
+        },
+        {
+          "text": "ありがとうございます。",
+          "romanization": "Arigatō gozaimasu.",
+          "meaning": "Thank you.",
+          "note": "You"
+        },
+        {
+          "text": "あの、写真を撮ってもいいですか。",
+          "romanization": "Ano, shashin o totte mo ii desu ka.",
+          "meaning": "Um, may I take a photo?",
+          "note": "You, to the staff, about the café"
+        },
+        {
+          "text": "すみません、写真はちょっと…。",
+          "romanization": "Sumimasen, shashin wa chotto….",
+          "meaning": "Sorry, photos are not really okay.",
+          "note": "Staff"
+        },
+        {
+          "text": "わかりました。",
+          "romanization": "Wakarimashita.",
+          "meaning": "I understand.",
+          "note": "You"
+        }
+      ],
+      "practice": [
+        {
+          "question": "On a crowded train you see a free seat next to someone. What do you ask?",
+          "answer": "すみません、ここ、いいですか。(Sumimasen, koko, ii desu ka.)"
+        },
+        {
+          "question": "Someone asks if they can sit next to you. Say yes, go ahead.",
+          "answer": "はい、どうぞ。(Hai, dōzo.)"
+        },
+        {
+          "question": "How would you ask if you may take a photo?",
+          "answer": "写真を撮ってもいいですか。(Shashin o totte mo ii desu ka.)",
+          "hint": "Use the ending -te mo ii desu ka."
+        },
+        {
+          "question": "The shop assistant says すみません、ちょっと… (sumimasen, chotto…). What do they mean, and how do you reply?",
+          "answer": "It is a polite no. Reply わかりました。(Wakarimashita.)",
+          "hint": "Chotto with a pause usually means no."
+        }
+      ],
+      "say_aloud": "Point at an imaginary seat and say すみません、ここ、いいですか (sumimasen, koko, ii desu ka). Then answer yourself with はい、どうぞ (hai, dōzo).",
+      "resource": {
+        "title": "Asking for Permission - Exercises (Three Step Japanese for Beginners)",
+        "creator": "JapanesePod101",
+        "type": "video",
+        "url": "https://www.japanesepod101.com/lesson/three-step-japanese-for-beginners-practice-24-asking-for-permission-exercises",
+        "url_verified": true,
+        "note": "A short practice lesson explained in English. It drills -te mo ii desu ka, including may I take a photo. It also touches on must not, which you can skip for now. Some parts may need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-15T03:11:05Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Twentieth pack. A Tuesday theme: asking permission and hearing a polite no. It introduces -te mo ii desu ka and reuses sumimasen, yo and wakarimashita. The listening link was found by search and opened in this run."
+}

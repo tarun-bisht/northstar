@@ -1,0 +1,7 @@
+{"t": "2026-12-15T02:54:07+00:00", "run": "daily", "event": "start"}
+{"t": "2026-12-15T02:54:07+00:00", "run": "daily", "read": "runbook and prompts", "chars": 78475}
+{"t": "2026-12-15T03:09:57+00:00", "run": "daily", "read": "polls list --open", "chars": 3}
+{"t": "2026-12-15T03:09:59+00:00", "run": "daily", "read": "papers stage1 batches (Haiku)", "chars": 952695}
+{"t": "2026-12-15T03:09:59+00:00", "run": "daily", "read": "papers stage1 --date", "chars": 2570}
+{"t": "2026-12-15T03:23:28+00:00", "run": "daily", "read": "papers merge --date", "chars": 2472}
+{"t": "2026-12-15T03:40:52+00:00", "run": "daily", "event": "end"}

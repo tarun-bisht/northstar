@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-16",
+  "streams": {
+    "papers": {
+      "fetched": 2082,
+      "unseen": 1914,
+      "read_stage1": 1137,
+      "skipped_no_interest_no_signal": 777,
+      "passed_stage1": 468,
+      "strong": 371,
+      "field": 97,
+      "read_stage2": 468,
+      "enriched": 178
+    },
+    "arxiv": {
+      "picked": 40
+    }
+  }
+}

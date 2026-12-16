@@ -1,0 +1,251 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-16",
+  "items": [
+    {
+      "id": "ru-2026-12-16-deepseek-v41-flash",
+      "title": "DeepSeek updates V4.1 Flash with open weights",
+      "priority": "top",
+      "what_happened": "DeepSeek released V4.1-Flash-1214 on Hugging Face. Press reports say it was trained on both Nvidia and Huawei chips.",
+      "why_it_matters": "It is a strong new open model that also shows large training on mixed hardware.",
+      "what_to_watch": "Independent tests of its agent and coding scores.",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "published": "2026-12-14",
+      "kind": "lab_announcement",
+      "research_area": "efficient AI",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Early rankings come from public arenas and vendor posts.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-16-fools-gold-defense",
+      "title": "A training defense holds after refusal is edited out",
+      "priority": "top",
+      "what_happened": "Microsoft researchers built Sparbliterate, a small model edit that removes refusals. Their Fool's Gold defense still made harmful answers unreliable.",
+      "why_it_matters": "Open-weight safety may need protections that survive the loss of refusal.",
+      "what_to_watch": "Tests by others against adaptive fine-tuning.",
+      "source": {
+        "name": "Microsoft Research",
+        "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+      },
+      "published": "2026-12-14",
+      "kind": "new_result",
+      "research_area": "AI safety",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Results come from the authors' own tests.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-16-rosetta-neuron-scaling",
+      "title": "Shared neurons follow a scaling law",
+      "priority": "top",
+      "what_happened": "A Berkeley study finds neurons that recur across models grow in number but shrink as a share. They also become more selective with scale.",
+      "why_it_matters": "It links model size to superposition and interpretability.",
+      "what_to_watch": "Whether the law holds in more model families.",
+      "source": {
+        "name": "BAIR Blog",
+        "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+      },
+      "published": "2026-12-14",
+      "kind": "new_result",
+      "research_area": "interpretability",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-16-anthropic-scaling-agents",
+      "title": "Anthropic reports on large teams of research agents",
+      "priority": "top",
+      "what_happened": "Anthropic says agents now outnumber its employees. It tests how much sooner larger agent teams reach results in research.",
+      "why_it_matters": "It gives rare data on how agent teams speed up research.",
+      "what_to_watch": "Outside evidence on where adding agents stops helping.",
+      "source": {
+        "name": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/"
+      },
+      "published": "2026-12-15",
+      "kind": "lab_announcement",
+      "research_area": "AI agents",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "These are one lab's internal measurements."
+    },
+    {
+      "id": "ru-2026-12-16-science-ai-use-study",
+      "title": "Google studies how scientists use AI",
+      "priority": "more",
+      "what_happened": "Google, Google DeepMind and MIT FutureTech released data on how scientists use AI to save time and ask new questions.",
+      "why_it_matters": "It informs how AI is changing research practice.",
+      "what_to_watch": "The method and field-by-field results.",
+      "source": {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+      },
+      "published": "2026-12-15",
+      "kind": "new_result",
+      "research_area": "research methodology",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "The summary comes from a company blog."
+    },
+    {
+      "id": "ru-2026-12-16-openai-human-understanding",
+      "title": "OpenAI says it will not pursue full self-improvement",
+      "priority": "more",
+      "what_happened": "OpenAI outlined plans to keep AI research under human direction. It says it will not pursue full recursive self-improvement.",
+      "why_it_matters": "It is a public commitment about how AI research gets automated.",
+      "what_to_watch": "Whether concrete checks and reporting follow.",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com/index/preserving-human-understanding"
+      },
+      "published": "2026-12-14",
+      "kind": "lab_announcement",
+      "research_area": "AI safety",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-16-meta-code-proof",
+      "title": "Meta describes AI tools that prove code safe",
+      "priority": "more",
+      "what_happened": "Meta announced work on AI agents that prove a safety property holds for every input to a piece of code.",
+      "why_it_matters": "Proofs could check agent-written code more strongly than tests alone.",
+      "what_to_watch": "Released tools and results on real codebases.",
+      "source": {
+        "name": "Meta AI",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PQ0dwVTNEU1FZQjZyajhqR1NsS2toSlo4dlFWUkh3cy1XakxGbG9KQmJnRnpWSlhzQVRIaFEtaXR1V3hBRERsaThteUowcjl6VGQ1RGxLS1BzenUxY1RMcldENHE?oc=5"
+      },
+      "published": "2026-12-14",
+      "kind": "tool",
+      "research_area": "AI systems",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-16-openai-beals-preprint",
+      "title": "An OpenAI preprint claims Beal's conjecture",
+      "priority": "more",
+      "what_happened": "A preprint in OpenAI's public maths repository claims a solution of Beal's conjecture.",
+      "why_it_matters": "It is another large claim in the current run of AI maths results.",
+      "what_to_watch": "Expert review or a machine-checked proof.",
+      "source": {
+        "name": "Hacker News",
+        "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+      },
+      "published": "2026-12-15",
+      "kind": "new_result",
+      "research_area": "mathematical reasoning",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Unreviewed claim."
+    },
+    {
+      "id": "ru-2026-12-16-chowla-claim",
+      "title": "A proof of Chowla's conjecture is announced",
+      "priority": "more",
+      "what_happened": "A post reports that Vlado Vojdanovski announced a proof of Chowla's conjecture. If correct it would also settle Sarnak's conjecture.",
+      "why_it_matters": "These are long-open questions in number theory.",
+      "what_to_watch": "A full manuscript and expert checks.",
+      "source": {
+        "name": "X",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KSHNIQk1McHZZdWRwcnhMZDVRRG9ldTk4YlZ6cFhpRkQwVFdzLThTeVVwYlpadUNiY01BSzBJdDVJTkRTdEhaZHBaZGRuaGZpWmp0U3ZabVlpNEN4ZW1Z?oc=5"
+      },
+      "published": "2026-12-14",
+      "kind": "researcher_post",
+      "research_area": "mathematical reasoning",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Seen only as a social post. Not verified."
+    },
+    {
+      "id": "ru-2026-12-16-weird-machine-nginx",
+      "title": "OpenAI model helps assess an NGINX flaw",
+      "priority": "more",
+      "what_happened": "OpenAI used GPT-6 Cyber to study an NGINX HTTP/2 vulnerability. Some flaws may be exploitable more reliably than thought.",
+      "why_it_matters": "It changes how severity of known bugs may need to be judged.",
+      "what_to_watch": "Patches and independent confirmation.",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming"
+      },
+      "published": "2026-12-15",
+      "kind": "new_result",
+      "research_area": "AI security",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-16-fdfo-flow-rl",
+      "title": "A simpler RL method for flow image models",
+      "priority": "more",
+      "what_happened": "A BAIR post presents Finite Difference Flow Optimization for post-training flow-based image generators with reinforcement learning.",
+      "why_it_matters": "It is a new option for tuning generative models on rewards.",
+      "what_to_watch": "Comparisons with other post-training methods.",
+      "source": {
+        "name": "BAIR Blog",
+        "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/"
+      },
+      "published": "2026-12-13",
+      "kind": "new_method",
+      "research_area": "generative models",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-16-alquraishi-interpretability",
+      "title": "A protein folding researcher on life after AlphaFold",
+      "priority": "more",
+      "what_happened": "Quanta interviews Mohammed AlQuraishi about interpretability and doing science after AI changed structural biology.",
+      "why_it_matters": "It offers lessons for other fields facing the same shift.",
+      "what_to_watch": "Whether maths follows a similar path.",
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
+      },
+      "published": "2026-12-14",
+      "kind": "other",
+      "research_area": "AI for science",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-16-hf-download-metric",
+      "title": "Lambert questions downloads as a measure of open models",
+      "priority": "more",
+      "what_happened": "Nathan Lambert examines whether Hugging Face download counts show real success.",
+      "why_it_matters": "Adoption claims often rest on this number.",
+      "what_to_watch": "Better usage measures.",
+      "source": {
+        "name": "Interconnects (Nathan Lambert)",
+        "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"
+      },
+      "published": "2026-12-15",
+      "kind": "debate",
+      "research_area": "evaluation methodology",
+      "dimensions": [
+        "research"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-16T02:54:21Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Covered the fetched update feeds, Hugging Face trending and podcasts. No new podcast qualified. The Gradient podcast feed failed. Targeted X and LinkedIn searches found no new posts to add."
+}

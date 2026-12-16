@@ -1,0 +1,730 @@
+{
+ "schema": "world",
+ "date": "2026-12-16",
+ "items": [
+  {
+   "id": "world-2026-12-16-eu-fta-signing",
+   "title": "India and the EU are due to sign their trade pact today",
+   "section": "india",
+   "topic": "trade",
+   "regions": [
+    "India",
+    "Europe"
+   ],
+   "what_happened": "India and the European Union are set to sign a free trade agreement in Brussels on December 16, during Prime Minister Modi's visit.",
+   "confirmed_facts": [
+    "The two sides concluded talks on January 27.",
+    "The EU Council cleared signing on December 9.",
+    "Two way trade is about 180 billion euros a year."
+   ],
+   "why_it_matters": "It opens most of both markets, including zero duty access for many labour intensive Indian goods.",
+   "what_to_watch": "The signing and the European Parliament's consent vote.",
+   "lesson": {
+    "concept": "Signing is not the same as starting",
+    "explanation": "A signed trade deal still needs approval. Here the European Parliament must consent and the Council must conclude it. Tariffs on some goods then fall over several years, so local industries get time to adjust."
+   },
+   "sources": [
+    {
+     "name": "Mint Economy",
+     "url": "https://www.livemint.com/economy/india-eu-formally-sign-fta-brussels-16-december-11797347646733.html",
+     "type": "news",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10",
+     "type": "news",
+     "published": "2026-12-10"
+    }
+   ],
+   "published": "2026-12-15",
+   "follows_up": "world-2026-12-10-india-eu-fta-signing"
+  },
+  {
+   "id": "world-2026-12-16-asansol-toll",
+   "title": "Asansol mine blast toll rises to five as army joins rescue",
+   "section": "india",
+   "topic": "disaster",
+   "regions": [
+    "India",
+    "West Bengal"
+   ],
+   "what_happened": "The death toll from the Chinakuri coal mine blast has risen to five. The army has joined the rescue, and dozens of miners are still feared trapped.",
+   "confirmed_facts": [
+    "Almost 57 miners are feared trapped.",
+    "Toxic gas and damaged ventilation are slowing rescuers.",
+    "Police have filed a case against seven people of a company called IMPPL."
+   ],
+   "why_it_matters": "Unions say they warned of danger days before the blast.",
+   "what_to_watch": "Whether trapped miners are reached and what the inquiry finds.",
+   "lesson": {
+    "concept": "Culpable homicide in workplace accidents",
+    "explanation": "Police can file charges when deaths may follow from knowing or negligent conduct, not only from intent. Section 105 of the new criminal code covers culpable homicide that is not murder. A court must still test whether those charged knew the risk."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+     "type": "news",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece",
+     "type": "news",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
+     "type": "news",
+     "published": "2026-12-15"
+    }
+   ],
+   "published": "2026-12-15",
+   "follows_up": "world-2026-12-15-asansol-rescue",
+   "uncertainty": "The number trapped is reported differently and the toll may change."
+  },
+  {
+   "id": "world-2026-12-16-sc-suicide-forums",
+   "title": "Supreme Court asks Centre to block forums that encourage suicide",
+   "section": "india",
+   "topic": "policy",
+   "regions": [
+    "India"
+   ],
+   "what_happened": "The Supreme Court asked the Centre to block online forums that encourage suicide. Its court adviser said five such websites have been identified so far.",
+   "confirmed_facts": [
+    "Applications have been moved to block the five sites.",
+    "Senior advocate Aparna Bhat is the court's amicus curiae."
+   ],
+   "why_it_matters": "It tests how quickly harmful websites can be removed in India.",
+   "what_to_watch": "Whether the government blocks the sites and reports back.",
+   "lesson": {
+    "concept": "Amicus curiae and website blocking",
+    "explanation": "An amicus curiae is a neutral lawyer the court appoints to help it with a hard case. In India the government can order websites blocked under Section 69A of the IT Act, following a set review process."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/supreme-court-asks-centre-to-block-online-forums-that-encourage-suicide/article71815152.ece",
+     "type": "news",
+     "published": "2026-12-15"
+    }
+   ],
+   "published": "2026-12-15"
+  },
+  {
+   "id": "world-2026-12-16-markets-oil-low",
+   "title": "Sensex slips while the rupee firms to 92 and oil hits a four month low",
+   "section": "economy_markets",
+   "topic": "finance",
+   "regions": [
+    "India",
+    "Global"
+   ],
+   "what_happened": "On December 15 the Sensex fell about 140 points while the rupee gained 17 paise to 92.00 a dollar. Oil fell to a four month low on worries about demand.",
+   "confirmed_facts": [
+    "The Sensex closed at 84,459.",
+    "The rupee settled at 92.00 provisionally.",
+    "India's 10 year bond yield hit a three week low of 7.19 percent."
+   ],
+   "why_it_matters": "Cheaper oil eases India's import bill, inflation and pressure on the rupee.",
+   "what_to_watch": "The Fed's next moves and attacks on shipping near Hormuz.",
+   "lesson": {
+    "concept": "Why cheap oil lifts bonds",
+    "explanation": "India imports most of its oil, so a lower price means less inflation and fewer dollars flowing out. When investors expect lower inflation, they accept a lower interest rate on government bonds. That pushes the yield down and the bond price up."
+   },
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lt-mm-share-price-15-december-2026/liveblog/136744055.cms",
+     "type": "news",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/rupee-rises-17-paise-to-settle-at-92-against-us-dollar/article71817791.ece",
+     "type": "news",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/india-10-year-bond-yield-at-3-week-low-on-lower-oil-prices-steady-treasury-yields/articleshow/136759062.cms",
+     "type": "news",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
+     "type": "news",
+     "published": "2026-12-15"
+    }
+   ],
+   "published": "2026-12-15",
+   "follows_up": "world-2026-12-15-markets-flat-rupee"
+  },
+  {
+   "id": "world-2026-12-16-china-slowdown",
+   "title": "China's investment slump deepens in November",
+   "section": "economy_markets",
+   "topic": "economics",
+   "regions": [
+    "China",
+    "Global"
+   ],
+   "what_happened": "China's main activity figures for November came in worse than expected, with investment still falling.",
+   "confirmed_facts": [
+    "Investment kept slumping in November.",
+    "Key indicators missed expectations."
+   ],
+   "why_it_matters": "Weak demand at home pushes China to sell more abroad, which strains trade partners including India.",
+   "what_to_watch": "Whether Beijing adds stimulus.",
+   "lesson": {
+    "concept": "Why weak home demand becomes a trade fight",
+    "explanation": "When households and firms spend less, factories still produce. The extra goods go abroad at low prices. Importing countries then face pressure on their own producers and often answer with tariffs."
+   },
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+     "type": "news",
+     "published": "2026-12-15"
+    }
+   ],
+   "published": "2026-12-15"
+  },
+  {
+   "id": "world-2026-12-16-g20-ai-rules",
+   "title": "Trump rejects global AI rules at G20 but is open to talks with China",
+   "section": "geopolitics",
+   "topic": "international_relations",
+   "regions": [
+    "United States",
+    "China",
+    "Global"
+   ],
+   "what_happened": "At the Miami G20, Trump rejected any global regime to regulate advanced AI. He said he may discuss some guardrails with China.",
+   "confirmed_facts": [
+    "Italy and Britain pushed for shared safety commitments.",
+    "Britain says AI safety will be a priority when it leads the G20 in 2027.",
+    "Xi did not say whether other countries should join any talks."
+   ],
+   "why_it_matters": "The two leading AI powers may set the terms, leaving others including India with less say.",
+   "what_to_watch": "The Trump and Xi meeting and whether a safety hotline takes shape.",
+   "lesson": {
+    "concept": "Bilateral versus multilateral rules",
+    "explanation": "Multilateral rules are agreed by many countries and bind them alike. Bilateral deals are between two and are quicker, but others have no vote. Powers ahead in a technology often prefer to limit who writes the rules."
+   },
+   "sources": [
+    {
+     "name": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/15/trump-says-hes-open-to-ai-guardrail-talks-but-rejects-establishing-broad-global-regulation/",
+     "type": "news",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1ljRkJqWjZVc1RkWVEyZllMS2FyakphV0hoUnRZTFJXUXdCUHlaRkdDMTRNTFkzYm45d1ZtdjVkRlVmRG0yeU13SmhDY254MUIwLWRsWVpEMm15NXIxc0RTQkRsc3NOaDhibnN2S1pjRkNPR0p3Y1c5SG9PLWJGTnVzQjRUdUpQT0xPV3JaRDM3akdXWER5V0lPS0FMSEEzMlpRODBZQ0lpdzlvaGpkYzFjdw?oc=5",
+     "type": "news",
+     "published": "2026-12-15"
+    }
+   ],
+   "published": "2026-12-15",
+   "context": "The US and China agreed in September to set up an AI dialogue, including a channel for safety incidents."
+  },
+  {
+   "id": "world-2026-12-16-venezuela-pardons",
+   "title": "Venezuela pardons more than 1,000 political prisoners",
+   "section": "geopolitics",
+   "topic": "politics",
+   "regions": [
+    "Venezuela",
+    "Latin America"
+   ],
+   "what_happened": "Venezuela's interim leader Delcy Rodriguez announced a presidential pardon for more than 1,000 political prisoners, with releases due to begin.",
+   "confirmed_facts": [
+    "She said the pardon covers around 1,200 people.",
+    "US Secretary of State Marco Rubio welcomed it."
+   ],
+   "why_it_matters": "It is a test of whether the post-Maduro government is opening political space.",
+   "what_to_watch": "Who is actually freed and whether exiles can take part in politics.",
+   "lesson": {
+    "concept": "Pardon versus amnesty",
+    "explanation": "A pardon usually forgives the punishment of named people and is given by the executive. An amnesty usually wipes out whole classes of offences and is often passed as a law. The difference affects whether people can later be charged again or run for office."
+   },
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+     "type": "news",
+     "published": "2026-12-15"
+    }
+   ],
+   "published": "2026-12-15"
+  },
+  {
+   "id": "world-2026-12-16-pow-exchange",
+   "title": "Russia and Ukraine begin their largest prisoner swap",
+   "section": "conflict_disaster",
+   "topic": "conflict",
+   "regions": [
+    "Russia",
+    "Ukraine"
+   ],
+   "what_happened": "Russia and Ukraine began the war's largest prisoner exchange in Belarus, with US and UAE mediation. The first day saw 500 prisoners returned by each side.",
+   "confirmed_facts": [
+    "The swap was agreed in talks in Abu Dhabi last month.",
+    "Each side is due to free 1,000 in total."
+   ],
+   "why_it_matters": "Exchanges are one of the few working channels between the two sides.",
+   "what_to_watch": "The rest of the swap and the holiday truces.",
+   "lesson": {
+    "concept": "Why enemies still trade prisoners",
+    "explanation": "The Geneva Conventions protect prisoners of war and require their release when fighting ends. Swaps during a war are voluntary deals. Both sides gain at home, and neutral hosts give a safe place to carry them out."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+     "type": "news",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+     "type": "news",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5",
+     "type": "news",
+     "published": "2026-12-15"
+    }
+   ],
+   "published": "2026-12-15",
+   "analysis": "A humanitarian step like this does not by itself show that a ceasefire is near. Reports the same day say Putin still aims to take all of Donbas.",
+   "follows_up": "world-2026-12-15-g20-ukraine-truce"
+  },
+  {
+   "id": "world-2026-12-16-anthropic-ai-pace",
+   "title": "Anthropic says humans are starting to fall behind AI's pace",
+   "section": "technology",
+   "topic": "technology",
+   "regions": [
+    "Global",
+    "United States"
+   ],
+   "what_happened": "Anthropic co-founder Jack Clark says the long predicted singularity is under way, meaning humans can no longer keep pace with AI progress.",
+   "confirmed_facts": [
+    "The claim is Clark's own view.",
+    "Britain's prime minister separately warned a dangerous AI incident could be weeks away."
+   ],
+   "why_it_matters": "Claims like this shape the current debate on AI safety rules.",
+   "what_to_watch": "Independent evidence of how much AI now speeds up AI research.",
+   "lesson": {
+    "concept": "Recursive self-improvement",
+    "explanation": "If AI helps build better AI, each generation could arrive faster than the last. That loop is the core of the singularity idea. It can stall on computing power, data, experiments and human review, so speed is something to measure, not assume."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+     "type": "news",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+     "type": "news",
+     "published": "2026-12-15"
+    }
+   ],
+   "published": "2026-12-15",
+   "uncertainty": "This is a company leader's judgement, not a measured result."
+  },
+  {
+   "id": "world-2026-12-16-tesla-fsd-eu",
+   "title": "Tesla's self driving system is approved across the EU",
+   "section": "technology",
+   "topic": "technology",
+   "regions": [
+    "Europe",
+    "United Kingdom"
+   ],
+   "what_happened": "Tesla says its self driving system has been approved for the whole European Union. Campaigners have raised safety concerns.",
+   "confirmed_facts": [
+    "Tesla calls it a step towards release in Britain."
+   ],
+   "why_it_matters": "A large market is opening to driver assistance software of this kind.",
+   "what_to_watch": "Conditions of use, safety data and Britain's decision.",
+   "lesson": {
+    "concept": "Levels of driving automation",
+    "explanation": "Car automation is graded from level 0 to level 5. At level 2 the car steers and brakes but the driver stays responsible and must watch the road. A product name can sound like more than the legal level it holds."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+     "type": "news",
+     "published": "2026-12-15"
+    }
+   ],
+   "published": "2026-12-15"
+  },
+  {
+   "id": "world-2026-12-16-baker-data-flags",
+   "title": "AI audit questions data in a paper from Nobel laureate David Baker's lab",
+   "section": "science_space",
+   "topic": "science",
+   "regions": [
+    "United States",
+    "Global"
+   ],
+   "what_happened": "A one person firm, Blacklight Science, says hundreds of papers present data that look computer generated. They include a May Nature paper from David Baker's lab.",
+   "confirmed_facts": [
+    "The founder says he used Claude and other AI tools over seven weeks.",
+    "168 of the flagged papers were in Nature Communications.",
+    "Baker won the 2024 Nobel Prize in Chemistry."
+   ],
+   "why_it_matters": "AI can now screen the research record at scale, which raises the bar for data checks.",
+   "what_to_watch": "The lab's review and any journal corrections.",
+   "lesson": {
+    "concept": "How fake numbers give themselves away",
+    "explanation": "Real measurements carry noise shaped by instruments and nature. Numbers from a random generator can follow patterns that a test can detect. A flag is a reason to check the raw data. It does not show who did anything wrong or why."
+   },
+   "sources": [
+    {
+     "name": "STAT",
+     "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
+     "type": "news",
+     "published": "2026-12-14"
+    },
+    {
+     "name": "Endpoints News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHMxSVc1ODV1dEJoWkdfaHlGbmJPR1FRaTFmTlY2bVUxM3lPUlJBaE5xU3ByQW8ybEpKSG9wZEhwUDljZTJVZGVXaGF3ODJYdHY3WHhELWhqZ0RoTkUyZ2ViRDlLZFB3LWpxbXY1aWc0eDhJSGhVYUFNanJzaEp3RF93LWdyUkVzbXNhVzRMejhiYUQ1RWxGWWQ0eVIzNklU?oc=5",
+     "type": "news",
+     "published": "2026-12-15"
+    }
+   ],
+   "published": "2026-12-15",
+   "uncertainty": "These are unproven allegations. Peers and journals have not yet ruled on them."
+  },
+  {
+   "id": "world-2026-12-16-ebola-fatality",
+   "title": "Congo's Ebola fatality rate reaches about 50 percent",
+   "section": "health",
+   "topic": "health",
+   "regions": [
+    "DR Congo",
+    "Africa"
+   ],
+   "what_happened": "About half of confirmed Ebola patients in Congo are now dying. The outbreak passed 13,000 confirmed cases last week.",
+   "confirmed_facts": [
+    "The health ministry counted 13,037 cases and 6,495 deaths by December 11.",
+    "There is no approved vaccine or treatment for this Bundibugyo strain.",
+    "WHO calls armed conflict the biggest obstacle."
+   ],
+   "why_it_matters": "It is Congo's deadliest Ebola outbreak and is still spreading.",
+   "what_to_watch": "Trial results, attacks on health workers and spread to new provinces.",
+   "lesson": {
+    "concept": "Case fatality rate",
+    "explanation": "This is the share of confirmed patients who die. It depends on the virus and also on how early people get care. It can look too high if mild cases are missed, or too low while many patients are still sick."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlpyeld2UGFHbU9WQ1ZnXzU3TW1vRGR5UU1HQmFzMjRZSGtHcVpUR0ZUcEt3dDdnYzF3LUFHWUpOYTVzaWtaRXBsaENhUVFjZkhvSmo2dXpQLWxaRlNlalNnTDF6NEYyOWEzRHhONXo0NjdUMmY5UXBGV0FJclhXZ3UwUEVjU2F6OTFEYU1nbG5xamVCcWwzSjBKaDhpZkZsN202a2gwZkFJWkx1aFpvbUZUdTRYS1JLWUE?oc=5",
+     "type": "news",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
+     "type": "news",
+     "published": "2026-12-11"
+    }
+   ],
+   "published": "2026-12-15",
+   "follows_up": "world-2026-12-13-ebola-13000"
+  },
+  {
+   "id": "world-2026-12-16-bp-demand-2035",
+   "title": "BP now expects fossil fuel demand to keep rising until 2035",
+   "section": "climate_energy",
+   "topic": "energy",
+   "regions": [
+    "Global",
+    "United Kingdom"
+   ],
+   "what_happened": "BP's new strategy assumes oil and gas demand will not start falling until 2035. The company is refocusing on producing more of both.",
+   "confirmed_facts": [
+    "BP earlier expected demand to peak in 2030.",
+    "Meg O'Neill is the new chief executive."
+   ],
+   "why_it_matters": "A later peak would push climate targets further out of reach.",
+   "what_to_watch": "Whether other forecasters and oil firms follow.",
+   "lesson": {
+    "concept": "Forecasts shape the future they predict",
+    "explanation": "Oil projects take years to pay back. A company that expects high demand invests in new fields, which adds supply for decades. So a demand forecast is also a business bet and should be read that way."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+     "type": "news",
+     "published": "2026-12-15"
+    }
+   ],
+   "published": "2026-12-15"
+  },
+  {
+   "id": "world-2026-12-16-galleri-blood-test",
+   "title": "US approves a blood test that screens for over 50 cancers",
+   "section": "explainers",
+   "topic": "health",
+   "regions": [
+    "United States"
+   ],
+   "what_happened": "The FDA has approved the Galleri multicancer blood test. A screening expert writing in The Conversation says questions about how well it works remain.",
+   "confirmed_facts": [
+    "In a study of over 35,000 people it flagged 287, and about 60 percent of them had cancer.",
+    "A negative result does not rule out cancer."
+   ],
+   "why_it_matters": "It could find cancers that have no routine screening today, but false alarms lead to more tests.",
+   "what_to_watch": "Evidence on whether it reduces deaths, and who pays for it.",
+   "lesson": {
+    "concept": "Why screening needs more than detection",
+    "explanation": "A screening test is useful only if finding disease early changes the outcome. It can seem to lengthen survival just by starting the clock sooner. The strongest proof is a trial showing fewer deaths or fewer advanced cancers."
+   },
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/fda-approves-first-blood-test-to-detect-over-50-cancers-but-caveats-about-its-effectiveness-remain-299244",
+     "type": "news",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/blood-test-for-multiple-cancers-clears-crucial-hurdle-on-track-to-fda-approval/",
+     "type": "news"
+    }
+   ],
+   "published": "2026-12-15",
+   "analysis": "Treat it as an addition to standard screening, not a replacement."
+  },
+  {
+   "id": "world-2026-12-16-power-bills",
+   "title": "Explainer: why electricity bills keep rising in the US",
+   "section": "explainers",
+   "topic": "energy",
+   "regions": [
+    "United States"
+   ],
+   "what_happened": "A researcher writing in The Conversation uses his own bills to show how the cost of power has changed and what drives the increases.",
+   "confirmed_facts": [
+    "NPR reporting names an ageing grid as a large driver.",
+    "It also points to new demand, including from AI data centres."
+   ],
+   "why_it_matters": "India and others face the same choice of who pays for bigger, sturdier grids.",
+   "what_to_watch": "How regulators split grid costs between households and data centres.",
+   "lesson": {
+    "concept": "A bill pays for wires, not just power",
+    "explanation": "Your bill covers making electricity and also delivering it. Utilities rebuild poles and lines and recover the cost over many years through rates. So bills can rise even when fuel is cheap."
+   },
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/heres-why-your-electric-bills-have-gone-up-so-much-like-mine-have-298220",
+     "type": "news",
+     "published": "2026-12-14"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/10/06/nx-s1-5557166/electric-power-bills-grid-costs-inflation",
+     "type": "news",
+     "published": "2025-10-06"
+    }
+   ],
+   "published": "2026-12-14"
+  }
+ ],
+ "generated_at": "2026-12-16T03:06:48Z",
+ "generator": "claude-scheduled-task",
+ "notes": "Indian Express India, Indian Express Explained and Reddit feeds failed to fetch, so India coverage draws on other outlets. Business had little beyond the BP stories.",
+ "briefs": [
+  {
+   "title": "China earthquake toll reaches 62 as snow hampers relief",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMUFrV2dBWllpa08wdkYzZ3RZLXBXc1FyVXJWa1kzUmVuUHhuc0NKWlA1VFplZDR3Qk5jVFNOMlROOUFheXROYklRaEk3YzRVMFRHWFpaV1ZXR0h2cDNxR240LW9PY0JuUWEtZGItUGVPTXBrYWpVbXN0TUU2NFBIQW9YTDJ6eFhERzZNYUtwalItUV80S24wSkoyUDhjRmwxSUFmVk84TQ?oc=5",
+   "source": "NDTV",
+   "section": "conflict_disaster",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "UN decries Haiti raids that killed nearly 300 people",
+   "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "section": "conflict_disaster",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "Violence surges in Colombia after government raids",
+   "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+   "source": "The Guardian World",
+   "section": "conflict_disaster",
+   "published": "2026-12-14"
+  },
+  {
+   "title": "Saudi coalition says it intercepted a Houthi missile over Riyadh",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5",
+   "source": "Reuters",
+   "section": "conflict_disaster",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "US Democrats tie their defence bill support to Iran war limits",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WWnNHVElMU092ZjBZWkNacERBeWFzU2N5NzRja2E2b2prd2dyeFptVEdfRFI5eXRyVFRYZ2ZEaG9uNnFZemw1cHVpLWFEbDlfc01GanpCZWxoUnRTM0w4QUx1MlkwbUtfYXYxVllIaHZtLXBEQ3dxRWI0dw?oc=5",
+   "source": "The Guardian",
+   "section": "geopolitics",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUGRBVzg3TTl4M1l4aFNrZHBnMk5zWWRZRE84M3E1YXU0SUw4VjEwcEdsNF9tdnhRSVhwT3hYY09rMlFBdExvVG9XZ2cwWmhEY1ZzMTVvSFdHaThYODNCRmlmaVNMRE1WdU1jbjdrMTdHZkIxS2dXUDdmMzE5MTNJZTFjendvSjdFM3UzajdiWdIBjwFBVV95cUxPLVgtUUQyRTNqZ2x2dTcwel9MX0tIYTRvX1lCN0Z5c0w2QUJIUTkzWDExcWtfRkM4dktuR05GZTFCNF9HUmd1WEZUS3h6cXVSbFV2eFFmVEFCV2R5LXFtRkZ5MDV4Z0lpQkxFYURQVXdxbzNRRkFGRFhHYmRrR21LZ3VqTjNxTmFCOFhlWmJ3TQ?oc=5",
+   "source": "DW.com",
+   "section": "geopolitics",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "Israel's new foreign minister pledges a crackdown on violent extremists",
+   "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+   "source": "The Guardian World",
+   "section": "geopolitics",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "Israel approves a state inquiry into the October 2023 attacks",
+   "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+   "source": "The Guardian World",
+   "section": "geopolitics",
+   "published": "2026-12-14"
+  },
+  {
+   "title": "Hasina's planned return deepens Bangladesh's political divide",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzdQcHpERmNsVGp6M2J3TkFHVjRPNDVWR1ppYU5Jb2F0M3dqQ0RqMTk2dDNxMFdJUHhYNFJhRzBjelpfZ05FQ2lCSUdrMFpaSTlFZVFvRVhGWTRxdEp6NklCQ1NBNWxnY2FiWUZrdFdTZGJsNFByU05ldm5sSlpGYnB1eDFfZWhaVDZaUFc4U3RRODdrZ2NPc1p0WWtxOWhLSS1ZQTZ3dmpzMHVmX0VhVlRn0gG3AUFVX3lxTE5ORWsxamVLZlZDTVZIdzVOV0puNlJYQXZSWmU5TG1rdlhCNFpZYTB6VmdxbVlZOFd3V2NoY1prM2IzZ3d6Ym1UMllzS3Y3eFd2alkwdlRBX3JTTjY5ZzZQWkItcXZXVWVOS1lxOEdyVk9WZmc5QkpUWVB0bWlvc2hfUENBUm14VV9GZ2tuMkQydzVpR3VsV0xpWThwYlBrd3kxWTVIcTk2NENyZkQwZTJCMUF1Y2toOA?oc=5",
+   "source": "CNBC TV18",
+   "section": "leadership",
+   "published": "2026-12-15",
+   "line": "The ousted prime minister says she plans to go back."
+  },
+  {
+   "title": "Former Tesla executive could succeed Mary Barra at GM",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdVT3k5YUNaMmhuVE1TVDMwOE5XcHc0M2tkcmUxdzJ1eFdoT0VoS3lPc3ZJQ2lqN1kyMm5FOGpxYVJfZnZHVnVKNEZGWWJOZWdMb3pqcWNBTkZQSElqQlZQbnkxeS11c3ZoQUVWYXc0a0FjZjdpQ2s5WDV2N1NydzNieXo2dUdSeHNObzhpaFpJVGZDRXhr?oc=5",
+   "source": "The New York Times",
+   "section": "leadership",
+   "published": "2026-12-15",
+   "line": "A report on possible succession, not a decision."
+  },
+  {
+   "title": "India's trade deficit jumps to $33.5 billion in November",
+   "url": "https://www.thehindu.com/business/Economy/india-trade-deficit-jumps-in-november-2026-on-higher-oil-gold-and-metal-imports/article71813757.ece",
+   "source": "The Hindu Business",
+   "section": "economy_markets",
+   "published": "2026-12-14",
+   "line": "Oil, gold and metal imports drove it."
+  },
+  {
+   "title": "New York Fed chief points to more rate rises",
+   "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "source": "CNBC World Markets",
+   "section": "economy_markets",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "Fitch sees India's growth slowing to 7% in 2027",
+   "url": "https://www.livemint.com/economy/indias-gdp-growth-to-slow-to-7-in-2027-flags-risks-from-ai-automation-higher-costs-fitch-hereswhat-report-sa-11797241689502.html",
+   "source": "Mint Economy",
+   "section": "economy_markets",
+   "published": "2026-12-14"
+  },
+  {
+   "title": "Tribal protesters besiege Chhattisgarh Assembly over reservation and land",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUFPZVR3bkdSb2l5TjJkR1lUMzIzWm15Y2FOUkZCcDhtUGFNVUtLNkJSUVlQblp6MDZHdHhJcDhpNTVXUm9yUDROZ3VzczJsbWFWM1NUVFI4dGJCZjZubmZmTVctckRhb3hzQU5NY3BKaEI4c3hnS0d3S1JuSkxXbDRaRGFZUVYzYXQyN2djSzZEdGk5eTNGdXZGbUlzM1JqX1ZmWE1VcjlzZFpfX1N4MEVobnZnWF9GOHRaMzZIS2J5bk9oSnNKNHlpR2N1VnfSAdYBQVVfeXFMTVR1SEU0U1FiMzJaM0pscTRSZEEzRjR1M3NTcVpqd2djUGdHSDZIbVd2NjBreFdOSExETkVMNlZMRU1iWlB6QVVkU3VRVGlBWDB3SEthanA4OE9ocGJ2QVJwaC1qSFhyRjJRclRwOHNGa2ZEanRhdWh6M1JwRmZCbXpYMDlMck5JRmNMdjRvXzB4aGNxTnZCUGYxSXV6RzZpNElMX3JBRm8zOS16TmRpd0paZTA0Ty0xYWFUc2U5amlPdnJBbGhWRXdKbkxRaW1kOGE1QlpjZw?oc=5",
+   "source": "The Hindu",
+   "section": "india",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "The cost of loving across caste in western Maharashtra",
+   "url": "https://www.thehindu.com/news/national/maharashtra/shadows-over-shahus-landthe-cost-of-loving-and-living-across-caste/article71719459.ece",
+   "source": "The Hindu National",
+   "section": "society",
+   "published": "2026-12-15",
+   "line": "A long read on inter-caste couples."
+  },
+  {
+   "title": "South Africa's top court strikes down rape law on consent",
+   "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "section": "society",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "Ghana's anti-LGBT bill goes to the president",
+   "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "section": "society",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "A new kind of cyberattack targets AI coding agents",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGVOekpaaVBWY3lSSElJa0JPS1RMRFVmR3VlSEE3dDdVNVB6cmlSeWxYWFliS1N0cERUd241R2hmRW9TaUo2SkFEenVZSXRlRld3Um03SjEyNDhZZk5GekdGTlMwQ3FNd1FFWm4tSGZnbVpFaDNEYm5naGFhUFUwQjc0QTB1SzZoc1FwRnVVWjk?oc=5",
+   "source": "TechCrunch",
+   "section": "technology",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "Police action cripples Akira ransomware infrastructure",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYVZNdHNfYkhyY2FIRHFfTmVrRUFBbUFnS1VUeDBWUmM0ZzcwSDRzNFItNk1xWXJQUlF6NUdZcUViVzEtZVpRcTVJTFBXVU9XekRUek5Sd2VCc1N5QkVYNnNOSHRhUUd2T0haMXcyLUpNU09mR0tEejJVcE1tSUNmRGl5NHlhdDh4bW01a0FKWWlPZzhqRU9FMXBaZTUxYnE1SEpySkdDUkhWaFhJeGdZOE5qYw?oc=5",
+   "source": "CSO Online",
+   "section": "technology",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "ISRO tests a new main parachute for Gaganyaan",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSmM0Q3N4d2xCMnRZZ0dBZERnRF96cjVwV3JqdzZnOXBIZGQ1QmhVN1dxTC1BTzl4TFlZVTUtVDVFRzhfYm9UdE4taWViMll6MWt6NXdQVTI2UjVRdnkyV2FBaGw4OVBjWkhCb0hRZDhyV3c3cUZWR24zSnljeWMyeEZOMTFDbUNhcEFwYW5rT25xYl9vckVMSHI0U2hiYUJGZ1RmbDFOdHA3UXZuUHM2dUNzcw?oc=5",
+   "source": "Business Upturn",
+   "section": "science_space",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "NASA's Roman telescope reaches its orbit",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjAwUHBKdDhCNEpKRDNBNGQ4WUEyZF9fZHZTX0tnWnc3Vm5GTHV2YW5aNGxkc1A4VVFFaTdyaGJrekhjblFpZEVOM1VDSUFkRE51NDBIazJONlp6M1dYYUdYbHBORXQ0dTF3NWVReEdlRWY1aW51NTc0OHNjRDNHRWhqN2w1cUNPVG1vYmpRWWlsZFVBdTR4RWJaY3M2cnpmbEE5ZnNLX1lXRUJCR1I4cWF3LW1tdzZZRW9fY2Nld1NvVkY0OUgyNTdCX2tHcTFXc1pxRjhLRDg?oc=5",
+   "source": "Space",
+   "section": "science_space",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "Study splits Velociraptor fossils into four species",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaElkdTE3b2ZaVDVJNHVHWmd2bmdPam5yM1Nsa1BGY2dmdFNKcEVIZW9HMHRUT0ZneUI1Y19CaWE0SXJXdEpfZ0VrNFlzajlBUkw1YWYyQzQxVnA3NmlRNWVyMGpRT0hHWi1GTTFyczYzWGdLVTRWdGlZZHVhSGJVQ3ZfT2ZVS1EzWF91eDZaSXdiTmlvNDQ4WnZSQzN6ZF82ZHpCV0NubW44OTlxcjh6b3NXeEZaY2VfcXdmT19GS09RaVdESllYdlB4MkdJU2lDSWVNeUtDOTR3RFVCVlN4aDZ1cjBtejN0aG5rZVhTSQ?oc=5",
+   "source": "Futura, le média qui explore le monde",
+   "section": "science_space",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "The biggest human evolution finds of 2026",
+   "url": "https://theconversation.com/dentistry-violence-proteins-and-species-interbreeding-here-are-2026s-biggest-discoveries-in-human-evolution-295613",
+   "source": "The Conversation (US)",
+   "section": "explainers",
+   "published": "2026-12-15"
+  },
+  {
+   "title": "How gerrymandered maps blunted the US midterm blue wave",
+   "url": "https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235",
+   "source": "The Conversation (US)",
+   "section": "explainers",
+   "published": "2026-12-15"
+  }
+ ]
+}

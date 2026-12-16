@@ -1,0 +1,312 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-16",
+  "items": [
+    {
+      "id": "disc-2026-12-16-tracing-thoughts",
+      "title": "Tracing the thoughts of a large language model",
+      "type": "article",
+      "category": "interpretability",
+      "topic": "circuit tracing",
+      "description": "Anthropic follows internal steps in a model as it plans rhymes, adds numbers and explains itself.",
+      "why_recommended": "Concrete cases where a model's explanation differs from what it did inside.",
+      "what_i_might_get_from_it": "Why a model's stated reasoning is not proof of how it reached an answer.",
+      "tier": "established",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+      "url_verified": true,
+      "creator": "Anthropic",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-16-boltzmann-brain",
+      "title": "The Useful Absurdity of the Boltzmann Brain",
+      "type": "podcast",
+      "category": "physics and philosophy",
+      "topic": "Boltzmann brains",
+      "description": "Quanta asks why some cosmological models make a lone floating brain more likely than you, and what that tells physicists.",
+      "why_recommended": "New yesterday, and a strange idea that does real work in judging theories.",
+      "what_i_might_get_from_it": "How a silly-sounding conclusion can be used to reject a theory of the universe.",
+      "tier": "growth",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "url": "https://play.prx.org/listen?ge=prx_11709_c696e214-ff07-4342-8d88-08f2c936febc&uf=https%3A%2F%2Fquantapodcast.quantamagazine.org%2F",
+      "url_verified": true,
+      "creator": "The Quanta Podcast",
+      "audio_url": "https://tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/dts.podtrac.com/redirect.mp3/dovetail.prxu.org/11709/c696e214-ff07-4342-8d88-08f2c936febc/Quanta_Ep81_FINAL.mp3",
+      "duration": "33 min",
+      "cross_domain": {
+        "fields": [
+          "physics",
+          "philosophy"
+        ],
+        "connection": "Cosmology meets the question of when you can trust your own observations."
+      },
+      "overview": true
+    },
+    {
+      "id": "yt-WH4E2UaiTiQ",
+      "title": "The Secret Pipe Saving Europe’s Most Fairytale Lake",
+      "type": "video",
+      "category": "environmental engineering",
+      "topic": "lake restoration",
+      "description": "Practical Engineering shows the buried pipe that helps keep Lake Bled in Slovenia clean.",
+      "why_recommended": "New yesterday and a calm, clear explainer about a famous view.",
+      "what_i_might_get_from_it": "Why deep water in a lake runs out of oxygen, and how a simple pipe uses gravity to help.",
+      "tier": "exploration",
+      "action": "watch",
+      "time_required": "30m",
+      "dimensions": [
+        "knowledge",
+        "world",
+        "curiosity"
+      ],
+      "url": "https://www.youtube.com/watch?v=WH4E2UaiTiQ",
+      "url_verified": true,
+      "creator": "Practical Engineering",
+      "duration": "22 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-16-chocolate-light",
+      "title": "Measure the speed of light with chocolate",
+      "type": "project",
+      "category": "scientific experiments",
+      "topic": "waves",
+      "description": "Melt spots on a chocolate bar in a microwave and use their spacing to estimate the speed of light.",
+      "why_recommended": "A small kitchen experiment with a big constant at the end.",
+      "what_i_might_get_from_it": "How wavelength and frequency give a wave's speed, and why your estimate will be off a bit.",
+      "tier": "exploration",
+      "action": "try",
+      "time_required": "30m",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "url": "https://edu.rsc.org/feature/measuring-the-speed-of-light-with-chocolate/3007569.article",
+      "url_verified": true,
+      "creator": "RSC Education",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-16-bach-cello-suites",
+      "title": "Bach: Suites for Cello",
+      "type": "album",
+      "category": "classical music",
+      "topic": "solo cello",
+      "description": "Six suites for a single cello. Start with the Prelude of the first.",
+      "why_recommended": "Quiet music that rewards close listening.",
+      "what_i_might_get_from_it": "Hear how one instrument can suggest several voices at once.",
+      "tier": "growth",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://music.apple.com/us/album/283048792",
+      "url_verified": true,
+      "creator": "J.S. Bach",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-16-ap2-mandates",
+      "title": "Signed Mandates and Delegated Authority Inside AP2",
+      "type": "podcast",
+      "category": "AI agents",
+      "topic": "agent protocols",
+      "description": "A Google Cloud product manager explains how agent standards let a person delegate limited authority to software.",
+      "why_recommended": "Short, and about a real problem: what an agent may do on your behalf.",
+      "what_i_might_get_from_it": "How signed mandates can bound and record what an agent is allowed to spend or do.",
+      "tier": "established",
+      "action": "listen",
+      "time_required": "15m",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "url": "https://podcasters.spotify.com/pod/show/mlops/episodes/Signed-Mandates-and-Delegated-Authority-Inside-AP2-e3u0ulv",
+      "url_verified": true,
+      "creator": "MLOps.community",
+      "audio_url": "https://anchor.fm/s/174cb1b8/podcast/play/131151999/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439374592-44100-2-c56e0fbae039a8.mp3",
+      "duration": "14 min"
+    },
+    {
+      "id": "disc-2026-12-16-ferry-tales",
+      "title": "Ferry Tales",
+      "type": "podcast",
+      "category": "design and places",
+      "topic": "ferries",
+      "description": "Two stories: a tiny Oakland ferry that solved a dangerous walking route, and another from the Caribbean.",
+      "why_recommended": "A light free-time listen about how small transport choices shape daily life.",
+      "what_i_might_get_from_it": "A feel for how a modest piece of public design can change who gets where.",
+      "tier": "exploration",
+      "action": "listen",
+      "time_required": "30m",
+      "dimensions": [
+        "curiosity",
+        "world"
+      ],
+      "url": "https://99percentinvisible.org/?p=48897",
+      "url_verified": true,
+      "creator": "99% Invisible",
+      "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/3a28e81d-d494-4888-a384-5f87b4963073/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=3a28e81d-d494-4888-a384-5f87b4963073&feed=BqbsxVfO",
+      "duration": "29 min"
+    },
+    {
+      "id": "yt--RXD4bTuFTo",
+      "title": "Ryan Greenblatt – What happens once AI can automate AI research?",
+      "type": "video",
+      "category": "AI safety",
+      "topic": "automated AI research",
+      "description": "Ryan Greenblatt of Redwood Research talks through what changes if AI can do AI research.",
+      "why_recommended": "A detailed safety researcher view on oversight when research itself is automated.",
+      "what_i_might_get_from_it": "The main ways automated research could go wrong, and what checks might still work.",
+      "tier": "established",
+      "action": "watch",
+      "time_required": "2h",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://www.youtube.com/watch?v=-RXD4bTuFTo",
+      "url_verified": true,
+      "creator": "Dwarkesh Patel",
+      "duration": "2h 12m"
+    },
+    {
+      "id": "disc-2026-12-16-lethal-trifecta",
+      "title": "The lethal trifecta for AI agents",
+      "type": "article",
+      "category": "AI agents and security",
+      "topic": "prompt injection",
+      "description": "Private data, untrusted content and a way to send data out: together they let an attacker steal through an agent.",
+      "why_recommended": "A simple test you can apply to any agent setup.",
+      "what_i_might_get_from_it": "A three-part check for spotting when an agent can be tricked into leaking data.",
+      "tier": "established",
+      "action": "read",
+      "time_required": "15m",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+      "url_verified": true,
+      "creator": "Simon Willison"
+    },
+    {
+      "id": "disc-2026-12-16-quantization-guide",
+      "title": "A Visual Guide to Quantization",
+      "type": "article",
+      "category": "efficient AI",
+      "topic": "quantization",
+      "description": "A picture-led walk from number formats to calibration and ways of shrinking model weights.",
+      "why_recommended": "Turns quantization into something you can see, past the usual slogans.",
+      "what_i_might_get_from_it": "How symmetric and asymmetric quantization differ, and what calibration decides.",
+      "tier": "established",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization",
+      "url_verified": true,
+      "creator": "Maarten Grootendorst"
+    },
+    {
+      "id": "disc-2026-12-16-bitter-lesson",
+      "title": "The Bitter Lesson",
+      "type": "article",
+      "category": "research taste",
+      "topic": "scaling and search",
+      "description": "Sutton argues that general methods using more computation have kept beating hand-built knowledge.",
+      "why_recommended": "Two pages that sharpen research taste, whether you agree or not.",
+      "what_i_might_get_from_it": "A question to ask of a method: will it keep improving as compute grows?",
+      "tier": "established",
+      "action": "read",
+      "time_required": "15m",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf",
+      "url_verified": true,
+      "creator": "Rich Sutton"
+    },
+    {
+      "id": "disc-2026-12-16-telling-is-listening",
+      "title": "Telling Is Listening: Ursula K. Le Guin on real conversation",
+      "type": "article",
+      "category": "conversation",
+      "topic": "listening",
+      "description": "A short essay on Le Guin's idea that talk is a two-way exchange, not information sent down a pipe.",
+      "why_recommended": "A writer's angle on listening, away from technique lists.",
+      "what_i_might_get_from_it": "A way to see a listener as shaping what you say while you say it.",
+      "tier": "growth",
+      "action": "read",
+      "time_required": "15m",
+      "dimensions": [
+        "people",
+        "culture"
+      ],
+      "url": "https://www.themarginalian.org/2015/10/22/telling-is-listening-ursula-k-le-guin-communication/",
+      "url_verified": true,
+      "creator": "The Marginalian",
+      "cross_domain": {
+        "fields": [
+          "literature",
+          "communication theory"
+        ],
+        "connection": "A novelist questions the sender and receiver model of communication."
+      }
+    },
+    {
+      "id": "disc-2026-12-16-secret-of-kells",
+      "title": "The Secret of Kells",
+      "type": "film",
+      "category": "animation",
+      "topic": "medieval Ireland",
+      "description": "An animated story of a boy in a walled abbey and the making of an illuminated book.",
+      "why_recommended": "A warm evening film whose pictures borrow from medieval manuscripts.",
+      "what_i_might_get_from_it": "See how manuscript patterns and flat perspective can become a way of animating.",
+      "tier": "exploration",
+      "action": "watch",
+      "time_required": "2h",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://tv.apple.com/movie/umc.cmc.3sxzk26ezpba303e9k2tvbzp",
+      "url_verified": true,
+      "creator": "Cartoon Saloon"
+    },
+    {
+      "id": "disc-2026-12-16-persian-qanat",
+      "title": "The Persian Qanat",
+      "type": "place",
+      "category": "places and history",
+      "topic": "water engineering",
+      "description": "Gently sloping underground channels that have carried water across dry parts of Iran for centuries.",
+      "why_recommended": "Pairs with today's lake video: moving water by gravity alone.",
+      "what_i_might_get_from_it": "How communities moved and shared water in deserts without pumps.",
+      "tier": "exploration",
+      "action": "explore",
+      "time_required": "15m",
+      "dimensions": [
+        "world",
+        "knowledge"
+      ],
+      "url": "https://whc.unesco.org/en/list/1506",
+      "url_verified": true,
+      "creator": "UNESCO"
+    }
+  ],
+  "generated_at": "2026-12-16T02:54:20Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos from fetched candidates. Reads, film, music, project and place found by search."
+}

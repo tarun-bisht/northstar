@@ -1,0 +1,112 @@
+{
+  "schema": "language",
+  "date": "2026-12-16",
+  "items": [
+    {
+      "id": "lang-2026-12-16",
+      "language": "japanese",
+      "title": "What do you do?",
+      "theme": "small talk about work: asking what someone does, saying your job simply, and replying that sounds interesting",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "お仕事は何ですか",
+          "romanization": "oshigoto wa nan desu ka",
+          "meaning": "what is your work? / what do you do?",
+          "note": "仕事 (shigoto) is work. The お (o) in front makes it polite when you ask about someone else."
+        },
+        {
+          "text": "会社員です",
+          "romanization": "kaishain desu",
+          "meaning": "I'm an office worker",
+          "note": "A common, simple answer. Swap in another job word with the same です (desu) at the end."
+        },
+        {
+          "text": "エンジニアです",
+          "romanization": "enjinia desu",
+          "meaning": "I'm an engineer",
+          "note": "Many job words come from English and are written in katakana. Say them with Japanese sounds."
+        },
+        {
+          "text": "どんなお仕事ですか",
+          "romanization": "donna oshigoto desu ka",
+          "meaning": "what kind of work is it?",
+          "note": "どんな (donna) means what kind of. A gentle follow-up question."
+        },
+        {
+          "text": "面白そうですね",
+          "romanization": "omoshirosō desu ne",
+          "meaning": "that sounds interesting",
+          "note": "～そう (-sō) means it seems. The ね (ne) is the same agreeing ne from the weather pack."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "お仕事は何ですか。",
+          "romanization": "Oshigoto wa nan desu ka.",
+          "meaning": "What do you do?",
+          "note": "New friend"
+        },
+        {
+          "text": "エンジニアです。",
+          "romanization": "Enjinia desu.",
+          "meaning": "I'm an engineer.",
+          "note": "You"
+        },
+        {
+          "text": "へえ、どんなお仕事ですか。",
+          "romanization": "Hē, donna oshigoto desu ka.",
+          "meaning": "Oh, what kind of work is it?",
+          "note": "New friend. へえ (hē) shows interest."
+        },
+        {
+          "text": "コンピューターの仕事です。",
+          "romanization": "Konpyūtā no shigoto desu.",
+          "meaning": "It's work with computers.",
+          "note": "You. X の仕事 (X no shigoto) means work in X. Keep it short and simple."
+        },
+        {
+          "text": "面白そうですね。",
+          "romanization": "Omoshirosō desu ne.",
+          "meaning": "That sounds interesting.",
+          "note": "New friend"
+        },
+        {
+          "text": "ありがとうございます。お仕事は？",
+          "romanization": "Arigatō gozaimasu. Oshigoto wa?",
+          "meaning": "Thank you. And your work?",
+          "note": "You. Ending with just wa? turns the question back to them."
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you politely ask someone what they do for work?",
+          "answer": "お仕事は何ですか。(Oshigoto wa nan desu ka.)"
+        },
+        {
+          "question": "Someone tells you their job. Say that sounds interesting.",
+          "answer": "面白そうですね。(Omoshirosō desu ne.)",
+          "hint": "omoshiroi plus -sō, then desu ne."
+        },
+        {
+          "question": "Respond to お仕事は何ですか (oshigoto wa nan desu ka) by saying you are an office worker.",
+          "answer": "会社員です。(Kaishain desu.)"
+        },
+        {
+          "question": "After answering, how do you turn the question back to them in two words?",
+          "answer": "お仕事は？(Oshigoto wa?)",
+          "hint": "Topic plus wa, with a rising voice."
+        }
+      ],
+      "say_aloud": "Ask yourself お仕事は何ですか (oshigoto wa nan desu ka). Answer with your job in one word plus です (desu). Then ask back お仕事は？(oshigoto wa?).",
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-16T02:53:44Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Twenty-first pack. A Wednesday theme: small talk about work. It introduces the polite o in oshigoto, donna and -sō desu ne, and reuses ne and the wa? question from earlier packs. No listening link this time because none was searched and verified in this run."
+}

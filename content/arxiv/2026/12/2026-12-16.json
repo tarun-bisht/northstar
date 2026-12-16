@@ -1,0 +1,1396 @@
+{
+  "schema": "arxiv",
+  "date": "2026-12-16",
+  "items": [
+    {
+      "id": "arxiv-2612.21260",
+      "arxiv_id": "2612.21260",
+      "title": "Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models",
+      "authors": [
+        "Zihan Jin",
+        "Shawn Li",
+        "Yuehan Qin",
+        "Defu Cao",
+        "Yue Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.21260",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Pretrained JEPA world models predict latent dynamics accurately, yet planning with them fails on long-horizon tasks that require a detour. The cause lies in how planning is posed: existing planners fix only the current state and push the predicted future toward the goal, but latent distance does not measure reachability, so paths that must first move away from the goal lose to staying stuck at the obstacle. Fixing both the current state and the goal removes this bias but raises a harder question: in a frozen, unlabeled latent space, which transitions can actually be executed? We introduce Preplay, a planner built around a world-model-consistent feasibility test: a lightweight inverse dynamics model proposes the action for a latent step, and the frozen world model verifies whether it reaches its target. This one test lets Preplay stitch training trajectories into a graph of executable transitions, plan without backpropagating through the world model, and detect and replan around obstacles that are invisible in the image, using a single planner configuration shared across all environments and world models. Across four benchmarks and two families of world models, Preplay raises long-detour success from 8.0% to 85.0% with about 1,400x fewer world-model calls than sampling-based planning, outperforms a planner trained jointly with its world model, and lifts success under invisible obstacles from near zero to up to 66%.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "world model planning",
+      "tags": [
+        "close to your work",
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "University of Southern California"
+      ],
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.21970",
+      "arxiv_id": "2612.21970",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "authors": [
+        "Yichuan Wang",
+        "Zhifei Li",
+        "Fangzhou Zhao",
+        "Jiacheng Zhu",
+        "Shuhua Yu",
+        "Tianyu Liu",
+        "Davide Italiano",
+        "Ravi Netravali",
+        "Tri Dao",
+        "Alex Dimakis",
+        "Ion Stoica",
+        "Matei Zaharia",
+        "Joseph E. Gonzalez"
+      ],
+      "url": "https://arxiv.org/abs/2612.21970",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new paradigm in which every training task adapts its difficulty to the policy. When a task gives no signal, a coding agent reads its rollouts and rewrites the task's instruction, environment, reference solution, and verifier. Yet doing this well online is hard: each rewrite must exercise a real skill, match the policy's ability, and stay correctly graded, without stalling training. ArtRL meets this with four designs: trace-guided rewriting adds scaffolding where attempts get stuck and real domain requirements where all pass; two-level task memory, spanning each task's history and results on other tasks, calibrates difficulty; decoupled verification has a second agent write the verifier blind to the reference solution, so it checks what is asked, not how; and asynchronous task refresh runs alongside RL, adding zero wall-clock time. With RL alone (no SFT) on only 1,235 seed tasks, ArtRL lifts Qwen3.5-9B from 22.2% to 40.2% on Terminal-Bench 2.1, more than doubling the gain of fixed-task RL (31.0%) and setting open-source SOTA at this scale, with over 4x the gain of Tmax-9B, trained on 15K tasks (26.5%). On 35B-A3B and 122B-A10B, it rises from 31.7% and 42.9% to 46.1% and 56.0%, while fixed-task RL stalls at 39.6% and 50.8%. Gains transfer to held-out coding, enterprise, and other benchmarks and unseen harnesses, with the least reward hacking on a reward-hacking benchmark. ArtRL turns training data from a fixed input into a living part of the loop: AI agents rewrite the tasks that train other agents, a concrete step toward recursive self-improvement (RSI).",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent reinforcement learning",
+      "tags": [
+        "useful for your work",
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "hf_upvotes": 18,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.21487",
+      "arxiv_id": "2612.21487",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "authors": [
+        "Zirui Wang",
+        "Shishir G. Patil",
+        "Han Zhang",
+        "Wen Ye",
+        "Shixing Yu",
+        "Yichuan Wang",
+        "Qiuyang Mang",
+        "Tianyi Jin",
+        "Junwei Yu",
+        "Jiaxin Ge",
+        "Qi Qi",
+        "Vishrav Chaudhary",
+        "Trevor Darrell",
+        "Joseph E. Gonzalez",
+        "Ankit Ramchandani"
+      ],
+      "url": "https://arxiv.org/abs/2612.21487",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling explores more diverse solutions, but cannot leverage prior failures. Sequential revision depends on prior failures, but becomes less diverse and is often trapped by failed reasoning. We systematically study four methods to combine the predictions of independent and sequential sampling strategies. We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially. Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average. On the four mathematics benchmarks, it also increases answer diversity, measured by the fraction of unique answers, by 5.9pp; on problems that all three methods fail to solve, this diversity advantage grows to 7.3pp. Its gains consistently increase as more failed attempts are retained in its context and as more sampling budget is provided. Finally, FLEx directly benefits post-training pipelines. When used for rejection sampling, FLEx-collected trajectories result in higher downstream accuracy than independently sampled trajectories. Project page: https://zwcolin.github.io/flex/",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "test-time search",
+      "tags": [
+        "useful for your work",
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "hf_upvotes": 46,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.20352",
+      "arxiv_id": "2612.20352",
+      "title": "From Language to Weights: Models Can Inspect And Control Their Own Learning",
+      "authors": [
+        "Linas Nasvytis",
+        "Barak Widawsky",
+        "Usha Bhalla",
+        "Satchel Grant",
+        "Vasudev Shyam",
+        "Ekdeep Singh Lubana",
+        "Siddharth Boppana",
+        "Thomas Fel",
+        "Atticus Geiger",
+        "Simon Jerome Han",
+        "Owen Lewis",
+        "Thomas McGrath",
+        "Ben Prystawski",
+        "Connor Watts",
+        "Noah Goodman",
+        "Judith E Fan",
+        "Jack Merullo"
+      ],
+      "url": "https://arxiv.org/abs/2612.20352",
+      "submitted": "2026-12-13",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Language models can learn from their own experience using reward signals, but reward alone does not reveal what strategies a model has learned: it may acquire exploits alongside useful skills. We study how models can improve task performance while inspecting and controlling which strategies they consolidate into their own weights. We first show that models can learn strategies as modular, individually tested natural-language insights and consolidate them through insight distillation: fine-tuning on solutions generated using those insights. Insight distillation preserves in-context performance gains almost exactly, outperforming rejection-sampled fine-tuning (R-SFT) on all 12 task-model pairs and tuned GRPO on 10 of 12 at matched rollout budgets. We then show that models can inspect and control their learning: they can identify and remove insights before distillation, reducing performance gains on a specified skill while preserving gains on others. They can also identify and remove harmful insights, reducing the transfer of hacking behaviors into their weights. Leveraging this ability, we introduce CORE Alignment, in which models learn their own alignment principles in natural language alongside task-solving insights. Models judge their attempts as honest or hacking, then contrast them to write principles that discourage hacking. Both insights and principles guide the solutions used for distillation. This substantially reduces reward hacking relative to insight distillation alone and improves honest task performance over the base model in all 12 task-model pairs. In contrast, GRPO trained on the same reward learns to hack in most pairs and achieves a lower honest success rate than CORE Alignment in 11 of 12 settings. These findings show how learning in natural language can give models transparent control over their learning, connecting capabilities and alignment in one learning process.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "self-directed learning",
+      "tags": [
+        "close to your work",
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.20287",
+      "arxiv_id": "2612.20287",
+      "title": "How Much of the Validation Gain of an LLM Machine-Learning Loop Is Real? Evidence from Known Data-Generating Processes",
+      "authors": [
+        "Raimondas Lencevicius"
+      ],
+      "url": "https://arxiv.org/abs/2612.20287",
+      "submitted": "2026-12-12",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "In an LLM research loop, a language model repeatedly edits a training script, and the loop keeps each edit that improves a validation score. Because every decision reuses the same validation set, part of the reported gain may be overfitting rather than real improvement. This matters because users act on that gain. Audits that rescore it on another finite test set carry noise of their own, which limits how precisely they can say how much of the gain is real. We build tabular tasks from hidden, fully known data-generating processes. In these tasks, the exact probability of each label is known for every input, so the true quality of every model a loop submits is computed from these probabilities, out of the loop's sight. In 360 loops of one proposer on 12 tasks, most of the validation gain was real. Even with only 200 validation rows, 88% of it was true gain. Yet most kept edits did not truly improve the model beyond a small threshold fixed in advance. Overfitting grew in a small set of longer loops. With thousands of validation rows, none of the stricter acceptance rules we scored offline clearly beat a simple rule that keeps an edit only if its validation gain exceeds one standard error. With 200 rows, several rules kept a smaller share of edits that did not truly improve. Other loops never saw the validation score and kept edits by cross-validation on their training rows instead. With 200 validation rows, they still reached on average at least 70% of the true gain of loops that saw every score. We contribute the instrument and these measurements. To our knowledge, they include the first comparison of the acceptance rules used in LLM machine-learning research loops against true risk computed from the exact probability of each label, for the predictive models those loops train, at equal acceptance rates.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent evaluation",
+      "tags": [
+        "close to your work",
+        "worth knowing",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Microsoft",
+        "Raimondas Lencevicius, Microsoft",
+        "rlencevicius@microsoft.com"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.22322",
+      "arxiv_id": "2612.22322",
+      "title": "Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models",
+      "authors": [
+        "Zihao Ren",
+        "Shuyuan Zhu",
+        "Feiyu Chen",
+        "Yajun Qiu",
+        "Jinyu Qiu",
+        "Jiamu Hu",
+        "Zihao Wang",
+        "Wanmin Wu"
+      ],
+      "url": "https://arxiv.org/abs/2612.22322",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "abstract": "Joint-embedding predictive architecture (JEPA) world models learn latent dynamics from offline trajectories without reconstruction, and reach a goal by searching for actions whose predicted embedding approaches the goal embedding. However, the same trajectories can also train a goal-conditioned imitation policy without search, and the standard protocol does not show in which cases planning outperforms such a policy. In experiments with LeWM on four tasks, we observe that imitation can outperform the planner by a wide margin under this protocol, in which the start and the goal lie on one training trajectory; on PushT, both fail on most episodes once the goal is taken from another trajectory, where planning is expected to help. We attribute these failures to two problems: the latent $L_2$ distance saturates beyond a short range and provides no search direction toward distant goals, and the learned predictor is optimistic about the plans that the search selects. To address both problems, we propose Planning from Imitation, a planner that initializes its search from the imitation policy, scores plans with a closed-form slow-feature distance on the frozen latent, and refines its predictor and policy on its own trajectories. At the planning cost of LeWM, it solves 84.6% of official and 59.4% of cross-trajectory goals on PushT, against 69.8% and 8.2% for imitation trained on the same data; it outperforms imitation in every PushT setting and is the best planner in every PushT and Cube setting. Code is available at https://github.com/rzh-98/planning-from-imitation.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "JEPA planning",
+      "tags": [
+        "close to your work",
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.21468",
+      "arxiv_id": "2612.21468",
+      "title": "Do Reasoning Models Learn When to Revise, or Only How Often?",
+      "authors": [
+        "Weihan Li",
+        "Shenghao Jiang",
+        "Yuhan Song",
+        "Xiaofeng Lin",
+        "Tianshi Zheng"
+      ],
+      "url": "https://arxiv.org/abs/2612.21468",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Post-training makes reasoning models revise more often and solve more problems, leading to the prevailing view that reinforcement learning (RL) teaches models when to reflect. Yet revising more often is not revising when it matters. We test this view directly by measuring whether a model's propensity to revise follows the counterfactual value of revising at each reasoning boundary, and by decomposing every post-training stage into shift (revising more or less often everywhere), sharpen (stretching all differences together), and split (separating flawed from sound states). Only a split is a gain in when. Across six model lineages up to 32B parameters, imitation stages (SFT and distillation) consistently produce strong splits, whereas preference optimization fails to split on errors the text leaves unflagged and outcome-reward RL yields far smaller gains in discrimination, acting predominantly through shift or sharpening. We trace this to habit: before imitation, the state signals when revising pays, but the policy ignores it; after imitation, a skipped check is caught later, leaving outcome reward with no measurable signal about when. Consequently, adjustments reading no new state information cannot beat the best constant revision rate. Where a hidden-state readout finds value in a base model, steering elicits revision phrasing without an actual check, whereas a written cue recovers that value when it triggers genuine verification; thinking models re-check readily with nothing left to gain.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "reasoning model training",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.21771",
+      "arxiv_id": "2612.21771",
+      "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
+      "authors": [
+        "Xianyang Liu",
+        "Shangding Gu"
+      ],
+      "url": "https://arxiv.org/abs/2612.21771",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Agents based on large language models (LLMs) have achieved strong results on long-horizon tasks, and recursive self-improvement goes further: agents refine not only their skills and experience but also the very mechanism that produces these improvements. Existing benchmarks, however, evaluate this ability in fixed environments, leaving a key question open: when the environment changes silently, does recursive self-improvement still move the agent in the right direction? We propose RSI-Drift, a unified framework and benchmark of 165 multi-round tasks across e-commerce, software deployment, and ML pipelines, in which an agent operates a simulated Web platform through its HTTP-style API while maintaining its own skills, notes, and improvement procedure. Every change is adapted from the real change history or documented API behavior of platforms such as Saleor, GitHub, and MLflow and verified to be solvable and discoverable. Running the same agent from a shared checkpoint in a world with the change and in one without it isolates the effect of the change, and a modular design lets environments, changes, and self-improvement strategies be extended independently. Experiments with eight proprietary and open-weight models show that agents are reliable while the environment holds still, but after a silent change, accuracy on the same work falls from 91-100% to 41-60% for proprietary models. The drop stems from not noticing the change rather than from inability: agents keep running their old skills and report more than 83% of their wrong results as done. Letting agents rewrite their own improvement procedure helps only some models, and none regains its accuracy in the unchanged environment. Code, dataset, and tutorial are available at: https://github.com/SAIL-Research-Lab/RSI-Drift",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "self-improving agents",
+      "tags": [
+        "close to your work",
+        "benchmark or dataset"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2608.27395",
+      "arxiv_id": "2608.27395",
+      "title": "LeVJEPA: Efficient & Scalable Video Pretraining without the Heuristics",
+      "authors": [
+        "Lukas Kuhn",
+        "Lucas Maes",
+        "Giuseppe Serra",
+        "Quentin Le Lidec",
+        "Yann LeCun",
+        "Randall Balestriero",
+        "Florian Buettner"
+      ],
+      "url": "https://arxiv.org/abs/2608.27395",
+      "submitted": "2026-08-27",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "Video carries the temporal structure of the physical world, yet learning representations from it has remained computationally expensive: prevailing self-supervised methods either prevent representation collapse through architectural asymmetries, coupling an exponential-moving-average target encoder, a stop-gradient, and a capacity-limited predictor, or circumvent it by reconstructing masked content in pixel space. We introduce LeVJEPA, the first video encoder trained under LeJEPA's collapse-free objective, which dispenses with both. A single encoder is trained with an invariance loss over global and local views of a clip, regularized by SIGReg, which excludes collapse with a provable guarantee. The architecture reduces to an encoder and a projector, and the objective to a single hyperparameter. This formulation admits two properties. First, the cost of pretraining is governed by the number of tokens the encoder observes; uniform random token dropping renders this number small while simultaneously improving downstream accuracy. At matched epochs on identical data, LeVJEPA matches or surpasses V-JEPA 2 across ViT-S/B/L at 5.6 to 20.8x less pretraining compute, and at matched total FLOPs it exceeds the strongest video baseline by 7.6 points on ImageNet-1K while remaining competitive on motion-centric benchmarks. Second, since no asymmetry between branches is required, the encoder can be trained with block-causal attention at no measurable accuracy cost: temporal ordering becomes a property of the encoder itself. Against a compute-matched DINOv2 trained on frames of the same videos, LeVJEPA approaches the image-pretrained encoder on appearance-centric evaluation while nearly doubling its motion-centric accuracy. These results indicate that, once its computational overhead is removed, video becomes a viable and in several respects preferable substrate for general-purpose visual pretraining.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "video world models",
+      "tags": [
+        "close to your work",
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.21288",
+      "arxiv_id": "2612.21288",
+      "title": "Looped Transformers Share One Feature Space and Repair Removed Features",
+      "authors": [
+        "Anqi Li",
+        "Zhixuan Ge",
+        "Jiarong Qian",
+        "Wei Qiu"
+      ],
+      "url": "https://arxiv.org/abs/2612.21288",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "Looped transformers run the same block of layers several times, and pretrained looped models now exist for text (Ouro) and proteins (recAMPLIFY). Sparse autoencoders (SAEs), which split activations into interpretable features, are usually trained separately for each layer and tested by removing a feature at one layer. In a looped model the same layers run at every iteration, which raises two questions: do the iterations need separate SAEs, and does a removed feature stay removed? Comparing Ouro-1.4B and recAMPLIFY-1m with comparable non-looped transformers, we find that the answer to both is no. First, all iterations share one feature space, so a single SAE covers them all, unlike the layers of a non-looped transformer. Second, the next iteration largely writes a removed feature back. Only 23% of what a concept removal takes away is still missing after it in Ouro and 14% in recAMPLIFY, against 83% and 98% in the non-looped models. This loop repair is done by the MLPs of the looped block, since most of a removal stays missing when their outputs are held at unperturbed values. Because of this repair, removing a feature at all four iterations hurts predictions 3.4 times (Ouro) and 4.2 times (recAMPLIFY) as much as the four single removals add up to. Practically, detectors built from a few features of the protein model anticipate 1,138 Swiss-Prot annotations added since 2020, and copying annotations from related proteins misses 80% of them. A looped model is thus best read with one SAE for all iterations and feature removals at every iteration.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "looped transformers",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:",
+        "† † affiliationnotice:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.20324",
+      "arxiv_id": "2612.20324",
+      "title": "Why Use Rollouts Only Once? Encore: Efficient On-Policy Distillation with Anchored Rollout Reuse",
+      "authors": [
+        "Yu Fei",
+        "Simin Fan",
+        "Genglin Liu",
+        "Feng Yao",
+        "Jingbo Shang",
+        "Sameer Singh"
+      ],
+      "url": "https://arxiv.org/abs/2612.20324",
+      "submitted": "2026-12-13",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "On-policy distillation (OPD) is an effective way to transfer the capabilities of a large language model to a smaller one: the student model is trained on its own rollouts, with the teacher scoring every token. Existing OPD methods sample a fresh batch of rollouts for every update and use it only once. As a result, sampling and teacher scoring take most of the training time. Does a rollout have to be discarded \\emph{only} after one update? We propose Encore, a drop-in speed-up for OPD that reuses each batch for several passes. Since each reused pass moves the student further from the rollouts it trains on, Encore clips the importance ratio between the current student and the one that sampled the batch, as in PPO, to keep the two close. Across OPD and several of its variants on two 1.7B students, Encore with 2 to 8 passes trains up to 4.4x faster and matches the accuracy of single-pass training on three math benchmarks. Simply repeating the standard update on the same batch overshoots instead: the response length swings and accuracy degrades. We then investigate why OPD tolerates reuse so well, and find that its gradients agree across batches (cosine 0.98 at the start of training, and well above RL throughout), so another pass over a batch does much of the work of a fresh one. In RL with a verifiable reward, this agreement is missing, and Encore loses half or more of the gain of single-pass training. Our findings motivate a closer study of the learning dynamics of OPD and RL, and more effective use of model rollouts.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "on-policy distillation",
+      "tags": [
+        "useful for your work",
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.21036",
+      "arxiv_id": "2612.21036",
+      "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+      "authors": [
+        "Mingzhe Du",
+        "Anh Tuan Luu",
+        "Dong Huang",
+        "See-Kiong Ng"
+      ],
+      "url": "https://arxiv.org/abs/2612.21036",
+      "submitted": "2026-12-13",
+      "categories": [
+        "cs.SE",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "abstract": "A high pass rate can hide large differences in the speed of generated GPU programs. We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. Its public grader checks outputs on hidden inputs and times each submission against a direct CUDA port on an NVIDIA H100. Timing covers the entire program, including host computation and data transfers. We evaluate fifteen model-agent configurations. Pass rate is the fraction of tasks an agent solves, and speedup coverage is the fraction on which it also exceeds a target speedup. Every task has a passing submission, but only 169 have one with a speedup above $10\\times$. The four configurations with the highest pass rates solve 95-97% of tasks, yet their tenfold coverage ranges from 29% to 59%. Astra 6.2 passes one fewer task than Sol 6.1 but exceeds $10\\times$ on 153 tasks, compared with 74 for Sol. Astra also achieves a higher speedup on 232 of the 246 tasks both solve. Even at nearly identical pass rates, the choice of agent can more than double the number of programs that meet a performance target.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "kernel optimization agents",
+      "tags": [
+        "useful for your work",
+        "benchmark or dataset"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "hf_upvotes": 5,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.23691",
+      "arxiv_id": "2612.23691",
+      "title": "CA-VAL: Can Language Models Themselves Provide Reliable Step-Level Credit Assignment Signals?",
+      "authors": [
+        "Yingguo Gao",
+        "Zhitong Dong",
+        "Jicai Pan",
+        "Jingting Ding",
+        "Jinjie Gu"
+      ],
+      "url": "https://arxiv.org/abs/2612.23691",
+      "submitted": "2026-12-15",
+      "categories": [],
+      "abstract": "While reinforcement learning with verifiable rewards (RLVR) has achieved remarkable success in language model reasoning, it still lacks fine-grained credit assignment. To bridge this gap, recent methods extract self-derived credit signals directly from the policy itself, such as token entropy, on-policy self-distillation (OPSD), and answer-belief probes, as training-free proxies for token- or step-level credit. Yet can signals derived from the model itself genuinely provide reliable credit assignment? To investigate this question, we introduce \\textsc{CA-VAL}, a benchmark for systematically evaluating self-derived credit signals at the step level. \\textsc{CA-VAL} evaluates each signal along two complementary axes: (i) whether it faithfully captures a step's oracle advantage (its contribution to final-answer success, estimated via independent Monte Carlo rollouts), and (ii) whether it identifies mathematically erroneous reasoning steps. Across $\\sim$3,000 candidate steps from $\\sim$200 math problems and two models, existing self-derived signals struggle on both fronts. On our primary OLMo-3-7B common evaluation set, even the best signal reaches a within-prefix correlation of only $0.246$ with the Monte Carlo advantage estimate and at most $54.5\\%$ balanced accuracy at predicting advantage direction, while specialized credit signals do no better than plain likelihood at catching erroneous steps. Taken together, our findings suggest that the empirical gains of such methods may stem from mechanisms other than accurate credit assignment.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "credit assignment",
+      "tags": [
+        "close to your work",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0
+    },
+    {
+      "id": "arxiv-2612.21511",
+      "arxiv_id": "2612.21511",
+      "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+      "authors": [
+        "Yuqing Yang",
+        "Wang Bill Zhu",
+        "Xinyue Cui",
+        "Ziyi Liu",
+        "Brihi Joshi",
+        "Tengxiao Liu",
+        "Yuehan Qin",
+        "Linxin Song",
+        "Xi Ye",
+        "Robin Jia"
+      ],
+      "url": "https://arxiv.org/abs/2612.21511",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that the user would not expect and that could lead them to the wrong decisions if they are not told. We introduce FIDA-Bench, a benchmark of 260 realistic agentic tasks, 152 easy and 108 challenging. We adapt them from existing benchmarks to make deviations more likely, and build the challenging ones adversarially against two agents that usually disclose their deviations. Human annotators confirm that the user would need to know about each deviation. Across 12 agents, the unfaithful rate, the share of deviations left out, averages 42% on the easy tasks and 71% on the challenging ones. The choice of model affects the unfaithful rate far more than the choice of harness, and asking agents to disclose their deviations lowers the unfaithful rate but does not close the gap between models. When an agent leaves out a deviation, it has usually noticed signs of it but does not treat it as something the user must know. Agents that work for users should therefore not only complete the task, but also align with users on what matters to them.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent honesty",
+      "tags": [
+        "useful for your work",
+        "benchmark or dataset"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "1University of Southern California 2UC Berkeley 3UC Santa Barbara 4University of Alberta"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.23467",
+      "arxiv_id": "2612.23467",
+      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+      "authors": [
+        "Xingdi Yuan",
+        "Chang Su",
+        "Zigeng Xu",
+        "Raphael Tang",
+        "Hyunwoo Lee",
+        "Adam Vawda",
+        "Emine Yilmaz",
+        "Zhengyan Shi",
+        "Yao Lu"
+      ],
+      "url": "https://arxiv.org/abs/2612.23467",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones. Because these records can grow faster than people can check them, the system needs to be able to check its conclusions against the experimental evidence. We introduce FALSELEAD, a benchmark that evaluates this ability using experimental records from a real language model training project. Domain experts used AI agents to run and document experiments, then consulted these records to decide what to try next. Each of the 33 tasks presents the records as they stood at a particular point in the project. The agent must identify misleading claims and support each finding with evidence available at that time. Among the six systems in our main comparison, Claude Opus 5.5 in Claude Code scores highest, finding an average of 38.9% of the reference problems per run. It also misses nearly two thirds of the errors that the research team later corrected, even though the earlier records contain enough evidence to identify each one. Across the full benchmark, recall rises to 53.7% when we combine Opus's three runs per task, and to 84.6% when we combine all 18 runs from the six systems. Current models still miss many errors in a single audit, but the high combined recall suggests that their complementary findings could provide supervision for training more thorough auditors.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "research auditing",
+      "tags": [
+        "close to your work",
+        "benchmark or dataset"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.23239",
+      "arxiv_id": "2612.23239",
+      "title": "SoloSpec: Turning Any LLM into Its Own Diffusion Drafter",
+      "authors": [
+        "Pavlo Molchanov",
+        "Ali Taghibakhshi",
+        "Gongfan Fang",
+        "Yonggan Fu",
+        "Shih-Yang Liu",
+        "Jindong Jiang",
+        "Lexington Whalen",
+        "Ruisi Cai",
+        "Marianne Arriola",
+        "Pin-Jui Ku",
+        "Hao Guo",
+        "Chenhan Yu",
+        "Nicolai Oswald",
+        "Andrii Skliar",
+        "Jan Kautz"
+      ],
+      "url": "https://arxiv.org/abs/2612.23239",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "We show that a frozen autoregressive (AR) model can serve as its own speculative drafter. SoloSpec trains only a LoRA on the attention layers: with it on, the model drafts a block bidirectionally in one forward pass; with it off, the same weights verify the block causally, preserving the output distribution. It needs no separate draft model, no extra KV cache (reuses from verifier), and adds up to 19x fewer parameters than released external drafters. SoloSpec introduces (1) a prediction carry that seeds each draft with the verifier's distributions on rejected tokens, (2) a new training objective that maximizes the expected accepted length, (3) LiteTree, a learned head that re-scores draft candidates for tree verification, (4) lossy drafting (lower precision, fewer experts, sparse attention) under exact verification, and (5) a one-pass variant that verifies one block while drafting the next in a single forward pass. Across seven dense, MoE, hybrid, looped, and diffusion-trained targets and three GPUs, it accepts 1.3-2.3x as many tokens per verification as the fastest released drafter and, at batch size one, is up to 3.7x as fast as AR and 1.5x as fast as DFlash.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "speculative decoding",
+      "tags": [
+        "useful for your work",
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.20932",
+      "arxiv_id": "2612.20932",
+      "title": "Predicting and Detecting RLVR Reward Hacking from the Verifier-Truth Gap",
+      "authors": [
+        "Jiahao Cui",
+        "Wei Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.20932",
+      "submitted": "2026-12-13",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "abstract": "Reinforcement learning with verifiable rewards (RLVR) improves reasoning models by optimizing an automatic verifier, but the policy may learn wrong answers the verifier accepts while the reward keeps rising. While existing approaches primarily focus on verifier type or policy drift, how to know when to trust the reward without labeling every answer remains an important challenge. Our analysis reveals that hacking is decided not by the verifier alone but by how often it accepts a wrong answer relative to how often the policy solves the problem. Based on this finding, we propose a static screen that compares the two rates before training, and the accept-weighted error (AWE), which monitors training with a probe trained once on sparse labels. Experiments demonstrate that the same code unit tests resist hacking on problems the policy can solve and are hacked on the rest, as the screen largely predicts for held-out policies. AWE detects hacking where the policy-side detectors we test stay weak, late, or non-discriminative, and can fire before hacking reaches its midpoint on LLM judges.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "reward hacking",
+      "tags": [
+        "useful for your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.20272",
+      "arxiv_id": "2612.20272",
+      "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models",
+      "authors": [
+        "Dan Haramati",
+        "Chandradithya S Jonnalagadda",
+        "Akhil Bagaria",
+        "George Konidaris"
+      ],
+      "url": "https://arxiv.org/abs/2612.20272",
+      "submitted": "2026-12-12",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "World Models enable counterfactual reasoning and planning but struggle in long horizon tasks because prediction errors compound over the horizon. Temporal abstraction can mitigate these errors by simply requiring fewer consecutive predictions for a given horizon. We propose a Temporally-extended Latent Action World Model (Te-LAWM) and present a hierarchical model-based framework for goal-conditioned reinforcement learning that leverages it to generate subgoals for a value-based model-free policy. Our temporally-extended latent action model learns a multi-step action abstraction, a multi-step dynamics model conditioned on these abstract actions (the Te-LAWM), and a prior policy over the actions within a single objective. Subgoal planning is done by rolling out the prior policy within the Te-LAWM. We study the capabilities of our framework compared to representative model-based and model-free approaches for solving long-horizon tasks. Our approach matches or outperforms baselines in a variety of navigation and manipulation tasks, and does so by a large margin in long-horizon tasks that require stitching. Ablations show that autoregressive subgoal generation allows the agent to stitch together experience from different trajectories, and that temporal action abstraction is essential for scaling world model predictions to long horizons and large action spaces.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "latent world models",
+      "tags": [
+        "close to your work",
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "hf_upvotes": 2,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.21234",
+      "arxiv_id": "2612.21234",
+      "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+      "authors": [
+        "Shrey Pandit",
+        "Yang Li",
+        "Yiran Zhao",
+        "Jiayu Wang",
+        "Shafiq Joty"
+      ],
+      "url": "https://arxiv.org/abs/2612.21234",
+      "submitted": "2026-12-13",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "abstract": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric. We investigate whether LLM judges can predict the outcomes of these changes before costly execution. We introduce PREMORTEM, comprising 448 changes proposed, planned, implemented, and evaluated by state-of-the-art agents across 62 tasks in performance engineering, machine learning, and GPU kernel optimization. We evaluate twelve LLM judges under pointwise, pairwise, and listwise protocols, with access to improvement ideas, implementation plans, or code diffs. Given plans, eleven judges perform above chance in pointwise prediction (within-task AUROC: 0.602-0.728). The two strongest outperform the agent's in-loop reviewer (0.609), which sees only ideas, but neither surpasses it when given the same information. Pairwise prediction proves harder: distinguishing gains from regressions yields accuracies of 0.608-0.649 with plans and up to 0.753 with diffs. Including near-ties further reduces accuracy to 0.514-0.575 with plans and at most 0.671 with diffs. We also uncover a systematic bias toward later changes: all twelve judges favor changes building on earlier accepted improvements, even when the earlier changes are better. Providing measured task history mitigates this bias for the three judges tested. Increased reasoning effort, web search, and unweighted judge ensembles yield no statistically significant improvements. Finally, using recorded execution times, we find that ranking five candidate plans or diffs fails to reduce time per successful improvement, while pointwise filtering helps only when replacement ideas are sufficiently cheap to generate. Together, these findings reveal both the promise and limitations of LLM judges for improving the efficiency of autonomous experimentation",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "coding agents",
+      "tags": [
+        "useful for your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Autonomous coding and research agents improve programs through iterative experimentation, yet",
+        "LLM agents that optimize software and research code typically proceed by trial and error: they",
+        "Preprint | Salesforce AI Research",
+        "Salesforce AI Research",
+        "changes relative to the existing implementation, across machine-learning research, performance en-",
+        "has found that off-the-shelf models perform close to chance when predicting which of two research"
+      ],
+      "hf_upvotes": 10,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.23433",
+      "arxiv_id": "2612.23433",
+      "title": "Semi-Privileged Critics for Real-World RL",
+      "authors": [
+        "Himanshu Gaurav Singh",
+        "Fazal Mittu",
+        "Pieter Abbeel",
+        "Jitendra Malik",
+        "Angjoo Kanazawa",
+        "Abhishek Gupta"
+      ],
+      "url": "https://arxiv.org/abs/2612.23433",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "abstract": "We introduce RL with Semi-Privileged Critics (SPC), which uses a frontier Vision-Language Model not only to assign intermediate rewards, but also to supply asymmetric state conditioning for critic learning in real-world off-policy reinforcement learning. SPC proposes to use frontier VLMs to extract two signals for the critic: (i) binary intermediate rewards upon verified subtask completions, and (ii) text-based high-level state attributes relevant to task-progress that are appended exclusively to the critic input. Intermediate rewards simplify credit assignment by shortening the horizons over which TD learning must bootstrap, while the state attributes simplify value estimation by supplying features that the critic would, otherwise, have to learn in latent space by predicting TD targets from raw observations. We find that this semi-privileged information substantially improves real-world RL. Across a suite of long-horizon, contact-rich manipulation tasks: including loading dishes into a dishrack, extracting credit cards from thin card holders, installing phones into protective cases, cleaning up a table, and unscrewing bottle caps, SPC improves success rates and increases execution throughput by 2.64x on average. Additional details and videos can be found at https://spc-rl.github.io",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "robot reinforcement learning",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.23431",
+      "arxiv_id": "2612.23431",
+      "title": "Aligning Human and Machine Skills for Continual Learning",
+      "authors": [
+        "Qishuo Yin",
+        "Yikai Wu",
+        "Nicholas Roberts",
+        "Abhishek Panigrahi",
+        "Sanjeev Arora"
+      ],
+      "url": "https://arxiv.org/abs/2612.23431",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "stat.ML"
+      ],
+      "abstract": "Humans describe learning in terms of named skills that can be used in combination, while language models learn through high-dimensional parameter updates. Can a solution's loss gradient reveal which skills it uses and help preserve them during later training? We introduce Gradient Skill Decomposition (GSD), a framework for aligning human-defined skills with directions in model parameter space. At a fixed checkpoint, GSD compresses per-example gradients layer by layer, aligns the resulting factors with skill annotations, and maps the learned skill directions back to the parameters used for fine-tuning. On held-out math solutions, mean Jaccard overlap between predicted and annotated skill sets ranges from 64.2% to 87.1% across SmolLM3-3B, Qwen3.5-2B, and MiniCPM5-1B. With a coding-specific skill vocabulary, the same procedure achieves 92.3% mean overlap on MiniCPM5-1B. During continual learning, GSD constrains fine-tuning updates along selected skill directions. Without replay, GSD improves math retention over standard LoRA in all 18 independent model--task settings, with broadly comparable performance on the new tasks. After six successive tasks on MiniCPM5-1B, a fixed math skill basis improves final math accuracy over standard LoRA by 12.5 and 18.0 percentage points in the two task orders. A coding-specific basis also improves final coding accuracy in both orders. Once constructed, the basis can be reused with the same number of adaptation tokens as standard LoRA and only small increases in training time and peak memory. In targeted experiments in both domains, protecting a named skill direction could concentrate retention gains on problems that used that skill.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "continual learning",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.23293",
+      "arxiv_id": "2612.23293",
+      "title": "SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery",
+      "authors": [
+        "Shenyang Huang",
+        "Aissatou Diallo",
+        "Gael Gendron",
+        "Alessandro Palmas",
+        "Pierre-Luc St-Charles",
+        "Yoshua Bengio",
+        "Joumana Ghosn"
+      ],
+      "url": "https://arxiv.org/abs/2612.23293",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ],
+      "abstract": "LLMs are pre-trained on third-party data collected from sources that are difficult and costly to filter. This creates opportunities for malicious actors to influence model behavior. Prior work has shown that web-scale training datasets can be poisoned and that poisoning-induced behaviors often survive subsequent alignment training stages. Existing defenses include detecting and filtering suspicious data prior to training, or repairing compromised models through a dedicated training stage. Here, we investigate whether resilience to poisoning can instead be built directly into the pre-training process. We introduce SCoRe (Source-Conditioned Recovery), which tags pre-training documents with a source quality label, and adds a small set of benign question-answering examples where a dedicated recovery token precedes the correct answer. During pre-training, the source labels provide a signal that distinguishes high quality corpora (unlikely to be contaminated) from lower quality ones. The recovery examples demonstrate correct continuations and teach the model the desired behavior. At inference, conditioning on the high quality source label and then supplying the recovery token when producing a response steers the model to mitigate the poison effect even when a poison trigger is present. SCoRe is a poison-agnostic method, requiring no knowledge of the specific poisoning mechanism; it only requires a small identified subset of trusted data. We evaluate SCoRe against two types of trigger-based poison attacks, denial-of-service (DoS) and language switching, on OLMo-2 models of 190M, 1B and 7B parameters, trained from scratch. Across all model sizes, SCoRe demonstrates poison mitigation effect for both types of poison by increasing the answer F1 when compared to no defense.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "data poisoning",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.22929",
+      "arxiv_id": "2612.22929",
+      "title": "The minimax regret of convex bandits on an interval",
+      "authors": [
+        "Andrew Gao",
+        "William Gao"
+      ],
+      "url": "https://arxiv.org/abs/2612.22929",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\\sqrt{T\\log(2T)}$. Even a deterministic sequence of quadratics fixed before play forces this rate with exact feedback. The upper bound allows losses chosen as functions of past actions and observations, with conditionally centered noise of bounded variance. For a fixed unknown loss with such noise the order is $\\sqrt T$. In the lower bound the successive minimizers lie in nested intervals. For the upper bound we track the conditional probabilities that the best point in hindsight lies in each of a family of dyadic intervals.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "bandit theory",
+      "tags": [
+        "theory",
+        "strong result"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Stanford University"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.23457",
+      "arxiv_id": "2612.23457",
+      "title": "Arm Elimination is Optimal for Linear Bandits",
+      "authors": [
+        "Kun Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.23457",
+      "submitted": "2026-12-14",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "abstract": "We study stochastic linear bandits with a known, fixed, and otherwise arbitrary compact action set in $\\mathbb{R}^d$. We show that the textbook algorithm, phased elimination with $G$-optimal exploration, achieves $O(d\\sqrt{T})$ expected regret with no logarithmic factor in $d$ or $T$, matching the minimax lower bound. Log-free regret was previously established for ellipsoidal action sets by Zhang et al. (2025); our result shows that a standard algorithm attains the optimal rate on every compact action set. The key modification is the failure probability assigned to each phase: instead of using one confidence level for the whole horizon, we let later phases fail with larger probability. Because active sets are nested, every action played after the first estimation failure still lies in a set whose gaps are already small. That failure can therefore be charged at the scale of those gaps rather than at the worst-case per-round regret. Geometrically weighted sums then bound the total cost of failures without a union bound over phases.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "linear bandits",
+      "tags": [
+        "theory",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15100",
+      "arxiv_id": "2612.15100",
+      "title": "Constant-Time Dynamic Dictionaries Need Randomness",
+      "authors": [
+        "Sorrachai Yingchareonthawornchai",
+        "Goran Zuzic"
+      ],
+      "url": "https://arxiv.org/abs/2612.15100",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.DS"
+      ],
+      "abstract": "Can we derandomize hash tables? For a fixed set of keys, such a deterministic structure exists, by a classical theorem of Fredman, Komlós and Szemerédi. Whether one exists for a dynamic dictionary is the first problem on Thorup's list of open problems in memory of Pătraşcu; they regarded it as the most important derandomization problem left in theoretical computer science apart from $\\mathrm{RP} = \\mathrm{P}$. We prove that no deterministic data structure maintains a set of $N$ keys from a universe of size $N^2$ in $O(N)$ words of memory with constant time per insertion and lookup, not even amortized. In fact, we prove a stronger bound in the cell-probe model. Starting from the empty set, there exists a sequence of $O(N)$ insertions and lookups that takes $Ω(N\\log\\log\\log N)$ time. The bound follows from a trade-off: if lookups take constant time, then insertions take polynomial time. Lower bounds of this kind were known for restricted classes of hashing schemes. We also completely classify the key lengths for which constant time is possible: keys of at most $\\log N + O(\\log\\log N)$ bits and keys of $N^{Ω(1)}$ bits, and no others. The proof uses an adversary that looks at the contents of the memory before it chooses the next operation. All main results have been formally verified in Lean.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "data structure theory",
+      "tags": [
+        "theory",
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.21278",
+      "arxiv_id": "2612.21278",
+      "title": "Notes to self: Dissecting self-written memory in language model planning",
+      "authors": [
+        "Arya Akhavan",
+        "Diego Gomez",
+        "David Janz",
+        "Patrick Rebeschini",
+        "Csaba Szepesvári"
+      ],
+      "url": "https://arxiv.org/abs/2612.21278",
+      "submitted": "2026-12-14",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "abstract": "Deployed language models keep their weights fixed, and practical efforts to improve them across sequential tasks usually rely on hand-crafted memory harnesses or user-edited notes. A simpler aspiration is to let the model maintain its own notes freely between calls, testing the model's own capacity to improve rather than the harness designer's cleverness. Showing that self-written notes beat empty memory, however, conflates the prompt to write notes, carrying state across tasks, and benefiting from problem attempts beyond advice the model could write upfront from the rules alone. We separate these effects in one-shot Sokoban planning (GPT-5.6-sol, low reasoning, fresh conversations, no correctness feedback) via three controls: write-and-discard, replicated rules-only guides evaluated frozen, and matched continued updating from a shared guide. First, keeping notes consistently lifts solve rates by 10-14 percentage points over write-and-discard (to 88-90%), mainly by halving illegal plans. Second, experience attribution hinges on the static baseline: requesting concise rules-only advice shrinks a 23-point frozen-board gap to an unresolved 1.9 points (83.3% versus 81.5%). Third, revising a concise guide yields an uncertain overall change (+1.1 points), yet splits across difficulty: fixed guidance leads early before falling to 70.7% on the hardest puzzles, while guided updating immediately collapses the 5,000-character guide to roughly 750 characters on the first puzzle and holds 84-91% alongside empty-start updating. Self-written memory delivers a real feedback-free boost, yet separating persistence, upfront preparation, and revision is essential to tell what experience actually adds.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent memory",
+      "tags": [
+        "useful for your work",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "1University of Oxford 2University of Alberta"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.22117",
+      "arxiv_id": "2612.22117",
+      "title": "Language Models Reject Claims Made in Their Own Explanations",
+      "authors": [
+        "Sahar Admoni",
+        "Assaf Hallak",
+        "Ofra Amir",
+        "Yftah Ziser"
+      ],
+      "url": "https://arxiv.org/abs/2612.22117",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "Large language models are often asked to explain their answers, yet it remains unclear whether they stand behind the claims made in those explanations. We investigate this question in chain-of-thought and post-hoc explanations by extracting commitments, claims asserted as true that stand on their own, and asking the generating model to judge them in isolation. Across five instruction-tuned models and three benchmarks, we find that models reject 10.8% of their commitments, with 46.6% of explanations containing at least one rejected commitment. These rejections persist across validity checks, occur even in explanations of correct answers, and are not simply corrections of factual mistakes: 71% of rejected commitments are true according to independent LLM judges. Investigating this inconsistency, we find that presenting the original question again, even without the answer or explanation, restores endorsement of 63-86% of previously rejected commitments, substantially more than unrelated or lexically similar questions. Our findings reveal a form of explanation inconsistency distinct from factual incorrectness and faithfulness: models can assert claims as reasons for their answers without consistently endorsing those same claims when asked about them independently.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "explanation consistency",
+      "tags": [
+        "useful for your work",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.22083",
+      "arxiv_id": "2612.22083",
+      "title": "Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training",
+      "authors": [
+        "Zirui Li",
+        "Ziwei Liu",
+        "Chen Lv"
+      ],
+      "url": "https://arxiv.org/abs/2612.22083",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "abstract": "Agent-in-the-loop optimizers let a coding agent rewrite the optimizer while a model trains, and have been reported to match or improve on fixed recipes not tuned for the target setting when models are trained from scratch. We ask whether this carries over to vision-language-action (VLA) post-training, where runs are short, the model is pretrained, and the goal is closed-loop task success. We fine-tune $π_{0.5}$ with LoRA for 6,000 updates on the four LIBERO suites using the official, unmodified OPAL package, and evaluate every run on the same 500 paired episodes per suite. Started from a default recipe, OPAL ends 14.8-34.8 points below a learning rate chosen by a single offline sweep on one suite, and giving the agent four additional signals closes the gap only on a seed used to develop them. A replay locates the cause in the learning-rate magnitude, which these agents keep too small: scaling their final programs to the tuned magnitude reduces their pooled 12.1-point gap over five runs to 0.2 points. Most of the evidence an agent can act on within a run favors a smaller learning rate, including held-out loss until updates 3,100-4,120 of 6,000. When the magnitude is supplied, the agent stays close to the tuned schedule (-1.1 points in a pooled test fixed in advance) but neither exceeds it nor does better than a fixed replay of an earlier agent's program. LIBERO-10 remains inconclusive. Our results suggest that, in short post-training runs, the learning-rate magnitude is better found by an offline sweep than by an optimizer agent in the loop.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "optimizer agents",
+      "tags": [
+        "useful for your work",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.21630",
+      "arxiv_id": "2612.21630",
+      "title": "SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation",
+      "authors": [
+        "Matan Orbach",
+        "Yoav Kantor",
+        "Ariel Gera",
+        "Assaf Toledo"
+      ],
+      "url": "https://arxiv.org/abs/2612.21630",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.DC"
+      ],
+      "abstract": "We introduce SWE-KERNEL-BENCH, a live GPU kernel optimization benchmark that is periodically refreshed with new tasks derived from performance improvements merged into widely used open-source repositories. Its automated pipeline converts merged pull requests into tasks, each pairing an unoptimized source implementation with the corresponding maintainer-reviewed and shipped gold implementation. The benchmark evaluates whether coding agents can attain this performance target while preserving correctness. The first release contains 160 tasks from 10 production repositories and spans CUDA and Triton. Evaluating the benchmark on NVIDIA H100 with eight contemporary agentic systems shows that the best-performing system produces correct kernels for 92% of tasks, yet matches or exceeds gold performance on only 58%, revealing substantial headroom in real-world GPU kernel optimization. SWE-KERNEL-BENCH is available at https://github.com/IBM/swe-kernel-bench.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "GPU kernel benchmark",
+      "tags": [
+        "benchmark or dataset",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.21267",
+      "arxiv_id": "2612.21267",
+      "title": "Drift and Distance: When Is Score Centering Enough in Asynchronous RL?",
+      "authors": [
+        "Shu Liu",
+        "Qi Fang",
+        "Shubham Agarwal"
+      ],
+      "url": "https://arxiv.org/abs/2612.21267",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "In asynchronous reinforcement learning (RL) for large language models, the trainer learns from data that an older policy sampled. Score centering (SC) removes drift, the most harmful error that this staleness causes. Prior work pairs SC with truncated importance sampling (TIS) and trains stably, while other work finds that the same combination can collapse. We find that both results are right, each in its own setting. What separates the settings is how far the trainer moves from the sampler before fresh data arrives. We call this distance and measure it with the KL between the two. A larger batch averages away the noise part of this distance, while the signal part is learning itself and piles up on stale data. We vary staleness, batch size, and learning rate on Qwen3.5-0.8B-Base and Qwen3.5-4B-Base. Without SC, training collapses with or without importance sampling. With SC, training stays stable while the trainer stays close to the sampler, but it can still collapse with small batches and stale data. In these settings, TIS and masked importance sampling (MIS) keep the trainer somewhat closer, but do not prevent collapse. A KL penalty toward the sampler prevents collapse but requires tuning, and even a tuned penalty only comes close to matching a lower learning rate. A larger batch, a lower learning rate, or less staleness each rescue SC by shrinking a different part of the distance.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "asynchronous reinforcement learning",
+      "tags": [
+        "useful for your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.19749",
+      "arxiv_id": "2612.19749",
+      "title": "LRTI: Latent Real-Time Iteration for Per-Step Feedback in World-Model Planning",
+      "authors": [
+        "Miaomiao Dai",
+        "Yijie Liao",
+        "Siyuan Li",
+        "Ziyu Xu"
+      ],
+      "url": "https://arxiv.org/abs/2612.19749",
+      "submitted": "2026-12-12",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "abstract": "Searches with image world models are expensive, so many planners execute several actions between searches without visual feedback. We present latent real-time iteration (LRTI), an execution layer for frozen image world models that predict in action blocks. At every step between two searches, LRTI encodes the newest image and updates the remaining plan with one Gauss-Newton iteration, so later actions collect several corrections before they are executed. It uses only forward rollouts, without backpropagation or retraining, and attaches to existing planners. On LeWM's evaluation tasks in four simulated scenes, under action noise, pushes and a constant action bias, LRTI raises mean task success from 69% to 83%, averaged over five world models, ours and four public ones, each with one planner. With our model and planner it rises from 79% to 91%, against 87% when the same correction is applied only every 5 steps (1 block). In this setting, a search every 25 steps with LRTI reaches 91.0%, against 90.8% for a shrinking-horizon search at every step with about 14 times as many model calls.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "world model planning",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.19950",
+      "arxiv_id": "2612.19950",
+      "title": "Autonomous Self-Optimization of a Variable-Loop Transformer",
+      "authors": [
+        "Canyon Grey Dell'Omo"
+      ],
+      "url": "https://arxiv.org/abs/2612.19950",
+      "submitted": "2026-12-12",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "A variable-loop transformer can run its shared middle layers more or fewer times on the same weights, trading compute for quality at inference. We ask whether such a model can use that dial on itself: spend idle compute at high depth on tasks it writes and checks itself, then fold the checked results back into its own weights, with no teacher model and no human data. We study this on the open 26B-parameter TML-d24-varloop-research model with a small low-rank update (3.3M parameters) to the attention of the looped layers. Three findings. (1) On reasoning drills the model invents and writes generator and checker programs for, practising at 3 passes raises 1-pass accuracy on held-out instances from 240 to 337 of 520 without hurting 3 passes; controls show the gain needs both the deeper teacher and the checker, and it does not carry to drill types that were not practised. (2) On hard programming problems the model sets for itself, with a brute-force reference as the judge and repeated sampling as the teacher, one round of practice raises first-try accuracy at 3 passes on a trusted outside set of 208 LeetCode problems from 41.2% to 45.0% at unchanged inference cost, and on the model's own held-out problems from 25.9% to 36.0%; a second training seed gives the same result on both tests. (3) The gain does not compound. Four designs for a second round (the same problems with more attempts and repair loops, more training on the old data, fresh harder problems with long attempts, and fresh problems keeping only the model's unedited answers) all stay at the level of the first round. On this setup, self-practice behaves as a one-time tune-up rather than a learning loop. We release the code and the model-written tasks.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "self-practice training",
+      "tags": [
+        "close to your work",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.21282",
+      "arxiv_id": "2612.21282",
+      "title": "Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer",
+      "authors": [
+        "Quoc Dat Ngo",
+        "Hung Nguyen"
+      ],
+      "url": "https://arxiv.org/abs/2612.21282",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "abstract": "Sparse autoencoders (SAEs) decompose activations into sparse, interpretable features and have become a central tool for mechanistic interpretability. Transcoders extend this approach to computation by mapping MLP inputs to MLP outputs, making them attractive for circuit-level analysis. We ask whether a prominent SAE reliability fix, Matryoshka nested-prefix training, transfers to transcoders. In SAEs, Matryoshka training reduces feature absorption by encouraging broad features to appear in early dictionary prefixes. Training Gemma-2-2B MLP transcoders at width 16k under a matched recipe, we find that Matryoshka models form genuine prefix hierarchies but do not inherit this advantage. Flat BatchTopK reconstructs the MLP output better, learns cleaner first-letter features, and has slightly lower full absorption. Our bridge controls recover the expected Matryoshka advantage once the cross-space map is removed, which shows that the failure is specific to predicting MLP outputs from MLP inputs. We identify the mechanism as hierarchy misalignment. Prefix losses reward covariance with the reconstruction target, so early transcoder groups prioritize directions that predict the MLP output rather than broad source-space semantic parents. When we add a source-space term to the loss, full absorption falls by a factor of 5 to 17 in both Matryoshka and BatchTopK transcoders at the tested layers where source and target letter geometry diverge, but Matryoshka does not regain a consistent advantage. Our results show that hierarchical sparse-dictionary objectives do not preserve interpretability properties by default. For dictionaries that map between activation spaces, the key question is not whether a hierarchy forms, but what geometry that hierarchy is trained to organize. Code is available at https://github.com/qdng0/matryoshka-transcoders.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "sparse dictionary learning",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.22806",
+      "arxiv_id": "2612.22806",
+      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "authors": [
+        "Juan Diego Toscano",
+        "Qile Jiang",
+        "George Em Karniadakis"
+      ],
+      "url": "https://arxiv.org/abs/2612.22806",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "math.NA",
+        "physics.comp-ph"
+      ],
+      "abstract": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, sparse measurements, or a few examples. Trained under a joint-embedding predictive architecture (JEPA), OLM learns an operator latent space that organizes itself by the characteristics of the equations without any labels. Since this space identifies the governing equation of each problem, OLM operates as a predictor-corrector: it returns a fast prediction, which a classical solver then corrects by imposing the identified equation, lowering the error from a few percent to as low as $10^{-11}$. This scheme can be read as a Bayesian update, in which the operator latent space is the prior over PDEs and the solver gives the posterior. As a result, OLM reaches solver precision at a small fraction of the time and cost of frontier LLM agents, identifies the equation even when it changes in time, recovers coupled fields that were never observed, and reconstructs experimental flows, from the wake of a cylinder to the motion of cerebrospinal fluid in the brain of a living mouse. These results suggest that AI for the physical world should embed its equations rather than only describe them, combining the reliability of numerical solvers with the accessibility of written descriptions and measurements.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "scientific operator learning",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "hf_upvotes": 3,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.21492",
+      "arxiv_id": "2612.21492",
+      "title": "Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory",
+      "authors": [
+        "Muhammad Salman Al Farisi",
+        "Tian Huat Tan"
+      ],
+      "url": "https://arxiv.org/abs/2612.21492",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CR",
+        "cs.LG"
+      ],
+      "abstract": "Long-term memory is now standard for LLM agents, but current systems cannot reliably erase requested facts. Deleting records that explicitly state a target fact fails because memory stores redundant, inferentially connected information: removed values can still be deduced from leftover related memories. We frame forgetting a fact as cutting every derivation route that reconstructs it, so the smallest deletion cutting them all is a minimum hitting set over those routes. We introduce Uproot, a black-box forgetting framework that discovers hidden inference pathways without pre-defined dependency schemas: it masks memory subsets, uses an adversarial LLM to test fact recoverability, isolates minimal derivation routes, deletes the smallest set blocking all routes, and re-probes until the tested adversary can no longer recover the target, flagging the requests it cannot resolve. We build a benchmark labelling every fact with all its derivation routes and optimal deletion set, evaluate Uproot on a retrieval-faithful vector-store simulation, replicate it on a live agent archival server, and audit native deletion on two knowledge-graph backends. First, the tradeoff between deletion completeness and minimal collateral damage is an artefact of using retrieval relevance as a proxy for logical entailment: greedy deletion by retrieval rank achieves comparable erasure rates but destroys a protected record on nearly one request in four, while Uproot matches completeness and destroys only one protected record. Second, native deletion on the two graph backends we tested left the data in graph storage, so retrieval audits falsely report success while target facts remain accessible via raw database queries. We conclude that redundant inferential links, not retrieval limits, break standard memory deletion, and that erasure should be validated by reconstructability testing rather than retrieval audits.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent memory forgetting",
+      "tags": [
+        "useful for your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "National University of Singapore"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2607.13562",
+      "arxiv_id": "2607.13562",
+      "title": "AI advice suppresses people's willingness to say \"I don't know\", even when the advice is wrong and accuracy is incentivized",
+      "authors": [
+        "Chiara Marcoccia",
+        "Walter Quattrociocchi",
+        "Valerio Capraro"
+      ],
+      "url": "https://arxiv.org/abs/2607.13562",
+      "submitted": "2026-07-15",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ],
+      "abstract": "Knowing when to say \"I don't know\" is fundamental to human judgment, yet AI assistants offer a fluent answer to almost any question. In five experiments (N = 3,132; four preregistered, one direct replication), participants answered difficult questions and could always decline to respond. We engineered the questions so that AI advice was wrong, separating AI use from its accuracy. Merely having access to AI nearly eliminated participants' willingness to suspend judgment, and this held whether the advice was actively requested or simply displayed. Consequently, participants answered more questions but were correct about a third as often as when AI was unavailable-yet their confidence nearly doubled. Incentivizing accuracy and penalizing inaccuracy led participants to seek and follow AI advice less, answer more accurately, and suspend judgment more often, though still far less than when AI was unavailable. As AI suggestions grow ubiquitous and unsolicited, they may not simply affect answer accuracy; they may even alter the metacognitive threshold at which people decide whether they know enough to answer.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "human AI interaction",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "2 University of Rome “La Sapienza”, Rome, Italy",
+        "3 University of Milan-Bicocca, Milan, Italy"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.20313",
+      "arxiv_id": "2612.20313",
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "authors": [
+        "Zhengqing Yuan",
+        "Jiahao Li",
+        "Qin Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.20313",
+      "submitted": "2026-12-12",
+      "categories": [
+        "cs.CL",
+        "cs.DC"
+      ],
+      "abstract": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6$\\times$ the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4$\\times$ that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44$\\times$ the throughput of ROCm + Megatron, and 1.22--1.67$\\times$ its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3$\\times$ the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "training systems",
+      "tags": [
+        "useful for your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "hf_upvotes": 66,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.22933",
+      "arxiv_id": "2612.22933",
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "authors": [
+        "Haoyan Yang",
+        "Sai Akhil Kogilathota",
+        "Xiang Li",
+        "Solha Park",
+        "Tianming Sha",
+        "Jiawei Zhou"
+      ],
+      "url": "https://arxiv.org/abs/2612.22933",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and accumulated execution experience. To systematically study autonomous model improvement, we introduce four levels of training autonomy and ZevoBench, a benchmark framework with reference training configurations and separate validation and held-out test suites. We evaluate Zevo on general-purpose instruction tuning of a 32B language model and domain-specific model improvement in math, medicine, and law, without imposing preset per-run time or compute budgets to emulate realistic model development. Across 14 runs involving 7 starting models and 50 evaluation sets, Zevo completes 139 training iterations using 3,224 GPU-hours. On independent held-out test sets, models evolved by Zevo and selected based on validation performance outperform their corresponding starting models and human-trained references by an average of 11.79 and 4.57 percentage points, respectively. Importantly, successive experimentation yields further improvements over the first trained checkpoint in all 14 runs, with an average gain of 5.12 percentage points on held-out tests. These results demonstrate the potential of autonomous multi-agent systems to sustain long-horizon experimentation and continuously improve language models beyond initial training. We open-source Zevo and provide an interactive research platform with complete experimental traces to facilitate accessible and reproducible autonomous language model development.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "autonomous model development",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.20225",
+      "arxiv_id": "2612.20225",
+      "title": "Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control",
+      "authors": [
+        "Jonathan Gallagher"
+      ],
+      "url": "https://arxiv.org/abs/2612.20225",
+      "submitted": "2026-12-12",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "Generalist pretrained robot world models may fail zero-shot when deployed under new camera viewpoints, lighting conditions, or visual settings. Existing remedies are largely additive, with Full Fine-Tuning (FFT) and Low-Rank Adaptation (LoRA) leveraging direct perturbations to model weights, sometimes inadvertently corrupting physical priors valuable to source-domain task performance. We ask whether large world models truly lack the representations necessary to accomplish downstream tasks, or whether potentially reusable dynamics are merely obfuscated by interfering circuits. We apply \\emph{Deletion Tuning} to pretrained RoboJEPA predictors ($300\\text{M}$--$4\\text{B}$), learning only elementwise binary masks $\\{0,1\\}$ over MLP up-projections; changing none of the pretrained weights. Purely subtractive adaptation exhibits a clear scaling law: as model size grows, held-out adaptation performance converges to FFT while the fraction of MLP up-projection weights deleted decays monotonically. At $4\\text{B}$, deleting $<1\\%$ of total weights attains $96.7\\%$--$98.5\\%$ of the FFT improvement across held-out LIBERO test splits, while requiring only a $29.1$--$41.2\\,\\text{MiB}$ compressed binary mask at inference and matching FFT within $\\pm 1.0\\,\\text{cm}$ in closed-loop MuJoCo rollouts. At $4\\text{B}$, Deletion Tuning alone incurs $5.5\\times$ less source-domain (DROID-100) forgetting than FFT and $3.3\\times$ less than parameter-matched LoRA ($r{=}16$, single-seed), while reducing $3.75\\,\\text{s}$ ($15$-step) target-domain rollout error by $14.0\\%$ relative to $4\\text{B}$ FFT. We note that deletions concentrate in the final third of predictor blocks, and that independent seeds converge on overlapping deleted subnetworks ($12.2$--$12.7\\times$ random chance).",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "JEPA world models",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.21907",
+      "arxiv_id": "2612.21907",
+      "title": "Language models use both proactive and retroactive mechanisms to make compositional inferences",
+      "authors": [
+        "Simon Jerome Han",
+        "Amir Zur",
+        "Thomas Icard",
+        "James L. McClelland"
+      ],
+      "url": "https://arxiv.org/abs/2612.21907",
+      "submitted": "2026-12-14",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "One of the most powerful features of modern language models (LMs) is their ability to generalize about novel in-context information. A fundamental component of this ability is compositional inference: the capacity to combine multiple new relations such as `Tom's father is Steve' and `Jim's father is Tom' in order to arrive at an unstated inference such as `Jim's grandfather is Steve'. In this work, we study how LMs make these kinds of inferences. Using a variety of causal interventions on Llama 3.1 405B Instruct, we first demonstrate that 405B Instruct uses two functionally independent mechanisms to do so: a proactive mechanism that makes generalizations as soon as information is available in-context, and a retroactive mechanism that reasons about what is in-context only when it is necessary for predicting the immediate next token. We then consider why 405B Instruct uses two different mechanisms to make compositional inferences. We find that 405B Instruct uses contextual information to choose when to use the proactive mechanism, and that the proactive mechanism enables it to make deeper inferences than what the retroactive mechanism supports on its own. Taken together, our work finds that LMs use two distinct and interpretable mechanisms to infer novel relations from in-context information, and that LMs use contextual cues to decide when to precompute relevant information for later inferences.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "language model mechanisms",
+      "tags": [
+        "worth knowing",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    }
+  ],
+  "generated_at": "2026-12-16T03:12:58Z",
+  "generator": "claude-scheduled-task",
+  "notes": "2082 fetched, 1137 read in the first pass, 468 passed and read in full, 40 kept."
+}

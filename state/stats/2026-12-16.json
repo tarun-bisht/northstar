@@ -14,6 +14,32 @@
     },
     "arxiv": {
       "picked": 40
+    },
+    "world": {
+      "headlines": 1925,
+      "dropped_recent": 10,
+      "stories": 1763,
+      "picked": 15,
+      "briefs": 24
+    },
+    "discovery": {
+      "podcasts_fetched": 94,
+      "videos_fetched": 99,
+      "picked": 14
+    },
+    "youtube_shorts": {
+      "candidates": 594,
+      "prefiltered": 250,
+      "picked": 31
+    },
+    "research_updates": {
+      "fetched": 270,
+      "dropped_recent": 12,
+      "read": 258,
+      "picked": 13
+    },
+    "language": {
+      "picked": 1
     }
   }
 }

@@ -1,0 +1,141 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-17",
+  "items": [
+    {
+      "id": "ru-2026-12-17-gemini4-science",
+      "title": "Google reports research results from Gemini 4",
+      "priority": "top",
+      "kind": "lab_announcement",
+      "research_area": "AI for science",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+      },
+      "published": "2026-12-15",
+      "what_happened": "Google says Gemini 4 helped with protein structure prediction, enzyme design, simulation code and a quantum memory proof checked in Lean.",
+      "why_it_matters": "Several claims come with tests in the lab or a formal proof, so they can be checked.",
+      "what_to_watch": "Watch for peer review and independent replication.",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "These are the company's own results. The quantum memory preprint is not peer reviewed.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-17-mip-agents",
+      "title": "Coding agents search for better optimisation algorithms",
+      "priority": "top",
+      "kind": "new_method",
+      "research_area": "Optimisation",
+      "source": {
+        "name": "NVIDIA Technical Blog",
+        "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/"
+      },
+      "published": "2026-12-14",
+      "what_happened": "NVIDIA ran coding agents in a loop to write and test solvers for integer programs. On one lot-sizing task the held-out gap fell from 86% to 0.67%.",
+      "why_it_matters": "It shows a practical way for agents to build reusable algorithms, with held-out tests.",
+      "what_to_watch": "Watch for results across more problem families.",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Vendor results. Many bounds reported by the agents were not verified.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-17-economic-index",
+      "title": "Anthropic reports early labour effects of AI",
+      "priority": "more",
+      "kind": "new_result",
+      "research_area": "AI and society",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+      },
+      "published": "2026-12-15",
+      "what_happened": "Anthropic says productivity grows faster in US industries more exposed to AI. It sees no visible effect yet on unemployment or wages and now releases data monthly.",
+      "why_it_matters": "The monthly data gives researchers something to test these claims with.",
+      "what_to_watch": "Watch for independent analyses of the data.",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "AI is likely not the only cause of the productivity gap."
+    },
+    {
+      "id": "ru-2026-12-17-claude-misuse-recruitment",
+      "title": "Anthropic disrupts a deceptive recruitment operation",
+      "priority": "more",
+      "kind": "lab_announcement",
+      "research_area": "AI safety",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+      },
+      "published": "2026-12-15",
+      "what_happened": "Anthropic reports that Claude was used to deceptively recruit foreign nationals for Russia's war in Ukraine. It describes how it responded.",
+      "why_it_matters": "It is a concrete case of model misuse that safety and detection work can learn from.",
+      "what_to_watch": "Watch for similar reports from other labs.",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-17-diffusers-js",
+      "title": "Diffusers.js runs generative models in the browser",
+      "priority": "more",
+      "kind": "tool",
+      "research_area": "Efficient inference",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/diffusersjs"
+      },
+      "published": "2026-12-15",
+      "what_happened": "Hugging Face introduced Diffusers.js for local image, video and music generation in the browser.",
+      "why_it_matters": "Local generation makes demos and experiments possible without a server.",
+      "what_to_watch": "Watch which models run well on ordinary hardware.",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-17-raschka-memory-calculator",
+      "title": "A calculator for LLM memory needs",
+      "priority": "more",
+      "kind": "resource",
+      "research_area": "Efficient inference",
+      "source": {
+        "name": "Sebastian Raschka",
+        "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
+      },
+      "published": "2026-12-14",
+      "what_happened": "Sebastian Raschka's architecture gallery has an LLM memory calculator, which drew attention on Hacker News.",
+      "why_it_matters": "It helps estimate whether a model fits your hardware before downloading it.",
+      "what_to_watch": "Check its estimates against measured memory use.",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-17-grad-post-training",
+      "title": "Grad offers an open post-training stack",
+      "priority": "more",
+      "kind": "tool",
+      "research_area": "Post-training",
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/gradiated/grad"
+      },
+      "published": "2026-12-14",
+      "what_happened": "A team shared Grad, an open-source post-training stack for developers.",
+      "why_it_matters": "Open training tools make post-training experiments easier to reproduce.",
+      "what_to_watch": "Watch for documented results and outside users.",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Early release with no independent evaluation seen."
+    }
+  ],
+  "generated_at": "2026-12-17T03:27:25Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Updates feeds, Hugging Face trending and podcast files checked. The Gradient Podcast feed failed. X and LinkedIn searches found no post that could be confirmed."
+}

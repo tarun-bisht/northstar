@@ -1,0 +1,111 @@
+{
+  "schema": "language",
+  "date": "2026-12-17",
+  "items": [
+    {
+      "id": "lang-2026-12-17",
+      "language": "japanese",
+      "title": "Let's keep in touch",
+      "theme": "keeping in touch: saying today was fun, swapping contact details on LINE, and saying let's meet again",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "今日は楽しかったです",
+          "romanization": "kyō wa tanoshikatta desu",
+          "meaning": "today was fun",
+          "note": "楽しい (tanoshii) is fun. The past form is 楽しかった (tanoshikatta), like the weekend pack."
+        },
+        {
+          "text": "連絡先を交換しませんか",
+          "romanization": "renrakusaki o kōkan shimasen ka",
+          "meaning": "shall we exchange contact details?",
+          "note": "連絡先 (renrakusaki) means contact details. ～ませんか (-masen ka) is the soft invitation from the plans pack."
+        },
+        {
+          "text": "LINE、やっていますか",
+          "romanization": "rain, yatte imasu ka",
+          "meaning": "are you on LINE?",
+          "note": "LINE is the main messaging app in Japan. It is said rain. やっています (yatte imasu) here means you use it."
+        },
+        {
+          "text": "これ、私のQRコードです",
+          "romanization": "kore, watashi no kyūāru kōdo desu",
+          "meaning": "this is my QR code",
+          "note": "People often add each other by showing a QR code on the phone."
+        },
+        {
+          "text": "また会いましょう",
+          "romanization": "mata aimashō",
+          "meaning": "let's meet again",
+          "note": "また (mata) is again. 会いましょう (aimashō) is let's meet."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "今日は楽しかったです。",
+          "romanization": "Kyō wa tanoshikatta desu.",
+          "meaning": "Today was fun.",
+          "note": "You"
+        },
+        {
+          "text": "私も楽しかったです。",
+          "romanization": "Watashi mo tanoshikatta desu.",
+          "meaning": "I had fun too.",
+          "note": "New friend. 私も (watashi mo) is me too."
+        },
+        {
+          "text": "連絡先を交換しませんか。",
+          "romanization": "Renrakusaki o kōkan shimasen ka.",
+          "meaning": "Shall we exchange contact details?",
+          "note": "You"
+        },
+        {
+          "text": "はい、いいですよ。LINE、やっていますか。",
+          "romanization": "Hai, ii desu yo. Rain, yatte imasu ka.",
+          "meaning": "Yes, sure. Are you on LINE?",
+          "note": "New friend"
+        },
+        {
+          "text": "はい。これ、私のQRコードです。",
+          "romanization": "Hai. Kore, watashi no kyūāru kōdo desu.",
+          "meaning": "Yes. This is my QR code.",
+          "note": "You"
+        },
+        {
+          "text": "ありがとうございます。じゃあ、また会いましょう。",
+          "romanization": "Arigatō gozaimasu. Jā, mata aimashō.",
+          "meaning": "Thank you. Well then, let's meet again.",
+          "note": "New friend. じゃあ (jā) means well then."
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask a new friend if they use LINE?",
+          "answer": "LINE、やっていますか。(Rain, yatte imasu ka.)"
+        },
+        {
+          "question": "How would you politely suggest swapping contact details?",
+          "answer": "連絡先を交換しませんか。(Renrakusaki o kōkan shimasen ka.)",
+          "hint": "Contact details is renrakusaki. End with -masen ka."
+        },
+        {
+          "question": "Respond to 今日は楽しかったです (kyō wa tanoshikatta desu) by saying you had fun too.",
+          "answer": "私も楽しかったです。(Watashi mo tanoshikatta desu.)"
+        },
+        {
+          "question": "How do you say let's meet again?",
+          "answer": "また会いましょう。(Mata aimashō.)"
+        }
+      ],
+      "say_aloud": "Imagine saying goodbye to a new friend. Say 今日は楽しかったです (kyō wa tanoshikatta desu), then また会いましょう (mata aimashō).",
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-17T03:27:19Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Twenty-second pack. A Thursday theme: keeping in touch after meeting someone. It reuses the past tense, -masen ka and aimashō from earlier packs and adds renrakusaki and the LINE habit. No listening link this time because none was searched and verified in this run."
+}

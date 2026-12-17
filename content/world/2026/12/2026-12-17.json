@@ -1,0 +1,954 @@
+{
+  "schema": "world",
+  "date": "2026-12-17",
+  "items": [
+    {
+      "id": "world-2026-12-17-eu-fta-signed",
+      "title": "India and the EU sign their trade pact",
+      "section": "india",
+      "topic": "trade",
+      "regions": [
+        "India",
+        "Europe"
+      ],
+      "what_happened": "India and the European Union signed their free trade agreement in Brussels on December 16. India also set out to join Horizon Europe, the EU's large research programme.",
+      "confirmed_facts": [
+        "The deal covers about two billion people and a quarter of global GDP.",
+        "Horizon Europe is worth 93.5 billion euros."
+      ],
+      "why_it_matters": "It links Indian exporters and researchers more closely to one of the world's richest markets.",
+      "what_to_watch": "The European Parliament's consent vote and the date tariffs start to fall.",
+      "lesson": {
+        "concept": "Research association",
+        "explanation": "Countries outside the EU can join Horizon Europe by paying into it. Their researchers can then lead and join funded projects on similar terms to EU teams. It is how science cooperation gets money and rules behind it."
+      },
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+          "type": "news",
+          "published": "2026-12-17"
+        }
+      ],
+      "published": "2026-12-17",
+      "follows_up": "world-2026-12-16-eu-fta-signing"
+    },
+    {
+      "id": "world-2026-12-17-asansol-toll-18",
+      "title": "Asansol coal mine toll rises to 18 with dozens missing",
+      "section": "india",
+      "topic": "disaster",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "Seventeen or more bodies have been recovered from a colliery near Asansol, taking the toll to 18 on December 16. About 40 miners were still missing.",
+      "confirmed_facts": [
+        "The blast was at Chinakuri Colliery No. 3 in West Bengal.",
+        "The Prime Minister announced ex gratia payments of 2 lakh rupees."
+      ],
+      "why_it_matters": "It is a severe mine disaster and raises questions about safety underground.",
+      "what_to_watch": "The rescue, the final toll and any official inquiry into the cause.",
+      "lesson": {
+        "concept": "Why coal mines explode",
+        "explanation": "Coal seams release methane gas. A small share of it in air can ignite from one spark, and the blast can then set coal dust alight. Mines prevent this with strong ventilation, gas sensors and spreading stone dust."
+      },
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-mine-blast-pm-modi-condoles-loss-of-lives-announces-ex-gratia/article71825423.ece",
+          "type": "news",
+          "published": "2026-12-17"
+        },
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
+          "type": "news",
+          "published": "2026-12-16"
+        }
+      ],
+      "published": "2026-12-17",
+      "follows_up": "world-2026-12-16-asansol-toll"
+    },
+    {
+      "id": "world-2026-12-17-india-us-deal-detail",
+      "title": "India and the US put a 500 billion dollar figure on their trade deal",
+      "section": "economy_markets",
+      "topic": "trade",
+      "regions": [
+        "India",
+        "North America"
+      ],
+      "what_happened": "India and the US announced an interim trade deal at the G20, framed around 500 billion dollars. Key details on tariffs and market access are still unclear.",
+      "confirmed_facts": [
+        "The announced pact is valued at 500 billion dollars.",
+        "The opposition Congress has attacked the deal as a surrender."
+      ],
+      "why_it_matters": "It could reshape what India buys from the US, including up to 40 billion dollars a year of AI chips and data centre gear.",
+      "what_to_watch": "The published text, tariff rates and what India agreed to on farm goods.",
+      "lesson": {
+        "concept": "Interim trade deals",
+        "explanation": "An interim deal settles the easier items first and leaves harder ones for later talks. It gives leaders an early result. The real effect depends on the tariff schedules, which list each product and its rate."
+      },
+      "sources": [
+        {
+          "name": "BBC India",
+          "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-16"
+        },
+        {
+          "name": "Mint Economy",
+          "url": "https://www.livemint.com/economy/indiaus-trade-deal-chip-math-indian-companies-could-spend-up-to-40-billion-a-year-on-nvidia-ai-chips-and-gear-11797432213350.html",
+          "type": "news",
+          "published": "2026-12-16"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQejRISVJ5UUlNak1COXZ3RTVYRExiYUFhWDVBX2hmSmUtVzBLN0tKWUdzT2hSdGtJLWxPbmo5Q3d2NGtPTURBdlZ2SU5jaWVxQWVrNm5mQjYwcm9UVkllTGlTSEZNTFNSbzNEVHBHRGg2WTVhdFJwZGJGeWNrZF9IQkxfTmRZTWdENktzWmZGMkhwZjdsd19uaEZLUVhYbnpmNUZLVU1JM1hBRjd5T1pqaENZNlZOdkJRWHhleENBMjkxX3BnYWY5OXdmSzJLckUyMkt2OUlYZ2M0d9IB4AFBVV95cUxPY0RxTzAxZ1pVNDVXTmV4OTA4VWdKaVFuUGFJaS1FSWhyUW9wTW9ibGthdFJqRDU1eldwSjVKVWxMQ3diamZNMFJfaFhBZGtHd2VLMmlpWnR6azN4WERLQW9pLXpiY01rUFdyZlhkUnVmNEs3SGdRQ2ptV1UzeU16UnJYTzJaWG1YQlU4eFF6eG83SGtVREUzTjh6NkRJaFJzRzBxUV9wZV9LWU1PbjlUbk4zeVVHR3R0dkZnTVB5YzlGaDYwcTlKOW0ycHVsVFZNdUF1azAzWnhqTDRTd3B5RQ?oc=5",
+          "type": "news",
+          "published": "2026-12-16"
+        }
+      ],
+      "published": "2026-12-16",
+      "follows_up": "world-2026-12-15-us-interim-trade-deal"
+    },
+    {
+      "id": "world-2026-12-17-markets-sensex-923",
+      "title": "Sensex drops 923 points as oil and the dollar rise",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "On December 16 the Sensex fell 923 points and the Nifty closed at 25,666, led down by IT and banking shares. The rupee slipped 12 paise to 92.11 a dollar.",
+      "confirmed_facts": [
+        "Brent crude rose 0.85 percent that day.",
+        "The 2036 government bond yield rose two basis points."
+      ],
+      "why_it_matters": "Costlier oil and a stronger dollar press on the rupee, inflation and company costs at once.",
+      "what_to_watch": "Oil after the tanker attacks, and foreign investor flows.",
+      "lesson": {
+        "concept": "Why oil moves the rupee",
+        "explanation": "India imports most of its oil and pays in dollars. When oil gets costlier, importers need more dollars, so the rupee tends to weaken. That can raise fuel and transport costs at home."
+      },
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb1ZWaVQ1VGNUcmJHUkdFRkp2Z1dPYW43SjlDQVNkT0w5UlNkSlZNOHktT0tuWkRRdjg5VGg0UXBTb1dNQlBSbFlERWZtemZ1SW92TjZRMFdqUXZIZl9NY1p4Rm16a2dKMUx5TXFPb09seml0b3E2eVRreENYQi1neDBMUEdaWUNXLXdRLVd2eU1ScFNoX2dWUmJCUkM5b2haWTB1ZmpVRFVWenNVbTh5OHdzMHBFZFp2SW1HT2Yyb2lPQUkxUC1paVhn?oc=5",
+          "type": "news",
+          "published": "2026-12-16"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar/articleshow/136788176.cms",
+          "type": "news",
+          "published": "2026-12-16"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms",
+          "type": "news",
+          "published": "2026-12-16"
+        }
+      ],
+      "published": "2026-12-16",
+      "follows_up": "world-2026-12-16-markets-oil-low"
+    },
+    {
+      "id": "world-2026-12-17-europe-rate-decisions",
+      "title": "Europe's central banks look set to follow the Fed and raise rates",
+      "section": "economy_markets",
+      "topic": "economics",
+      "regions": [
+        "Europe",
+        "Global"
+      ],
+      "what_happened": "Markets expect the Bank of England and the European Central Bank to each raise rates by a quarter point on December 17.",
+      "confirmed_facts": [
+        "Expected key rates are 4.25 percent in Britain and 2.75 percent in the euro area.",
+        "The dollar is near a 21 month high after the US rate rise."
+      ],
+      "why_it_matters": "Higher rates in rich economies can pull money away from markets like India and weaken their currencies.",
+      "what_to_watch": "The decisions and what each bank signals for 2027. The Bank of Japan decides on Friday.",
+      "lesson": {
+        "concept": "Interest rate differentials",
+        "explanation": "Money tends to move where it earns more for similar risk. If one central bank raises rates faster than others, its currency often strengthens. Others then face pressure to follow or accept a weaker currency."
+      },
+      "sources": [
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+          "type": "news",
+          "published": "2026-12-17"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings/articleshow/136807055.cms",
+          "type": "news",
+          "published": "2026-12-17"
+        }
+      ],
+      "published": "2026-12-17"
+    },
+    {
+      "id": "world-2026-12-17-oil-tanker-attacks",
+      "title": "Tanker attacks spread and lift oil prices",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Middle East",
+        "Africa"
+      ],
+      "what_happened": "Iran said four tankers were burning in the Strait of Hormuz. Vessels near Iraq's Basra port and off Djibouti were also attacked, with four crew missing from a sunk tanker.",
+      "confirmed_facts": [
+        "Saudi defences intercepted a Houthi missile near Riyadh.",
+        "A Houthi attack on a Saudi power plant caused a limited outage."
+      ],
+      "why_it_matters": "India relies heavily on Gulf oil and gas that moves through these waters.",
+      "what_to_watch": "Whether shipping firms reroute and how far crude climbs.",
+      "lesson": {
+        "concept": "Maritime chokepoints",
+        "explanation": "A chokepoint is a narrow sea lane that much trade must pass through. Hormuz links the Gulf to the open sea. Bab el Mandeb, by Djibouti, leads to the Suez Canal. Even a few attacks raise insurance costs and prices."
+      },
+      "sources": [
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns/articleshow/136806816.cms",
+          "type": "news",
+          "published": "2026-12-17"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+          "type": "news",
+          "published": "2026-12-16"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+          "type": "news",
+          "published": "2026-12-17"
+        }
+      ],
+      "published": "2026-12-17",
+      "uncertainty": "Claims about burning tankers come from Iran. It is not clear who attacked the tanker off Djibouti."
+    },
+    {
+      "id": "world-2026-12-17-undof-peacekeepers",
+      "title": "Israeli artillery kills four UN peacekeepers in Syria",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Middle East",
+        "South Asia"
+      ],
+      "what_happened": "Four Nepalese UN peacekeepers were killed when Israeli artillery hit a UN position in the Golan Heights. Israel's military says the fire hit it by mistake.",
+      "confirmed_facts": [
+        "India condemned the strike without naming Israel.",
+        "The UN peacekeeping department confirmed four Nepalese deaths."
+      ],
+      "why_it_matters": "Attacks on peacekeepers strike at the system that separates armies after wars, to which India and Nepal send many troops.",
+      "what_to_watch": "The UN's investigation and any Security Council response.",
+      "lesson": {
+        "concept": "The Golan buffer zone",
+        "explanation": "UN observers have patrolled a strip between Israeli and Syrian forces since a 1974 disengagement deal. Peacekeepers do not fight a war there. Their job is to watch the line and report violations."
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-17"
+        },
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
+          "type": "news",
+          "published": "2026-12-17"
+        },
+        {
+          "name": "UN Peacekeeping",
+          "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan",
+          "type": "news",
+          "published": "2026-12-16"
+        }
+      ],
+      "published": "2026-12-17"
+    },
+    {
+      "id": "world-2026-12-17-un-chief-deadlock",
+      "title": "Security Council still cannot pick the next UN chief",
+      "section": "leadership",
+      "topic": "international_relations",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "Another straw poll on December 16 failed to break the deadlock over who will succeed Secretary-General Antonio Guterres.",
+      "confirmed_facts": [
+        "Guterres's term ends on December 31.",
+        "The poll showed divisions among the five permanent members."
+      ],
+      "why_it_matters": "Without a choice, the UN could start 2027 with no agreed leader.",
+      "what_to_watch": "A compromise candidate or an interim arrangement before December 31.",
+      "lesson": {
+        "concept": "How the UN chief is chosen",
+        "explanation": "The Security Council recommends one name and the General Assembly appoints. Any of the five permanent members can veto. Informal straw polls let members signal objections before a formal vote."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+          "type": "news",
+          "published": "2026-12-17"
+        },
+        {
+          "name": "WPXI",
+          "url": "https://www.wpxi.com/news/politics/un-still-hasnt/IYRR3QPXJI5F3IRQVKV4Q7NXIQ/",
+          "type": "news",
+          "published": "2026-12-04"
+        }
+      ],
+      "published": "2026-12-17"
+    },
+    {
+      "id": "world-2026-12-17-ecb-de-cos",
+      "title": "Spain's de Cos is appointed to lead the European Central Bank",
+      "section": "leadership",
+      "topic": "economics",
+      "regions": [
+        "Europe"
+      ],
+      "what_happened": "Pablo Hernandez de Cos has been appointed the next president of the European Central Bank, succeeding Christine Lagarde.",
+      "confirmed_facts": [
+        "EU leaders chose him in late November.",
+        "He earlier governed the Bank of Spain and chaired the Basel banking committee."
+      ],
+      "why_it_matters": "The ECB sets interest rates for the euro area, one of India's biggest trading partners.",
+      "what_to_watch": "The handover date and his first signals on rates and inflation.",
+      "lesson": {
+        "concept": "Central bank independence",
+        "explanation": "ECB presidents serve one long term that cannot be renewed. This is meant to free them from pressing for reappointment. Leaders choose the person, but cannot instruct them on rates."
+      },
+      "sources": [
+        {
+          "name": "The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXlWTnBVRWFhcW9LdmIyNm5Pb1l4RzNMZThra3c0eEs0ZkpxcmI2a05YbkF1alFYY082UmtucV9wR1FaVVhNNWtFVFB0dzd0aHgtMnhSbU1qNkgwMlYzTzk0dV9rRTNIeFprSktwanl1QVB2dkEzNVBvcGFWM0hKQjVfQVNQZjEzVHVBQnlnV2o3aENFQVZhLWM3SnlXVVpEaHFTallBTk8yRlU4TDg1OWdiYlpPQ2NvS19GUm1MNnBTUUhtZUln?oc=5",
+          "type": "news",
+          "published": "2026-12-16"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/26/spanish-economist-to-become-new-european-central-bank-chief",
+          "type": "news",
+          "published": "2026-11-26"
+        }
+      ],
+      "published": "2026-12-16"
+    },
+    {
+      "id": "world-2026-12-17-states-sue-ai",
+      "title": "US states sue leading AI firms to curb risky models",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "North America"
+      ],
+      "what_happened": "Four US states have sued AI companies including OpenAI, Anthropic and Google, calling their most advanced AI work ultrahazardous. They want safety measures made compulsory.",
+      "confirmed_facts": [
+        "The states want firms held liable for harms their models cause."
+      ],
+      "why_it_matters": "Courts, not only lawmakers, could now set limits on how frontier AI is built and released.",
+      "what_to_watch": "Whether a court accepts the strict liability argument or grants an early order.",
+      "lesson": {
+        "concept": "Strict liability",
+        "explanation": "Normally you must show a company was careless. Under strict liability, used for things like blasting with explosives, doing a very dangerous activity makes you pay for harm even if you took care.",
+        "learn_more": {
+          "title": "‘Strict liability’: The legal standard several states are using to try to rein in AI",
+          "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348"
+        }
+      },
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-17"
+        },
+        {
+          "name": "The Conversation (US)",
+          "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+          "type": "news",
+          "published": "2026-12-17"
+        }
+      ],
+      "published": "2026-12-17",
+      "context": "Separately, Democrats in the US House released an AI bill of rights and the White House widened a voluntary safety accord."
+    },
+    {
+      "id": "world-2026-12-17-nvidia-china-halt",
+      "title": "Nvidia halts China shipments of several permitted AI chips",
+      "section": "technology",
+      "topic": "trade",
+      "regions": [
+        "China",
+        "North America"
+      ],
+      "what_happened": "Nvidia has suspended shipments to China of four AI chip products, even though they meet US export rules, sources told Reuters.",
+      "confirmed_facts": [
+        "The halt covers products including the L20, RTX Pro 5000 and RTX Pro 6000D."
+      ],
+      "why_it_matters": "Even legal chip sales to China are now in doubt, after months of scrutiny over diverted chips.",
+      "what_to_watch": "Nvidia's explanation and any new US rules.",
+      "lesson": {
+        "concept": "Export controls",
+        "explanation": "Governments can bar sales of sensitive technology by capability. Firms then design slower versions that fall under the limit. The rules and political pressure can shift, so a chip that is legal may still be risky to sell."
+      },
+      "sources": [
+        {
+          "name": "The Hindu Sci-Tech",
+          "url": "https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece",
+          "type": "news",
+          "published": "2026-12-16"
+        }
+      ],
+      "published": "2026-12-16",
+      "uncertainty": "Based on unnamed sources."
+    },
+    {
+      "id": "world-2026-12-17-woolworths-cyberattack",
+      "title": "A cyberattack empties shelves at Australia's Woolworths",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "Oceania"
+      ],
+      "what_happened": "A cyberattack on Woolworths, a large Australian grocer, left shelves empty and stopped online shopping. Restoring its systems will take time.",
+      "confirmed_facts": [
+        "The attack disrupted the company's supply chain systems."
+      ],
+      "why_it_matters": "It shows that an attack on software can quickly become a food supply problem, especially for perishable goods.",
+      "what_to_watch": "How fast ordering and deliveries recover, and who was behind it.",
+      "lesson": {
+        "concept": "Digital supply chains",
+        "explanation": "Modern shops hold little stock. Software forecasts demand and orders trucks just in time. This saves money, but if the software stops, goods sit in the wrong place and shelves empty within days.",
+        "learn_more": {
+          "title": "The Woolworths cyber attack has hit food supplies hard. Fixing things won’t be easy",
+          "url": "https://theconversation.com/the-woolworths-cyber-attack-has-hit-food-supplies-hard-fixing-things-wont-be-easy-299192"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Conversation (Australia)",
+          "url": "https://theconversation.com/the-woolworths-cyber-attack-has-hit-food-supplies-hard-fixing-things-wont-be-easy-299192",
+          "type": "news",
+          "published": "2026-12-16"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEJaS0EyX0UzNTlyUU1nc09KZHJ4akF6b0FuTFlPR3JQTkM2d3J2WkpHTkZEOTNMcjRzN19uUGp2MkJHMjZRM1AzSlljM05lSHRlSGVGVWt0MHQ0MjNya0FpalhOclhjSXNfSjJ4WkpzS3JkUkExLTlpWkRMd2pIamZjTk1QNS1rNk9QaWQyWFdYNy1QRWp5aDNuUmhveDJ4a0NlZ204M2ZobWRqa2VxNWp2bF9JUTlES2tjV1AtX24?oc=5",
+          "type": "news",
+          "published": "2026-12-15"
+        }
+      ],
+      "published": "2026-12-16"
+    },
+    {
+      "id": "world-2026-12-17-gaganyaan-parachute",
+      "title": "ISRO tests a new main parachute design for Gaganyaan",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "ISRO and the Indian Air Force air dropped a test load to validate a new two stage main parachute for the Gaganyaan crew module.",
+      "confirmed_facts": [
+        "The test was a precision drop with the Indian Air Force."
+      ],
+      "why_it_matters": "The parachutes must work for astronauts to return safely on India's first human spaceflight.",
+      "what_to_watch": "Further drop tests and the first uncrewed Gaganyaan flight.",
+      "lesson": {
+        "concept": "Reefed parachutes",
+        "explanation": "A large parachute that snaps fully open at speed gets a violent jerk. Reefing holds it partly closed with a line for a few seconds, then releases it. The capsule slows in gentler steps."
+      },
+      "sources": [
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa294VE0yeEpoYWdEdkdrSDFqdUVVUTVvVUw0OVJaQnRoM0tWeldPTzdzY05FbE9Kek5Qelo2OHRQUzZRWmxneU9UNmJIdGhobExMbTFJSzNqeHpwRUJ4UkRiTlhmUDdwVUJnZEJoQzNCb3lhcmJfbnJUQkZpRk1JQ3hNdjM0X2pUQ3JOelBaMlNiWlEtNU5mNHRKc1VmQVd6X0JxUzZfWnFhajVXbUNkVk5kMTh2RGhG0gG-AUFVX3lxTE5odV9NSng5ZE9SUHQ0WDJOTUEtOTZ4UXJsallIQS1qeTFwS1FkMUJOLUtldGtFalBxa242cXFNVnVPOFJLMkRoY2U5bDZkUUZOdVRldGpmZThjSGt4am1faXJHVGJTY0RsOTJBY3ZWcHhhdWVYM2U0eUw5aEwyU2VVTUg2b2dpM2plbTFzU3Ezb3h2Y3V6bjYwMW51M3NkbFEyZi13OXZZUHRnQ0hmQk1MYUNoc1BVVER6dmFZcVE?oc=5",
+          "type": "news",
+          "published": "2026-12-16"
+        },
+        {
+          "name": "ISRO",
+          "url": "https://www.isro.gov.in/new_design_Parachute_for_Gaganyaan_Mission.html",
+          "type": "news",
+          "published": "2026-12-16"
+        }
+      ],
+      "published": "2026-12-16"
+    },
+    {
+      "id": "world-2026-12-17-bhutan-malaria-free",
+      "title": "WHO certifies Bhutan free of malaria",
+      "section": "health",
+      "topic": "health",
+      "regions": [
+        "South Asia"
+      ],
+      "what_happened": "The World Health Organization has certified Bhutan as malaria free. Its last locally caught case was in November 2021.",
+      "confirmed_facts": [
+        "Cases peaked at nearly 40,000 in 1994.",
+        "WHO has now certified 48 countries and one territory."
+      ],
+      "why_it_matters": "A mountain country with a long, open border with India ended local spread, which helps the whole region's effort.",
+      "what_to_watch": "Whether imported cases are caught early enough to stop spread returning.",
+      "lesson": {
+        "concept": "What elimination means",
+        "explanation": "Elimination means local mosquitoes no longer pass the disease between people in a country. WHO asks for at least three years without it, plus surveillance. It differs from eradication, which means gone worldwide."
+      },
+      "sources": [
+        {
+          "name": "News On AIR",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5",
+          "type": "news",
+          "published": "2026-12-16"
+        },
+        {
+          "name": "World Health Organization",
+          "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+          "type": "news",
+          "published": "2026-12-16"
+        }
+      ],
+      "published": "2026-12-16"
+    },
+    {
+      "id": "world-2026-12-17-tamiflu-icu",
+      "title": "Trial finds Tamiflu does not save critically ill flu patients",
+      "section": "health",
+      "topic": "health",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "A clinical trial found that oseltamivir, sold as Tamiflu, did not improve survival for flu patients in intensive care and may even cause harm.",
+      "confirmed_facts": [
+        "The drug has been prescribed for flu for more than two decades.",
+        "It can shorten illness if given within two days of symptoms."
+      ],
+      "why_it_matters": "It challenges routine treatment in intensive care during a heavy flu season.",
+      "what_to_watch": "How treatment guidelines respond.",
+      "lesson": {
+        "concept": "Randomised trials",
+        "explanation": "Doctors can believe a drug helps because many treated patients recover. A randomised trial assigns treatment by chance, so the groups are alike. Any difference in survival is then likely due to the drug."
+      },
+      "sources": [
+        {
+          "name": "The Guardian Science",
+          "url": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
+          "type": "news",
+          "published": "2026-12-16"
+        }
+      ],
+      "published": "2026-12-16"
+    },
+    {
+      "id": "world-2026-12-17-g20-no-climate",
+      "title": "G20 declaration leaves out climate change and Brazil refuses it",
+      "section": "climate_energy",
+      "topic": "climate",
+      "regions": [
+        "Global",
+        "North America"
+      ],
+      "what_happened": "Leaders at the US hosted G20 adopted a declaration that does not mention climate change, a first for the group. Brazil rejected it.",
+      "confirmed_facts": [
+        "The text stresses deregulation, freer trade and counter terrorism.",
+        "Brazil objected to the climate silence and to trade measures."
+      ],
+      "why_it_matters": "The world's largest economies could not agree to even name a major shared risk.",
+      "what_to_watch": "Whether climate returns under the next G20 host.",
+      "lesson": {
+        "concept": "Consensus forums",
+        "explanation": "The G20 has no treaty powers. Its declarations are political statements agreed by consensus, and the host shapes the agenda. Their value is in signalling what large economies will work on together."
+      },
+      "sources": [
+        {
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbnhWYkpuSm5WVU9TR3NtWlgwNlh4dTBsczVvY2w1YjdEZmJxNHlZZ2xPajI4ZGFPaXNvdWkyOHVxQjRQVE1JMnJmdVRQVmxHSUNLLWUySWZPUFZJU0FSdzU2R0xWa19sN2tTYWczVEF4OHc3YlVDY1VRdV9POWlZWGFUM2ttREpySW5mQmMwLS16MWVJUGtfaHhrTm55cXpMc2d5WWljSk1TTFFkSFE3OXNwU2VIY2hyekRyZWpwSHVvNWdCQkE?oc=5",
+          "type": "news",
+          "published": "2026-12-16"
+        },
+        {
+          "name": "TheWire.in",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRTBheEJTTzhvT2VlTXhiX0RyM213Q2gxZFVBdWRvR011cU81VWdqdGxNakdQdzNCQjdoX1VwRkxMdW9nNHBxbUNYbFFLMFE4YmVQaE5wOGdJVUxwV1ZORmZOME1fMVE1ZGtaeUZZQTJYLWdnY2ZOaHpSQ0hJaVk1RzhXSkVrUjFDM1A1cXBaNnR2Wldodnc?oc=5",
+          "type": "news",
+          "published": "2026-12-16"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/g-20-leaders-adopt-doral-declaration-urge-deregulation-freer-trade-and-counter-terrorism-action/article71821162.ece",
+          "type": "news",
+          "published": "2026-12-16"
+        }
+      ],
+      "published": "2026-12-16"
+    },
+    {
+      "id": "world-2026-12-17-datacentre-gas",
+      "title": "New US data centre gas plants could emit as much as Germany",
+      "section": "climate_energy",
+      "topic": "energy",
+      "regions": [
+        "North America"
+      ],
+      "what_happened": "A study counted at least 130 planned gas power plants to feed AI data centres in the US, potentially releasing 864 million tons of greenhouse gases a year.",
+      "confirmed_facts": [
+        "The count is by the Environmental Integrity Project.",
+        "Planned projects need as much as 191 gigawatts of new power."
+      ],
+      "why_it_matters": "AI's demand for electricity could lock in fossil fuel use for decades.",
+      "what_to_watch": "How many plants are actually built.",
+      "lesson": {
+        "concept": "Carbon lock in",
+        "explanation": "A gas plant is paid off over decades. Once built, owners have a reason to keep running it even as cleaner options get cheaper. So today's building choices shape emissions far into the future."
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+          "type": "news",
+          "published": "2026-12-16"
+        }
+      ],
+      "published": "2026-12-16",
+      "uncertainty": "These are potential emissions from planned projects, not measured ones."
+    },
+    {
+      "id": "world-2026-12-17-millennium-problems",
+      "title": "Explainer: what the Millennium maths problems are, now AI is attacking them",
+      "section": "explainers",
+      "topic": "science",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "A Conversation explainer sets out the Millennium Prize Problems as AI is being used to help attack them, and why they matter.",
+      "confirmed_facts": [
+        "A solution is not only a written proof.",
+        "Each one would open new questions and areas of mathematics."
+      ],
+      "why_it_matters": "It gives the background needed to judge the recent AI proof claims.",
+      "what_to_watch": "Whether mathematicians accept any of the claimed proofs.",
+      "lesson": {
+        "concept": "The Millennium Prize Problems",
+        "explanation": "In 2000 the Clay Mathematics Institute offered a million dollars each for seven hard problems. One, the Poincare conjecture, was proved by Grigori Perelman. A prize needs publication and wide acceptance by experts.",
+        "learn_more": {
+          "title": "AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?",
+          "url": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Conversation (Global)",
+          "url": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
+          "type": "news",
+          "published": "2026-12-16"
+        }
+      ],
+      "published": "2026-12-16",
+      "analysis": "The author argues that the value lies in the understanding and new mathematics a solution brings."
+    },
+    {
+      "id": "world-2026-12-17-us-china-dinner",
+      "title": "Explainer: why a calm Trump and Xi dinner leaves rivalry intact",
+      "section": "explainers",
+      "topic": "geopolitics",
+      "regions": [
+        "China",
+        "North America"
+      ],
+      "what_happened": "Trump and Xi had dinner at the G20, signalling calm. A Conversation analysis says the main disputes remain open.",
+      "confirmed_facts": [
+        "Tariffs, AI chips, rare earths and Taiwan are still unresolved."
+      ],
+      "why_it_matters": "How the two largest powers manage these disputes affects India's trade, technology and security.",
+      "what_to_watch": "Whether the trade truce is extended.",
+      "lesson": {
+        "concept": "Rare earths as leverage",
+        "explanation": "Rare earths are metals used in magnets for motors, wind turbines and weapons. China dominates their processing. So limiting exports gives it an answer to US limits on chips.",
+        "learn_more": {
+          "title": "Trump and Xi’s G20 dinner signals calm, but US-China tensions aren’t going away",
+          "url": "https://theconversation.com/trump-and-xis-g20-dinner-signals-calm-but-us-china-tensions-arent-going-away-299267"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Conversation (Global)",
+          "url": "https://theconversation.com/trump-and-xis-g20-dinner-signals-calm-but-us-china-tensions-arent-going-away-299267",
+          "type": "news",
+          "published": "2026-12-16"
+        }
+      ],
+      "published": "2026-12-16",
+      "analysis": "The author's view is that the dinner eased the mood without settling the causes of the rivalry."
+    },
+    {
+      "id": "world-2026-12-17-ai-fake-citations",
+      "title": "Explainer: an AI model gave 52 citations and only two were real",
+      "section": "explainers",
+      "topic": "technology",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "In an experiment described in The Conversation, an AI model produced 52 citations and only two were real. The piece says habits used to manage human work can improve chatbot output.",
+      "confirmed_facts": [
+        "Two of 52 citations in the experiment were real."
+      ],
+      "why_it_matters": "Anyone using AI for research needs to check every reference.",
+      "what_to_watch": "Tools that check citations automatically.",
+      "lesson": {
+        "concept": "Why chatbots invent sources",
+        "explanation": "A language model predicts likely text. A believable author, title and year are easy to predict even when no such paper exists. Asking it to work from documents you supply, then checking them, lowers the risk.",
+        "learn_more": {
+          "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+          "url": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Conversation (Australia)",
+          "url": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
+          "type": "news",
+          "published": "2026-12-17"
+        }
+      ],
+      "published": "2026-12-17"
+    }
+  ],
+  "generated_at": "2026-12-17T03:41:46Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Indian Express Explained, Indian Express India and Reddit feeds were unavailable.",
+  "briefs": [
+    {
+      "title": "Philippine Senate set to vote in impeachment trial of Sarah Duterte",
+      "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "leadership",
+      "published": "2026-12-16",
+      "line": "The Philippine Senate votes on convicting Vice President Sara Duterte."
+    },
+    {
+      "title": "Igor Dodik, son of the former president, elected to lead Bosnia’s Serb-majority region",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlkwZmRXemNQQnVKYVVtUGNCaVExS3ZUR3M2ZjlMbTFvUmx6clVxY0JKVzJhMHdsUmdZV2hIRUFGbG81QXlYdGpXYXE0MlpVM2RhZGdzZnlFTVlnTlFCQW9HdGJwQ0RhOVd1NzFLS0t1VS1QOGwxV3daRm1QZ2hqX2lLMlNSX3BHSS1EdE5ROW9JOFRuWTVOWnB3TG11ejNQb0ZIdl9tX2M?oc=5",
+      "source": "AP News",
+      "section": "leadership",
+      "published": "2026-12-16",
+      "line": "Igor Dodik is elected to lead Bosnia's Serb majority region."
+    },
+    {
+      "title": "Bangladesh boosts security ahead of ex-PM Hasina's planned return",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbjg5anUzd3RJMnppaFJHbUJnQkNMb253cTZRRWFiS3lZNWJfaHB5dzVZUmJOR3U4S1NxNzFXZ0pUVDk3MjhmX0tUeTVqVnJoU3k4OVRtLXpDWkpVSE0wUW5lTTB0V0JjdXN0OTE5ZnhaSU53aXpSanQzWEQ5QmsweXA4ZTFseGlNT1BVaXJqUl8xX3VnbnBBb1E4eGVyLS1RYndzdk5kSm41ZF9JdHRIYUQ5UGNGd9IBwwFBVV95cUxPQ3BJb0luR1dJWF9Ga3MySG01YlktUjRzWDFncUhvM2ZNY3N2aVlEVUJaUGNBYUhQcFNsQ1AyUWwxRkplVzVKa0oxd0JyNlBEU0tkeS1SNHJWZEUtOExzMl9fc3dBWFptRGx3MnZuUXNPRDFPcWFMYVhQTE9wbHQzSTlDUmFLWUVuQ3NGdkl3VnI1Wk1pakpsTHNfSHhETzBndHlucHcxUGhMS0djbTN0WEYzdm1oX0REeGtaTGJkcGpYNE0?oc=5",
+      "source": "The New Indian Express",
+      "section": "leadership",
+      "published": "2026-12-16",
+      "line": "Ex prime minister Hasina plans to return to Bangladesh."
+    },
+    {
+      "title": "AM Naik dies at 84: L&T shares surged over 1270% during his leadership; how much wealth did investors make?",
+      "url": "https://www.livemint.com/market/stock-market-news/am-naik-dies-at-84-l-t-shares-surged-over-1270-during-his-leadership-how-much-wealth-did-investors-make-11797438816020.html",
+      "source": "Mint Markets",
+      "section": "business",
+      "published": "2026-12-16",
+      "line": "The long time head of Larsen and Toubro dies at 84."
+    },
+    {
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "geopolitics",
+      "published": "2026-12-16",
+      "line": "More than 2,000 prisoners were swapped."
+    },
+    {
+      "title": "Russian missile attack on Kyiv kills seven: Mayor Vitali Klitschko mayor",
+      "url": "https://www.thehindu.com/news/international/russian-missile-attack-on-kyiv-kills-seven-mayor/article71820031.ece",
+      "source": "The Hindu International",
+      "section": "conflict_disaster",
+      "published": "2026-12-15"
+    },
+    {
+      "title": "Gansu Earthquake Death Toll Rises to 62 as Survivors Face Freezing Conditions",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONmVPQjlFQ01WVnE4Zi01SmxHRmFsOXlXX0xERDNhSTNsbHJuektRbXVKenROcjJzakJubzF4bG9vSk9pajA4RU5FWlJ0WXRDekw4bl8ycXhGaXg1SEJpTzhjWGNPa015bVpadUhrN0k0eGx2RnJ4ZWJNc3gtUTRqZVFfdXFKcHJIWjVYdHNpR2tVcUhQeWs5TzBEZGhkNWN6b0Vqdk1fN1lMUncxSXA4NGVOakFDU2sxSHFXSndyQ2ZjaDNiTHNqbHA1RQ?oc=5",
+      "source": "Nature World News",
+      "section": "conflict_disaster",
+      "published": "2026-12-17",
+      "line": "Survivors face freezing weather."
+    },
+    {
+      "title": "OSDMA to assess cyclone Arnab-induced damage in Odisha's Ganjam and Gajapati",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbUlkcV9TeG1rVGNfVHNjdnB5SGlmekhyeVhHX09ZSG16NFdUU2p3NHkySUhRLUw2WFdJbk5JSUlUNHZnbGtza09Yenc0VUVOUEhzal9UdzFjSkQ1VWw0QUpWV3lNaTV5Wk1McGtaMWphWHoyRXZfbHRDM3hwLTZUM25rRF8zYlBzN0FVaXVCalQ0czZxOW9wSXZwWHp5NmdLSGdTcl9vVS1wS2Z0Znp1ZmVUektlc3hGTmRva0tKUFhBVmlFRUt6cUR0cHdqU1nSAdwBQVVfeXFMTW1zZm1naEJobmtNUGw4MzFjUVk0V0hfRjRNYzJOcUNPV3JudkpOM2FIQ0hfVWVibTJEQVdCbkdzaTRQWGJTR1ptME9KZ3NBbTJVNUFuZE1uVUJfa1lMRE1laWdpaUhzZ3ZnVmQ2LTJPaEhSYWRvMWwtcFNubEFOR3FHWTItTm9TZ2s4X21Xb1gzUnZSYzVhZzZxaDBXcHVsY3BVVjFtV3d4Q3puWVMtQ3MwWTM4VEt5eFA1MUZOQzVyY0xWdC1QUndhTURaN3JwX2tfcmxWWlpjVUlNSg?oc=5",
+      "source": "The New Indian Express",
+      "section": "conflict_disaster",
+      "published": "2026-12-17"
+    },
+    {
+      "title": "Israel approves new settlement expansion in occupied West Bank",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+      "source": "The Guardian World",
+      "section": "geopolitics",
+      "published": "2026-12-16"
+    },
+    {
+      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+      "source": "The Guardian World",
+      "section": "geopolitics",
+      "published": "2026-12-16"
+    },
+    {
+      "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+      "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "society",
+      "published": "2026-12-16",
+      "line": "Sudanese in the US would lose temporary protection."
+    },
+    {
+      "title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSFlVTUtGME5NMU5zR1JBRVFuN3RhYTJNQkJDa1hoNExNb2RqRW9NLWhzbFo2WkVVek9rUFMxMThFeWdTbFp1TFdqVllzaDc2YlJIQ0hpSUF0YjFlRk1SaUdNR05MOFViU2czcGQwMWZNRTFjRFZGRFJFLTI4OXpSS0w3WE0xRWFSc1pFLWdZdGNYenFjM0VndWVrTVhSdHNz0gGmAUFVX3lxTFBHU014VmZXazVYQ2pfbzlmV3RIWWNYUkpwNWdFOThybWk5RldiNTB5TGxYT0RXOVB1R1dYYW5jb0c5dGZocklEaF9TcENRQy1WZFY3SlNvTzdQdWN5bTRsbldvNU5MVVVEd3RZQWJ3OC1vTlF5bG5rb2YxXzVMWmVpRFRRM2xjR3VQNkZqNlFqcDBuYVlZMWNOOUhDUjFFdEVrTWU2SlE?oc=5",
+      "source": "Al Jazeera",
+      "section": "economy_markets",
+      "published": "2026-12-15"
+    },
+    {
+      "title": "Nvidia shares down 50%, or almost $2.9 tn, from peak",
+      "url": "https://www.thehindu.com/business/nvidia-shares-down-50-or-almost-29-tn-from-peak/article71820037.ece",
+      "source": "The Hindu International",
+      "section": "business",
+      "published": "2026-12-16"
+    },
+    {
+      "title": "Anthropic IPO docs reportedly reveal over $40 billion in losses last year",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QZU1lRnpwckFTb1poMGtMOHdYTXUwYUFaT0p4ZVYtazU4S296UW9QNHN5ako0QlFNVFdBc0NRaGxTeGlQMGlYSlNlck1WOWl3ZWJ3RkZadTZCOWMyM1dOR2I4TS11RHNBNkRj?oc=5",
+      "source": "Mashable",
+      "section": "business",
+      "published": "2026-12-16",
+      "line": "Reported figures from filing documents."
+    },
+    {
+      "title": "Samsung Electronics triples US chip investment to $133 bn with three new Texas fabs",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hbTZLZUlpcUtoZnEtMWZQZXZ0ZkpvaUttRllSek43bFdJM25vM0FWLThfSzVYNVlITFZYS1R5MEZXcDN5WU95SWNBQmRjRTNWZklZM1Q3OEVvbTVZcUIzWm5fYWdNUDJtNzNwQW05T0lsb2lnR05F?oc=5",
+      "source": "KED Global",
+      "section": "technology",
+      "published": "2026-12-17"
+    },
+    {
+      "title": "Apple signs $8.5 bn deal with Micron to secure US-made memory chips",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcG9fSjR3YUhVcUE3TFJRQjBad0U1OGV4TEtad19yNm9pVjY3TU9ReTQzRS1scm9Hc2p1T3ZEZUdnbXlza3RVc3ByZVBTWDhGUTVVZkQ5UFRiWVdweFBCYkhPNklmek5NSEJuVTlZZFpySW13Z0ZfOFlUcWQwUDc0Nm9faGdEUkYxdTNvX0hmNjh2Ri0zangweQ?oc=5",
+      "source": "Beinsure",
+      "section": "technology",
+      "published": "2026-12-16"
+    },
+    {
+      "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEhpZC1uWm14R2szQVBEMFc2akRadlNTV0NlZURKdGpSWkYyNFFKQTMtTFREb05tb1lXa3Byb3VBLThZaWdMZkJGbzhTZUl3bERuVl9YMV9PVkt1WVZ4Q2diTTZfSVVJUWFodjJwSTF6NHNfTmJteVlPQU9DNzdQRzNrWHVxWjhQTkFyZFpMNFRxQVpwUFRzOUV0SVFQSlBlajZvQmVkV3R5Z1o0RkhEeUVVNFM5c2hkSnRLLXBEWWUzQQ?oc=5",
+      "source": "The Guardian",
+      "section": "technology",
+      "published": "2026-12-16"
+    },
+    {
+      "title": "OpenAI posts claimed proof of Beal's conjecture to GitHub",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS1FvcVlfRndzUlcyRDJhS1RnZUhFV3V1dlhqRU5sWW9FNVVRSEhKR05JVzhuOHZpeTk0LTRQTzdYSS1yV0s0MllfbVdoaDVkQ0w4MzdxY2NsR3NjOTVjTXotTlNrY1oySlFkWFpBTUs3ZUlic3AzNUNyZVd0MjhENDljczU0c2YybnZR?oc=5",
+      "source": "AI Weekly",
+      "section": "science_space",
+      "published": "2026-12-16",
+      "line": "A claim that is not yet verified."
+    },
+    {
+      "title": "Superconductor discovered that works at highest temperature yet",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZW93X0tCamM3OU1GZ1ItU2VzWDRqZThDNUdLejBlSGVZNlR2X2g2X2VJaFNfMlp1OFQzYnVleVJWTTU1SklVQzVNaFJySzVwdzVadnA2TmNMTkkwc21BZzlLb3gwSnBtemVaSzBjR2x4VzZVcEp2c0ZKUTZRMnRBTVZ5dFpteUZlbkxCVGR4MF9BdXk4d1RDMGJsUTZoOVJieFZuVzhzYkJXZEpSTHc?oc=5",
+      "source": "New Scientist",
+      "section": "science_space",
+      "published": "2026-12-16",
+      "line": "A claim of superconductivity near 270 K, still under high pressure."
+    },
+    {
+      "title": "A Startup Founder Used A.I. to Identify 500 Scientific Papers That May Have Relied on Made-Up Data—Including One by a Nobel Laureate",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQV0YwTHE4MFNzbnFTUkhUVjhhZnRnSzJiYjZTT3NUUGhkb2dUaGZrbEFXVE9YRE13MmZONlhmUUVwWkFuRFJJaG5oSFpUUWxCWk5FaTh0OHJ3MmcyUV9nLUNLRjhBSVZyeXB5cG9MR2lJcGRxd3JfbFUybzFkWEtvckh1YkFHU3gzVXdCT3c0XzFxQS1BbjQwSUl0TnY4amtxUTlCQTd0RU83TV8yVkNkQXRfM2oxZF9VcUY1MzhjcFg5ZTduc01Vak90allTUGRicVdlcVRfcGs4d0NwdW1oRTg4dWtQQnBQMEZmRnB5SWgxT185aTlRdUhKWE4tdkVBX1NheW4tWnVkM3FDX1N3?oc=5",
+      "source": "Smithsonian Magazine",
+      "section": "science_space",
+      "published": "2026-12-16",
+      "line": "AI flagged possible data problems. These are not findings of fraud."
+    },
+    {
+      "title": "Nature retracts Chinese gene-editing paper linked to girl’s death",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNlltdU9XQTJPZUpfdkt0c3pzM3pfT19jMkZkTlVINnFySXhuMzdOWEpGWHNQdEpoWmFITDBvS1VZOTdNdS1fZWh6NVJpREpaWThtOXIwQ3FWRFBSWGxzdG9NVXNsc2hVcGt1UUh2Ui12SzctM2NVbEkwSDd4ZEp4WW01bjVXNmFEOG50UjV4Ymp1QXVDMWd5STU5TE52cTlJZE4tTA?oc=5",
+      "source": "Science | AAAS",
+      "section": "science_space",
+      "published": "2026-12-15"
+    },
+    {
+      "title": "2026 will be warmest year ever for UK, Met Office says",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science and Environment",
+      "section": "climate_energy",
+      "published": "2026-12-17"
+    },
+    {
+      "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZjhabXdLcGtNQ1VEM0Nua2FMaWhNYThEcDJxcTlWS3lmcGItM3FKQS1hYmVLNUI1RmR0Rml6dldPWGI0VjhhYngtcHZTVWZBRHJuaFYwVGxKTWFfdEJUaWZOVVBBT3k1Wl96ejJVM29TV3dmbFhZLUJVR2xSb3ZNQ3NHcnVyUzBzekVHdFhjMFc2ZXllMlBPZ1ZNMEZ0alhyUlc5bEVKcG4xc1JD?oc=5",
+      "source": "Carbon Brief",
+      "section": "climate_energy",
+      "published": "2026-12-16"
+    },
+    {
+      "title": "Anthrax-infected hippo meat kills 5 people, sends 23 others to hospital in Kenya",
+      "url": "https://www.thehindu.com/news/international/anthrax-infected-hippo-meat-kills-5-people-sends-23-others-to-hospital-in-kenya/article71821922.ece",
+      "source": "The Hindu International",
+      "section": "health",
+      "published": "2026-12-16"
+    },
+    {
+      "title": "Pennsylvania reports 2 new measles deaths, bringing national total to 20",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFVjZHhfTzdHeFFzdzZXNTRDWHB1WjBGVGhTbWNpTGpVZnI1Wldtbm56QWxaLW5vRWFrWkVFTms5Sk1nanZ4S0JLMWw0NXZWTFk5aVJHUjNyd0x1WjlJcnB2TmpJTHZESjJBbnNDSHVGLXhOWGZXZlN2aHdpeGRYR0d5ZVBvcUg5bThjaTJYONIBlAFBVV95cUxNaml2cVFycno2OUh6NlptUEQwZk1CTDlLRE9iX2dfTC13bXF6QmxaRzc4Uk9Pc2F4NzJpSEVqT183WHdYNndkeEpMSE5sZDhzMEhyNUlhR0pUU1NGb215VXVqOEtQTjdfdzZKT0xMRGlBQUo3MVAzQmp2WmhrNHZXaW16TlRyQTEzc083ZmZIMkIxbFV4?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "section": "health",
+      "published": "2026-12-16"
+    },
+    {
+      "title": "Tribal protesters demanding land and jobs storm India state parliament",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXpQSGNpQ0VJa1hWaWoxeE5RbzR6emJNZ1U4ZkNNRG1lSlZvcDZVRHVvWFZQRkNxTldJN0N3c0hBRFNMY0drbnVfY0xQLVJubS13TDF2TTNvY3k3VG1URkphdmlfb25EVWxoUm1seE13QlB1Y0pnWVNqN2hTN0NkMjl6LUs5ZWhmNmlLZkotU09nMkxDUE1IOGY1UlYxSnBPSTA1ZEdqa2syTldFOTd5SERn0gG3AUFVX3lxTE81QUVSSkVsQUNwcDNGbmRUbk5uUFN1TUNfX2pPMG9lV2hMOGhIMHRVZzFsaE1NMDFCQXEtS0xVYmJSNlh1SzVETElTZnVGT1lhclIweklRX2o1d2ZTaWwxc1dQb0x0RWpCT2xwbjJyNVA5clVYV2tKTzBVQzdzc3JHZVZ5TWRkZVlwenExeDFRakNmN2t0R0Fqay1RQWw2R0g2SG1hNGJCVXdrNUJBckpKZHZ5ZVV6MA?oc=5",
+      "source": "Al Jazeera",
+      "section": "india",
+      "published": "2026-12-16",
+      "line": "Protesters want land and jobs."
+    },
+    {
+      "title": "Supreme Court to hear Umar Khalid, Sharjeel Imam’s bail pleas on January 11; declines interim relief",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMlR5bGlfY1ktdXhBbVRmWUxLWmVYV2xEbzZBQlNMdGF5MU16SDdTNjNPc29xa1lnVkxfdHhNcEFxdmJvM0ZWZ3dYVnRKSWpVa0pSbHhWVmhxanZiYzVla2ZNcFd3eEp1VHI4RXlHbEJhUFlTWjFrVWwzemNKVi1BZDIydUZQZm85RW1QOXdqOFdOX2V2VXVwbVVhdXZhLWVhZnJwVjUyTDJBUFFDQlBxbC1MNlJPV0JLMmFUR1Q2bTh4eldtZHpiX1VjSEJtc2wzdkw2Q2Q1N0o1eG9nZ0NwQWRUWmhSbnpQWm1F0gHyAUFVX3lxTE5oeElTblVXRURBM1JFbEdLS2NfbzBsaVBOSTVQSFpFWGo3bkxUZ3pUQW40MXFWWG5ic2RncFBRbGxuZEpGMHAwdng0TVUxcFBLeDJJUG1GX1p3Qk5lSE5DLWxwaUgtT3cwYzg0SXFNeVJjUUtRNnpLMFVuaG1VT3BOem9RQkQ0V2x0a29ZYkJYNEpWVzY0TS1xZ3NEQng5cl92Zm16SVpNN0hGTzJFQ1JVZV91N1gzdHBpTTNYbGo1Q0tncHNvTDEyS2JqbnB5YlU5SU9leEpsdTJMNGJWc04wa3lZei1feVFYWHcyWkhxMTdB?oc=5",
+      "source": "The Hindu",
+      "section": "india",
+      "published": "2026-12-16"
+    },
+    {
+      "title": "SC says ‘air slightly better this time’, Delhi government affidavit shows 77.5% hospital admission surge in Deepavali month",
+      "url": "https://www.thehindu.com/news/cities/Delhi/sc-says-air-slightly-better-this-time-delhi-government-affidavit-shows-775-hospital-admission-surge-in-deepavali-month/article71822394.ece",
+      "source": "The Hindu National",
+      "section": "india",
+      "published": "2026-12-16"
+    },
+    {
+      "title": "Encounter with elephants killed 89 people in Assam in 2026",
+      "url": "https://www.thehindu.com/news/national/assam/encounter-with-elephants-killed-89-people-in-assam-in-2026/article71819502.ece",
+      "source": "The Hindu Sci-Tech",
+      "section": "society",
+      "published": "2026-12-15"
+    },
+    {
+      "title": "Two years after the fall of Assad, many of Syria’s wounds remain unhealed",
+      "url": "https://theconversation.com/two-years-after-the-fall-of-assad-many-of-syrias-wounds-remain-unhealed-298653",
+      "source": "The Conversation (Global)",
+      "section": "explainers",
+      "published": "2026-12-16",
+      "line": "Justice and rebuilding two years after Assad."
+    }
+  ]
+}

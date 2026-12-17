@@ -1,0 +1,272 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-17",
+  "items": [
+    {
+      "id": "disc-2026-12-17-loss-of-plasticity",
+      "title": "Loss of plasticity in deep continual learning",
+      "type": "article",
+      "category": "continual learning",
+      "topic": "loss of plasticity",
+      "tier": "established",
+      "action": "read",
+      "time_required": "15m",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://www.amii.ca/research/loss-of-plasticity-in-deep-continual-learning",
+      "url_verified": true,
+      "description": "Amii's summary of research showing that deep networks can slowly lose the ability to learn new things.",
+      "why_recommended": "A central open problem in lifelong learning, in a short read.",
+      "what_i_might_get_from_it": "You will understand why training longer on new tasks can stop working and how refreshing unused units helps.",
+      "creator": "Amii",
+      "overview": true
+    },
+    {
+      "id": "yt-h_eoe--f5Jk",
+      "title": "The Most Terrifying Virus on Earth",
+      "type": "video",
+      "category": "biology",
+      "topic": "HIV",
+      "tier": "exploration",
+      "action": "watch",
+      "time_required": "15m",
+      "dimensions": [
+        "knowledge"
+      ],
+      "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+      "url_verified": true,
+      "description": "An animated, sourced explainer on how HIV attacks the immune system.",
+      "why_recommended": "New this week and clearly explained, with strong viewer response.",
+      "what_i_might_get_from_it": "You will understand how a retrovirus hides inside immune cells and why that makes it so hard to clear.",
+      "creator": "Kurzgesagt",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-17-sans-soleil",
+      "title": "Sans Soleil (1982)",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "essay film on memory",
+      "tier": "exploration",
+      "action": "watch",
+      "time_required": "2h",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://www.criterion.com/films/304-sans-soleil",
+      "url_verified": true,
+      "description": "Chris Marker's travelling essay film, moving between Japan, West Africa and elsewhere as a narrator reads letters.",
+      "why_recommended": "Unlike a story film, and a landmark of its form.",
+      "what_i_might_get_from_it": "You will see how editing and voice can think about memory, and notice how your own memories get edited.",
+      "creator": "Chris Marker",
+      "cross_domain": {
+        "fields": [
+          "cinema",
+          "psychology of memory"
+        ],
+        "connection": "The film treats remembering as editing, close to the view that memory is rebuilt each time."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-17-production-ai",
+      "title": "The Hidden Role Making Enterprise AI Actually Work | Stephen Potter, Capital One",
+      "type": "podcast",
+      "category": "AI systems",
+      "topic": "taking models into production",
+      "tier": "established",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://aneyeonai.libsyn.com/the-hidden-role-making-enterprise-ai-actually-work-stephen-potter-capital-one",
+      "url_verified": true,
+      "description": "Eye On A.I. with Stephen Potter of Capital One on the gap between a model that works and one that is ready for real customers.",
+      "why_recommended": "Predicting accuracy and speed before launch is a real evaluation problem.",
+      "what_i_might_get_from_it": "You will see why test results can miss how a model behaves with real users, and who works on closing that gap.",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/pdst.fm/e/arttrk.com/p/VI4CS/prfx.byspotify.com/e/mgln.ai/e/p58841/pscrb.fm/rss/p/traffic.libsyn.com/secure/aneyeonai/CS_391_LAudio_V2.mp3?dest-id=727317",
+      "creator": "Eye On A.I.",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-17-solstice-shadow",
+      "title": "Measure your shadow near the shortest day",
+      "type": "experience",
+      "category": "astronomy",
+      "topic": "December solstice",
+      "tier": "exploration",
+      "action": "try",
+      "time_required": "15m",
+      "dimensions": [
+        "curiosity"
+      ],
+      "url": "https://www.education.com/activity/article/long-shadow-shortest-day",
+      "url_verified": true,
+      "description": "Mark and measure a shadow around noon, then compare it again in a few weeks.",
+      "why_recommended": "The December solstice is only days away.",
+      "what_i_might_get_from_it": "You will see how the height of the noon Sun changes with the season. North of the tropics the shadow is near its longest.",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-17-restoration",
+      "title": "Archive: The Restoration",
+      "type": "podcast",
+      "category": "history",
+      "topic": "the English Restoration",
+      "tier": "growth",
+      "action": "listen",
+      "time_required": "30m",
+      "dimensions": [
+        "knowledge"
+      ],
+      "url": "http://www.bbc.co.uk/programmes/p0pmwqt8",
+      "url_verified": true,
+      "description": "An archive In Our Time on the return of Charles II in 1660 and the age that followed.",
+      "why_recommended": "A half hour of well argued history, a change from science and AI.",
+      "what_i_might_get_from_it": "You will know why the monarchy came back in 1660 and what changed in politics, science and the arts after it.",
+      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmws14.mp3",
+      "creator": "In Our Time"
+    },
+    {
+      "id": "yt-1ij3dweHu-0",
+      "title": "MIT 6.S191: Reinforcement Learning",
+      "type": "lecture",
+      "category": "reinforcement learning",
+      "topic": "deep reinforcement learning",
+      "tier": "established",
+      "action": "watch",
+      "time_required": "1h",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://www.youtube.com/watch?v=1ij3dweHu-0",
+      "url_verified": true,
+      "description": "The 2026 edition of the reinforcement learning lecture in MIT's introductory deep learning course.",
+      "why_recommended": "A compact one hour refresher on the foundations behind agent training.",
+      "what_i_might_get_from_it": "You will be able to explain value learning and policy gradients and say when each fits.",
+      "creator": "Alexander Amini"
+    },
+    {
+      "id": "yt-uFOj7KOjXEk",
+      "title": "How Ancient Egypt Became a Civilization - The Most Ancient Origins",
+      "type": "documentary",
+      "category": "history",
+      "topic": "early Egypt",
+      "tier": "growth",
+      "action": "watch",
+      "time_required": "30m",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "url": "https://www.youtube.com/watch?v=uFOj7KOjXEk",
+      "url_verified": true,
+      "description": "An animated history of how Ancient Egypt first took shape.",
+      "why_recommended": "A calm, visual look at how a state begins.",
+      "what_i_might_get_from_it": "You will understand how life along the Nile led from early settlements to one of the first states.",
+      "creator": "Kings and Generals"
+    },
+    {
+      "id": "yt-KGX3NoVxPEM",
+      "title": "45 tonnes, 2000rpm, no brakes.",
+      "type": "video",
+      "category": "engineering and fun",
+      "topic": "hovercraft",
+      "tier": "exploration",
+      "action": "watch",
+      "time_required": "30m",
+      "dimensions": [
+        "curiosity"
+      ],
+      "url": "https://www.youtube.com/watch?v=KGX3NoVxPEM",
+      "url_verified": true,
+      "description": "Tom Scott rides in the cockpit of the Isle of Wight hovercraft as a storm approaches.",
+      "why_recommended": "Pure free time fun that still teaches some engineering.",
+      "what_i_might_get_from_it": "You will see how a pilot steers a large craft that floats on air and cannot simply brake.",
+      "creator": "Tom Scott"
+    },
+    {
+      "id": "disc-2026-12-17-pearl-seven-tools",
+      "title": "The seven tools of causal inference, with reflections on machine learning",
+      "type": "article",
+      "category": "causal machine learning",
+      "topic": "ladder of causation",
+      "tier": "established",
+      "action": "read",
+      "time_required": "15m",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "url": "https://blog.acolyer.org/2018/09/17/the-seven-tools-of-causal-inference-with-reflections-on-machine-learning/",
+      "url_verified": true,
+      "description": "A Morning Paper walk through Judea Pearl's case that data fitting alone cannot answer causal questions.",
+      "why_recommended": "A short, clear way into causal reasoning.",
+      "what_i_might_get_from_it": "You will be able to tell apart questions about association, intervention and what would have happened.",
+      "creator": "Adrian Colyer"
+    },
+    {
+      "id": "disc-2026-12-17-sakamoto-async",
+      "title": "async (2017)",
+      "type": "album",
+      "category": "music",
+      "topic": "ambient and experimental music",
+      "tier": "exploration",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://music.apple.com/us/album/1507014129",
+      "url_verified": true,
+      "description": "Ryuichi Sakamoto builds quiet pieces from piano, found sounds and voices.",
+      "why_recommended": "Good for an unhurried evening of close listening.",
+      "what_i_might_get_from_it": "You will hear how everyday noise and uneven timing can become music.",
+      "creator": "Ryuichi Sakamoto"
+    },
+    {
+      "id": "disc-2026-12-17-gratitude-letter",
+      "title": "Write a gratitude letter",
+      "type": "experience",
+      "category": "people skills",
+      "topic": "saying thank you well",
+      "tier": "growth",
+      "action": "practise",
+      "time_required": "30m",
+      "dimensions": [
+        "people"
+      ],
+      "url": "https://ggia.berkeley.edu/practice/gratitude_letter",
+      "url_verified": true,
+      "description": "A guided practice: write to someone you never properly thanked and, if you like, read it to them.",
+      "why_recommended": "The year end is a natural moment, and it is entirely optional.",
+      "what_i_might_get_from_it": "You will be able to say specifically what someone did and how it affected you.",
+      "creator": "Greater Good in Action"
+    },
+    {
+      "id": "disc-2026-12-17-chinguetti",
+      "title": "Old desert towns of Mauritania: Ouadane, Chinguetti, Tichitt and Oualata",
+      "type": "place",
+      "category": "places and history",
+      "topic": "Saharan caravan towns",
+      "tier": "exploration",
+      "action": "explore",
+      "time_required": "15m",
+      "dimensions": [
+        "world",
+        "culture"
+      ],
+      "url": "https://whc.unesco.org/en/list/750",
+      "url_verified": true,
+      "description": "A World Heritage listing of four old trading towns on routes across the Sahara.",
+      "why_recommended": "A part of Africa that rarely appears in the usual history.",
+      "what_i_might_get_from_it": "You will learn how towns grew around caravan trade and became centres of religious learning.",
+      "creator": "UNESCO"
+    }
+  ],
+  "generated_at": "2026-12-17T03:27:26Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcast and video candidates were the latest fetch, dated 2026-12-16."
+}

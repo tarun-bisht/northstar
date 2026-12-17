@@ -120,6 +120,31 @@
       ],
       "status": "closed",
       "choices": []
+    },
+    {
+      "kind": "weekly",
+      "period": "2026-W52",
+      "ts": "1797479890.064429",
+      "options": [
+        {
+          "key": "1",
+          "topic": "Reward hacking in RL with verifiable rewards"
+        },
+        {
+          "key": "2",
+          "topic": "Forgetting and loss of plasticity in continual learning"
+        },
+        {
+          "key": "3",
+          "topic": "Speculative decoding"
+        },
+        {
+          "key": "4",
+          "topic": "How language models represent numbers inside"
+        }
+      ],
+      "status": "open",
+      "choices": []
     }
   ]
 }

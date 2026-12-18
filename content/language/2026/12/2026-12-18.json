@@ -1,0 +1,111 @@
+{
+  "schema": "language",
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "lang-2026-12-18",
+      "language": "japanese",
+      "title": "Have a good New Year",
+      "theme": "year-end small talk: asking about holiday plans, saying you will go home or take it easy, thanking someone for the year and wishing a good New Year",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "年末年始はどうしますか",
+          "romanization": "nenmatsu nenshi wa dō shimasu ka",
+          "meaning": "what are you doing over the New Year holidays?",
+          "note": "年末年始 (nenmatsu nenshi) is the end of the year and the start of the next. It is the big holiday in Japan."
+        },
+        {
+          "text": "実家に帰ります",
+          "romanization": "jikka ni kaerimasu",
+          "meaning": "I'm going back to my family home",
+          "note": "実家 (jikka) is the home you grew up in. Many people go back there for New Year."
+        },
+        {
+          "text": "家でゆっくりします",
+          "romanization": "ie de yukkuri shimasu",
+          "meaning": "I'll take it easy at home",
+          "note": "ゆっくり (yukkuri) means slowly or relaxed. You met it in the slowly please pack."
+        },
+        {
+          "text": "今年もお世話になりました",
+          "romanization": "kotoshi mo osewa ni narimashita",
+          "meaning": "thank you for all your help this year",
+          "note": "A warm, set phrase for colleagues, teachers and neighbours in late December."
+        },
+        {
+          "text": "良いお年を",
+          "romanization": "yoi otoshi o",
+          "meaning": "have a good New Year",
+          "note": "Say it before 1 January, as a goodbye. After New Year you use a different greeting."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "年末年始はどうしますか。",
+          "romanization": "Nenmatsu nenshi wa dō shimasu ka.",
+          "meaning": "What are you doing over the New Year holidays?",
+          "note": "Colleague"
+        },
+        {
+          "text": "家でゆっくりします。山田さんは？",
+          "romanization": "Ie de yukkuri shimasu. Yamada-san wa?",
+          "meaning": "I'll take it easy at home. And you, Yamada-san?",
+          "note": "You. Name plus wa? is a short way to ask and you?"
+        },
+        {
+          "text": "実家に帰ります。",
+          "romanization": "Jikka ni kaerimasu.",
+          "meaning": "I'm going back to my family home.",
+          "note": "Colleague"
+        },
+        {
+          "text": "いいですね。今年もお世話になりました。",
+          "romanization": "Ii desu ne. Kotoshi mo osewa ni narimashita.",
+          "meaning": "That's nice. Thank you for all your help this year.",
+          "note": "You"
+        },
+        {
+          "text": "こちらこそ。良いお年を。",
+          "romanization": "Kochira koso. Yoi otoshi o.",
+          "meaning": "Likewise. Have a good New Year.",
+          "note": "Colleague. こちらこそ (kochira koso) means the same to you."
+        },
+        {
+          "text": "良いお年を。",
+          "romanization": "Yoi otoshi o.",
+          "meaning": "Have a good New Year.",
+          "note": "You. Just say it back."
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask a colleague about their New Year holiday plans?",
+          "answer": "年末年始はどうしますか。(Nenmatsu nenshi wa dō shimasu ka.)"
+        },
+        {
+          "question": "How would you say you will take it easy at home?",
+          "answer": "家でゆっくりします。(Ie de yukkuri shimasu.)",
+          "hint": "At home is ie de. Relaxed is yukkuri."
+        },
+        {
+          "question": "Respond to 今年もお世話になりました (kotoshi mo osewa ni narimashita).",
+          "answer": "こちらこそ。(Kochira koso.) Then you can add 良いお年を (yoi otoshi o)."
+        },
+        {
+          "question": "It is 28 December and you are leaving work. What do you say?",
+          "answer": "良いお年を。(Yoi otoshi o.)"
+        }
+      ],
+      "say_aloud": "Picture your last day before the holidays. Say 今年もお世話になりました (kotoshi mo osewa ni narimashita), then 良いお年を (yoi otoshi o).",
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-18T03:15:16Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Twenty-third pack. A seasonal Friday theme: year-end goodbyes. It reuses yukkuri, ii desu ne and the Friday leaving-work pack, and adds nenmatsu nenshi, osewa ni narimashita and yoi otoshi o. No listening link because none was searched and verified in this run."
+}

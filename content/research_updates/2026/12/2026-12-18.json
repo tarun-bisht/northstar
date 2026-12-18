@@ -1,0 +1,198 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "ru-2026-12-18-em-tokens",
+      "title": "EleutherAI finds the tokens behind emergent misalignment",
+      "kind": "new_result",
+      "priority": "top",
+      "what_happened": "EleutherAI used token-level influence functions on bad-advice training data. Masking the top 20% of reply tokens removed most of the misalignment.",
+      "why_it_matters": "It points to small, findable parts of the data that drive a broad failure. That makes data fixes and audits more practical.",
+      "what_to_watch": "Whether this holds on other models and other kinds of bad data.",
+      "source": {
+        "name": "EleutherAI Blog",
+        "url": "https://blog.eleuther.ai/em-tokens/",
+        "type": "lab_blog",
+        "published": "2026-12-14"
+      },
+      "published": "2026-12-14",
+      "research_area": "alignment and training data",
+      "uncertainty": "Single blog post, not yet replicated.",
+      "dimensions": [
+        "research"
+      ],
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-18-embedded-evaluators",
+      "title": "Anthropic sets out principles for evaluators inside AI labs",
+      "kind": "debate",
+      "priority": "top",
+      "what_happened": "Anthropic published seven principles for laws that would place independent evaluators inside frontier AI companies. They cover access, independence, public reporting and government action.",
+      "why_it_matters": "It shows how safety evaluation may be organised in practice, and what access evaluators would need.",
+      "what_to_watch": "Whether bills adopt these ideas and how other labs respond.",
+      "source": {
+        "name": "Anthropic News",
+        "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+        "type": "lab_blog",
+        "published": "2026-12-15"
+      },
+      "published": "2026-12-15",
+      "research_area": "AI evaluation and oversight",
+      "dimensions": [
+        "research",
+        "world"
+      ],
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-18-model-hardware-standard",
+      "title": "Anthropic and Arm extend a standard for AI agents to use lab hardware",
+      "kind": "tool",
+      "priority": "top",
+      "what_happened": "Anthropic is working with Arm and HHMI Janelia to widen the physical devices that AI agents can operate through the Model Hardware Standard.",
+      "why_it_matters": "Agents that run real instruments could speed up experiments in labs.",
+      "what_to_watch": "Real lab results and how safety limits work on physical devices.",
+      "source": {
+        "name": "Anthropic News",
+        "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "type": "lab_blog",
+        "published": "2026-12-16"
+      },
+      "published": "2026-12-16",
+      "research_area": "agents for science",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-18-radiology-ct-bench",
+      "title": "A benchmark says AI fails most full CT reports",
+      "kind": "benchmark",
+      "priority": "more",
+      "what_happened": "A new benchmark site reports that AI fails 81 to 93% of full CT reports. It argues that strong scores on narrow tests do not carry over to real reports.",
+      "why_it_matters": "It is another case of benchmark scores that hide real-task gaps.",
+      "what_to_watch": "The grading method and whether others reproduce the numbers.",
+      "source": {
+        "name": "radaibench.org",
+        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+        "type": "other",
+        "published": "2026-12-16"
+      },
+      "published": "2026-12-16",
+      "research_area": "evaluation",
+      "uncertainty": "Seen as a headline and link only. Method not checked.",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-18-llm-lossless-compression",
+      "title": "Voyage AI describes much faster lossless compression with LLMs",
+      "kind": "new_method",
+      "priority": "more",
+      "what_happened": "Voyage AI posted a method for lossless compression with language models that it says is much faster than before.",
+      "why_it_matters": "Model-based compression links prediction and information theory, but speed has held it back.",
+      "what_to_watch": "Reported speed and ratios against standard tools.",
+      "source": {
+        "name": "Voyage AI blog",
+        "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+        "type": "lab_blog",
+        "published": "2026-12-15"
+      },
+      "published": "2026-12-15",
+      "research_area": "compression and information theory",
+      "uncertainty": "Seen as a headline and link only.",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ]
+    },
+    {
+      "id": "ru-2026-12-18-tokenizers-v1",
+      "title": "Hugging Face releases tokenizers v1.0.0",
+      "kind": "tool",
+      "priority": "more",
+      "what_happened": "Hugging Face released version 1.0.0 of its tokenizers library, billed as faster and correct everywhere.",
+      "why_it_matters": "Tokenizer bugs quietly change results, so a stable base helps reproducibility.",
+      "what_to_watch": "Any changes that alter token output for existing models.",
+      "source": {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/tokenizers-v1-release",
+        "type": "lab_blog",
+        "published": "2026-12-16"
+      },
+      "published": "2026-12-16",
+      "research_area": "tools",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-18-insurance-ai-control",
+      "title": "Dean Ball asks if insurance can price the risk of losing control of AI agents",
+      "kind": "debate",
+      "priority": "more",
+      "what_happened": "An essay on OpenAI's site explores how insurers could use independent assessments to price the risk of agents going out of control inside labs.",
+      "why_it_matters": "Market incentives could become a new push for safety evaluation.",
+      "what_to_watch": "Whether insurers or evaluators build anything like this.",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com/index/is-insurance-the-answer",
+        "type": "lab_blog",
+        "published": "2026-12-14"
+      },
+      "published": "2026-12-14",
+      "research_area": "AI risk",
+      "dimensions": [
+        "research",
+        "world"
+      ]
+    },
+    {
+      "id": "ru-2026-12-18-dyno-podcast",
+      "title": "Podcast: what an AI model can do for a biologist",
+      "kind": "resource",
+      "priority": "more",
+      "what_happened": "Latent Space talks with Dyno Therapeutics founders about what AI should do for biologists. Their answer is to save them an experiment.",
+      "why_it_matters": "It gives a practical view of AI in biology beyond headlines.",
+      "what_to_watch": "Concrete results from lab use.",
+      "source": {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/dyno",
+        "type": "podcast",
+        "published": "2026-12-17"
+      },
+      "published": "2026-12-17",
+      "research_area": "AI for biology",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ]
+    },
+    {
+      "id": "ru-2026-12-18-superfast-asteroids",
+      "title": "Quanta: very fast spinning asteroids defy what we thought they were made of",
+      "kind": "other",
+      "priority": "more",
+      "what_happened": "Newly found asteroids spin so fast they should break apart. Quanta reports this challenges assumptions about their makeup.",
+      "why_it_matters": "A clean puzzle in physics that shows how little we know about small bodies.",
+      "what_to_watch": "New explanations such as unexpected cohesion between pieces.",
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+        "type": "news",
+        "published": "2026-12-16"
+      },
+      "published": "2026-12-16",
+      "research_area": "planetary physics",
+      "dimensions": [
+        "knowledge"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-18T03:15:39Z",
+  "generator": "claude-scheduled-task",
+  "notes": "No fetch errors in the updates file. Podcasts file had one 403 (The Gradient). X and LinkedIn searches returned no confirmable researcher posts, so none added. Two items are from headlines only and marked."
+}

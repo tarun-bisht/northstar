@@ -1,0 +1,111 @@
+{
+  "schema": "language",
+  "date": "2026-12-19",
+  "items": [
+    {
+      "id": "lang-2026-12-19",
+      "language": "japanese",
+      "title": "Checking in at a hotel",
+      "theme": "at a hotel: checking in with a reservation, giving your name, asking what time breakfast is, and asking them to keep your bags",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "チェックインをお願いします",
+          "romanization": "chekkuin o onegai shimasu",
+          "meaning": "I'd like to check in, please",
+          "note": "お願いします (onegai shimasu) works for almost any polite request. You met it in the café pack."
+        },
+        {
+          "text": "予約しています",
+          "romanization": "yoyaku shite imasu",
+          "meaning": "I have a reservation",
+          "note": "予約 (yoyaku) means a booking. The same word works at restaurants."
+        },
+        {
+          "text": "スミスです",
+          "romanization": "Sumisu desu",
+          "meaning": "it's Smith (my name is Smith)",
+          "note": "Just say your name plus desu. Swap in your own name."
+        },
+        {
+          "text": "朝ごはんは何時からですか",
+          "romanization": "asagohan wa nanji kara desu ka",
+          "meaning": "from what time is breakfast?",
+          "note": "何時から (nanji kara) means from what time. It builds on the what time is it pack."
+        },
+        {
+          "text": "荷物を預かってもらえますか",
+          "romanization": "nimotsu o azukatte moraemasu ka",
+          "meaning": "could you keep my bags for me?",
+          "note": "Useful before check-in time or after check-out. 荷物 (nimotsu) means luggage."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "いらっしゃいませ。",
+          "romanization": "Irasshaimase.",
+          "meaning": "Welcome.",
+          "note": "Hotel staff"
+        },
+        {
+          "text": "チェックインをお願いします。予約しています。",
+          "romanization": "Chekkuin o onegai shimasu. Yoyaku shite imasu.",
+          "meaning": "I'd like to check in, please. I have a reservation.",
+          "note": "You"
+        },
+        {
+          "text": "お名前をお願いします。",
+          "romanization": "Onamae o onegai shimasu.",
+          "meaning": "Your name, please.",
+          "note": "Hotel staff"
+        },
+        {
+          "text": "スミスです。朝ごはんは何時からですか。",
+          "romanization": "Sumisu desu. Asagohan wa nanji kara desu ka.",
+          "meaning": "It's Smith. From what time is breakfast?",
+          "note": "You"
+        },
+        {
+          "text": "七時からです。",
+          "romanization": "Shichiji kara desu.",
+          "meaning": "From seven o'clock.",
+          "note": "Hotel staff"
+        },
+        {
+          "text": "ありがとうございます。",
+          "romanization": "Arigatō gozaimasu.",
+          "meaning": "Thank you.",
+          "note": "You"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you say you have a reservation?",
+          "answer": "予約しています。(Yoyaku shite imasu.)"
+        },
+        {
+          "question": "Respond to お名前をお願いします (onamae o onegai shimasu).",
+          "answer": "Your name plus です, for example スミスです。(Sumisu desu.)"
+        },
+        {
+          "question": "How would you ask from what time breakfast is?",
+          "answer": "朝ごはんは何時からですか。(Asagohan wa nanji kara desu ka.)",
+          "hint": "Breakfast is asagohan. From what time is nanji kara."
+        },
+        {
+          "question": "You arrive early and your room is not ready. How do you ask them to keep your bags?",
+          "answer": "荷物を預かってもらえますか。(Nimotsu o azukatte moraemasu ka.)"
+        }
+      ],
+      "say_aloud": "Imagine you are at the front desk. Say チェックインをお願いします。予約しています (chekkuin o onegai shimasu. yoyaku shite imasu), then your name plus desu.",
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-19T03:15:32Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Twenty-fourth pack. A new travel situation: checking in at a hotel. It reuses onegai shimasu, nanji and desu ka, and adds yoyaku, asagohan, nanji kara and nimotsu o azukatte moraemasu ka. No listening link because none was searched and verified in this run."
+}

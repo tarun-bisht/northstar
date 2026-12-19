@@ -1,0 +1,133 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-19",
+  "items": [
+    {
+      "id": "ru-2026-12-19-claude-conjectures",
+      "title": "Anthropic publishes Claude Conjectures, a catalog of AI-made biology ideas",
+      "kind": "lab_announcement",
+      "priority": "top",
+      "research_area": "AI for science",
+      "published": "2026-12-17",
+      "what_happened": "Anthropic released an open catalog of hundreds of biology hypotheses that Claude generated from genetic data. It offers up to $100M in grants for scientists to test them.",
+      "why_it_matters": "It tests AI as a source of ideas at scale. The real value depends on how many ideas survive experiments.",
+      "what_to_watch": "The share of conjectures that hold up in labs, and how independent scientists judge the quality.",
+      "uncertainty": "No ideas are confirmed yet. Some scientists are publicly critical.",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/conjectures",
+        "type": "lab_blog",
+        "published": "2026-12-17"
+      },
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-19-mistral-5-open",
+      "title": "Mistral releases Mistral 5 Flash and Nano as open-weight previews",
+      "kind": "lab_announcement",
+      "priority": "top",
+      "research_area": "Open models",
+      "published": "2026-12-17",
+      "what_happened": "Mistral previewed two open-weight models. Flash has 422B total and 24B active parameters and a 1M token context. Nano was pretrained with NVIDIA and has about 7B active parameters.",
+      "why_it_matters": "They are strong open models from outside China, which matters for open research and the debate on open weights.",
+      "what_to_watch": "Independent benchmarks and licence terms. Early scores come from Mistral and social posts.",
+      "uncertainty": "Benchmark claims are not independently checked yet.",
+      "source": {
+        "name": "Mistral News",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "type": "lab_blog",
+        "published": "2026-12-17"
+      },
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-19-agent-foundations-resolution",
+      "title": "Resolution outlines its agent foundations research threads",
+      "kind": "resource",
+      "priority": "more",
+      "research_area": "AI alignment theory",
+      "published": "2026-12-16",
+      "what_happened": "A post on the AI Alignment Forum lays out current theory work on beliefs, values, observation and decisions in AI systems. It argues theory lags behind engineering.",
+      "why_it_matters": "It gives a map of mathematical approaches to understanding minds, useful for anyone linking maths and AI.",
+      "what_to_watch": "Whether any thread produces results that can be tested on real models.",
+      "source": {
+        "name": "AI Alignment Forum",
+        "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
+        "type": "forum",
+        "published": "2026-12-16"
+      }
+    },
+    {
+      "id": "ru-2026-12-19-eval-ecosystem-map",
+      "title": "Hugging Face maps who builds and can access AI evaluations",
+      "kind": "resource",
+      "priority": "more",
+      "research_area": "Evaluation",
+      "published": "2026-12-17",
+      "what_happened": "Hugging Face published a map of the AI evaluation ecosystem. It looks at expertise, access and openness.",
+      "why_it_matters": "It helps judge which evals can be trusted and reproduced.",
+      "what_to_watch": "Whether labs and evaluators open up more of their tests.",
+      "source": {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+        "type": "lab_blog",
+        "published": "2026-12-17"
+      }
+    },
+    {
+      "id": "ru-2026-12-19-concise-training-notes",
+      "title": "MIT method shrinks training memory for small devices",
+      "kind": "new_method",
+      "priority": "more",
+      "research_area": "Efficient ML",
+      "published": "2026-12-17",
+      "what_happened": "MIT researchers let a model summarize its own calculations during training. This saves memory on hardware with little compute.",
+      "why_it_matters": "It could make on-device adaptation of models more practical.",
+      "what_to_watch": "Tests on larger models and accuracy against standard training.",
+      "source": {
+        "name": "MIT News",
+        "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+        "type": "news",
+        "published": "2026-12-17"
+      }
+    },
+    {
+      "id": "ru-2026-12-19-harbor-agent-evals",
+      "title": "Podcast: how Harbor became a standard for agent evals",
+      "kind": "resource",
+      "priority": "more",
+      "research_area": "Evaluation",
+      "published": "2026-12-15",
+      "what_happened": "The Terminal-Bench team explains how they built Harbor, a shared framework for running AI agent evals.",
+      "why_it_matters": "A common harness makes agent results easier to compare and repeat.",
+      "what_to_watch": "How many labs report results on Harbor.",
+      "source": {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/harbor",
+        "type": "podcast",
+        "published": "2026-12-15"
+      }
+    },
+    {
+      "id": "ru-2026-12-19-gemini-titanium",
+      "title": "Google presents Gemini Titanium, a cyber defence model for partners",
+      "kind": "lab_announcement",
+      "priority": "more",
+      "research_area": "AI security",
+      "published": "2026-12-16",
+      "what_happened": "Google announced Gemini Titanium for cyber defence. A newsletter reports it found 140 unknown Chromium flaws. Access is limited to approved partners.",
+      "why_it_matters": "It adds to the trend of restricted cyber models for defenders.",
+      "what_to_watch": "Independent tests and how access is decided.",
+      "uncertainty": "The flaw count comes from a newsletter summary.",
+      "source": {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "type": "lab_blog",
+        "published": "2026-12-16"
+      }
+    }
+  ],
+  "generated_at": "2026-12-19T03:15:58Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Normal day. Searched X and LinkedIn with 7 keyword queries but found no post that could be confirmed, so none are included. HF trending and podcasts gave no new items. Google Research and Ai2 dates in the feed looked wrong and were skipped. Podcast fetch error: The Gradient 403."
+}

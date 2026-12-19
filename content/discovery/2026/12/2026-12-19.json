@@ -1,0 +1,274 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-19",
+  "items": [
+    {
+      "id": "disc-2026-12-19-story-of-your-life",
+      "title": "Story of Your Life by Ted Chiang",
+      "type": "article",
+      "category": "literary fiction",
+      "topic": "science fiction",
+      "url": "https://fyp.uoregon.edu/sites/default/files/story_of_your_life.pdf",
+      "url_verified": true,
+      "description": "A short story about a linguist learning an alien language that changes how she sees time. It is the basis of the film Arrival.",
+      "duration": "1h 30m",
+      "why_recommended": "Language, physics and feeling in one story. Good for a quiet Saturday.",
+      "what_i_might_get_from_it": "How a language could shape thought, and how physics ideas can carry real emotion.",
+      "action": "read",
+      "time_required": "2h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "tier": "growth",
+      "creator": "Ted Chiang",
+      "cross_domain": {
+        "fields": [
+          "linguistics",
+          "physics",
+          "literature"
+        ],
+        "connection": "The story links how a language is built to a physics principle about paths, and uses both to say something about time and loss."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-19-floating-weeds",
+      "title": "Floating Weeds (1959)",
+      "type": "film",
+      "category": "Japanese cinema",
+      "topic": "Ozu and family life",
+      "url": "https://www.criterion.com/films/349-floating-weeds",
+      "url_verified": true,
+      "description": "Ozu's colour remake of his own silent film. A travelling theatre troupe arrives in a seaside town where its leader has a secret son.",
+      "duration": "1h 59m",
+      "why_recommended": "Japanese cinema is a stated interest, and this is a different Ozu from earlier picks.",
+      "what_i_might_get_from_it": "How Ozu shows pride, regret and family ties with quiet shots and very little drama.",
+      "action": "watch",
+      "time_required": "2h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "culture"
+      ],
+      "tier": "exploration",
+      "creator": "Yasujiro Ozu",
+      "overview": true
+    },
+    {
+      "id": "yt-qM_x2I6Bxm8",
+      "title": "2026's Biggest Breakthroughs in Physics",
+      "type": "video",
+      "category": "physics",
+      "topic": "modern physics",
+      "url": "https://www.youtube.com/watch?v=qM_x2I6Bxm8",
+      "url_verified": true,
+      "description": "Quanta looks back at the year in physics. It covers a new sky survey, the quantum \"magic\" that shapes space-time and more.",
+      "duration": "24 min",
+      "why_recommended": "A tidy year-end tour of physics, matching the growth interest in modern physics.",
+      "what_i_might_get_from_it": "A clear picture of three or four big physics stories of 2026 and why they matter.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "tier": "growth",
+      "creator": "Quanta Magazine",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-19-quanta-neuroplasticity",
+      "title": "A New Type of Neuroplasticity Rewires the Brain After a Single Experience",
+      "type": "podcast",
+      "category": "neuroscience",
+      "topic": "learning in the brain",
+      "url": "https://play.prx.org/listen?ge=prx_11709_8d17e3c7-7022-4599-9a87-95c9d5b0d145&uf=https%3A%2F%2Fquantapodcast.quantamagazine.org%2F",
+      "url_verified": true,
+      "description": "A short audio edition of a Quanta story on a new way the brain learns across longer timescales. It goes beyond neurons that fire together wire together.",
+      "duration": "19 min",
+      "why_recommended": "Short and fits a Saturday. Neuroscience is a growth interest.",
+      "what_i_might_get_from_it": "How a single experience can change the brain, and why simple Hebbian learning is not the whole story.",
+      "action": "listen",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "growth",
+      "creator": "The Quanta Podcast",
+      "audio_url": "https://tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/dts.podtrac.com/redirect.mp3/dovetail.prxu.org/11709/8d17e3c7-7022-4599-9a87-95c9d5b0d145/Quanta_306_v2.mp3",
+      "cross_domain": {
+        "fields": [
+          "neuroscience",
+          "continual learning in AI"
+        ],
+        "connection": "Brains learn from one experience and keep old skills. AI models struggle with both, so this mechanism is a useful contrast."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-19-langchain-agent-engineering",
+      "title": "The State of Agent Engineering with Harrison Chase and Julia Schottenstein",
+      "type": "podcast",
+      "category": "AI agents",
+      "topic": "agent engineering",
+      "url": "https://latent.space/p/langchain-agents",
+      "url_verified": true,
+      "description": "LangChain's founders talk about how agents are built and judged in practice. They explore why a quiet failure is harder to catch than a loud one.",
+      "duration": "1h 20m",
+      "why_recommended": "A fresh episode from this week on agents, a core interest.",
+      "what_i_might_get_from_it": "Why agents that look correct can still fail, and how teams think about checking them.",
+      "action": "listen",
+      "time_required": "multi-session",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "research"
+      ],
+      "tier": "established",
+      "creator": "Latent Space",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2835b-59cc-7dc2-a1a2-5f6ea259a626/01a2835b-5bda-7f20-a395-11e0ba440259.mp3"
+    },
+    {
+      "id": "disc-2026-12-19-in-our-time-pre-raphaelites",
+      "title": "The Pre-Raphaelites (In Our Time)",
+      "type": "podcast",
+      "category": "art history",
+      "topic": "art movements",
+      "url": "http://www.bbc.co.uk/programmes/m00349s6",
+      "url_verified": true,
+      "description": "Melvyn Bragg and guests discuss Britain's first modern art movement. It began in 1849 with paintings signed by secret initials.",
+      "duration": "50 min",
+      "why_recommended": "New this week. Art history is a growth interest.",
+      "what_i_might_get_from_it": "The ideas, rebellion and quarrels behind a famous movement, so its paintings make more sense.",
+      "action": "listen",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "tier": "growth",
+      "creator": "BBC In Our Time",
+      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pnlmn4.mp3"
+    },
+    {
+      "id": "yt-pxkCeRGgvqM",
+      "title": "The Missing Piece Between SRAM and HBM",
+      "type": "video",
+      "category": "AI hardware",
+      "topic": "memory for AI chips",
+      "url": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
+      "url_verified": true,
+      "description": "An Asianometry look at the memory gap between fast on-chip SRAM and large HBM, and what might fill it.",
+      "duration": "19 min",
+      "why_recommended": "Memory limits shape inference cost. New this week with strong likes for its size.",
+      "what_i_might_get_from_it": "Why memory, not maths, often limits AI chips, and what new designs try to fix.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "creator": "Asianometry"
+    },
+    {
+      "id": "yt-haM_7jw9X8Q",
+      "title": "Can AI feel? I am not sure.",
+      "type": "video",
+      "category": "AI and consciousness",
+      "topic": "machine consciousness",
+      "url": "https://www.youtube.com/watch?v=haM_7jw9X8Q",
+      "url_verified": true,
+      "description": "Sabine Hossenfelder asks whether AI could have feelings and how anyone would tell. Viewers engaged a lot.",
+      "duration": "13 min",
+      "why_recommended": "Links AI with consciousness, two of your interests.",
+      "what_i_might_get_from_it": "A sharper sense of what evidence could count for machine feeling, and where the argument is weak.",
+      "action": "watch",
+      "time_required": "15m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "growth",
+      "creator": "Sabine Hossenfelder",
+      "cross_domain": {
+        "fields": [
+          "AI",
+          "philosophy of mind"
+        ],
+        "connection": "Questions about AI welfare force old puzzles about consciousness into a testable form."
+      }
+    },
+    {
+      "id": "yt-zAVLvtXqXPY",
+      "title": "Why Germany Can't Complete its Tallest New Skyscraper",
+      "type": "video",
+      "category": "architecture",
+      "topic": "construction and finance",
+      "url": "https://www.youtube.com/watch?v=zAVLvtXqXPY",
+      "url_verified": true,
+      "description": "The B1M explains what went wrong with Hamburg's unfinished Elbtower.",
+      "duration": "20 min",
+      "why_recommended": "A real case of how design, money and risk meet. Architecture is an exploration area.",
+      "what_i_might_get_from_it": "How a big building project can stall, and what the warning signs look like.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "curiosity",
+        "world"
+      ],
+      "tier": "exploration",
+      "creator": "The B1M"
+    },
+    {
+      "id": "disc-2026-12-19-braiding-sweetgrass",
+      "title": "Braiding Sweetgrass by Robin Wall Kimmerer",
+      "type": "book",
+      "category": "biology and nature writing",
+      "topic": "plants and reciprocity",
+      "url": "https://www.penguin.co.uk/books/316088/braiding-sweetgrass.html",
+      "url_verified": true,
+      "description": "A botanist and member of the Potawatomi Nation weaves plant science with Indigenous teachings. Each chapter is a short essay.",
+      "duration": "1 chapter a day",
+      "why_recommended": "Chapters can be read one at a time. It is a gentle way into ecology.",
+      "what_i_might_get_from_it": "A new way to notice plants and ecosystems, and a taste of how science and tradition can sit together.",
+      "action": "read",
+      "time_required": "multi-session",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "tier": "exploration",
+      "creator": "Robin Wall Kimmerer",
+      "cross_domain": {
+        "fields": [
+          "botany",
+          "Indigenous knowledge",
+          "ethics"
+        ],
+        "connection": "Plant science is paired with a view of giving and receiving that changes how you think about ecosystems."
+      }
+    }
+  ],
+  "generated_at": "2026-12-19T03:16:07Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos come from the fetched candidates. Film, book and story links come from search results in this run. The Dune score podcast and similar repeats were skipped."
+}

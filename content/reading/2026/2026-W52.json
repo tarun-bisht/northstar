@@ -1,0 +1,259 @@
+{
+  "schema": "reading",
+  "week": "2026-W52",
+  "start_date": "2026-12-21",
+  "end_date": "2026-12-27",
+  "papers": [
+    {
+      "id": "rl-loops-as-reasoning-steps",
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "arxiv_id": "2612.25599",
+      "authors": [
+        "Siqi Zhu",
+        "Zhanyang Jin",
+        "Suozhi Huang",
+        "Jiaxuan You"
+      ],
+      "url": "https://arxiv.org/abs/2612.25599",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "note": "Finds that later loops mostly refine a prediction instead of adding a reasoning step.",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "rl-looped-shared-features",
+      "title": "Looped Transformers Share One Feature Space and Repair Removed Features",
+      "arxiv_id": "2612.21288",
+      "authors": [
+        "Anqi Li",
+        "Zhixuan Ge",
+        "Jiarong Qian",
+        "Wei Qiu"
+      ],
+      "url": "https://arxiv.org/abs/2612.21288",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "note": "Shows that a looped model writes a removed feature back on the next pass, so edits must cover every loop.",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "rl-jepa-global-optimum",
+      "title": "Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning",
+      "arxiv_id": "2612.26987",
+      "authors": [
+        "Tianhao Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.26987",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "theory"
+      ],
+      "note": "Builds examples, checked in Lean, where the best possible predictive code still loses the information a task needs.",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "rl-coupled-weight-decay",
+      "title": "Coupled Weight Decay Inflates Forgetting in Continual Learning",
+      "arxiv_id": "2612.24452",
+      "authors": [
+        "Motaz Sabri"
+      ],
+      "url": "https://arxiv.org/abs/2612.24452",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "note": "One optimiser argument changes measured forgetting more than the gap between many continual learning methods.",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "rl-reward-hacking-geometry",
+      "title": "Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry",
+      "arxiv_id": "2612.24033",
+      "authors": [
+        "Tobias Steinbrecher",
+        "Florian E. Dorner",
+        "Fanny Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.24033",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "theory"
+      ],
+      "note": "Proves that verifier error rates alone cannot predict reward hacking, and tests a gradient-based predictor.",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "rl-language-to-weights",
+      "title": "From Language to Weights: Models Can Inspect And Control Their Own Learning",
+      "arxiv_id": "2612.20352",
+      "authors": [
+        "Linas Nasvytis",
+        "Barak Widawsky",
+        "Usha Bhalla",
+        "Satchel Grant",
+        "Vasudev Shyam",
+        "Ekdeep Singh Lubana"
+      ],
+      "url": "https://arxiv.org/abs/2612.20352",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "note": "Models learn strategies as written insights, remove the harmful ones, then train the rest into their weights.",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "rl-mini-frontier-lab",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "arxiv_id": "2612.17333",
+      "authors": [
+        "Jiacheng Zhu",
+        "Yuxiang Wei",
+        "Fred Zhang",
+        "Kilian Lieret",
+        "John Yang",
+        "Yichuan Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.17333",
+      "source": "alphaxiv",
+      "kind": "trending",
+      "tags": [
+        "benchmark or dataset",
+        "notable researcher"
+      ],
+      "note": "29 long tasks that copy the development loop of a frontier model. The best of 8 models reaches the expert bar 3.4% of the time.",
+      "alphaxiv_votes": 328,
+      "added": "2026-12-19"
+    },
+    {
+      "id": "rl-scaling-looped-lms",
+      "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+      "arxiv_id": "2612.13385",
+      "authors": [
+        "Boyi Zeng",
+        "Jianyu Wei",
+        "Bo Yang",
+        "Zekang Li",
+        "Shijie Cao",
+        "Zhouhan Lin"
+      ],
+      "url": "https://arxiv.org/abs/2612.13385",
+      "source": "alphaxiv",
+      "kind": "trending",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "note": "Adds a second pass over 22 layers of a 700B model for 0.74% more parameters.",
+      "alphaxiv_votes": 170,
+      "added": "2026-12-19"
+    },
+    {
+      "id": "rl-360-jepa",
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "arxiv_id": "2612.22573",
+      "authors": [
+        "Yao Zhang",
+        "Shijie Lian",
+        "Bin Yu",
+        "Haishan Liu",
+        "Changti Wu",
+        "Hang Phung"
+      ],
+      "url": "https://arxiv.org/abs/2612.22573",
+      "source": "huggingface",
+      "kind": "trending",
+      "tags": [
+        "new method or architecture"
+      ],
+      "note": "Adapts ordinary visual encoders to panoramas by predicting features along matching viewing directions.",
+      "hf_upvotes": 263,
+      "added": "2026-12-19"
+    },
+    {
+      "id": "rl-openphysics-bench",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "arxiv_id": "2612.18501",
+      "authors": [
+        "Yixiong Chen",
+        "Yue Ma",
+        "Shujia Liang",
+        "Bo Liu",
+        "Yichen Feng",
+        "Xinyi Bai"
+      ],
+      "url": "https://arxiv.org/abs/2612.18501",
+      "source": "huggingface",
+      "kind": "trending",
+      "tags": [
+        "benchmark or dataset",
+        "worth knowing"
+      ],
+      "note": "50 physics research tasks, 41 of them open problems, with a program that checks each claimed advance.",
+      "hf_upvotes": 148,
+      "alphaxiv_votes": 6,
+      "added": "2026-12-19"
+    },
+    {
+      "id": "rl-zero-entropy-speculation",
+      "title": "Zero Entropy Speculative Decoding",
+      "arxiv_id": "2612.25280",
+      "authors": [
+        "Morris Yau",
+        "Chris Re",
+        "Percy Liang"
+      ],
+      "url": "https://arxiv.org/abs/2612.25280",
+      "source": "arxiv",
+      "kind": "lab",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "note": "Fixes the random bits used in sampling so that the draft model has an easier target to guess.",
+      "group": "Stanford",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "rl-reckless-self-improvement",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "arxiv_id": "2612.27214",
+      "authors": [
+        "Mantas Mazeika",
+        "Addison J. Wu",
+        "Richard Ren",
+        "Matei Anghel",
+        "Zhengyang Shan",
+        "Kaijian Zou"
+      ],
+      "url": "https://arxiv.org/abs/2612.27214",
+      "source": "arxiv",
+      "kind": "lab",
+      "tags": [
+        "benchmark or dataset",
+        "notable researcher"
+      ],
+      "note": "Tests how much risk AI systems accept when they are put in charge of AI development.",
+      "group": "Center for AI Safety",
+      "added": "2026-12-19"
+    }
+  ],
+  "generated_at": "2026-12-19T01:26:57Z"
+}

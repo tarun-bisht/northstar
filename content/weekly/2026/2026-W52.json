@@ -1,0 +1,1191 @@
+{
+  "schema": "weekly",
+  "week": "2026-W52",
+  "start_date": "2026-12-21",
+  "end_date": "2026-12-27",
+  "generated_at": "2026-12-19T02:10:00Z",
+  "generator": "claude-weekly",
+  "load": "free",
+  "intro": "What does a model gain by running the same layers twice? That is this week's AI thread. Around it: a snowflake that set a 400-year puzzle, an emperor who carved his regret in stone, a barefoot singer from Cape Verde, a Christmas Eve film set in Tokyo, and a sheep to carve for the new year. Pick anything, or nothing.",
+  "reflection_prompt": "Optional: which item this week would you never have searched for yourself?",
+  "notes": "No reply to the W52 poll, so New in AI uses looped language models, the second most voted paper on alphaXiv this week, with several analysis papers from the same days. Speculative decoding from the poll became the proof exercise. Knowledge subjects rotate to ones missing recently: music, geography and computer science, plus history, philosophy and the world. Random walks link the physics topic to the probability question. The week is marked free, so it is a little larger than usual.",
+  "items": [
+    {
+      "id": "w-2026-W52-looped-language-models",
+      "origin": "system",
+      "status": "suggested",
+      "title": "New in AI: looped language models, or what a model gains by running the same layers twice",
+      "category": "ai_study",
+      "section": "research_reading",
+      "dimensions": [
+        "research"
+      ],
+      "tier": "established",
+      "mode": "learn",
+      "topic": "looped transformers and latent reasoning",
+      "time_estimate": "few_hours",
+      "description": "A looped language model runs a block of its layers more than once with the same weights. It gets deeper without getting bigger. The second most voted paper on alphaXiv this week scales the idea to a 700B mixture-of-experts model. A second pass over 22 layers adds 0.74% to the parameters and gives the lowest validation loss of the models compared. Other papers from the same days open up smaller looped models and ask a harder question: is a loop really a step of reasoning?",
+      "why": "It is one of the clearest cases where a strong engineering result and careful analysis arrive together, and they do not tell quite the same story. Learning to hold both is good research training.",
+      "explain": {
+        "what": "A transformer where some layers are shared across several passes. The number of loops can be fixed, or chosen at inference time. Huginn (3.5B) and Ouro (1.4B and 2.6B) are the public models that most analysis papers study.",
+        "why": "Depth helps models compute, but parameters cost memory. Sharing weights separates the two. It also offers a way to spend more compute on hard inputs without writing more tokens.",
+        "how": "The hidden state from the end of the block goes back to its start. In the 700B study the best version shares only the experts between passes, so each pass keeps some parts of its own. Ouro adds an entropy-regularised objective so that the model learns how much depth to use.",
+        "components": [
+          "a block of layers run more than once",
+          "shared weights, fully or only in the experts",
+          "a rule for how many loops to run",
+          "a control model with the same depth but separate weights"
+        ],
+        "limitations": "One study finds that a later loop mostly sharpens a prediction that is already there, and that a longer chain of thought helps more than extra loops at matched compute. Another finds that extra loops do not fix two-hop questions in Ouro and Huginn. These analyses cover small public models, so they may not carry over to the 700B one. All of these are recent preprints.",
+        "research_relevance": "Useful for efficient AI, interpretability and evaluation. A question to carry: if a loop is not a reasoning step, what exactly is the extra depth buying?"
+      },
+      "steps": [
+        "Read the abstract and introduction of the Huginn paper. Draw the loop as a small diagram",
+        "Read the abstract of Ouro and note what decides how many loops are used",
+        "Read the main results of Scaling Looped Language Models. Find the control called depth upcycling and say what it rules out",
+        "Read Do Loops Count as Reasoning Steps. Write down its strongest piece of evidence",
+        "Write three sentences: what looping clearly gives, what it does not, and one experiment that would settle an open point"
+      ],
+      "resources": [
+        {
+          "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2612.13385",
+          "creator": "Boyi Zeng et al.",
+          "year": 2026
+        },
+        {
+          "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2612.25599",
+          "creator": "Siqi Zhu et al.",
+          "year": 2026
+        },
+        {
+          "title": "Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2612.17704",
+          "creator": "Ramraj Chandradevan, Sayontan Ghosh",
+          "year": 2026
+        },
+        {
+          "title": "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2502.05171",
+          "creator": "Jonas Geiping et al.",
+          "year": 2025,
+          "note": "the Huginn paper"
+        },
+        {
+          "title": "Scaling Latent Reasoning via Looped Language Models",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2510.25741v1",
+          "creator": "Rui-Jie Zhu et al.",
+          "year": 2025,
+          "note": "the Ouro paper"
+        },
+        {
+          "title": "Scaling Up Test-Time Compute with Latent Reasoning, with Jonas Geiping",
+          "type": "podcast",
+          "url": "https://twimlai.com/go/723",
+          "creator": "The TWIML AI Podcast",
+          "year": 2025,
+          "note": "a good first listen before the papers"
+        }
+      ],
+      "then": "Explain to a colleague in two minutes why depth and parameter count are different things."
+    },
+    {
+      "id": "w-2026-W52-speculative-sampling-proof",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Prove that speculative decoding changes nothing, then build it in 50 lines",
+      "category": "research_fundamentals",
+      "section": "research_practice",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "rejection sampling and fast inference",
+      "time_estimate": "1-2h",
+      "description": "A small model drafts a token from q. A large model has the true distribution p. Accept the draft x with probability min(1, p(x)/q(x)). If it is rejected, sample again from the positive part of p - q, rescaled to sum to one. Prove that the final token follows p exactly. Then test it on small made-up distributions.",
+      "why": "This is the rare speed trick with an exact guarantee. The proof is short, and it teaches a tool you will meet again: how to couple two distributions so that they agree as often as possible.",
+      "steps": [
+        "Write the probability that the draft is x and is accepted. Simplify it to min(p(x), q(x))",
+        "Sum over x to get the total acceptance rate. Show that it equals 1 minus the total variation distance between p and q",
+        "Add the rejection branch and show that the two parts sum to p(x)",
+        "In NumPy, take two random distributions over 20 tokens. Draw 100,000 samples with the algorithm and compare the histogram with p",
+        "Now let the draft propose several tokens in a row. If each is accepted with probability a, independently, find the expected number of tokens per round and check it by simulation",
+        "Optional: sample from p and q with the same Gumbel noise, and measure how often they agree. Compare that with the acceptance rate. This is close to the idea of fixed randomness in this week's Zero Entropy paper"
+      ],
+      "hints": [
+        "q(x) times min(1, p(x)/q(x)) is the smaller of the two numbers p(x) and q(x).",
+        "The rejection probability equals the sum of the positive parts of p - q. It cancels the rescaling.",
+        "For the last count, a round with k drafts always yields at least one token. You should find a geometric sum."
+      ],
+      "solution_available_on_request": true,
+      "difficulty": "medium",
+      "resources": [
+        {
+          "title": "Fast Inference from Transformers via Speculative Decoding",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2211.17192v2",
+          "creator": "Yaniv Leviathan, Matan Kalman, Yossi Matias",
+          "year": 2022,
+          "chapters": "the section on speculative sampling and the appendix proof"
+        },
+        {
+          "title": "Speculative Decoding for Transformers",
+          "type": "article",
+          "url": "https://yuxqiu.github.io/blog/2025/speculative-decoding",
+          "year": 2025,
+          "note": "walks through the correctness proof"
+        },
+        {
+          "title": "Zero Entropy Speculative Decoding",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2612.25280",
+          "creator": "Morris Yau, Chris Re, Percy Liang",
+          "year": 2026
+        }
+      ],
+      "then": "Find a pair p and q where the draft is almost useless. What does that say about choosing a draft model?"
+    },
+    {
+      "id": "w-2026-W52-break-a-probe",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Break a probe: when does a high score say nothing about the model?",
+      "category": "research_fundamentals",
+      "section": "research_practice",
+      "dimensions": [
+        "research"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "probing and experiment design",
+      "time_estimate": "1-2h",
+      "description": "A linear probe reads a property from a model's hidden states and scores 92%. Does the model encode the property? This is a paper-critique exercise. List the ways the score could be high for a boring reason, then design the controls that would catch each one.",
+      "why": "Probes support many claims in interpretability. A radar paper this week shows that reasonable pipelines can reach opposite conclusions from the same hidden states. Knowing the failure modes makes you a sharper reader and a more careful experimenter.",
+      "steps": [
+        "Before reading anything, write down five boring explanations for the 92%. Think about the probe, the data split, the prompts and the labels",
+        "Read John Hewitt's post on control tasks. Note how selectivity is defined",
+        "Read the abstract and method of Probe Hygiene. Match its three audit stages to your list",
+        "Design the experiment: one control task, one text-only baseline, one paired prompt change, and a rule for choosing the probe that never touches the test set",
+        "Write the strongest claim you could make if every control passes. Then write the claim you could make from the 92% alone"
+      ],
+      "hints": [
+        "A flexible probe can memorise which word has which label.",
+        "If a bag-of-words classifier also gets 90%, the hidden states may add very little.",
+        "Even when a property can be decoded, the model may not use it. What kind of experiment tests use?"
+      ],
+      "solution_available_on_request": true,
+      "difficulty": "medium",
+      "resources": [
+        {
+          "title": "Designing and Interpreting Probes",
+          "type": "article",
+          "url": "https://www.cs.columbia.edu/~johnhew/interpreting-probes.html",
+          "creator": "John Hewitt",
+          "year": 2019
+        },
+        {
+          "title": "Designing and Interpreting Probes with Control Tasks",
+          "type": "paper",
+          "url": "https://aclanthology.org/D19-1275/",
+          "creator": "John Hewitt, Percy Liang",
+          "year": 2019
+        },
+        {
+          "title": "Probe Hygiene: Same Hidden States, Opposite Probe Conclusions",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2612.16903",
+          "creator": "Liming Liu",
+          "year": 2026
+        }
+      ],
+      "then": "Pick one probing claim you believe and ask which of your controls it passed."
+    },
+    {
+      "id": "w-2026-W52-fourier-series",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Fourier series: how a sum of smooth waves can draw a sharp corner",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "established",
+      "mode": "learn",
+      "topic": "Fourier analysis",
+      "time_estimate": "1-2h",
+      "description": "Take sines and cosines with periods that fit a whole number of times into one cycle. Added in the right amounts, they can build almost any repeating shape, even a square wave with sudden jumps. The amounts come from one idea: the waves are perpendicular to each other, so each coefficient is just a projection.",
+      "why": "It is linear algebra with functions in place of arrows, and it sits behind sound, images, heat and signal processing. It also appears inside language models. A paper this week finds that models trained on base-10 numbers represent them with waves of period 10, 5 and 2, and that the periods change when the number base changes.",
+      "subject": "maths",
+      "steps": [
+        "Watch the 3Blue1Brown lesson for the picture",
+        "Show that the integral of sin(mx) sin(nx) over a full period is zero when m and n differ",
+        "Work out the series of a square wave. Only odd waves should survive, with sizes 1, 1/3, 1/5 and so on, up to a constant",
+        "Plot the sum of the first 5, 25 and 100 terms. Look closely at the jump. The overshoot does not go away",
+        "Read the abstract of the paper on number bases and connect the periods it finds to what you just did"
+      ],
+      "resources": [
+        {
+          "title": "But what is a Fourier series? From heat flow to drawing with circles",
+          "type": "video",
+          "url": "https://3blue1brown.com/lessons/fourier-series",
+          "creator": "3Blue1Brown"
+        },
+        {
+          "title": "Lecture 15: Introduction to Fourier Series (MIT 18.03)",
+          "type": "lecture",
+          "url": "https://www.ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/lecture-15-introduction-to-fourier-series",
+          "creator": "MIT OpenCourseWare"
+        },
+        {
+          "title": "Numeral Base Determines the Fourier Features of Language Models",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2612.25743",
+          "creator": "Alper Yıldırım, Patrick Lutz, Atticus Geiger",
+          "year": 2026
+        }
+      ],
+      "cross_domain": {
+        "fields": [
+          "maths",
+          "interpretability"
+        ],
+        "connection": "The waves that describe a vibrating string also describe how a language model keeps track of digits."
+      },
+      "then": "Hum a note and whistle the same note. The pitch is the same, so what differs is the mix of waves."
+    },
+    {
+      "id": "w-2026-W52-brownian-motion",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Brownian motion: how jittering dust proved that atoms are real",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "established",
+      "mode": "learn",
+      "topic": "statistical physics and diffusion",
+      "time_estimate": "1-2h",
+      "description": "In 1827 Robert Brown saw tiny particles from pollen jiggle in water without stopping. He found that dust did the same, so it was not life. In 1905 Einstein explained it: invisible molecules hit the particle from all sides, and the hits never quite cancel. He predicted that the average squared distance grows in proportion to time. Jean Perrin's experiments then confirmed the formula.",
+      "why": "A visible wobble let people count invisible things. The same mathematics is the forward process in diffusion models, where an image is slowly turned into noise.",
+      "subject": "physics",
+      "steps": [
+        "Read the APS story for the history",
+        "Derive the key fact. For a random walk of n independent steps, show that the average squared distance is n times the squared step length",
+        "Use D = kT / (6 pi eta r) for a bead 1 micrometre wide in water at room temperature. You should find that it drifts about 1 micrometre along one axis in a second",
+        "Predict the drift after 100 seconds before you calculate it. It is 10 times larger, not 100",
+        "Simulate 1,000 walkers in NumPy and plot the mean squared distance against time"
+      ],
+      "resources": [
+        {
+          "title": "Robert Brown and molecular motion in pollen",
+          "type": "article",
+          "url": "https://www.aps.org/apsnews/2016/08/robert-brown-molecular-motion-pollen",
+          "creator": "APS News",
+          "year": 2016
+        },
+        {
+          "title": "Brownian Motion lecture notes",
+          "type": "article",
+          "url": "https://galileo.phys.virginia.edu/classes/152.mf1i.spring02/BrownianMotion.htm",
+          "creator": "University of Virginia"
+        },
+        {
+          "title": "The Feynman Lectures on Physics, Volume I",
+          "type": "book",
+          "creator": "Richard Feynman",
+          "chapters": "Chapter 41, The Brownian Movement"
+        }
+      ],
+      "cross_domain": {
+        "fields": [
+          "physics",
+          "generative models"
+        ],
+        "connection": "Diffusion models take their name and their noise process from this physics. Generating an image means running the random walk backwards."
+      },
+      "then": "Put a drop of food colouring in still water. Watch it spread, and remember that each molecule has no idea where it is going."
+    },
+    {
+      "id": "w-2026-W52-twelve-notes",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Why the piano has twelve notes, and why every one of them is slightly wrong",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "tier": "growth",
+      "mode": "learn",
+      "topic": "music theory and tuning",
+      "time_estimate": "30-60m",
+      "description": "Two notes sound sweet together when their frequencies form a simple ratio, such as 3 to 2, the perfect fifth. Stack twelve perfect fifths and you almost land on the note you started from, seven octaves higher. Almost. The mismatch is a factor of about 1.0136, called the Pythagorean comma. Equal temperament hides it by making every fifth a tiny bit flat, at a ratio of 1.4981.",
+      "why": "Music theory often looks like a list of rules. Here one small arithmetic fact explains the keyboard, centuries of arguments about tuning, and why a choir can sound purer than a piano.",
+      "subject": "music",
+      "steps": [
+        "On a calculator, compare (3/2) to the power 12 with 2 to the power 7",
+        "Read the start of John Baez's talk, up to the Pythagorean comma",
+        "Explain why no number of perfect fifths can ever equal a whole number of octaves. Think about odd and even",
+        "In Python, play a fifth at ratio 1.5 and at 1.4981, each held for five seconds. Listen for the slow beating in the second",
+        "Optional: expand log2(3/2) as a continued fraction. Find where 5, 12 and 53 notes come from"
+      ],
+      "resources": [
+        {
+          "title": "The Mathematics of Tuning Systems",
+          "type": "article",
+          "url": "https://math.ucr.edu/home/baez/tuning_talk/",
+          "creator": "John Baez",
+          "year": 2026
+        },
+        {
+          "title": "Musical tuning notes",
+          "type": "article",
+          "url": "https://crypto.stanford.edu/~blynn/sound/tuning.html",
+          "creator": "Ben Lynn"
+        }
+      ],
+      "cross_domain": {
+        "fields": [
+          "music",
+          "number theory"
+        ],
+        "connection": "A power of 3 is never a power of 2. That is why perfect tuning in every key is impossible."
+      },
+      "then": "Ask someone who plays an instrument how they tune it, and listen for the compromise."
+    },
+    {
+      "id": "w-2026-W52-map-projections",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Every flat map must lie: Mercator, Gauss and the size of Greenland",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "dimensions": [
+        "knowledge",
+        "world",
+        "curiosity"
+      ],
+      "tier": "exploration",
+      "mode": "learn",
+      "topic": "maps and spatial thinking",
+      "time_estimate": "30-60m",
+      "description": "Mercator's map of 1569 was a tool for sailors. A straight line on it is a constant compass direction. The price is size: Greenland looks as big as Africa, which is really about 14 times larger. In 1827 Gauss proved why some price must always be paid. A sphere is curved and a sheet of paper is not, so no flat map can keep all distances right.",
+      "why": "You have looked at world maps all your life. Knowing what each one gives up changes how you read them, and it is a lovely first step into curved geometry.",
+      "subject": "geography",
+      "steps": [
+        "Draw a face on an orange, peel it, and try to flatten the peel",
+        "Read the Plus article, then list what Mercator, Gall-Peters and Winkel triple each keep and lose",
+        "Watch the PBS video on what happens when you flatten the Earth",
+        "Explore the Leventhal Map Center page and find one map whose choice of projection makes an argument"
+      ],
+      "resources": [
+        {
+          "title": "Maths in three minutes: Map projections",
+          "type": "article",
+          "url": "https://plus.maths.org/content/maths-minute-map-projections",
+          "creator": "Plus Magazine",
+          "year": 2020
+        },
+        {
+          "title": "Something strange happens when you flatten the Earth",
+          "type": "video",
+          "url": "https://www.pbs.org/video/something-strange-happens-when-you-flatten-the-earth-lyvvsx/",
+          "creator": "PBS"
+        },
+        {
+          "title": "Squashing the Globe",
+          "type": "website",
+          "url": "https://www.leventhalmap.org/digital-exhibitions/bending-lines/how-to-bend/projections/",
+          "creator": "Leventhal Map and Education Center"
+        }
+      ],
+      "then": "When you next see a 2D plot of high-dimensional embeddings, ask the same question: what did this map have to give up?"
+    },
+    {
+      "id": "w-2026-W52-hamming-codes",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Hamming codes: how a message can repair itself",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "established",
+      "mode": "learn",
+      "topic": "error correction and information theory",
+      "time_estimate": "1-2h",
+      "description": "Richard Hamming worked at Bell Labs with a machine that stopped whenever it found an error. He wanted it to fix the error instead. His answer, published in 1950, adds a few check bits that each watch over a different group of positions. If one bit flips, the pattern of failed checks spells out its address in binary.",
+      "why": "It is one of the neatest ideas in computer science. Relatives of it protect memory chips, QR codes and messages from space probes. It also makes information theory feel concrete: you pay a few bits and buy certainty.",
+      "subject": "computer_science",
+      "steps": [
+        "Watch the 3Blue1Brown lesson. Pause when it asks you to design the checks yourself",
+        "By hand, encode 4 data bits into 7 bits, flip one, and find it from the checks",
+        "Show that 3 check bits are enough for 7 positions by counting the messages the checks can send, including no error",
+        "Write the one-line decoder: XOR together the positions of all the 1 bits",
+        "Flip two bits and see what goes wrong"
+      ],
+      "resources": [
+        {
+          "title": "But what are Hamming codes? The origin of error correction",
+          "type": "video",
+          "url": "https://www.3blue1brown.com/lessons/hamming-codes",
+          "creator": "Grant Sanderson, 3Blue1Brown",
+          "year": 2020
+        },
+        {
+          "title": "Lecture 19: Error-Correcting Codes, Hamming Codes (MIT 18.200)",
+          "type": "lecture",
+          "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/resources/18200-lecture-19-version-3_mp4/",
+          "creator": "MIT OpenCourseWare",
+          "year": 2024
+        }
+      ],
+      "then": "Do it as a magic trick. A friend flips one coin in a row of seven, and you say which one."
+    },
+    {
+      "id": "w-2026-W52-shipping-container",
+      "origin": "system",
+      "status": "suggested",
+      "title": "The box that rebuilt world trade: how the shipping container won",
+      "category": "world_understanding",
+      "section": "knowledge",
+      "dimensions": [
+        "world",
+        "knowledge"
+      ],
+      "tier": "growth",
+      "mode": "learn",
+      "topic": "global trade and logistics",
+      "time_estimate": "30-60m",
+      "description": "On 26 April 1956 a refitted oil tanker left Newark for Houston with 58 metal boxes on board. Before that, cargo was loaded piece by piece, and handling it often cost more than the sea voyage itself. A standard box could move from truck to ship to train without being opened. Shipping costs fell, old ports declined, new ones grew, and factories could sit far from their customers.",
+      "why": "The invention was not really the box. It was agreeing on one size. That makes it a good model for how standards, more than gadgets, reshape the world.",
+      "subject": "world",
+      "steps": [
+        "Read the Harvard Business School excerpt",
+        "List who lost from containers as well as who gained. Think of dock workers and old city ports",
+        "Pick one object near you and guess its route. How many times was it moved by hand?",
+        "Write one sentence on another standard that mattered more than the thing it standardised"
+      ],
+      "resources": [
+        {
+          "title": "The Box",
+          "type": "article",
+          "url": "https://hbswk.hbs.edu/archive/the-box",
+          "creator": "Harvard Business School Working Knowledge"
+        },
+        {
+          "title": "Shipping News",
+          "type": "article",
+          "url": "https://www.nybooks.com/articles/2006/08/10/shipping-news/",
+          "creator": "The New York Review of Books",
+          "year": 2006
+        },
+        {
+          "title": "The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger",
+          "type": "book",
+          "creator": "Marc Levinson",
+          "chapters": "Chapter 1, The World the Box Made"
+        }
+      ],
+      "then": "Compare it with a standard from your own field, such as a file format or a shared benchmark."
+    },
+    {
+      "id": "w-2026-W52-ashoka-edicts",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Ashoka's lost voice: an emperor's regret, carved in stone and unread for centuries",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "tier": "growth",
+      "mode": "learn",
+      "topic": "ancient India and decipherment",
+      "time_estimate": "1-2h",
+      "description": "In the 3rd century BCE the emperor Ashoka conquered Kalinga and then had his remorse for the dead carved into rock. Later, people forgot how to read the script. In 1837 James Prinsep noticed that many short inscriptions at Sanchi ended with the same two characters. He guessed that they recorded gifts and read the word as danam, donation. The rest of the script followed. Texts from Sri Lanka then helped show that the king called Piyadasi was Ashoka.",
+      "why": "Two good stories in one. A ruler says in public that a victory was a tragedy, and a scholar opens up an era of history from one repeated word.",
+      "subject": "history",
+      "steps": [
+        "Read Rock Edict 13 in Dhammika's translation. It is short",
+        "Ask what Ashoka regrets, and also what he still threatens. Both are in the text",
+        "Read how Prinsep cracked the script, and find the step where a guess about meaning came before the sounds",
+        "Think about the source problem: these are a king's own words about himself. What would you want to check?"
+      ],
+      "resources": [
+        {
+          "title": "The Edicts of King Asoka",
+          "type": "article",
+          "url": "https://www.accesstoinsight.org/ati/lib/authors/dhammika/wheel386.html",
+          "creator": "translated by Ven. S. Dhammika",
+          "chapters": "Rock Edict 13"
+        },
+        {
+          "title": "James Prinsep: Decoding Ancient India",
+          "type": "article",
+          "url": "https://www.livehistoryindia.com/story/snapshort-histories/james-princep-decoding-ancient-india/",
+          "creator": "Live History India",
+          "year": 2019
+        },
+        {
+          "title": "The Edicts of Ashoka the Great",
+          "type": "article",
+          "url": "https://www.worldhistory.org/Edicts_of_Ashoka",
+          "creator": "World History Encyclopedia"
+        }
+      ],
+      "then": "Tell someone the danam story and stop just before the answer. Let them guess what the repeated word was."
+    },
+    {
+      "id": "w-2026-W52-problem-of-induction",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Hume's problem: why should the future look like the past?",
+      "category": "new_knowledge",
+      "section": "knowledge",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "growth",
+      "mode": "learn",
+      "topic": "philosophy of science",
+      "time_estimate": "30-60m",
+      "description": "The sun has risen every day so far. Why expect it tomorrow? You could say that nature is regular. But the evidence for that is that nature has been regular so far, which is the very thing in question. David Hume saw this circle in the 18th century. Philosophers still disagree about the way out.",
+      "why": "Every trained model makes this leap. It assumes that new data will resemble old data. Hume shows that the assumption cannot be proved from the data alone, which is a deep way to see why inductive bias and distribution shift matter.",
+      "subject": "philosophy",
+      "steps": [
+        "Write your own answer to the question in three sentences first",
+        "Read the opening sections of the Stanford Encyclopedia entry and restate Hume's argument in your own words",
+        "Read Russell's short chapter. Look for the chicken that is fed every morning until the day it is not",
+        "Choose the reply you find strongest, and then the best objection to it"
+      ],
+      "resources": [
+        {
+          "title": "The Problem of Induction",
+          "type": "article",
+          "url": "https://plato.stanford.edu/archives/spr2024/entries/induction-problem/",
+          "creator": "Stanford Encyclopedia of Philosophy"
+        },
+        {
+          "title": "The Problems of Philosophy",
+          "type": "book",
+          "creator": "Bertrand Russell",
+          "year": 1912,
+          "chapters": "Chapter 6, On Induction"
+        }
+      ],
+      "cross_domain": {
+        "fields": [
+          "philosophy",
+          "machine learning"
+        ],
+        "connection": "Generalisation is induction. No learner can beat the problem without assuming something about the world first."
+      },
+      "then": "Ask a friend how they know the sun will rise tomorrow. Keep asking why, kindly, three times."
+    },
+    {
+      "id": "w-2026-W52-q-gamblers-ruin",
+      "origin": "system",
+      "status": "suggested",
+      "title": "A fair game with 3 coins in your pocket: what is the chance you reach 10?",
+      "category": "question",
+      "section": "questions",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "random walks",
+      "time_estimate": "10-30m",
+      "description": "You have 3 coins. Each round a fair coin is tossed. You win one coin on heads and lose one on tails. You stop when you have 10 coins or none. What is the probability that you reach 10? As a bonus, how many rounds does the game last on average?",
+      "why": "This is the random walk from this week's physics topic, with walls. The trick of writing one equation for every starting point is used all over probability and reinforcement learning.",
+      "subject": "probability",
+      "difficulty": "medium",
+      "hints": [
+        "Let h(k) be the chance of reaching 10 from k coins. What are h(0) and h(10)?",
+        "One toss moves you to k - 1 or k + 1 with equal chance, so h(k) is the average of its two neighbours.",
+        "A function that always equals the average of its neighbours is a straight line. For the bonus, the average time satisfies the same equation with an extra 1."
+      ],
+      "solution": "h(k) is the average of h(k-1) and h(k+1), so h is a straight line from h(0) = 0 to h(10) = 1. That gives h(3) = 3/10. A check: the game is fair, so your expected final amount, 10 times h, must equal the 3 coins you began with. For the time, T(k) = 1 + the average of T(k-1) and T(k+1), with T(0) = T(10) = 0. The solution is T(k) = k(10 - k), so T(3) = 21 rounds.",
+      "source": "Gambler's ruin, a classic. See Mathematics for Computer Science, section 20.1",
+      "source_url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Mathematics_for_Computer_Science_(Lehman_Leighton_and_Meyer)/04%3A_Probability/20%3A_Random_Walks/20.01%3A_Gamblers_Ruin"
+    },
+    {
+      "id": "w-2026-W52-q-mutilated-chessboard",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Cut two opposite corners off a chessboard. Can 31 dominoes cover the rest?",
+      "category": "question",
+      "section": "questions",
+      "dimensions": [
+        "knowledge"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "invariants and colouring",
+      "time_estimate": "10-30m",
+      "description": "A chessboard has 64 squares. Remove two diagonally opposite corners, which leaves 62. A domino covers two neighbouring squares. Can 31 dominoes cover the board exactly? Then go a step harder: if you may choose one black and one white square to remove, can the rest always be covered?",
+      "why": "Trying every layout is hopeless, yet the first part falls to one sentence. It is a classic example of finding the right invariant. The puzzle has also been used as a test for automated provers.",
+      "subject": "maths",
+      "difficulty": "medium",
+      "hints": [
+        "What colours are the two squares under any domino?",
+        "What colours are two opposite corners?",
+        "For the harder part, draw one closed path that visits every square of the board once. What happens when you remove two squares from a loop?"
+      ],
+      "solution": "Every domino covers one black and one white square. Opposite corners have the same colour, so 32 squares of one colour and 30 of the other remain. No covering exists. For the second part, draw a closed loop through all 64 squares. Colours alternate along it. Removing one black and one white square cuts the loop into two paths, or one if the squares are neighbours. Each path has an even number of squares, so dominoes can be laid along it. The covering always exists.",
+      "source": "Classic puzzle. The loop argument is due to Ralph Gomory",
+      "source_url": "https://en.wikipedia.org/wiki/Mutilated_chessboard_problem"
+    },
+    {
+      "id": "w-2026-W52-q-stone-in-boat",
+      "origin": "system",
+      "status": "suggested",
+      "title": "You throw a heavy stone from your boat into a small pond. Does the water level rise or fall?",
+      "category": "question",
+      "section": "questions",
+      "dimensions": [
+        "knowledge"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "buoyancy",
+      "time_estimate": "10-30m",
+      "description": "You float in a small boat on a small pond with a 30 kg stone beside you. The stone's density is 3 times that of water. You drop it overboard and it sinks. Does the water level at the bank go up, go down or stay the same? By how many litres does the displaced water change?",
+      "why": "Last week's iceberg used the same law. This one adds a twist, because floating and sunken things follow different rules. Most people's first guess is wrong.",
+      "subject": "physics",
+      "difficulty": "medium",
+      "hints": [
+        "A floating object displaces its own weight of water. What does a sunken one displace?",
+        "Find the litres the stone displaces while it rides in the boat.",
+        "Then find the litres it displaces on the bottom, from its volume."
+      ],
+      "solution": "In the boat, the stone makes the boat displace an extra 30 kg of water, which is 30 litres. On the bottom it displaces only its own volume, 30 / 3 = 10 litres. The displaced water drops by 20 litres, so the level falls. If the object were wood and floated, nothing would change.",
+      "source": "Classic Archimedes problem, with a lab demonstration at Stony Brook University",
+      "source_url": "https://www.stonybrook.edu/commcms/physics-lab-demo/f.-fluid-mechanics/f2.-buoyancy/buoyancy-boat-and-rock.php"
+    },
+    {
+      "id": "w-2026-W52-q-mirror-height",
+      "origin": "system",
+      "status": "suggested",
+      "title": "How tall must a mirror be for you to see your whole body? Does stepping back help?",
+      "category": "question",
+      "section": "questions",
+      "dimensions": [
+        "knowledge"
+      ],
+      "tier": "established",
+      "mode": "practise",
+      "topic": "reflection and ray geometry",
+      "time_estimate": "10-30m",
+      "description": "You stand in front of a flat mirror on a wall. What is the shortest mirror that shows you from head to toe, and where should it hang? If your mirror is too short, will walking backwards show you more of yourself?",
+      "why": "You can test the answer at home in a minute. Many people are sure that stepping back helps, so this is a good one to bet on.",
+      "subject": "physics",
+      "difficulty": "easy",
+      "hints": [
+        "Draw a side view with your feet, your eyes and the mirror. The image stands as far behind the mirror as you stand in front.",
+        "Where does the line from your eyes to the image of your feet cross the mirror?",
+        "Does your distance from the mirror appear in that answer?"
+      ],
+      "solution": "The mirror is exactly halfway between you and your image. So the ray from your feet meets it halfway between floor and eye height, and the ray from the top of your head meets it halfway between eye height and the top of your head. The mirror needs half your height, with its lower edge at half your eye height. Distance cancels out, so stepping back does not show more of you in a flat mirror on an upright wall.",
+      "source": "Classic ray optics problem",
+      "source_url": "https://www.physicsclassroom.com/class/refln/Lesson-2/What-Portion-of-a-Mirror-is-Required-to-View-an-Im"
+    },
+    {
+      "id": "w-2026-W52-kepler-snowflake",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Kepler's New Year gift: a booklet about a snowflake that set a 400-year puzzle",
+      "category": "talking_point",
+      "section": "curiosities",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "tier": "exploration",
+      "mode": "learn",
+      "topic": "stories from the history of science",
+      "time_estimate": "10-30m",
+      "description": "In 1611 Johannes Kepler wrote a playful little booklet as a New Year's gift for a friend. He had been crossing a bridge in Prague when it began to snow, and he wondered why snowflakes have six corners. Along the way he claimed that the tightest way to pack balls is the way a grocer stacks oranges. Thomas Hales and Sam Ferguson announced a proof in 1998. Twelve referees worked for years and gave up before they could be sure. In 2014 a large team finished a version checked by computer.",
+      "why": "A joke present contained a question that took about four centuries to close. It is also a good story about what it means to be certain of a proof.",
+      "steps": [
+        "Read the short Nature piece on Kepler's seasonal gift",
+        "Read the introduction of the retrospective on the formal proof, for the story of the referees"
+      ],
+      "resources": [
+        {
+          "title": "Kepler's seasonal gift",
+          "type": "article",
+          "url": "https://www.nature.com/articles/432953a",
+          "creator": "Nature"
+        },
+        {
+          "title": "The Formal Proof of the Kepler Conjecture: a critical retrospective",
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/2402.08032",
+          "creator": "Thomas Hales"
+        }
+      ],
+      "then": "Question to discuss: if a computer has checked a proof that no person can fully read, do we understand why it is true?"
+    },
+    {
+      "id": "w-2026-W52-prime-cicadas",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Cicadas that wait 13 or 17 years underground, and the puzzle of the prime numbers",
+      "category": "talking_point",
+      "section": "curiosities",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "tier": "exploration",
+      "mode": "learn",
+      "topic": "evolution and strange nature",
+      "time_estimate": "10-30m",
+      "description": "In parts of North America, whole populations of cicadas stay underground for 13 or 17 years and then come out together in huge numbers. Both numbers are prime. One idea is that prime cycles rarely overlap with other cycles, so different groups seldom meet and interbreed. Computer models support this. Coming out in crowds also helps, because birds cannot eat them all.",
+      "why": "It is a story where maths may have shaped an animal. It is also a lesson in care. The evidence about birds comes from field data, while the prime number idea rests mostly on models.",
+      "steps": [
+        "Read the JSTOR Daily article",
+        "Read the abstract of the US Forest Service paper. Note that it supports the role of birds, not the primes themselves"
+      ],
+      "resources": [
+        {
+          "title": "Cicadas Are Back",
+          "type": "article",
+          "url": "https://daily.jstor.org/cicadas-are-back/",
+          "creator": "Juliet Lamb, JSTOR Daily",
+          "year": 2016
+        },
+        {
+          "title": "Avian Predation Pressure as a Potential Driver of Periodical Cicada Cycle Length",
+          "type": "paper",
+          "url": "https://research.fs.usda.gov/treesearch/42410",
+          "creator": "Walter Koenig, Andrew Liebhold",
+          "year": 2013
+        }
+      ],
+      "then": "Question to discuss: when a pattern in nature looks mathematical, how would you test that it is not a coincidence?"
+    },
+    {
+      "id": "w-2026-W52-carrington-event",
+      "origin": "system",
+      "status": "suggested",
+      "title": "1859: the night the telegraph ran on the northern lights",
+      "category": "talking_point",
+      "section": "curiosities",
+      "dimensions": [
+        "curiosity",
+        "world"
+      ],
+      "tier": "exploration",
+      "mode": "learn",
+      "topic": "space weather",
+      "time_estimate": "10-30m",
+      "description": "On 1 September 1859 Richard Carrington was drawing sunspots near London when two patches of bright white light appeared and faded within minutes. The next morning a huge magnetic storm hit the Earth. The aurora was seen as far south as Cuba and Jamaica. In Boston, telegraph operators unplugged their batteries and still sent messages to Portland, using only the current that the storm drove through the wires.",
+      "why": "It is a lovely image with a serious side. Today we have power grids and satellites instead of a few telegraph lines.",
+      "steps": [
+        "Read the History.com account",
+        "Look up tonight's space weather forecast, just to see that such a thing exists"
+      ],
+      "resources": [
+        {
+          "title": "A Perfect Solar Superstorm: The 1859 Carrington Event",
+          "type": "article",
+          "url": "https://www.history.com/articles/a-perfect-solar-superstorm-the-1859-carrington-event",
+          "creator": "Christopher Klein, History.com"
+        },
+        {
+          "title": "Independent astronomer records massive solar storm in 1859",
+          "type": "article",
+          "url": "https://research.noaa.gov/?p=22740",
+          "creator": "NOAA Research"
+        }
+      ],
+      "then": "Question to discuss: which everyday thing would you miss first if it happened this week?"
+    },
+    {
+      "id": "w-2026-W52-tokyo-godfathers",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Tokyo Godfathers (2003): three homeless people find a baby on Christmas Eve",
+      "category": "culture",
+      "section": "culture",
+      "dimensions": [
+        "culture",
+        "people"
+      ],
+      "tier": "exploration",
+      "mode": "experience",
+      "topic": "anime and chosen family",
+      "time_estimate": "1-2h",
+      "description": "Satoshi Kon is known for films that bend reality. This one stays on the cold streets of Tokyo. Gin drinks, Hana longs to be a mother, and Miyuki is a girl who ran away from home. On Christmas Eve they find a baby in the rubbish and set out to look for her parents. It is funny, rough and full of unlikely coincidences.",
+      "why": "It is made for this exact week. It is also a warm film about people whom others walk past, and about families that are chosen rather than given.",
+      "steps": [
+        "Watch it with Japanese audio and English subtitles. It is about 92 minutes",
+        "Notice the coincidences. Kon uses them on purpose, as small miracles",
+        "Look at how carefully the city itself is drawn: alleys, snow, signs and convenience stores",
+        "Read Roger Ebert's review afterwards"
+      ],
+      "resources": [
+        {
+          "title": "Tokyo Godfathers",
+          "type": "film",
+          "creator": "Satoshi Kon",
+          "year": 2003
+        },
+        {
+          "title": "Tokyo Godfathers review",
+          "type": "article",
+          "url": "https://www.rogerebert.com/reviews/tokyo-godfathers-2004",
+          "creator": "Roger Ebert",
+          "year": 2004
+        }
+      ],
+      "then": "Which of the three did you judge too quickly at the start?"
+    },
+    {
+      "id": "w-2026-W52-cesaria-evora",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Cesária Évora: ten years of silence, then fame at fifty, barefoot",
+      "category": "culture",
+      "section": "culture",
+      "dimensions": [
+        "culture",
+        "world"
+      ],
+      "tier": "exploration",
+      "mode": "experience",
+      "topic": "music of Cape Verde",
+      "time_estimate": "30-60m",
+      "description": "Cesária Évora was born in 1941 in Mindelo, a port town in Cape Verde. She sang in its bars, then gave up singing in the 1970s for about ten years. She came back in 1985, and at 51 the album Miss Perfumado made her a star in France and Portugal. She performed without shoes. Her music is morna, slow songs about longing and parting, from islands that so many people had to leave.",
+      "why": "A late start, a small country and a voice that never hurries. You do not need the words to feel what the songs are about.",
+      "steps": [
+        "Listen to Sodade, from Miss Perfumado (1992). The word means a deep longing for people and places. Follow the gentle sway under the sad tune",
+        "Listen to Angola, from the same album. It is livelier. Notice how relaxed her voice stays",
+        "Listen to Petit Pays, from Cesária (1995), a song to her small country",
+        "Read the NPR piece on why the album Cesária matters"
+      ],
+      "resources": [
+        {
+          "title": "Miss Perfumado",
+          "type": "album",
+          "creator": "Cesária Évora",
+          "year": 1992
+        },
+        {
+          "title": "Shocking Omissions: Cesária Évora's Cesária",
+          "type": "article",
+          "url": "https://www.npr.org/2017/11/08/562575877/shocking-omissions-ces-ria-voras-ces-ria",
+          "creator": "NPR Music",
+          "year": 2017
+        },
+        {
+          "title": "Cesaria Evora biography",
+          "type": "article",
+          "url": "https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/cesaria-evora",
+          "creator": "Encyclopedia.com"
+        }
+      ],
+      "then": "Is there a word in a language you know that comes close to sodade? Ask someone else too."
+    },
+    {
+      "id": "w-2026-W52-hammershoi-rooms",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Vilhelm Hammershøi: look at an almost empty room for five minutes",
+      "category": "culture",
+      "section": "culture",
+      "dimensions": [
+        "culture"
+      ],
+      "tier": "exploration",
+      "mode": "experience",
+      "topic": "looking slowly at paintings",
+      "time_estimate": "10-30m",
+      "description": "Around 1900 the Danish painter Vilhelm Hammershøi painted the rooms of his own flat in Copenhagen again and again. Grey walls, a white door, a table, sometimes his wife Ida seen from behind. In Dust Motes Dancing in the Sunbeams (1900) there is no person and no furniture at all. There is only a door, a window and light.",
+      "why": "Nothing is happening, and it is hard to look away. After a busy year, this is a small lesson in attention.",
+      "steps": [
+        "Open Dust Motes Dancing in the Sunbeams on a large screen. Set a timer for five minutes and only look",
+        "Ask yourself where the light comes from, what is strange about the door, and what you expected to find in the room",
+        "Then look at Interior (1899) at the National Gallery. How does one figure seen from behind change the silence?"
+      ],
+      "resources": [
+        {
+          "title": "Sunbeams or Sunshine: Dust Motes Dancing in the Sunbeams",
+          "type": "website",
+          "url": "https://museums.eu/collection/object/236454/sunbeams-or-sunshine-dust-motes-dancing-in-the-sunbeams-vilhelm-hammershi-18641916",
+          "creator": "Vilhelm Hammershøi",
+          "year": 1900
+        },
+        {
+          "title": "Interior",
+          "type": "website",
+          "url": "https://nationalgallery.org.uk/paintings/vilhelm-hammershoi-interior",
+          "creator": "The National Gallery, London",
+          "year": 1899
+        },
+        {
+          "title": "Vilhelm Hammershøi",
+          "type": "article",
+          "url": "https://ordrupgaard.dk/en/udstillinger/vilhelm-hammershoei",
+          "creator": "Ordrupgaard"
+        }
+      ],
+      "then": "Find the quietest corner of your own home at the hour when the light is best. Sit there for a few minutes."
+    },
+    {
+      "id": "w-2026-W52-life-story-interview",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Ask someone older for one story you have never heard",
+      "category": "people",
+      "section": "people_self",
+      "dimensions": [
+        "people",
+        "culture"
+      ],
+      "tier": "growth",
+      "mode": "practise",
+      "topic": "listening and asking good questions",
+      "time_estimate": "real_world_practice",
+      "description": "Choose a person who is older than you, in your family or not. Ask for 30 quiet minutes, in person or on a call. Bring three open questions and let the conversation leave them behind. Your job is to be curious, not to reply with your own story.",
+      "why": "We know the people close to us by their roles and often miss the life before we met them. A real question tells someone that their life is interesting. It is also the best listening practice there is.",
+      "steps": [
+        "Pick three questions from the StoryCorps list. For example, ask about a person who was kind to them, or a moment when life changed direction",
+        "Begin with something easy and concrete, such as the street or the home they grew up in",
+        "When they pause, count to three before you speak. The best part often comes after the pause",
+        "Follow the feeling, not the facts. Try: what was that like for you?",
+        "End by telling them one thing you will remember. Ask first if you would like to record it"
+      ],
+      "resources": [
+        {
+          "title": "StoryCorps great questions and interview tips",
+          "type": "article",
+          "url": "https://s3.amazonaws.com/diy.storycorps.org-assets/uploads/2020/05/SC.TipsforEffectiveInterviews.GreatQuestionList.pdf",
+          "creator": "StoryCorps"
+        },
+        {
+          "title": "How to unlock your family history",
+          "type": "article",
+          "url": "https://www.ted.com/ideas/how-to-unlock-your-family-history/",
+          "creator": "TED Ideas"
+        }
+      ],
+      "then": "Tell their story to one other person, if they are happy for you to share it."
+    },
+    {
+      "id": "w-2026-W52-nengajo-stamp",
+      "origin": "system",
+      "status": "suggested",
+      "title": "Carve an eraser stamp and make a Japanese New Year card",
+      "category": "making",
+      "section": "curiosity_making",
+      "dimensions": [
+        "curiosity",
+        "culture",
+        "people"
+      ],
+      "tier": "exploration",
+      "mode": "create",
+      "topic": "printmaking and Japanese customs",
+      "time_estimate": "1-2h",
+      "description": "In Japan people send New Year cards called nengajo, and the post office aims to deliver them exactly on 1 January. Many show the animal of the new year. 2027 is the year of the sheep. Carve a simple sheep into a plain eraser, print it on a few cards, and write a short greeting by hand.",
+      "why": "It is a cheap, cheerful first try at printmaking. A sheep is the friendliest animal to carve, because it is mostly a cloud with legs. Someone also gets a real card from you.",
+      "steps": [
+        "Draw a tiny sheep on paper: a cloud, an oval head and four short lines",
+        "Trace it in soft pencil and press it onto the eraser. It comes out mirrored, and the print will turn it back",
+        "Cut away everything around the drawing with a craft knife or lino tool. Always cut away from your fingers",
+        "Ink it, test it on scrap paper, then print your cards",
+        "Add あけましておめでとうございます (akemashite omedetō gozaimasu), which means Happy New Year",
+        "Keep the Japanese custom in mind: these cards are not sent to someone who has recently lost a loved one"
+      ],
+      "resources": [
+        {
+          "title": "About nengajo",
+          "type": "article",
+          "url": "https://www.us.emb-japan.go.jp/jicc/nengajo-about.html",
+          "creator": "Japan Information and Culture Center"
+        },
+        {
+          "title": "Make and use eraser stamps",
+          "type": "article",
+          "url": "https://makezine.com/article/craft/paper-crafts/how_to_make_use_eraser_stamps",
+          "creator": "Make Magazine"
+        }
+      ],
+      "then": "Give the first card to someone who is not expecting one."
+    }
+  ],
+  "language": {
+    "lessons": [
+      {
+        "language": "japanese",
+        "title": "There is, there are: あります and います",
+        "explanation": "Japanese has two words for there is. Use あります (arimasu) for things and places. Use います (imasu) for people and animals. Mark what exists with が (ga), and mark where it is with に (ni). The pattern is: place に thing があります. To ask if a shop has something, say the thing plus はありますか (wa arimasu ka). The negative forms are ありません (arimasen) and いません (imasen).",
+        "examples": [
+          {
+            "text": "ちかくにコンビニがあります。",
+            "romanization": "chikaku ni konbini ga arimasu.",
+            "meaning": "There is a convenience store nearby."
+          },
+          {
+            "text": "あそこにねこがいます。",
+            "romanization": "asoko ni neko ga imasu.",
+            "meaning": "There is a cat over there."
+          },
+          {
+            "text": "トイレはどこにありますか。",
+            "romanization": "toire wa doko ni arimasu ka.",
+            "meaning": "Where is the toilet?"
+          },
+          {
+            "text": "たなかさんはいますか。",
+            "romanization": "Tanaka-san wa imasu ka.",
+            "meaning": "Is Tanaka-san here?"
+          },
+          {
+            "text": "えいごのメニューはありますか。",
+            "romanization": "eigo no menyū wa arimasu ka.",
+            "meaning": "Do you have an English menu?"
+          },
+          {
+            "text": "すみません、ありません。",
+            "romanization": "sumimasen, arimasen.",
+            "meaning": "Sorry, we don't have any."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Say: there is a station over there.",
+            "answer": "あそこにえきがあります。(asoko ni eki ga arimasu.)"
+          },
+          {
+            "question": "Fill the gap: こうえんにいぬが___。(There is a dog in the park.)",
+            "answer": "います (imasu), because a dog is alive."
+          },
+          {
+            "question": "Ask a shop if they have water.",
+            "answer": "みずはありますか。(mizu wa arimasu ka.)"
+          },
+          {
+            "question": "Someone asks たなかさんはいますか, and she is not there. What do you say?",
+            "answer": "いいえ、いません。(iie, imasen.)"
+          },
+          {
+            "question": "Which word do you use for a book, and which for a friend?",
+            "answer": "A book: あります (arimasu). A friend: います (imasu)."
+          }
+        ],
+        "practice": [
+          "Look around the room and say five true sentences aloud with …があります or …がいます",
+          "Role-play a shop with Claude: ask for three things with …はありますか, then buy one with これをください from last week",
+          "Shadow the six example lines three times, slowly, then at normal speed"
+        ],
+        "resources": [
+          {
+            "title": "Using the Japanese verbs arimasu and imasu (Absolute Beginner 8)",
+            "type": "video",
+            "url": "https://www.japanesepod101.com/lesson/learn-japanese-grammar-video-absolute-beginner-8-using-the-japanese-verbs-arimasuimasu",
+            "creator": "JapanesePod101"
+          }
+        ]
+      },
+      {
+        "language": "telugu",
+        "title": "Saying what you want: నాకు … కావాలి",
+        "explanation": "Last week నాకు (nāku), to me, helped you say I have. It also helps you say I want. Use నాకు plus the thing plus కావాలి (kāvāli), is wanted. Turn it into a question with a long ā at the end: కావాలా? (kāvālā?), do you want? To refuse, say వద్దు (vaddu), don't want. When you have had enough, say చాలు (cālu), that's enough. The verb stays the same for every person, so this pattern is easy to reuse.",
+        "examples": [
+          {
+            "text": "నాకు నీళ్ళు కావాలి.",
+            "romanization": "nāku nīḷḷu kāvāli.",
+            "meaning": "I want water."
+          },
+          {
+            "text": "మీకు ఏం కావాలి?",
+            "romanization": "mīku ēṁ kāvāli?",
+            "meaning": "What would you like? (polite)"
+          },
+          {
+            "text": "నాకు ఒక టీ కావాలి.",
+            "romanization": "nāku oka ṭī kāvāli.",
+            "meaning": "I want one tea."
+          },
+          {
+            "text": "మీకు కాఫీ కావాలా?",
+            "romanization": "mīku kāphī kāvālā?",
+            "meaning": "Do you want coffee?"
+          },
+          {
+            "text": "నాకు వద్దు.",
+            "romanization": "nāku vaddu.",
+            "meaning": "I don't want it."
+          },
+          {
+            "text": "చాలు, థాంక్స్.",
+            "romanization": "cālu, thāṅks.",
+            "meaning": "That's enough, thanks."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Say: I want coffee.",
+            "answer": "నాకు కాఫీ కావాలి. (nāku kāphī kāvāli.)"
+          },
+          {
+            "question": "Politely ask a guest if they want water.",
+            "answer": "మీకు నీళ్ళు కావాలా? (mīku nīḷḷu kāvālā?)"
+          },
+          {
+            "question": "Someone keeps filling your plate. What do you say?",
+            "answer": "చాలు (cālu), that's enough."
+          },
+          {
+            "question": "What is the difference between కావాలి and కావాలా?",
+            "answer": "కావాలి (kāvāli) is a statement, want. కావాలా (kāvālā) is a question, want?"
+          }
+        ],
+        "practice": [
+          "Say what you want at each meal today with నాకు … కావాలి, out loud",
+          "Role-play a tea stall with Claude: answer మీకు ఏం కావాలి?, order one thing and refuse another with వద్దు",
+          "Say the pair కావాలి and కావాలా ten times, and listen for the change at the end"
+        ],
+        "resources": [
+          {
+            "title": "Basic Telugu, Chapter 2: Basic Conversations",
+            "type": "book",
+            "url": "https://openbooks.lib.msu.edu/basictelugu/part/chapter-2/",
+            "creator": "Afsar Mohammad and Rajiv Ranjan",
+            "note": "a free textbook in English, for greetings and everyday basics"
+          },
+          {
+            "title": "Ordering food in Telugu",
+            "type": "article",
+            "url": "https://preply.com/en/blog/ordering-food-in-telugu/",
+            "creator": "Preply"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -181,14 +181,14 @@
  },
  "https://indianexpress.com/section/explained/feed/": {
   "checked": "2026-12-20",
-  "fails": 2,
+  "fails": 4,
   "items": 200,
   "name": "Indian Express Explained",
   "status": "403"
  },
  "https://indianexpress.com/section/india/feed/": {
   "checked": "2026-12-20",
-  "fails": 2,
+  "fails": 4,
   "items": 200,
   "name": "Indian Express India",
   "status": "403"
@@ -252,14 +252,14 @@
  "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 62,
+  "items": 63,
   "name": "Google News Nation",
   "status": "ok"
  },
  "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 65,
+  "items": 69,
   "name": "Google News Nation (US)",
   "status": "ok"
  },
@@ -273,7 +273,7 @@
  "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 65,
+  "items": 66,
   "name": "Google News Science (US)",
   "status": "ok"
  },
@@ -343,28 +343,28 @@
  "https://news.google.com/rss/search?q=%28%22economic+history%22+OR+%22earth+science%22+OR+%22international+relations%22+OR+%22technology+policy%22+OR+%22demographics+and+migration%22%29+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 58,
+  "items": 61,
   "name": "Google News: interests 6",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=%28%22economic+history%22+OR+%22earth+science%22+OR+%22international+relations%22+OR+%22technology+policy%22+OR+%22demographics+and+migration%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 59,
+  "items": 61,
   "name": "Google News: interests 6 (US)",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=%28%22international+development%22+OR+%22science+and+technology+policy%22%29+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 20,
+  "items": 17,
   "name": "Google News: interests 7",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=%28%22international+development%22+OR+%22science+and+technology+policy%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 20,
+  "items": 17,
   "name": "Google News: interests 7 (US)",
   "status": "ok"
  },
@@ -455,14 +455,14 @@
  "https://news.google.com/rss/search?q=ISRO+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 28,
+  "items": 26,
   "name": "Google News: ISRO",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=India+foreign+policy+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 50,
+  "items": 51,
   "name": "Google News: India foreign policy",
   "status": "ok"
  },
@@ -476,14 +476,14 @@
  "https://news.google.com/rss/search?q=Japan+culture+OR+anime+industry+OR+manga+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 58,
+  "items": 57,
   "name": "Google News: Japan culture OR anime industry OR manga",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=Nobel+OR+%22Fields+Medal%22+OR+%22Turing+Award%22+OR+%22Breakthrough+Prize%22+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 36,
+  "items": 32,
   "name": "Google News: Nobel OR \"Fields Medal\" OR \"Turing Award\" OR \"Breakthrough Prize\"",
   "status": "ok"
  },
@@ -518,7 +518,7 @@
  "https://news.google.com/rss/search?q=Sensex+Nifty+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 47,
+  "items": 49,
   "name": "Google News: Sensex Nifty",
   "status": "ok"
  },
@@ -539,7 +539,7 @@
  "https://news.google.com/rss/search?q=artificial+intelligence+policy+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 69,
+  "items": 68,
   "name": "Google News: artificial intelligence policy",
   "status": "ok"
  },
@@ -574,21 +574,21 @@
  "https://news.google.com/rss/search?q=migration+OR+census+OR+education+policy+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 48,
+  "items": 49,
   "name": "Google News: migration OR census OR education policy",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=museum+exhibition+OR+art+auction+OR+artist+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 33,
+  "items": 34,
   "name": "Google News: museum exhibition OR art auction OR artist",
   "status": "ok"
  },
  "https://news.google.com/rss/search?q=neuroscience+study+OR+brain+research+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 11,
+  "items": 12,
   "name": "Google News: neuroscience study OR brain research",
   "status": "ok"
  },
@@ -609,7 +609,7 @@
  "https://news.google.com/rss/search?q=renewable+energy+OR+oil+prices+OR+emissions+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 57,
+  "items": 59,
   "name": "Google News: renewable energy OR oil prices OR emissions",
   "status": "ok"
  },
@@ -623,7 +623,7 @@
  "https://news.google.com/rss/search?q=semiconductor+chips+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 86,
+  "items": 91,
   "name": "Google News: semiconductor chips",
   "status": "ok"
  },
@@ -644,7 +644,7 @@
  "https://news.google.com/rss/search?q=startup+funding+OR+acquisition+OR+merger+when%3A1d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
   "checked": "2026-12-20",
   "fails": 0,
-  "items": 60,
+  "items": 54,
   "name": "Google News: startup funding OR acquisition OR merger",
   "status": "ok"
  },
@@ -703,7 +703,7 @@
  },
  "https://old.reddit.com/r/worldnews+geopolitics+science+economics/top/.rss?t=day": {
   "checked": "2026-12-20",
-  "fails": 108,
+  "fails": 110,
   "name": "Reddit world and science",
   "status": "ParseError"
  },

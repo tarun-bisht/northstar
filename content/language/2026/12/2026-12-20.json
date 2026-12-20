@@ -1,0 +1,105 @@
+{
+  "schema": "language",
+  "date": "2026-12-20",
+  "items": [
+    {
+      "id": "lang-2026-12-20",
+      "language": "japanese",
+      "title": "Your Japanese is good!",
+      "theme": "compliments: hearing your Japanese is good, replying modestly with not yet, complimenting something you like, and saying thank you",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "日本語が上手ですね",
+          "romanization": "nihongo ga jōzu desu ne",
+          "meaning": "your Japanese is good, isn't it",
+          "note": "You will hear this a lot, even after one word. It is kind small talk, not a test."
+        },
+        {
+          "text": "いえいえ、まだまだです",
+          "romanization": "ieie, mada mada desu",
+          "meaning": "oh no, I still have a long way to go",
+          "note": "The usual modest reply. Saying yes, it is good would sound odd."
+        },
+        {
+          "text": "ありがとうございます。うれしいです",
+          "romanization": "arigatō gozaimasu. ureshii desu",
+          "meaning": "thank you. I'm happy to hear that",
+          "note": "A warm reply that is also fine. You can add it after mada mada desu."
+        },
+        {
+          "text": "すてきですね",
+          "romanization": "suteki desu ne",
+          "meaning": "that's lovely, isn't it",
+          "note": "Works for clothes, a room, a photo or a place. ne invites the other person to agree."
+        },
+        {
+          "text": "少しだけ話せます",
+          "romanization": "sukoshi dake hanasemasu",
+          "meaning": "I can speak just a little",
+          "note": "少し (sukoshi) means a little. だけ (dake) means only."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "日本語が上手ですね。",
+          "romanization": "Nihongo ga jōzu desu ne.",
+          "meaning": "Your Japanese is good.",
+          "note": "New friend"
+        },
+        {
+          "text": "いえいえ、まだまだです。少しだけ話せます。",
+          "romanization": "Ieie, mada mada desu. Sukoshi dake hanasemasu.",
+          "meaning": "Oh no, I still have a long way to go. I can speak just a little.",
+          "note": "You"
+        },
+        {
+          "text": "いいえ、本当に上手ですよ。",
+          "romanization": "Iie, hontō ni jōzu desu yo.",
+          "meaning": "No, it really is good.",
+          "note": "New friend"
+        },
+        {
+          "text": "ありがとうございます。うれしいです。そのマフラー、すてきですね。",
+          "romanization": "Arigatō gozaimasu. Ureshii desu. Sono mafurā, suteki desu ne.",
+          "meaning": "Thank you. I'm happy to hear that. That scarf is lovely.",
+          "note": "You"
+        },
+        {
+          "text": "ありがとう。母にもらいました。",
+          "romanization": "Arigatō. Haha ni moraimashita.",
+          "meaning": "Thanks. I got it from my mother.",
+          "note": "New friend"
+        }
+      ],
+      "practice": [
+        {
+          "question": "Someone says 日本語が上手ですね (nihongo ga jōzu desu ne). Give the modest reply.",
+          "answer": "いえいえ、まだまだです。(Ieie, mada mada desu.)"
+        },
+        {
+          "question": "How would you say you can speak just a little?",
+          "answer": "少しだけ話せます。(Sukoshi dake hanasemasu.)",
+          "hint": "A little is sukoshi. Only is dake."
+        },
+        {
+          "question": "A friend shows you a photo of their new room. What do you say?",
+          "answer": "すてきですね。(Suteki desu ne.)"
+        },
+        {
+          "question": "How would you say thank you, I'm happy to hear that?",
+          "answer": "ありがとうございます。うれしいです。(Arigatō gozaimasu. Ureshii desu.)"
+        }
+      ],
+      "say_aloud": "Say the whole exchange to yourself: 日本語が上手ですね, then reply いえいえ、まだまだです (ieie, mada mada desu). Smile as you say it.",
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-20T03:16:51Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Twenty-fifth pack. A Sunday small-talk theme: handling compliments the Japanese way. It reuses desu ne, arigatō gozaimasu and the ne for agreement from the weather pack, and adds jōzu, mada mada, ureshii, suteki and sukoshi dake. No listening link because none was searched and verified in this run."
+}

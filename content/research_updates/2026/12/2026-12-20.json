@@ -1,0 +1,195 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-20",
+  "items": [
+    {
+      "id": "ru-2026-12-20-nanda-resigns",
+      "title": "Neel Nanda says he left Google DeepMind and warns about interpretability",
+      "kind": "researcher_post",
+      "priority": "top",
+      "research_area": "interpretability",
+      "published": "2026-12-18",
+      "what_happened": "Neel Nanda posted that he resigned after running DeepMind's interpretability team for 3 years. Press quotes him saying the field is not on track to solve interpretability in time.",
+      "why_it_matters": "A leading interpretability researcher doubts the field can keep pace. It adds weight to the debate on reading model reasoning.",
+      "what_to_watch": "His full thread and where he goes next.",
+      "uncertainty": "The quotes come from secondary reports. Read the thread itself.",
+      "source": {
+        "name": "Neel Nanda on X",
+        "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+        "type": "x_post",
+        "published": "2026-12-18"
+      },
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-20-openai-oversight-ai-research",
+      "title": "OpenAI measures how well humans can follow Codex's research choices",
+      "kind": "new_result",
+      "priority": "top",
+      "research_area": "research methodology",
+      "published": "2026-12-18",
+      "what_happened": "OpenAI tracked the decisions Codex made when designing experiments. It measured how often researchers could identify those decisions.",
+      "why_it_matters": "As agents do more research, humans need to know what was chosen and why. This is an early way to measure that.",
+      "what_to_watch": "Whether other labs publish similar measures, and how the numbers change.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "type": "lab_blog",
+        "published": "2026-12-18"
+      },
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-20-anthropic-research-safeguards",
+      "title": "Anthropic will block pretraining research on its next Opus",
+      "kind": "lab_announcement",
+      "priority": "top",
+      "research_area": "AI safety",
+      "published": "2026-12-18",
+      "what_happened": "Anthropic says its next Opus model will refuse pretraining research help. It will also slow how fast Claude improves at LLM research. This follows its earlier pacing proposal (ru-2026-12-01-anthropic-pace-delay).",
+      "why_it_matters": "A lab is limiting its own model's help with AI research. It changes what researchers can expect from assistants.",
+      "what_to_watch": "How the block is tested, and whether other labs do the same.",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "type": "lab_blog",
+        "published": "2026-12-18"
+      }
+    },
+    {
+      "id": "ru-2026-12-20-control-evals-cursed",
+      "title": "Alignment Forum post questions whether control evals predict real monitor success",
+      "kind": "debate",
+      "priority": "top",
+      "research_area": "evaluation methodology",
+      "published": "2026-12-18",
+      "what_happened": "A post argues that mock attacks used in control evals look very different from rare real failures across billions of agent runs. It says the evidence for safety from monitor tests is weak.",
+      "why_it_matters": "System cards rely on these tests. If they do not transfer, safety claims need other support.",
+      "what_to_watch": "Replies from control researchers and any real-world monitor data.",
+      "uncertainty": "This is one author's argument, not an experiment.",
+      "source": {
+        "name": "AI Alignment Forum",
+        "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed",
+        "type": "forum",
+        "published": "2026-12-18"
+      }
+    },
+    {
+      "id": "ru-2026-12-20-open-prosaic-evals",
+      "title": "Fellows open-source 12 alignment evals modelled on system cards",
+      "kind": "benchmark",
+      "priority": "more",
+      "research_area": "evaluation methodology",
+      "published": "2026-12-18",
+      "what_happened": "Anthropic Fellows released 12 evals on dishonesty, deception, fabrication and overeagerness. They are built from real user data to reduce evaluation awareness.",
+      "why_it_matters": "Outside researchers can now rerun system card style tests and study alignment fixes.",
+      "what_to_watch": "Whether results match what labs report.",
+      "source": {
+        "name": "AI Alignment Forum",
+        "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
+        "type": "forum",
+        "published": "2026-12-18"
+      }
+    },
+    {
+      "id": "ru-2026-12-20-flashprove-update",
+      "title": "Anthropic updates FlashProve for checking which model a provider runs",
+      "kind": "tool",
+      "priority": "more",
+      "research_area": "trustworthy AI",
+      "published": "2026-12-17",
+      "what_happened": "The open prototype now has a faster prover and longer contexts. It can hide the architecture and moves toward floating-point proofs.",
+      "why_it_matters": "It aims to let users check that a provider really runs the model it promised.",
+      "what_to_watch": "Independent tests of proof cost on large models.",
+      "uncertainty": "It is still a research prototype.",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/research/progress-on-flashprove",
+        "type": "lab_blog",
+        "published": "2026-12-17"
+      }
+    },
+    {
+      "id": "ru-2026-12-20-rattle-language",
+      "title": "Anthropic releases Rattle, a language for verified programs",
+      "kind": "tool",
+      "priority": "more",
+      "research_area": "AI systems",
+      "published": "2026-12-18",
+      "what_happened": "Rattle is an open language for programs proven correct. Within a day, a blogger reported three bugs in its verified parser.",
+      "why_it_matters": "It tests how far machine-checked code can go. The bug report shows that proofs still depend on their specs.",
+      "what_to_watch": "Fixes for the reported bugs and use in real projects.",
+      "uncertainty": "Bug claims are from one blog and not confirmed by Anthropic.",
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/anthropics/rattle",
+        "type": "github",
+        "published": "2026-12-18"
+      },
+      "additional_sources": [
+        {
+          "name": "modulovalue",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "type": "researcher_blog",
+          "published": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ru-2026-12-20-etched-kernel-roofline",
+      "title": "OpenAI models tuned kernels for new Etched chips in 28 hours",
+      "kind": "new_result",
+      "priority": "more",
+      "research_area": "AI infrastructure",
+      "published": "2026-12-18",
+      "what_happened": "OpenAI says its models built and tuned a Kimi-K3 kernel for Etched hardware. They reached 97% of the estimated performance ceiling.",
+      "why_it_matters": "It shows agents speeding up work on unfamiliar hardware.",
+      "what_to_watch": "Whether others reproduce this on other chips.",
+      "uncertainty": "The ceiling is an estimate and results are self-reported.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/faster-inference-with-etched",
+        "type": "lab_blog",
+        "published": "2026-12-18"
+      }
+    },
+    {
+      "id": "ru-2026-12-20-muse-glimmer-15",
+      "title": "Meta releases the open 30B Muse Glimmer 1.5",
+      "kind": "lab_announcement",
+      "priority": "more",
+      "research_area": "efficient AI",
+      "published": "2026-12-18",
+      "what_happened": "Meta released a 30B open-weights model for coding and agents. It is built to run locally on one consumer GPU.",
+      "why_it_matters": "A strong small open model helps researchers run agent experiments cheaply.",
+      "what_to_watch": "Independent scores and local run reports.",
+      "uncertainty": "Benchmark claims are from Meta and early third-party posts.",
+      "source": {
+        "name": "Meta",
+        "url": "https://dev.meta.ai/models/muse-glimmer",
+        "type": "lab_blog",
+        "published": "2026-12-18"
+      }
+    },
+    {
+      "id": "ru-2026-12-20-hamel-benchmarks",
+      "title": "Hamel Husain on why AI benchmark numbers mislead",
+      "kind": "resource",
+      "priority": "more",
+      "research_area": "benchmark design",
+      "published": "2026-12-18",
+      "what_happened": "Hamel Husain published an essay on how benchmark scores get misread. It drew about 500 points on Hacker News.",
+      "why_it_matters": "It is a useful read on reporting and reading eval results.",
+      "what_to_watch": "Whether labs change how they report scores.",
+      "source": {
+        "name": "Hamel Husain",
+        "url": "https://hamel.dev/blog/posts/benchmarks/",
+        "type": "researcher_blog",
+        "published": "2026-12-18"
+      }
+    }
+  ],
+  "generated_at": "2026-12-20T03:17:32Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Normal day. Searched X and LinkedIn with 5 keyword queries but found no post that could be confirmed, so none are included. HF trending and podcasts gave nothing new. Mistral 5 and Claude Conjectures were skipped as already covered. Podcast fetch error: The Gradient 403."
+}

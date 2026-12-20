@@ -1,0 +1,213 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-20",
+  "items": [
+    {
+      "id": "disc-2026-12-20-radiolab-dont-open-the-box",
+      "title": "Don't Open the Box",
+      "type": "podcast",
+      "category": "philosophy of science",
+      "topic": "how we learn about hidden things",
+      "creator": "Radiolab",
+      "url": "https://radiolab.org/podcast/dont-open-the-box",
+      "url_verified": true,
+      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/14/prfx.byspotify.com/e/dts.podtrac.com/pts/redirect.mp3/waaa.wnyc.org/758af4c0-a2c3-47ec-a2d8-05f41bfbde51/episodes/2102233f-1a6a-4ba6-a749-a5bcf02b6749/audio/128/default.mp3?aid=rss_feed&awCollectionId=758af4c0-a2c3-47ec-a2d8-05f41bfbde51&awEpisodeId=2102233f-1a6a-4ba6-a749-a5bcf02b6749&feed=EmVW7VGp",
+      "description": "A professor gives each class a sealed box. The task is to find out what is inside without opening it. Students spend the semester dropping, shaking and testing it.",
+      "duration": "1h 10m",
+      "why_recommended": "A Sunday story that plays out the scientific method with a real box. Fits your interest in philosophy of science.",
+      "what_i_might_get_from_it": "A feel for how indirect evidence builds a model of something you can never see, and where that model can fail.",
+      "action": "listen",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "tier": "growth",
+      "cross_domain": {
+        "fields": [
+          "philosophy of science",
+          "physics",
+          "education"
+        ],
+        "connection": "A classroom box stands in for how physicists infer atoms and how models infer hidden structure from data."
+      },
+      "overview": true
+    },
+    {
+      "id": "yt-JKVvMnfQrAo",
+      "title": "We made darts more difficult using maths.",
+      "type": "video",
+      "category": "recreational mathematics",
+      "topic": "maths and games",
+      "creator": "Stand-up Maths",
+      "url": "https://www.youtube.com/watch?v=JKVvMnfQrAo",
+      "url_verified": true,
+      "description": "A new Stand-up Maths video that uses mathematics to redesign the game of darts and make it harder.",
+      "duration": "31m",
+      "why_recommended": "A light, clever Sunday watch from a trusted maths channel with strong likes and comments for its size.",
+      "what_i_might_get_from_it": "A playful example of how rules and geometry change a game, and how to think about designing games with maths.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "tier": "exploration",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-20-distill-growing-ca",
+      "title": "Growing Neural Cellular Automata",
+      "type": "article",
+      "category": "AI and developmental biology",
+      "topic": "self-organising models",
+      "creator": "Mordvintsev, Randazzo, Niklasson, Levin",
+      "url": "https://distill.pub/2020/growing-ca/",
+      "url_verified": true,
+      "description": "An interactive Distill article. A tiny neural network learns a local rule so that a single cell grows into a picture and can repair itself when damaged.",
+      "duration": "45m",
+      "why_recommended": "Beyond the basics of deep learning, with live demos. Not in your recent history.",
+      "what_i_might_get_from_it": "How simple local rules can build and repair a whole pattern, and how that idea links learning, biology and robustness.",
+      "action": "read",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "research",
+        "curiosity"
+      ],
+      "tier": "established",
+      "cross_domain": {
+        "fields": [
+          "machine learning",
+          "developmental biology"
+        ],
+        "connection": "A trained local rule grows and heals an image the way cells in an embryo build and repair a body."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-20-pather-panchali",
+      "title": "Pather Panchali (1955)",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "Satyajit Ray and the Apu trilogy",
+      "creator": "Satyajit Ray",
+      "url": "https://www.criterion.com/films/28021-pather-panchali",
+      "url_verified": true,
+      "description": "The first film of the Apu trilogy follows a poor Bengali family in a village and a boy growing up in it.",
+      "duration": "2h 5m",
+      "why_recommended": "World cinema is a stated interest, and this is a landmark film from a region new to your recent picks.",
+      "what_i_might_get_from_it": "How patient, plain scenes of village life can carry deep feeling, and why this film shaped later cinema.",
+      "action": "watch",
+      "time_required": "2h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "culture"
+      ],
+      "tier": "exploration",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-20-yalda-night",
+      "title": "Yalda Night: the Persian festival of the longest night",
+      "type": "experience",
+      "category": "cultural traditions",
+      "topic": "winter solstice traditions",
+      "url": "https://persianheritage.org/yalda",
+      "url_verified": true,
+      "description": "Shab-e Yalda is the Iranian winter solstice festival. Families stay up late, eat pomegranates and nuts, and read poems by Hafez.",
+      "duration": "20m",
+      "why_recommended": "The solstice is tomorrow and Yalda is held on this longest night. A small way to mark it.",
+      "what_i_might_get_from_it": "What Yalda is, why the longest night matters, and how to try its food and poetry tonight if you like.",
+      "action": "explore",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "culture",
+        "world"
+      ],
+      "tier": "exploration",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-20-twiml-guestrin-self-improving-ai",
+      "title": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin",
+      "type": "podcast",
+      "category": "AI agents and evaluation",
+      "topic": "specialising AI systems to a task",
+      "creator": "The TWIML AI Podcast",
+      "url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
+      "url_verified": true,
+      "audio_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN3050583963.mp3",
+      "description": "Carlos Guestrin, creator of XGBoost, argues you can set a quality bar in your evals and then specialise the system to your task. He builds loops that keep improving it.",
+      "duration": "1h 13m",
+      "why_recommended": "Evaluation and agents are core interests, and this episode links them to cost in a practical way.",
+      "what_i_might_get_from_it": "How an eval bar can drive a loop that finds a cheaper model or system that still clears it.",
+      "action": "listen",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established"
+    },
+    {
+      "id": "yt-5BZ6iylW5Ok",
+      "title": "The History of the Guitar Solo (Full Documentary)",
+      "type": "documentary",
+      "category": "music history",
+      "topic": "the guitar solo",
+      "creator": "Polyphonic",
+      "url": "https://www.youtube.com/watch?v=5BZ6iylW5Ok",
+      "url_verified": true,
+      "description": "A long video essay on how the guitar solo grew and changed across popular music.",
+      "duration": "2h 16m",
+      "why_recommended": "Music history is a growth interest and this is a full documentary for a slow December afternoon.",
+      "what_i_might_get_from_it": "How a single musical gesture was shaped by technology, taste and players over decades, so you hear solos differently.",
+      "action": "watch",
+      "time_required": "2h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "tier": "growth"
+    },
+    {
+      "id": "disc-2026-12-20-omelas",
+      "title": "The Ones Who Walk Away from Omelas",
+      "type": "article",
+      "category": "literary fiction",
+      "topic": "ethics and fiction",
+      "creator": "Ursula K. Le Guin",
+      "url": "https://www.cs.ucdavis.edu/~koehl/Teaching/ECS088/PDF_files/Omelas.pdf",
+      "url_verified": true,
+      "description": "A very short story about a bright city whose happiness depends on one suffering child, and about the few people who leave.",
+      "duration": "15m",
+      "why_recommended": "A short classic to read before the solstice. It asks a hard question without lecturing.",
+      "what_i_might_get_from_it": "A sharp way to think about trade-offs and who pays for them, which is useful for ethics and for system design.",
+      "action": "read",
+      "time_required": "15m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "tier": "growth"
+    }
+  ],
+  "generated_at": "2026-12-20T03:19:41Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos come from the fetched candidates (dated 2026-12-19). Other items from search results. Not opened: pages were not fetched, so descriptions rely on search results and candidate summaries."
+}

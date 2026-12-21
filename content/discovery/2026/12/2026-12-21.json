@@ -1,0 +1,282 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-21",
+  "items": [
+    {
+      "id": "yt-PFJg8_-cTds",
+      "title": "The Year Mathematics Changed Forever",
+      "type": "video",
+      "category": "AI and mathematics",
+      "topic": "AI-driven discovery in maths",
+      "creator": "Quanta Magazine",
+      "url": "https://www.youtube.com/watch?v=PFJg8_-cTds",
+      "url_verified": true,
+      "description": "Quanta traces how AI upended mathematics in 2026, starting with the disproof of an Erdős conjecture on unit distances.",
+      "why_recommended": "A year-end look back that puts many separate AI maths stories into one line.",
+      "what_i_might_get_from_it": "A clear picture of which maths problems AI helped crack in 2026 and what that may change for mathematicians.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "duration": "28m",
+      "cross_domain": {
+        "fields": [
+          "AI",
+          "mathematics"
+        ],
+        "connection": "AI systems are now changing how mathematical results get found, not only how they get checked."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-21-dyno-gpu-for-biology",
+      "title": "A GPU for Biology: Adrian Veres and Sam Sinai, Dyno Therapeutics",
+      "type": "podcast",
+      "category": "AI for science",
+      "topic": "models that save lab experiments",
+      "creator": "Latent Space",
+      "url": "https://latent.space/p/dyno",
+      "url_verified": true,
+      "description": "Two founders explain how models help decide which experiments are worth running when designing gene therapy carriers.",
+      "why_recommended": "A concrete case of AI for science where the measure of success is an experiment you no longer need.",
+      "what_i_might_get_from_it": "How to think about a model's value in a lab loop: what data it needs and which experiments it can replace.",
+      "action": "listen",
+      "time_required": "2h",
+      "priority": "optional",
+      "status": "suggested",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "duration": "1h 56m",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a281bc-e138-73a1-b0ea-caac4bda0caf/01a281bc-e338-7a87-a12d-a428b8c13327.mp3",
+      "cross_domain": {
+        "fields": [
+          "machine learning",
+          "biology"
+        ],
+        "connection": "Treats lab experiments as the scarce compute that a good model helps spend well."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-21-newgrange-solstice",
+      "title": "Winter solstice at Newgrange: the sunrise inside a tomb",
+      "type": "experience",
+      "category": "astronomy and archaeology",
+      "topic": "solstice alignment",
+      "creator": "Office of Public Works, Ireland",
+      "url": "https://www.gov.ie/en/office-of-public-works/press-releases/winter-solstice-livestream-2026-watch-the-illumination-of-chamber-on-shortest-day-of-the-year/",
+      "url_verified": true,
+      "description": "At the solstice sunrise, light can reach into the chamber of an ancient Irish passage tomb. It is streamed live.",
+      "why_recommended": "Today is 21 December. Cloud can hide the beam, and earlier years' recordings are worth a look.",
+      "what_i_might_get_from_it": "How people thousands of years ago built a structure around the sun's lowest path of the year.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "tier": "exploration",
+      "dimensions": [
+        "world",
+        "curiosity"
+      ],
+      "cross_domain": {
+        "fields": [
+          "astronomy",
+          "archaeology"
+        ],
+        "connection": "A building that works as a calendar, read through the geometry of the low winter sun."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-21-weng-ntk",
+      "title": "Some Math behind Neural Tangent Kernel",
+      "type": "article",
+      "category": "learning theory",
+      "topic": "neural tangent kernel",
+      "creator": "Lilian Weng",
+      "url": "https://lilianweng.github.io/posts/2022-09-08-ntk/",
+      "url_verified": true,
+      "description": "A step by step walk through the maths of why very wide networks can behave like a kernel method during training.",
+      "why_recommended": "A quiet holiday-week read that goes one level below the usual intuition about training.",
+      "what_i_might_get_from_it": "The idea of the neural tangent kernel and why infinite width makes training dynamics easier to analyse.",
+      "action": "read",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-21-tokyo-godfathers",
+      "title": "Tokyo Godfathers (2003)",
+      "type": "anime",
+      "category": "animation",
+      "topic": "Japanese animated film",
+      "creator": "Satoshi Kon",
+      "url": "https://criterionchannel.com/tokyo-godfathers",
+      "url_verified": true,
+      "description": "Satoshi Kon's animated film about three homeless people in Tokyo who find an abandoned baby at Christmas.",
+      "why_recommended": "A warm, funny film that suits the week, from the director of Millennium Actress.",
+      "what_i_might_get_from_it": "A feel for how animation can carry comedy, coincidence and real hardship at once.",
+      "action": "watch",
+      "time_required": "2h",
+      "priority": "optional",
+      "status": "suggested",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-21-mindscape-zizek",
+      "title": "Slavoj Žižek on Ideology, Fascism, Humanism, and History",
+      "type": "podcast",
+      "category": "philosophy",
+      "topic": "ideology and history",
+      "creator": "Sean Carroll's Mindscape",
+      "url": "https://preposterousuniverse.com/podcast/2026/12/14/377-slavoj-zizek-on-ideology-fascism-humanism-and-history/",
+      "url_verified": true,
+      "description": "A live conversation between physicist Sean Carroll and the philosopher Slavoj Žižek on ideology and history.",
+      "why_recommended": "A physicist questioning a very different kind of thinker makes hard ideas easier to test.",
+      "what_i_might_get_from_it": "A sense of what Žižek means by ideology and where a scientist might push back.",
+      "action": "listen",
+      "time_required": "2h",
+      "priority": "optional",
+      "status": "suggested",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "duration": "1h 46m",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/1d1ac211-8392-45fe-82db-99fa7f77076e/slavoj_zizek.mp3?dest-id=5264190"
+    },
+    {
+      "id": "disc-2026-12-21-woolf-eclipse",
+      "title": "Virginia Woolf watches a total solar eclipse",
+      "type": "article",
+      "category": "literature",
+      "topic": "describing darkness and returning light",
+      "creator": "Maria Popova, The Marginalian",
+      "url": "https://www.themarginalian.org/2018/05/09/virginia-woolf-eclipse/",
+      "url_verified": true,
+      "description": "Woolf's 1927 diary account of an eclipse in Yorkshire, with commentary on why the sudden dark shook her.",
+      "why_recommended": "A short read for the solstice, about light going away and coming back.",
+      "what_i_might_get_from_it": "An example of how to describe an experience precisely enough that a reader feels it.",
+      "action": "read",
+      "time_required": "15m",
+      "priority": "optional",
+      "status": "suggested",
+      "tier": "growth",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ]
+    },
+    {
+      "id": "yt-DOG2lmRNMdA",
+      "title": "Onsens versus Geothermal Energy in Japan",
+      "type": "video",
+      "category": "geography and energy",
+      "topic": "hot springs and power",
+      "creator": "Asianometry",
+      "url": "https://www.youtube.com/watch?v=DOG2lmRNMdA",
+      "url_verified": true,
+      "description": "Why Japan's hot spring culture and its geothermal power ambitions pull against each other.",
+      "why_recommended": "A new upload with unusually strong likes and comments for the channel.",
+      "what_i_might_get_from_it": "How local tradition, geology and energy policy collide over the same underground heat.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "tier": "exploration",
+      "dimensions": [
+        "world",
+        "curiosity"
+      ],
+      "duration": "19m"
+    },
+    {
+      "id": "disc-2026-12-21-savoring-walk",
+      "title": "Take a savouring walk",
+      "type": "experience",
+      "category": "self-understanding",
+      "topic": "noticing good things",
+      "creator": "Greater Good in Action",
+      "url": "https://ggia.berkeley.edu/practice/savoring_walk",
+      "url_verified": true,
+      "description": "A walk alone where you pause on each pleasant sight, sound or smell and ask why you like it.",
+      "why_recommended": "An easy one for the shortest day, while there is still some light.",
+      "what_i_might_get_from_it": "A simple way to practise paying attention, which you can try once without doing the full week.",
+      "action": "practise",
+      "time_required": "15m",
+      "priority": "optional",
+      "status": "suggested",
+      "tier": "growth",
+      "dimensions": [
+        "people"
+      ],
+      "duration": "20m"
+    },
+    {
+      "id": "disc-2026-12-21-become-ocean",
+      "title": "Become Ocean",
+      "type": "album",
+      "category": "music",
+      "topic": "slow orchestral music",
+      "creator": "John Luther Adams",
+      "url": "https://music.apple.com/album/911430073",
+      "url_verified": true,
+      "description": "One long orchestral work that swells and falls in slow waves.",
+      "why_recommended": "Something spacious for the longest nights, unlike the music suggested lately.",
+      "what_i_might_get_from_it": "A way of listening to slow change in texture instead of waiting for a tune.",
+      "action": "listen",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ]
+    },
+    {
+      "id": "disc-2026-12-21-99pi-chop-o-matic",
+      "title": "100 Objects #29: Chop-O-Matic",
+      "type": "podcast",
+      "category": "design and history",
+      "topic": "infomercials and persuasion",
+      "creator": "99% Invisible",
+      "url": "https://99percentinvisible.org/?p=48742",
+      "url_verified": true,
+      "description": "The story of a kitchen gadget and the infomercial pitch that grew up around it.",
+      "why_recommended": "A light listen about persuasion, timed for a shopping-heavy week.",
+      "what_i_might_get_from_it": "How a product demonstration is built to persuade, and where that style came from.",
+      "action": "listen",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "tier": "exploration",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "duration": "41m",
+      "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/0745a605-c9f7-4b52-abe1-93f4c817a8c1/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=0745a605-c9f7-4b52-abe1-93f4c817a8c1&feed=BqbsxVfO"
+    }
+  ],
+  "generated_at": "2026-12-21T03:11:32Z",
+  "generator": "claude-scheduled-task"
+}

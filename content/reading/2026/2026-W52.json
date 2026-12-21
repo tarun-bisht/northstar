@@ -253,7 +253,66 @@
       "note": "Tests how much risk AI systems accept when they are put in charge of AI development.",
       "group": "Center for AI Safety",
       "added": "2026-12-19"
+    },
+    {
+      "id": "rl-recurrent-state-rounding",
+      "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
+      "arxiv_id": "2612.29580",
+      "authors": [
+        "Yingzhe Qin",
+        "Ming Shao"
+      ],
+      "url": "https://arxiv.org/abs/2612.29580",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "strong result"
+      ],
+      "note": "Low precision storage of the recurrent state stalls small updates and makes hybrid models run on until the token limit.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "rl-posttrain-world-models",
+      "title": "Post-training World Models for Control",
+      "arxiv_id": "2612.29520",
+      "authors": [
+        "Francesco Capuano",
+        "Tanish Baranwal",
+        "James Harvey",
+        "Alex Goldie",
+        "Uljad Berdica",
+        "Lucas Maes"
+      ],
+      "url": "https://arxiv.org/abs/2612.29520",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "note": "Trains a JEPA world model further for planning itself, which raises success on control tasks.",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "rl-early-memories-unlearning",
+      "title": "Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge",
+      "arxiv_id": "2612.29954",
+      "authors": [
+        "Ali Ebrahimpour Boroojeny",
+        "Yian Wang",
+        "Varun Chandrasekaran"
+      ],
+      "url": "https://arxiv.org/abs/2612.29954",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "theory"
+      ],
+      "note": "Knowledge learned early in pretraining is harder to remove than knowledge added later.",
+      "added": "2026-12-21"
     }
   ],
-  "generated_at": "2026-12-19T01:26:57Z"
+  "generated_at": "2026-12-21T03:49:13Z"
 }

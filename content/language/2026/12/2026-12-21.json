@@ -1,0 +1,111 @@
+{
+  "schema": "language",
+  "date": "2026-12-21",
+  "items": [
+    {
+      "id": "lang-2026-12-21",
+      "language": "japanese",
+      "title": "Trying on clothes",
+      "theme": "clothes shopping: asking to try something on, asking for a bigger or smaller size or another colour, saying it fits, and politely leaving without buying",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "試着してもいいですか",
+          "romanization": "shichaku shite mo ii desu ka",
+          "meaning": "may I try this on?",
+          "note": "試着 (shichaku) means trying clothes on. shite mo ii desu ka is the may I pattern from the May I? pack."
+        },
+        {
+          "text": "もう少し大きいのはありますか",
+          "romanization": "mō sukoshi ōkii no wa arimasu ka",
+          "meaning": "do you have a slightly bigger one?",
+          "note": "Here の (no) means one. For a smaller one, swap in 小さい (chiisai)."
+        },
+        {
+          "text": "ほかの色はありますか",
+          "romanization": "hoka no iro wa arimasu ka",
+          "meaning": "do you have other colours?",
+          "note": "ほか (hoka) means other. 色 (iro) means colour."
+        },
+        {
+          "text": "ぴったりです",
+          "romanization": "pittari desu",
+          "meaning": "it fits perfectly",
+          "note": "Use it when the size is just right."
+        },
+        {
+          "text": "ちょっと考えます",
+          "romanization": "chotto kangaemasu",
+          "meaning": "I'll think about it",
+          "note": "A soft, polite way to leave without buying. Shop staff hear it all the time."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "いらっしゃいませ。",
+          "romanization": "Irasshaimase.",
+          "meaning": "Welcome.",
+          "note": "Shop assistant"
+        },
+        {
+          "text": "すみません、これ、試着してもいいですか。",
+          "romanization": "Sumimasen, kore, shichaku shite mo ii desu ka.",
+          "meaning": "Excuse me, may I try this on?",
+          "note": "You"
+        },
+        {
+          "text": "はい、どうぞ。こちらです。",
+          "romanization": "Hai, dōzo. Kochira desu.",
+          "meaning": "Yes, go ahead. It's this way.",
+          "note": "Shop assistant"
+        },
+        {
+          "text": "ちょっと小さいです。もう少し大きいのはありますか。",
+          "romanization": "Chotto chiisai desu. Mō sukoshi ōkii no wa arimasu ka.",
+          "meaning": "It's a bit small. Do you have a slightly bigger one?",
+          "note": "You"
+        },
+        {
+          "text": "はい、こちらはいかがですか。",
+          "romanization": "Hai, kochira wa ikaga desu ka.",
+          "meaning": "Yes, how about this one?",
+          "note": "Shop assistant"
+        },
+        {
+          "text": "あ、ぴったりです。じゃあ、これにします。",
+          "romanization": "A, pittari desu. Jā, kore ni shimasu.",
+          "meaning": "Oh, it fits perfectly. Then I'll take this one.",
+          "note": "You"
+        }
+      ],
+      "practice": [
+        {
+          "question": "You want to try on a jacket. How do you ask?",
+          "answer": "すみません、試着してもいいですか。(Sumimasen, shichaku shite mo ii desu ka.)"
+        },
+        {
+          "question": "The shirt is too big. How do you ask for a slightly smaller one?",
+          "answer": "もう少し小さいのはありますか。(Mō sukoshi chiisai no wa arimasu ka.)",
+          "hint": "Start from mō sukoshi ōkii no wa arimasu ka and swap ōkii for chiisai."
+        },
+        {
+          "question": "You like the shape but not the colour. What do you ask?",
+          "answer": "ほかの色はありますか。(Hoka no iro wa arimasu ka.)"
+        },
+        {
+          "question": "You decide not to buy. How do you leave politely?",
+          "answer": "ちょっと考えます。(Chotto kangaemasu.)"
+        }
+      ],
+      "say_aloud": "Say 試着してもいいですか (shichaku shite mo ii desu ka) three times, then もう少し大きいのはありますか (mō sukoshi ōkii no wa arimasu ka) once.",
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-21T03:11:11Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Twenty-sixth pack. A Monday shopping theme that builds on the price and paying pack. It reuses shite mo ii desu ka from the May I? pack and kore ni shimasu from the restaurant pack, and adds shichaku, mō sukoshi ... no, hoka no iro, pittari and chotto kangaemasu. No listening link because none was searched and verified in this run."
+}

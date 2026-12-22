@@ -2934,6 +2934,14 @@
         "worth knowing"
       ]
     },
+    "2612.04365": {
+      "date": "2026-12-22",
+      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+      "tags": [
+        "strong result",
+        "useful for your work"
+      ]
+    },
     "2612.04415": {
       "date": "2026-12-04",
       "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
@@ -4227,6 +4235,14 @@
       "title": "JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control",
       "tags": [
         "close to your work",
+        "new method or architecture"
+      ]
+    },
+    "2612.10994": {
+      "date": "2026-12-22",
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "tags": [
+        "strong result",
         "new method or architecture"
       ]
     },
@@ -5839,6 +5855,14 @@
         "strong result"
       ]
     },
+    "2612.20556": {
+      "date": "2026-12-22",
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "tags": [
+        "worth knowing",
+        "new method or architecture"
+      ]
+    },
     "2612.20932": {
       "date": "2026-12-16",
       "title": "Predicting and Detecting RLVR Reward Hacking from the Verifier-Truth Gap",
@@ -6986,6 +7010,14 @@
         "useful for your work"
       ]
     },
+    "2612.29130": {
+      "date": "2026-12-22",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "tags": [
+        "worth knowing",
+        "strong result"
+      ]
+    },
     "2612.29132": {
       "date": "2026-12-20",
       "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
@@ -7302,6 +7334,293 @@
         "theory",
         "strong result"
       ]
+    },
+    "2612.30056": {
+      "date": "2026-12-22",
+      "title": "Agent-Agnostic Inference",
+      "tags": [
+        "useful for your work",
+        "theory"
+      ]
+    },
+    "2612.30115": {
+      "date": "2026-12-22",
+      "title": "Why Does Rewriting Pretraining Data Improve Generalization?",
+      "tags": [
+        "close to your work",
+        "theory"
+      ]
+    },
+    "2612.30279": {
+      "date": "2026-12-22",
+      "title": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
+      "tags": [
+        "benchmark or dataset",
+        "worth knowing"
+      ]
+    },
+    "2612.30317": {
+      "date": "2026-12-22",
+      "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+      "tags": [
+        "useful for your work",
+        "theory"
+      ]
+    },
+    "2612.30380": {
+      "date": "2026-12-22",
+      "title": "Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models",
+      "tags": [
+        "worth knowing",
+        "benchmark or dataset"
+      ]
+    },
+    "2612.30417": {
+      "date": "2026-12-22",
+      "title": "DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
+    "2612.30448": {
+      "date": "2026-12-22",
+      "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
+    "2612.30467": {
+      "date": "2026-12-22",
+      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+      "tags": [
+        "strong result",
+        "useful for your work"
+      ]
+    },
+    "2612.30490": {
+      "date": "2026-12-22",
+      "title": "Testing the Platonic Representation Hypothesis with Life-Event Models",
+      "tags": [
+        "close to your work",
+        "worth knowing"
+      ]
+    },
+    "2612.30508": {
+      "date": "2026-12-22",
+      "title": "Sample the Order, Not the Token: Test-Time Scaling for Masked Diffusion Language Models",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
+    "2612.30630": {
+      "date": "2026-12-22",
+      "title": "Solis: Streaming Unified World Models for Robotic Interaction",
+      "tags": [
+        "strong result",
+        "new method or architecture"
+      ]
+    },
+    "2612.30682": {
+      "date": "2026-12-22",
+      "title": "Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs",
+      "tags": [
+        "theory",
+        "notable researcher"
+      ]
+    },
+    "2612.30694": {
+      "date": "2026-12-22",
+      "title": "Adaptive Data Analysis Beyond the Privacy Barrier",
+      "tags": [
+        "theory",
+        "notable researcher"
+      ]
+    },
+    "2612.30701": {
+      "date": "2026-12-22",
+      "title": "A Bias-Variance Perspective on Diffusion Models and Flow Matching",
+      "tags": [
+        "theory"
+      ]
+    },
+    "2612.30827": {
+      "date": "2026-12-22",
+      "title": "A Wrong Turn in Addition: Generation, Routing, and Correction of Arithmetic Errors in LLMs",
+      "tags": [
+        "close to your work",
+        "worth knowing"
+      ]
+    },
+    "2612.30832": {
+      "date": "2026-12-22",
+      "title": "Res-JEPA: Residual Prediction for Latent World Modeling",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ]
+    },
+    "2612.30946": {
+      "date": "2026-12-22",
+      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+      "tags": [
+        "benchmark or dataset",
+        "useful for your work"
+      ]
+    },
+    "2612.31026": {
+      "date": "2026-12-22",
+      "title": "A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2",
+      "tags": [
+        "close to your work",
+        "worth knowing"
+      ]
+    },
+    "2612.31042": {
+      "date": "2026-12-22",
+      "title": "Robust neural inference for gravitational waves through test-time adaptation",
+      "tags": [
+        "notable researcher",
+        "worth knowing"
+      ]
+    },
+    "2612.31136": {
+      "date": "2026-12-22",
+      "title": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
+      "tags": [
+        "close to your work",
+        "theory"
+      ]
+    },
+    "2612.31265": {
+      "date": "2026-12-22",
+      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "tags": [
+        "worth knowing",
+        "useful for your work"
+      ]
+    },
+    "2612.31309": {
+      "date": "2026-12-22",
+      "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+      "tags": [
+        "theory",
+        "notable researcher"
+      ]
+    },
+    "2612.31328": {
+      "date": "2026-12-22",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
+    "2612.31342": {
+      "date": "2026-12-22",
+      "title": "Beyond Cohn-Elkies",
+      "tags": [
+        "worth knowing",
+        "theory"
+      ]
+    },
+    "2612.31363": {
+      "date": "2026-12-22",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
+    "2612.31380": {
+      "date": "2026-12-22",
+      "title": "Is Human Mathematics Learnable Because It Is Compressible?",
+      "tags": [
+        "theory",
+        "worth knowing"
+      ]
+    },
+    "2612.31494": {
+      "date": "2026-12-22",
+      "title": "Settling the query complexity of diffusion model sampling",
+      "tags": [
+        "theory",
+        "strong result"
+      ]
+    },
+    "2612.31572": {
+      "date": "2026-12-22",
+      "title": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+      "tags": [
+        "useful for your work",
+        "worth knowing"
+      ]
+    },
+    "2612.31577": {
+      "date": "2026-12-22",
+      "title": "Scaling Embodiments for Robot Manipulation",
+      "tags": [
+        "notable researcher",
+        "strong result"
+      ]
+    },
+    "2612.31614": {
+      "date": "2026-12-22",
+      "title": "A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models",
+      "tags": [
+        "useful for your work",
+        "worth knowing"
+      ]
+    },
+    "2612.31683": {
+      "date": "2026-12-22",
+      "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
+      "tags": [
+        "close to your work",
+        "worth knowing"
+      ]
+    },
+    "2612.31740": {
+      "date": "2026-12-22",
+      "title": "Orlando: One Video Generator for Sign Language Production and Understanding",
+      "tags": [
+        "notable researcher",
+        "worth knowing"
+      ]
+    },
+    "2612.31742": {
+      "date": "2026-12-22",
+      "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
+    "2612.31756": {
+      "date": "2026-12-22",
+      "title": "Tabular TD Descends the Absolute Bellman Error",
+      "tags": [
+        "theory",
+        "notable researcher"
+      ]
+    },
+    "2612.31820": {
+      "date": "2026-12-22",
+      "title": "Stronger, Yet Not Better: Demystifying Self-Distillation Initialization",
+      "tags": [
+        "useful for your work",
+        "strong result"
+      ]
+    },
+    "2612.31842": {
+      "date": "2026-12-22",
+      "title": "One-Step Generalization in Continuous Flows for Categorical Data",
+      "tags": [
+        "theory",
+        "close to your work"
+      ]
     }
   },
   "seen": {
@@ -7311,6 +7630,7 @@
     "1706.04008": "2026-12-07",
     "1803.10791": "2026-12-08",
     "1806.02404": "2026-11-26",
+    "1806.08395": "2026-12-22",
     "1901.10995": "2026-12-21",
     "2104.13478": "2026-12-07",
     "2110.01963": "2026-12-10",
@@ -14676,6 +14996,7 @@
     "2612.19722": "2026-12-15",
     "2612.19732": "2026-12-15",
     "2612.19734": "2026-12-15",
+    "2612.19738": "2026-12-22",
     "2612.19745": "2026-12-16",
     "2612.19752": "2026-12-16",
     "2612.19753": "2026-12-16",
@@ -15922,6 +16243,7 @@
     "2612.27439": "2026-12-18",
     "2612.27445": "2026-12-18",
     "2612.27450": "2026-12-19",
+    "2612.27471": "2026-12-22",
     "2612.27474": "2026-12-19",
     "2612.27482": "2026-12-18",
     "2612.27492": "2026-12-19",
@@ -15952,6 +16274,7 @@
     "2612.27668": "2026-12-18",
     "2612.27669": "2026-12-18",
     "2612.27679": "2026-12-18",
+    "2612.27680": "2026-12-22",
     "2612.27681": "2026-12-18",
     "2612.27692": "2026-12-18",
     "2612.27694": "2026-12-18",
@@ -16254,6 +16577,7 @@
     "2612.29210": "2026-12-21",
     "2612.29211": "2026-12-21",
     "2612.29214": "2026-12-19",
+    "2612.29217": "2026-12-22",
     "2612.29218": "2026-12-20",
     "2612.29242": "2026-12-19",
     "2612.29253": "2026-12-19",
@@ -16303,6 +16627,7 @@
     "2612.29550": "2026-12-21",
     "2612.29571": "2026-12-21",
     "2612.29573": "2026-12-21",
+    "2612.29574": "2026-12-22",
     "2612.29579": "2026-12-21",
     "2612.29581": "2026-12-21",
     "2612.29585": "2026-12-21",
@@ -16322,7 +16647,10 @@
     "2612.29776": "2026-12-21",
     "2612.29781": "2026-12-21",
     "2612.29789": "2026-12-21",
+    "2612.29803": "2026-12-22",
     "2612.29806": "2026-12-21",
+    "2612.29812": "2026-12-22",
+    "2612.29817": "2026-12-22",
     "2612.29826": "2026-12-21",
     "2612.29828": "2026-12-21",
     "2612.29835": "2026-12-21",
@@ -16331,31 +16659,230 @@
     "2612.29859": "2026-12-21",
     "2612.29861": "2026-12-21",
     "2612.29867": "2026-12-21",
+    "2612.29869": "2026-12-22",
+    "2612.29874": "2026-12-22",
+    "2612.29876": "2026-12-22",
+    "2612.29880": "2026-12-22",
     "2612.29883": "2026-12-21",
+    "2612.29884": "2026-12-22",
+    "2612.29886": "2026-12-22",
+    "2612.29892": "2026-12-22",
     "2612.29901": "2026-12-21",
+    "2612.29911": "2026-12-22",
+    "2612.29913": "2026-12-22",
     "2612.29915": "2026-12-21",
     "2612.29929": "2026-12-21",
     "2612.29933": "2026-12-21",
+    "2612.29939": "2026-12-22",
     "2612.29940": "2026-12-21",
     "2612.29951": "2026-12-21",
     "2612.29952": "2026-12-21",
+    "2612.29963": "2026-12-22",
     "2612.29966": "2026-12-21",
+    "2612.29971": "2026-12-22",
     "2612.29977": "2026-12-21",
     "2612.29981": "2026-12-21",
     "2612.29982": "2026-12-21",
+    "2612.29983": "2026-12-22",
     "2612.29984": "2026-12-21",
     "2612.30001": "2026-12-21",
     "2612.30006": "2026-12-21",
+    "2612.30010": "2026-12-22",
     "2612.30011": "2026-12-21",
     "2612.30012": "2026-12-21",
     "2612.30014": "2026-12-21",
     "2612.30020": "2026-12-21",
     "2612.30021": "2026-12-21",
+    "2612.30024": "2026-12-22",
     "2612.30031": "2026-12-21",
+    "2612.30038": "2026-12-22",
+    "2612.30059": "2026-12-22",
+    "2612.30067": "2026-12-22",
+    "2612.30082": "2026-12-22",
+    "2612.30083": "2026-12-22",
+    "2612.30091": "2026-12-22",
+    "2612.30095": "2026-12-22",
+    "2612.30107": "2026-12-22",
+    "2612.30119": "2026-12-22",
+    "2612.30125": "2026-12-22",
+    "2612.30129": "2026-12-22",
+    "2612.30131": "2026-12-22",
+    "2612.30132": "2026-12-22",
+    "2612.30146": "2026-12-22",
+    "2612.30148": "2026-12-22",
+    "2612.30152": "2026-12-22",
+    "2612.30157": "2026-12-22",
+    "2612.30161": "2026-12-22",
+    "2612.30162": "2026-12-22",
+    "2612.30178": "2026-12-22",
+    "2612.30181": "2026-12-22",
     "2612.30186": "2026-12-21",
     "2612.30194": "2026-12-21",
     "2612.30197": "2026-12-21",
     "2612.30207": "2026-12-21",
-    "2612.30215": "2026-12-21"
+    "2612.30215": "2026-12-21",
+    "2612.30218": "2026-12-22",
+    "2612.30224": "2026-12-22",
+    "2612.30226": "2026-12-22",
+    "2612.30229": "2026-12-22",
+    "2612.30234": "2026-12-22",
+    "2612.30240": "2026-12-22",
+    "2612.30242": "2026-12-22",
+    "2612.30244": "2026-12-22",
+    "2612.30256": "2026-12-22",
+    "2612.30260": "2026-12-22",
+    "2612.30264": "2026-12-22",
+    "2612.30271": "2026-12-22",
+    "2612.30272": "2026-12-22",
+    "2612.30274": "2026-12-22",
+    "2612.30285": "2026-12-22",
+    "2612.30289": "2026-12-22",
+    "2612.30315": "2026-12-22",
+    "2612.30321": "2026-12-22",
+    "2612.30324": "2026-12-22",
+    "2612.30334": "2026-12-22",
+    "2612.30344": "2026-12-22",
+    "2612.30357": "2026-12-22",
+    "2612.30359": "2026-12-22",
+    "2612.30367": "2026-12-22",
+    "2612.30368": "2026-12-22",
+    "2612.30374": "2026-12-22",
+    "2612.30389": "2026-12-22",
+    "2612.30395": "2026-12-22",
+    "2612.30400": "2026-12-22",
+    "2612.30403": "2026-12-22",
+    "2612.30415": "2026-12-22",
+    "2612.30423": "2026-12-22",
+    "2612.30435": "2026-12-22",
+    "2612.30439": "2026-12-22",
+    "2612.30452": "2026-12-22",
+    "2612.30458": "2026-12-22",
+    "2612.30461": "2026-12-22",
+    "2612.30465": "2026-12-22",
+    "2612.30473": "2026-12-22",
+    "2612.30496": "2026-12-22",
+    "2612.30536": "2026-12-22",
+    "2612.30544": "2026-12-22",
+    "2612.30546": "2026-12-22",
+    "2612.30549": "2026-12-22",
+    "2612.30570": "2026-12-22",
+    "2612.30579": "2026-12-22",
+    "2612.30583": "2026-12-22",
+    "2612.30587": "2026-12-22",
+    "2612.30604": "2026-12-22",
+    "2612.30606": "2026-12-22",
+    "2612.30611": "2026-12-22",
+    "2612.30616": "2026-12-22",
+    "2612.30638": "2026-12-22",
+    "2612.30652": "2026-12-22",
+    "2612.30655": "2026-12-22",
+    "2612.30664": "2026-12-22",
+    "2612.30670": "2026-12-22",
+    "2612.30684": "2026-12-22",
+    "2612.30693": "2026-12-22",
+    "2612.30702": "2026-12-22",
+    "2612.30761": "2026-12-22",
+    "2612.30763": "2026-12-22",
+    "2612.30777": "2026-12-22",
+    "2612.30799": "2026-12-22",
+    "2612.30808": "2026-12-22",
+    "2612.30813": "2026-12-22",
+    "2612.30823": "2026-12-22",
+    "2612.30824": "2026-12-22",
+    "2612.30825": "2026-12-22",
+    "2612.30841": "2026-12-22",
+    "2612.30852": "2026-12-22",
+    "2612.30866": "2026-12-22",
+    "2612.30868": "2026-12-22",
+    "2612.30876": "2026-12-22",
+    "2612.30884": "2026-12-22",
+    "2612.30885": "2026-12-22",
+    "2612.30890": "2026-12-22",
+    "2612.30895": "2026-12-22",
+    "2612.30897": "2026-12-22",
+    "2612.30917": "2026-12-22",
+    "2612.30934": "2026-12-22",
+    "2612.30935": "2026-12-22",
+    "2612.30952": "2026-12-22",
+    "2612.30972": "2026-12-22",
+    "2612.30986": "2026-12-22",
+    "2612.30987": "2026-12-22",
+    "2612.30989": "2026-12-22",
+    "2612.30997": "2026-12-22",
+    "2612.31006": "2026-12-22",
+    "2612.31016": "2026-12-22",
+    "2612.31020": "2026-12-22",
+    "2612.31040": "2026-12-22",
+    "2612.31051": "2026-12-22",
+    "2612.31059": "2026-12-22",
+    "2612.31063": "2026-12-22",
+    "2612.31094": "2026-12-22",
+    "2612.31098": "2026-12-22",
+    "2612.31103": "2026-12-22",
+    "2612.31107": "2026-12-22",
+    "2612.31117": "2026-12-22",
+    "2612.31118": "2026-12-22",
+    "2612.31152": "2026-12-22",
+    "2612.31163": "2026-12-22",
+    "2612.31168": "2026-12-22",
+    "2612.31170": "2026-12-22",
+    "2612.31191": "2026-12-22",
+    "2612.31237": "2026-12-22",
+    "2612.31264": "2026-12-22",
+    "2612.31275": "2026-12-22",
+    "2612.31290": "2026-12-22",
+    "2612.31333": "2026-12-22",
+    "2612.31335": "2026-12-22",
+    "2612.31336": "2026-12-22",
+    "2612.31356": "2026-12-22",
+    "2612.31361": "2026-12-22",
+    "2612.31390": "2026-12-22",
+    "2612.31431": "2026-12-22",
+    "2612.31437": "2026-12-22",
+    "2612.31439": "2026-12-22",
+    "2612.31451": "2026-12-22",
+    "2612.31455": "2026-12-22",
+    "2612.31482": "2026-12-22",
+    "2612.31531": "2026-12-22",
+    "2612.31541": "2026-12-22",
+    "2612.31542": "2026-12-22",
+    "2612.31546": "2026-12-22",
+    "2612.31553": "2026-12-22",
+    "2612.31559": "2026-12-22",
+    "2612.31560": "2026-12-22",
+    "2612.31562": "2026-12-22",
+    "2612.31563": "2026-12-22",
+    "2612.31592": "2026-12-22",
+    "2612.31652": "2026-12-22",
+    "2612.31653": "2026-12-22",
+    "2612.31665": "2026-12-22",
+    "2612.31670": "2026-12-22",
+    "2612.31672": "2026-12-22",
+    "2612.31686": "2026-12-22",
+    "2612.31708": "2026-12-22",
+    "2612.31719": "2026-12-22",
+    "2612.31724": "2026-12-22",
+    "2612.31767": "2026-12-22",
+    "2612.31769": "2026-12-22",
+    "2612.31772": "2026-12-22",
+    "2612.31782": "2026-12-22",
+    "2612.31789": "2026-12-22",
+    "2612.31799": "2026-12-22",
+    "2612.31803": "2026-12-22",
+    "2612.31804": "2026-12-22",
+    "2612.31814": "2026-12-22",
+    "2612.31815": "2026-12-22",
+    "2612.31817": "2026-12-22",
+    "2612.31832": "2026-12-22",
+    "2612.31837": "2026-12-22",
+    "2612.31859": "2026-12-22",
+    "2612.31867": "2026-12-22",
+    "2612.31869": "2026-12-22",
+    "2612.31884": "2026-12-22",
+    "2612.31887": "2026-12-22",
+    "2612.31920": "2026-12-22",
+    "2612.31925": "2026-12-22",
+    "2612.31928": "2026-12-22",
+    "2612.31943": "2026-12-22"
   }
 }

@@ -1,0 +1,149 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-22",
+  "items": [
+    {
+      "id": "yt-3edb4xqo-k4",
+      "title": "Why Solar Won't Work on the Moon",
+      "type": "video",
+      "category": "engineering",
+      "topic": "space engineering",
+      "description": "Real Engineering looks at power on the Moon, from long nights to dust, and why nuclear is the answer.",
+      "why_recommended": "A strong, well-liked explainer with clear numbers, from a channel that rarely misses.",
+      "what_i_might_get_from_it": "Why a lunar night of two weeks breaks solar power, and how engineers pick a power source.",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "url": "https://www.youtube.com/watch?v=3edb4xqo-k4",
+      "url_verified": true,
+      "duration": "32m",
+      "time_required": "30m",
+      "action": "watch",
+      "creator": "Real Engineering",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-22-latent-atlassian",
+      "title": "Dark Factories Are Total Bullshit with Mike Cannon-Brookes",
+      "type": "podcast",
+      "category": "AI agents at work",
+      "topic": "AI agents and software teams",
+      "description": "A talk with the Atlassian CEO on why fully automated software work is a myth and what teams still need.",
+      "why_recommended": "A fresh, grounded view on agents from a leader who runs a large team product.",
+      "what_i_might_get_from_it": "Why context and people still limit AI agents at work, and what that means for the tools you build.",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "world"
+      ],
+      "url": "https://latent.space/p/atlassian",
+      "url_verified": true,
+      "duration": "56m",
+      "time_required": "1h",
+      "action": "listen",
+      "creator": "Latent Space",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2890c-6139-769b-b5ce-acb296a5332c/01a2890c-62bc-7f14-b39c-ff573d3e2c6a.mp3",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-22-annotated-transformer",
+      "title": "The Annotated Transformer",
+      "type": "article",
+      "category": "deep learning foundations",
+      "topic": "transformers",
+      "description": "A line-by-line walk through the Transformer paper with working code you can run.",
+      "why_recommended": "Going beyond the basics: reading the code makes the architecture concrete.",
+      "what_i_might_get_from_it": "How each part of a Transformer works in code, so you can change it with confidence.",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "url": "https://nlp.seas.harvard.edu/annotated-transformer",
+      "url_verified": true,
+      "duration": "2h",
+      "time_required": "2h",
+      "action": "read",
+      "creator": "Harvard NLP",
+      "difficulty": "medium",
+      "overview": true
+    },
+    {
+      "id": "yt-b7BAHSV1EBo",
+      "title": "MIT 14.12 Lecture 3: Dominance",
+      "type": "lecture",
+      "category": "game theory",
+      "topic": "game theory",
+      "description": "An MIT lecture on dominated strategies and how to predict what rational players will do.",
+      "why_recommended": "The next step after the two lectures you saw, and it builds the core tool of game theory.",
+      "what_i_might_get_from_it": "How to remove bad choices step by step and predict a game's outcome.",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "url": "https://www.youtube.com/watch?v=b7BAHSV1EBo",
+      "url_verified": true,
+      "duration": "76m",
+      "time_required": "2h",
+      "action": "watch",
+      "creator": "MIT OpenCourseWare",
+      "difficulty": "medium"
+    },
+    {
+      "id": "disc-2026-12-22-planet-money-gift-guides",
+      "title": "The rise of gift guides and the shop slop industrial complex",
+      "type": "podcast",
+      "category": "economics of the web",
+      "topic": "behavioral economics",
+      "description": "Planet Money follows the money behind holiday gift guides and the affiliate links in them.",
+      "why_recommended": "Timely for the season and a good case of incentives shaping what you read.",
+      "what_i_might_get_from_it": "How affiliate pay changes what gets written, and how to spot a guide that is really an ad.",
+      "tier": "exploration",
+      "dimensions": [
+        "world",
+        "curiosity"
+      ],
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080388/gift-guides-holiday-shopping-affiliate-links-slop",
+      "url_verified": true,
+      "duration": "30m",
+      "time_required": "30m",
+      "action": "listen",
+      "creator": "Planet Money",
+      "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676",
+      "cross_domain": {
+        "fields": [
+          "economics",
+          "information quality"
+        ],
+        "connection": "Pay models shape what gets written, the same way reward design shapes what an AI model learns to do."
+      }
+    },
+    {
+      "id": "yt-iO3PdfCWiwU",
+      "title": "Inside the $11BN Plan to Transform 'The Worst Place on Earth'",
+      "type": "video",
+      "category": "architecture",
+      "topic": "architecture and cities",
+      "description": "The B1M explains the plan to demolish one of New York's most hated buildings and what replaces it.",
+      "why_recommended": "A big, well-watched story on how cities decide what buildings to keep.",
+      "what_i_might_get_from_it": "Why some buildings fail the people who use them, and how a huge teardown is planned.",
+      "tier": "exploration",
+      "dimensions": [
+        "culture",
+        "world"
+      ],
+      "url": "https://www.youtube.com/watch?v=iO3PdfCWiwU",
+      "url_verified": true,
+      "duration": "17m",
+      "time_required": "15m",
+      "action": "watch",
+      "creator": "The B1M"
+    }
+  ],
+  "generated_at": "2026-12-22T03:12:07Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos from fetched candidates. Read from search. No film or Japanese cinema today (topic rested)."
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-22",
+  "items": [
+    {
+      "id": "ru-2026-12-22-ryzen-deepseek-ssd",
+      "title": "DeepSeek V4.1 Flash runs on one Ryzen chip with an SSD",
+      "kind": "new_result",
+      "priority": "top",
+      "research_area": "efficient inference",
+      "published": "2026-12-20",
+      "what_happened": "Reports say AMD ran the open DeepSeek V4.1 Flash model on a single 192GB Ryzen AI Max chip at about 32 tokens per second. Nearly half of the model sat on an SSD.",
+      "why_it_matters": "Large open models may run on one desktop machine if weights can stream from fast storage.",
+      "what_to_watch": "Independent runs, the quality cost and how well it holds for long prompts.",
+      "uncertainty": "Seen only in press reports so far. Setup details and quality loss are not confirmed.",
+      "source": {
+        "name": "Hardware Busters",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUnJEQ19NVDZNVy1rSWF5Wi1xSUhVN0tORDlQVWtWYUR5dVhPaEQ0RjhCSTRET1phM3BybjZPTDh0dnRKelU3SnlMU1JPb0JkQTFwR2hHZnhka3B3LVNWMmlRZ2dTbnVqQ3FESnMtTjdKWW1fSjRCb3BwTFl6bXpYRGZWeFVFVE1lQ1pYaFIzRlh0OGRUT3ZETTNIWUVkTG8xZ3NmNU5CaXpEZ0dSYXhQaDhJUXBYOEpRaUp4ZzNEa0w2YldtUy1GbGc2QWRfdw?oc=5",
+        "type": "news",
+        "published": "2026-12-20"
+      },
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-22-raschka-december-roundup",
+      "title": "Raschka's December roundup: looped transformers and the open-weight gap",
+      "kind": "resource",
+      "priority": "more",
+      "research_area": "LLM research",
+      "published": "2026-12-19",
+      "what_happened": "Sebastian Raschka posted his December 2026 LLM research roundup. It covers looped transformers, running Qwen4 on a DGX Spark and how far open models lag.",
+      "why_it_matters": "It is one calm place to catch up on the month's architecture and open-model news.",
+      "what_to_watch": "Whether the looped-transformer gains hold on re-tests.",
+      "source": {
+        "name": "Ahead of AI",
+        "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+        "type": "researcher_blog",
+        "published": "2026-12-19"
+      },
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-22-nature-rhymes",
+      "title": "Quanta asks why unrelated physics equations look alike",
+      "kind": "resource",
+      "priority": "more",
+      "research_area": "philosophy of science",
+      "published": "2026-12-18",
+      "what_happened": "Quanta looks at why equations from different parts of physics resemble each other. Possible reasons include coincidence, a deeper truth and the habits of human thinking.",
+      "why_it_matters": "The same maths showing up across fields is a useful hint for finding research analogies.",
+      "what_to_watch": "Whether any proposed explanation makes a testable prediction.",
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+        "type": "news",
+        "published": "2026-12-18"
+      }
+    }
+  ],
+  "generated_at": "2026-12-22T03:12:26Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Light for new items: most feed stories were already covered in the last days. Ran 7 X and LinkedIn searches and found no post I could confirm as new, so none are included. HF trending shows only models already covered. No podcast was new and relevant. The Gradient podcast feed returned 403. The Ryzen item rests on press reports, and its link is a news feed link."
+}

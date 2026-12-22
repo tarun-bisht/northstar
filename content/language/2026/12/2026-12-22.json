@@ -1,0 +1,105 @@
+{
+  "schema": "language",
+  "date": "2026-12-22",
+  "items": [
+    {
+      "id": "lang-2026-12-22",
+      "language": "japanese",
+      "title": "Giving a small gift",
+      "theme": "gifts: handing over a small present, asking if you may open it, saying you are happy and will take good care of it",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "これ、よかったらどうぞ",
+          "romanization": "kore, yokattara dōzo",
+          "meaning": "this is for you, if you like",
+          "note": "よかったら (yokattara) means if you like. It makes the offer soft and friendly."
+        },
+        {
+          "text": "小さいプレゼントです",
+          "romanization": "chiisai purezento desu",
+          "meaning": "it's a small present",
+          "note": "プレゼント (purezento) comes from the English word present."
+        },
+        {
+          "text": "開けてもいいですか",
+          "romanization": "akete mo ii desu ka",
+          "meaning": "may I open it?",
+          "note": "The te mo ii desu ka pattern again. Some people wait and open a gift later, so it is kind to ask."
+        },
+        {
+          "text": "わあ、かわいい！",
+          "romanization": "wā, kawaii!",
+          "meaning": "wow, how cute!",
+          "note": "For something elegant, use すてきですね (suteki desu ne) from the compliments pack."
+        },
+        {
+          "text": "大切にします",
+          "romanization": "taisetsu ni shimasu",
+          "meaning": "I'll take good care of it",
+          "note": "A warm thing to say when you receive a gift you will keep. It does not suit food."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "これ、よかったらどうぞ。小さいプレゼントです。",
+          "romanization": "Kore, yokattara dōzo. Chiisai purezento desu.",
+          "meaning": "This is for you, if you like. It's a small present.",
+          "note": "Friend"
+        },
+        {
+          "text": "え、いいんですか。ありがとうございます。開けてもいいですか。",
+          "romanization": "E, ii n desu ka. Arigatō gozaimasu. Akete mo ii desu ka.",
+          "meaning": "Oh, are you sure? Thank you very much. May I open it?",
+          "note": "You"
+        },
+        {
+          "text": "はい、どうぞ。",
+          "romanization": "Hai, dōzo.",
+          "meaning": "Yes, go ahead.",
+          "note": "Friend"
+        },
+        {
+          "text": "わあ、かわいい！うれしいです。大切にします。",
+          "romanization": "Wā, kawaii! Ureshii desu. Taisetsu ni shimasu.",
+          "meaning": "Wow, how cute! I'm so happy. I'll take good care of it.",
+          "note": "You"
+        },
+        {
+          "text": "よかったです。",
+          "romanization": "Yokatta desu.",
+          "meaning": "I'm glad.",
+          "note": "Friend"
+        }
+      ],
+      "practice": [
+        {
+          "question": "You brought a small gift for a friend. What do you say as you hand it over?",
+          "answer": "これ、よかったらどうぞ。(Kore, yokattara dōzo.)"
+        },
+        {
+          "question": "Someone gives you a wrapped present. How do you ask to open it?",
+          "answer": "開けてもいいですか。(Akete mo ii desu ka.)",
+          "hint": "Use the te mo ii desu ka pattern. To open is akeru, which becomes akete."
+        },
+        {
+          "question": "A friend gives you a handmade cup. How do you say you will take good care of it?",
+          "answer": "大切にします。(Taisetsu ni shimasu.)"
+        },
+        {
+          "question": "Your friend loves your gift. How do you say you are glad?",
+          "answer": "よかったです。(Yokatta desu.)"
+        }
+      ],
+      "say_aloud": "Hold out any small object and say これ、よかったらどうぞ (kore, yokattara dōzo). Then take it back and say ありがとうございます。大切にします (arigatō gozaimasu. taisetsu ni shimasu).",
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-22T03:11:32Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Twenty-seventh pack. A gift theme for the season. It reuses te mo ii desu ka from the May I? pack and ureshii desu from the compliments pack, and adds yokattara dōzo, purezento, akete, kawaii and taisetsu ni shimasu. No listening link because none was searched and verified in this run."
+}

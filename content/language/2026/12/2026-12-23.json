@@ -1,0 +1,121 @@
+{
+  "schema": "language",
+  "date": "2026-12-23",
+  "items": [
+    {
+      "id": "lang-2026-12-23",
+      "language": "japanese",
+      "title": "Is there anything you can't eat?",
+      "theme": "food you can't eat: being asked before a meal, saying what you don't eat, naming an allergy, asking if something is in a dish, and saying what is fine",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "食べられないものはありますか",
+          "romanization": "taberarenai mono wa arimasu ka",
+          "meaning": "is there anything you can't eat?",
+          "note": "Friends often ask this before a shared meal. It uses はありますか (wa arimasu ka) from this week's lesson."
+        },
+        {
+          "text": "肉は食べません",
+          "romanization": "niku wa tabemasen",
+          "meaning": "I don't eat meat",
+          "note": "Swap in 魚 (sakana), fish, or 卵 (tamago), egg."
+        },
+        {
+          "text": "えびアレルギーがあります",
+          "romanization": "ebi arerugī ga arimasu",
+          "meaning": "I have a shrimp allergy",
+          "note": "Food + アレルギーがあります (arerugī ga arimasu). If your allergy is serious, also show it in writing."
+        },
+        {
+          "text": "これに、えびは入っていますか",
+          "romanization": "kore ni, ebi wa haitte imasu ka",
+          "meaning": "is there shrimp in this?",
+          "note": "入っています (haitte imasu) means is inside. Point at the dish or the menu."
+        },
+        {
+          "text": "辛いものは大丈夫です",
+          "romanization": "karai mono wa daijōbu desu",
+          "meaning": "spicy food is fine",
+          "note": "大丈夫です (daijōbu desu) can also mean no, thank you. Naming the food first makes it clear."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "食べられないものはありますか。",
+          "romanization": "Taberarenai mono wa arimasu ka.",
+          "meaning": "Is there anything you can't eat?",
+          "note": "Friend, choosing a restaurant"
+        },
+        {
+          "text": "はい、えびアレルギーがあります。",
+          "romanization": "Hai, ebi arerugī ga arimasu.",
+          "meaning": "Yes, I have a shrimp allergy.",
+          "note": "You"
+        },
+        {
+          "text": "そうですか。辛いものは大丈夫ですか。",
+          "romanization": "Sō desu ka. Karai mono wa daijōbu desu ka.",
+          "meaning": "I see. Is spicy food okay?",
+          "note": "Friend"
+        },
+        {
+          "text": "はい、大丈夫です。好きです。",
+          "romanization": "Hai, daijōbu desu. Suki desu.",
+          "meaning": "Yes, it's fine. I like it.",
+          "note": "You"
+        },
+        {
+          "text": "すみません。これに、えびは入っていますか。",
+          "romanization": "Sumimasen. Kore ni, ebi wa haitte imasu ka.",
+          "meaning": "Excuse me. Is there shrimp in this?",
+          "note": "You, later, to the staff"
+        },
+        {
+          "text": "いいえ、入っていません。",
+          "romanization": "Iie, haitte imasen.",
+          "meaning": "No, there isn't.",
+          "note": "Staff"
+        }
+      ],
+      "practice": [
+        {
+          "question": "A friend asks 食べられないものはありますか (taberarenai mono wa arimasu ka). You don't eat fish. What do you say?",
+          "answer": "魚は食べません。(Sakana wa tabemasen.)",
+          "hint": "Fish is sakana."
+        },
+        {
+          "question": "How would you say you have an egg allergy?",
+          "answer": "卵アレルギーがあります。(Tamago arerugī ga arimasu.)",
+          "hint": "Egg is tamago."
+        },
+        {
+          "question": "You point at a dish. How do you ask if there is meat in it?",
+          "answer": "これに、肉は入っていますか。(Kore ni, niku wa haitte imasu ka.)"
+        },
+        {
+          "question": "You can eat everything. How do you answer 食べられないものはありますか (taberarenai mono wa arimasu ka)?",
+          "answer": "いいえ、ありません。(Iie, arimasen.)",
+          "hint": "The opposite of arimasu is arimasen."
+        }
+      ],
+      "say_aloud": "Point at something you eat today and ask これに、卵は入っていますか (kore ni, tamago wa haitte imasu ka). Then answer yourself with はい、入っています (hai, haitte imasu) or いいえ、入っていません (iie, haitte imasen).",
+      "resource": {
+        "title": "Allergies (Survival Phrases, Lesson 32)",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/survival-phrases-32-allergies",
+        "url_verified": true,
+        "note": "An audio lesson explained in English. It covers naming an allergy and asking if a food is in a dish. Lesson notes need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-23T03:14:16Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Twenty-eighth pack. It practises arimasu from this week's lesson in a real situation, and reuses daijōbu desu, suki desu and sumimasen. New words are taberarenai mono, arerugī, haitte imasu and karai. The listening link was found by search and opened in this run."
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-23",
+  "streams": {
+    "research_updates": {
+      "fetched": 319,
+      "dropped_recent": 16,
+      "read": 303,
+      "picked": 14
+    },
+    "discovery": {
+      "podcasts_fetched": 103,
+      "videos_fetched": 106,
+      "picked": 9
+    },
+    "language": {
+      "picked": 1
+    },
+    "youtube_shorts": {
+      "candidates": 581,
+      "prefiltered": 250,
+      "picked": 35
+    },
+    "world": {
+      "headlines": 1893,
+      "dropped_recent": 8,
+      "stories": 1700,
+      "picked": 20,
+      "briefs": 30
+    },
+    "papers": {
+      "read_stage2": 483,
+      "enriched": 0
+    },
+    "arxiv": {
+      "picked": 38
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-23",
+  "items": [
+    {
+      "id": "ru-2026-12-23-speed-limit-pilot",
+      "title": "Anthropic reports on holding a new model back from AI research for 14 days",
+      "kind": "lab_announcement",
+      "what_happened": "Anthropic piloted a speed limit on AI self-improvement. It held a new frontier model back from capabilities research for 14 days and shares what it learned.",
+      "why_it_matters": "It is a first concrete test of pacing rules for automated AI research. It also links to the new limits on Claude's help with pretraining research.",
+      "what_to_watch": "Whether other labs copy the pacing idea and what the 14 day pilot cost in speed.",
+      "source": {
+        "name": "Anthropic News",
+        "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "type": "lab_blog",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "AI safety and governance",
+      "priority": "top",
+      "dimensions": [
+        "research",
+        "world"
+      ],
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-23-gpt-ada-physics",
+      "title": "Physicists report progress with GPT-Ada on old physics problems",
+      "kind": "new_result",
+      "what_happened": "OpenAI says two preprints describe how physicists used GPT-Ada to model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "why_it_matters": "If the claims hold, AI tools are helping with core physics modelling and not only with code.",
+      "what_to_watch": "Independent checks of the preprints. These are lab-reported results.",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "type": "lab_blog",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "AI for science",
+      "priority": "top",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "uncertainty": "Reported by the lab and not yet independently checked.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-23-aligning-claude-reports",
+      "title": "Anthropic publishes two technical reports on how it aligns Claude",
+      "kind": "lab_announcement",
+      "what_happened": "One report gives an overview of its alignment training methods. The other describes its alignment evaluations.",
+      "why_it_matters": "Rare detail on how a frontier lab trains and tests for alignment. Useful for evaluation methodology.",
+      "what_to_watch": "Outside replications or critiques of the evaluation design.",
+      "source": {
+        "name": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/aligning-claude",
+        "type": "lab_blog",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "alignment and evaluation",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-23-quanta-flagship-disproof",
+      "title": "Quanta reports a disproof of a flagship hypothesis close to P versus NP",
+      "kind": "new_result",
+      "what_happened": "Quanta says a new result disproves a hypothesis closely related to P versus NP. It says the result upends core assumptions about how hard computational problems are.",
+      "why_it_matters": "It could change what theorists assume about hardness. That matters for learning theory and cryptography.",
+      "what_to_watch": "Expert review of the proof and which hypothesis exactly fell.",
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+        "type": "news",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "theoretical computer science",
+      "priority": "top",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "uncertainty": "Only the summary was read. Details are not checked."
+    },
+    {
+      "id": "ru-2026-12-23-population-serving",
+      "title": "BAIR proposes learning continually from the compute used to serve a model",
+      "kind": "new_method",
+      "what_happened": "Berkeley researchers serve a population of small random perturbations of one model. Each is scored on its own traffic and then merged into a new source model.",
+      "why_it_matters": "It points to continual learning that needs no extra training compute.",
+      "what_to_watch": "Results on real traffic and whether noisy models hurt users.",
+      "source": {
+        "name": "BAIR Blog",
+        "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+        "type": "lab_blog",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "continual learning",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "A proposal. Not yet shown at scale."
+    },
+    {
+      "id": "ru-2026-12-23-opus-5-6-release",
+      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+      "kind": "lab_announcement",
+      "what_happened": "Both models keep their old prices. Artificial Analysis puts Opus 5.6 first on its Intelligence Index with 65 points, 3 above the previous leader.",
+      "why_it_matters": "Shows where model capability stands. Index scores are one view and can mislead.",
+      "what_to_watch": "Independent evaluations and the system card details.",
+      "source": {
+        "name": "Anthropic News",
+        "url": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6",
+        "type": "lab_blog",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "frontier models",
+      "priority": "more",
+      "dimensions": [
+        "research",
+        "world"
+      ]
+    },
+    {
+      "id": "ru-2026-12-23-claude-constitution-update",
+      "title": "Anthropic updates Claude's constitution",
+      "kind": "lab_announcement",
+      "what_happened": "Anthropic updated the document that describes the character and behaviour it aims for in training Claude.",
+      "why_it_matters": "It shows how a lab writes down intended model behaviour, which feeds alignment research.",
+      "what_to_watch": "What changed in practice and how outside readers respond.",
+      "source": {
+        "name": "Anthropic News",
+        "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+        "type": "lab_blog",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "alignment",
+      "priority": "more",
+      "dimensions": [
+        "research",
+        "world"
+      ]
+    },
+    {
+      "id": "ru-2026-12-23-how-ai-changes-ai-research",
+      "title": "Anthropic shares data on how its own research work is changing",
+      "kind": "resource",
+      "what_happened": "Humans increasingly act as managers of AI agents. Anthropic says no area of its research is fully automated.",
+      "why_it_matters": "A first-hand view of automated research in practice.",
+      "what_to_watch": "Whether other labs publish comparable data.",
+      "source": {
+        "name": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+        "type": "lab_blog",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "research methodology",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ]
+    },
+    {
+      "id": "ru-2026-12-23-openai-voyager",
+      "title": "OpenAI opens Voyager for early access to its next capability leaps",
+      "kind": "lab_announcement",
+      "what_happened": "Voyager gives companies and researchers access to coming models to tackle long-standing problems. It is a selective program.",
+      "why_it_matters": "Access to the strongest models may split between selected groups and everyone else.",
+      "what_to_watch": "Who gets access and what results come out.",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com/index/voyager",
+        "type": "lab_blog",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "frontier models",
+      "priority": "more",
+      "dimensions": [
+        "research",
+        "world"
+      ]
+    },
+    {
+      "id": "ru-2026-12-23-string-dS-ai-claim",
+      "title": "AI-assisted paper claims a string theory solution with positive cosmological constant",
+      "kind": "researcher_post",
+      "what_happened": "Sean Carroll notes a new AI-assisted paper that claims such a solution, which the Swampland conjecture says should not exist.",
+      "why_it_matters": "A bold physics claim, and another case of AI help in theory work.",
+      "what_to_watch": "Expert scrutiny of arXiv 2612.30255.",
+      "source": {
+        "name": "Sean Carroll on Bluesky",
+        "url": "https://bsky.app/profile/seanmcarroll.bsky.social/post/3n56i7uhbxk24",
+        "type": "other",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "theoretical physics",
+      "priority": "more",
+      "dimensions": [
+        "knowledge"
+      ],
+      "uncertainty": "A claim in a new preprint. Not verified."
+    },
+    {
+      "id": "ru-2026-12-23-tao-infinite-beach",
+      "title": "Terence Tao writes on AI and the future of mathematics",
+      "kind": "researcher_post",
+      "what_happened": "Tao posted an essay titled as not being afraid for the future of mathematics. It drew wide discussion on Hacker News.",
+      "why_it_matters": "A leading mathematician's view on AI-driven proofs.",
+      "what_to_watch": "Replies from other mathematicians.",
+      "source": {
+        "name": "Terence Tao's blog",
+        "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+        "type": "researcher_blog",
+        "published": "2026-12-20"
+      },
+      "published": "2026-12-20",
+      "research_area": "mathematics and AI",
+      "priority": "more",
+      "dimensions": [
+        "knowledge"
+      ],
+      "uncertainty": "Only the title was read."
+    },
+    {
+      "id": "ru-2026-12-23-lfm3-dflash2",
+      "title": "Liquid AI reports up to 4.5x faster LFM3 with DFlash2 drafters",
+      "kind": "tool",
+      "what_happened": "A Hugging Face post says DFlash2 drafters speed up LFM3 models on laptops and phones by up to 4.5 times.",
+      "why_it_matters": "Faster local inference makes small models more practical.",
+      "what_to_watch": "Independent speed tests across devices.",
+      "source": {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "type": "lab_blog",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "efficient inference",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Speedup figure is from the authors."
+    },
+    {
+      "id": "ru-2026-12-23-brain-uncertainty-hearing",
+      "title": "Study: the brain knows when its hearing may be off",
+      "kind": "new_result",
+      "what_happened": "MIT researchers compared human hearing to computational models. They found the brain accurately estimates its own uncertainty in perceiving sound.",
+      "why_it_matters": "Links to how models and brains handle uncertainty.",
+      "what_to_watch": "Whether it holds for other senses.",
+      "source": {
+        "name": "MIT News",
+        "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+        "type": "news",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "neuroscience",
+      "priority": "more",
+      "dimensions": [
+        "knowledge"
+      ]
+    },
+    {
+      "id": "ru-2026-12-23-third-thumb-adapts",
+      "title": "Brain adapts to a robotic third thumb almost instantly",
+      "kind": "new_result",
+      "what_happened": "A Cambridge study finds the brain adapts to a robotic extra thumb very quickly.",
+      "why_it_matters": "Evidence on how flexible body representation is.",
+      "what_to_watch": "Longer-term and larger studies.",
+      "source": {
+        "name": "Cambridge News",
+        "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+        "type": "news",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "neuroscience",
+      "priority": "more",
+      "dimensions": [
+        "knowledge"
+      ],
+      "uncertainty": "Only the headline was read."
+    }
+  ],
+  "generated_at": "2026-12-23T03:14:41Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Used lab, researcher and newsletter feeds, Hacker News, Bluesky and Hugging Face. Two X and LinkedIn searches returned no post that could be confirmed, so none were added. Podcasts: nothing new today beyond recent items. Several items were judged from the feed summary only."
+}

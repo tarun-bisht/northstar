@@ -1,0 +1,229 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-23",
+  "items": [
+    {
+      "id": "disc-2026-12-23-olah-mech-interp-bases",
+      "title": "Mechanistic Interpretability, Variables, and the Importance of Interpretable Bases",
+      "type": "article",
+      "category": "interpretability",
+      "topic": "Why the basis of a representation matters",
+      "url": "https://www.transformer-circuits.pub/2022/mech-interp-essay",
+      "description": "Chris Olah's essay on why neural networks are hard to read, what a good unit of explanation would be, and why some representations are easier to interpret than others.",
+      "why_recommended": "You have read the circuits and superposition work. This is the essay that explains the goal behind both.",
+      "what_i_might_get_from_it": "A clear frame for what a successful explanation of a network would look like, and why neuron-level views often fail.",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "action": "read",
+      "time_required": "1h",
+      "duration": "about 45 min",
+      "difficulty": "advanced",
+      "creator": "Chris Olah",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-23-yt-71h5lav3Gss",
+      "title": "Spots & Stripes - Numberphile",
+      "type": "video",
+      "category": "mathematics and biology",
+      "topic": "Turing instability and animal patterns",
+      "url": "https://www.youtube.com/watch?v=71h5lav3Gss",
+      "description": "Tom Crawford explains a mathematical theory for why animals have spots and stripes, called diffusion-driven or Turing instability.",
+      "why_recommended": "New this week. It shows a simple equation making patterns in living things.",
+      "what_i_might_get_from_it": "How two chemicals that spread at different speeds can make spots or stripes, and why that idea matters beyond biology.",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "action": "watch",
+      "time_required": "30m",
+      "duration": "34 min",
+      "difficulty": "medium",
+      "creator": "Numberphile",
+      "cross_domain": {
+        "fields": [
+          "mathematics",
+          "evolutionary biology"
+        ],
+        "connection": "One maths idea from Turing explains how patterns form in animal coats."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-23-gillies-wittgenstein-ai",
+      "title": "Donald Gillies on Wittgenstein and AI",
+      "type": "podcast",
+      "category": "philosophy and AI",
+      "topic": "Wittgenstein's hidden influence on AI",
+      "url": "https://philosophybites.libsyn.com/donald-gillies-on-wittgenstein-and-ai",
+      "description": "A short Philosophy Bites talk on how Wittgenstein shaped early AI, an influence that is not widely recognised.",
+      "why_recommended": "A 13 minute talk that links a famous philosopher to the field you work in.",
+      "what_i_might_get_from_it": "How ideas about meaning and rules travelled from philosophy into AI, and one more lens on what language models do.",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "action": "listen",
+      "time_required": "15m",
+      "duration": "13 min",
+      "difficulty": "medium",
+      "creator": "Philosophy Bites",
+      "audio_url": "https://traffic.libsyn.com/secure/philosophybites/Donald_Gillies_on_Wittgenstein_and_AI.mp3?dest-id=14010",
+      "cross_domain": {
+        "fields": [
+          "philosophy",
+          "artificial intelligence"
+        ],
+        "connection": "Wittgenstein's ideas on meaning and rule following fed early thinking about machine intelligence."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-23-nostalgia-for-the-light",
+      "title": "Nostalgia for the Light (2010)",
+      "type": "documentary",
+      "category": "documentaries",
+      "topic": "Astronomers, memory and the Atacama desert",
+      "url": "https://icarusfilms.com/if-nost",
+      "description": "Patricio Guzmán's documentary sets astronomers in Chile's Atacama desert next to women searching the same ground for the disappeared. It links the study of the distant past in the sky with memory on Earth.",
+      "why_recommended": "A rare film where astronomy and human memory meet. It suits a quiet evening between holidays.",
+      "what_i_might_get_from_it": "A new way to think about time, light and the past, and a view of how science and history share a place.",
+      "tier": "exploration",
+      "dimensions": [
+        "culture",
+        "world"
+      ],
+      "action": "watch",
+      "time_required": "2h",
+      "duration": "about 90 min",
+      "difficulty": "medium",
+      "creator": "Patricio Guzmán",
+      "cross_domain": {
+        "fields": [
+          "astronomy",
+          "history and memory"
+        ],
+        "connection": "Light from the sky is old, and the same dry desert keeps traces of both stars and people."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-23-mlops-agent-swarms-notebook",
+      "title": "Hypothesis Driven Agent Swarms and the Shared Notebook They Need",
+      "type": "podcast",
+      "category": "AI agents",
+      "topic": "Memory for agents: keeping the reasoning, not just the output",
+      "url": "https://podcasters.spotify.com/pod/show/mlops/episodes/Hypothesis-Driven-Agent-Swarms-and-the-Shared-Notebook-They-Need-e3u7i54",
+      "description": "A 10 minute MLOps Community episode. Sean Kenny argues that the dead ends and judgment calls between an agent's task and output are thrown away, and that this is why people must keep stepping in.",
+      "why_recommended": "Short and recent, and it is about how agents could do research more like a lab notebook.",
+      "what_i_might_get_from_it": "A concrete idea for agent memory: store the hypotheses and dead ends, not only the final answer.",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "action": "listen",
+      "time_required": "15m",
+      "duration": "10 min",
+      "difficulty": "medium",
+      "creator": "MLOps Community",
+      "audio_url": "https://anchor.fm/s/174cb1b8/podcast/play/131368548/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439378212-44100-2-ab061446d62a18.mp3"
+    },
+    {
+      "id": "disc-2026-12-23-in-our-time-rossetti",
+      "title": "Archive: Christina Rossetti (In Our Time)",
+      "type": "podcast",
+      "category": "poetry and storytelling",
+      "topic": "Christina Rossetti and Goblin Market",
+      "url": "http://www.bbc.co.uk/programmes/p0pnlrj8",
+      "description": "Melvyn Bragg and guests on the poet behind Goblin Market and the carol In the Bleak Midwinter, and how she influenced later writers.",
+      "why_recommended": "It is the week of Christmas, and her carol is a good way into a poet you may not know.",
+      "what_i_might_get_from_it": "Why Goblin Market is read in so many ways, and how to hear a famous carol as a poem.",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "action": "listen",
+      "time_required": "1h",
+      "duration": "43 min",
+      "difficulty": "easy",
+      "creator": "BBC In Our Time",
+      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pnlxlc.mp3"
+    },
+    {
+      "id": "disc-2026-12-23-yt-l3FJZzTTXl0",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "type": "video",
+      "category": "AI research",
+      "topic": "The year in AI research",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "description": "Google DeepMind's year-in-review episode with Hannah Fry. It covers the brain, weather forecasting, how models reason and what a post-AGI world may look like.",
+      "why_recommended": "A 30 minute overview of the year from a strong channel, with good engagement.",
+      "what_i_might_get_from_it": "A quick map of the year's main directions, so you can see which ones to read deeper.",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "action": "watch",
+      "time_required": "30m",
+      "duration": "30 min",
+      "difficulty": "easy",
+      "creator": "Google DeepMind"
+    },
+    {
+      "id": "disc-2026-12-23-yt-QdPBNbWylK8",
+      "title": "The most complicated machine ever sold",
+      "type": "video",
+      "category": "history of technology",
+      "topic": "The Linotype and hot metal printing",
+      "url": "https://www.youtube.com/watch?v=QdPBNbWylK8",
+      "description": "Tom Scott visits the Amberley Museum in Sussex to see the Linotype, a typesetting machine that casts lines of type from molten lead.",
+      "why_recommended": "A well-made visit to a working machine, and a break from screens at the end of the year.",
+      "what_i_might_get_from_it": "How one machine turned a keyboard into lines of metal type, and why printing changed so much after it.",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "action": "watch",
+      "time_required": "30m",
+      "duration": "20 min",
+      "difficulty": "easy",
+      "creator": "Tom Scott"
+    },
+    {
+      "id": "disc-2026-12-23-antikythera-mechanism",
+      "title": "The Antikythera mechanism",
+      "type": "article",
+      "category": "history of technology",
+      "topic": "An ancient Greek geared device for the sky",
+      "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "description": "The Wikipedia article on the ancient Greek geared device found in a shipwreck, thought to model the movement of the sun, moon and eclipses.",
+      "why_recommended": "A good small read that fits the solstice week and your interest in the history of computing.",
+      "what_i_might_get_from_it": "How gears were used to calculate, about 2,000 years before clocks like ours, and what scholars still debate about it.",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "action": "read",
+      "time_required": "15m",
+      "duration": "15 min",
+      "difficulty": "easy",
+      "cross_domain": {
+        "fields": [
+          "astronomy",
+          "history of computing"
+        ],
+        "connection": "An ancient gear train did calculation, a very early link between the sky and computing."
+      }
+    }
+  ],
+  "generated_at": "2026-12-23T03:14:42Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos from fetched candidates (published 2026-12-21 or earlier). Read, film and article URLs came from this run's search results. Japanese cinema skipped because of the ignored hint. Durations for the Olah essay and the film are estimates."
+}

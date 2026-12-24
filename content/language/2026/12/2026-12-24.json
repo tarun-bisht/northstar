@@ -1,0 +1,115 @@
+{
+  "schema": "language",
+  "date": "2026-12-24",
+  "items": [
+    {
+      "id": "lang-2026-12-24",
+      "language": "japanese",
+      "title": "Merry Christmas!",
+      "theme": "Christmas Eve small talk: wishing someone a merry Christmas, asking about plans for tonight, saying you will eat cake, and telling someone to enjoy it",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "メリークリスマス！",
+          "romanization": "merī kurisumasu!",
+          "meaning": "Merry Christmas!",
+          "note": "Say every syllable evenly: me-ri-i ku-ri-su-ma-su."
+        },
+        {
+          "text": "今日はクリスマスイブですね",
+          "romanization": "kyō wa kurisumasu ibu desu ne",
+          "meaning": "it's Christmas Eve today, isn't it?",
+          "note": "An easy opener. It uses the same ですね (desu ne) as the weather pack."
+        },
+        {
+          "text": "今夜、予定はありますか",
+          "romanization": "kon'ya, yotei wa arimasu ka",
+          "meaning": "do you have plans tonight?",
+          "note": "予定 (yotei) means plans. はありますか (wa arimasu ka) is from this week's lesson."
+        },
+        {
+          "text": "家族とケーキを食べます",
+          "romanization": "kazoku to kēki o tabemasu",
+          "meaning": "I'm going to eat cake with my family",
+          "note": "と (to) means with. Swap in 友達 (tomodachi), friend. Christmas cake is a popular custom in Japan."
+        },
+        {
+          "text": "楽しんでください",
+          "romanization": "tanoshinde kudasai",
+          "meaning": "please enjoy it",
+          "note": "A warm reply when someone tells you their plans."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "今日はクリスマスイブですね。",
+          "romanization": "Kyō wa kurisumasu ibu desu ne.",
+          "meaning": "It's Christmas Eve today, isn't it?",
+          "note": "You"
+        },
+        {
+          "text": "そうですね。今夜、予定はありますか。",
+          "romanization": "Sō desu ne. Kon'ya, yotei wa arimasu ka.",
+          "meaning": "It is. Do you have plans tonight?",
+          "note": "Colleague"
+        },
+        {
+          "text": "はい、家族とケーキを食べます。",
+          "romanization": "Hai, kazoku to kēki o tabemasu.",
+          "meaning": "Yes, I'm going to eat cake with my family.",
+          "note": "You"
+        },
+        {
+          "text": "いいですね。楽しんでください。",
+          "romanization": "Ii desu ne. Tanoshinde kudasai.",
+          "meaning": "That's nice. Please enjoy it.",
+          "note": "Colleague"
+        },
+        {
+          "text": "ありがとうございます。メリークリスマス！",
+          "romanization": "Arigatō gozaimasu. Merī kurisumasu!",
+          "meaning": "Thank you. Merry Christmas!",
+          "note": "You"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask someone if they have plans tomorrow?",
+          "answer": "明日、予定はありますか。(Ashita, yotei wa arimasu ka.)",
+          "hint": "Tomorrow is ashita."
+        },
+        {
+          "question": "Someone asks 今夜、予定はありますか (kon'ya, yotei wa arimasu ka). You have no plans and will take it easy at home. What do you say?",
+          "answer": "いいえ、ありません。家でゆっくりします。(Iie, arimasen. Ie de yukkuri shimasu.)",
+          "hint": "You met ie de yukkuri shimasu in the year-end pack."
+        },
+        {
+          "question": "How would you say you are going to eat cake with a friend?",
+          "answer": "友達とケーキを食べます。(Tomodachi to kēki o tabemasu.)",
+          "hint": "Friend is tomodachi."
+        },
+        {
+          "question": "A friend says 家族とケーキを食べます (kazoku to kēki o tabemasu). Give a warm reply.",
+          "answer": "いいですね。楽しんでください。(Ii desu ne. Tanoshinde kudasai.)"
+        }
+      ],
+      "say_aloud": "Say who you will eat with today and what you will eat: ＿＿と＿＿を食べます (___ to ___ o tabemasu). Then finish with メリークリスマス！ (merī kurisumasu!)",
+      "resource": {
+        "title": "How Do People Celebrate Christmas in Japan?",
+        "creator": "JapanesePod101",
+        "type": "video",
+        "url": "https://www.japanesepod101.com/lesson/prototype-video-lessons-for-absolute-beginners-4-how-do-people-celebrate-christmas-in-japan",
+        "url_verified": true,
+        "note": "An absolute beginner lesson explained in English. It has slow repeat-after-me practice of the Christmas greeting. The vocabulary list needs a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-24T03:16:11Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Twenty-ninth pack. A seasonal theme for Christmas Eve. It practises arimasu from this week's lesson and reuses desu ne, ii desu ne and ie de yukkuri shimasu. New words are yotei, kon'ya, tomodachi and tanoshinde kudasai. The lesson link was found by search and its page was opened in this run."
+}

@@ -1,0 +1,188 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-24",
+  "items": [
+    {
+      "id": "ru-2026-12-24-metr-anthropic-control",
+      "title": "METR reports on an embedded check of Anthropic's agent monitoring",
+      "kind": "new_result",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "Two METR researchers worked inside Anthropic from October to December. They checked if internal agents could cause serious harm without being stopped. They could inject test attacks into the real monitoring pipeline.",
+      "why_it_matters": "It is a rare outside test of AI control on real systems, not a simulation.",
+      "what_to_watch": "Anthropic's response and whether other labs allow similar audits.",
+      "source": {
+        "name": "AI Alignment Forum (METR)",
+        "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+        "type": "forum",
+        "published": "2026-12-23"
+      },
+      "additional_sources": [
+        {
+          "name": "AI Alignment Forum (METR misalignment report)",
+          "url": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment",
+          "type": "forum",
+          "published": "2026-12-22"
+        }
+      ],
+      "published": "2026-12-23",
+      "research_area": "AI control and safety",
+      "uncertainty": "I read only the summaries. Press framing of the findings varies.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-24-iacr-ai-statement",
+      "title": "IACR board issues a statement on AI and open cryptographic research",
+      "kind": "debate",
+      "priority": "top",
+      "dimensions": [
+        "research",
+        "world"
+      ],
+      "what_happened": "The board of the International Association for Cryptologic Research published a statement on AI and the future of open cryptographic research. It follows weeks of AI crypto claims.",
+      "why_it_matters": "It shows how a research community plans to handle AI that finds attacks.",
+      "what_to_watch": "Whether journals and conferences change their rules.",
+      "source": {
+        "name": "IACR",
+        "url": "https://iacr.org/policy/ai_statement.html",
+        "type": "official",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "cryptography and AI",
+      "uncertainty": "I did not read the full text. Details are not confirmed.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-24-openai-safety-cases",
+      "title": "OpenAI explains how safety cases decide when to pause training",
+      "kind": "lab_announcement",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "OpenAI says it uses safety cases to decide when to start or pause a training run. Teams assess alignment, containment and monitoring.",
+      "why_it_matters": "It gives a view of how a lab turns safety evidence into a go or stop choice.",
+      "what_to_watch": "Whether outside groups can check these cases.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "type": "lab_blog",
+        "published": "2026-12-22"
+      },
+      "published": "2026-12-22",
+      "research_area": "AI safety"
+    },
+    {
+      "id": "ru-2026-12-24-deepmind-security-oversight",
+      "title": "DeepMind assesses its built-in security oversight agent",
+      "kind": "lab_announcement",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "Google DeepMind shared an early assessment of a security oversight agent built into its AI agents.",
+      "why_it_matters": "Real-time monitors are a main tool for keeping agents safe.",
+      "what_to_watch": "False alarm rates and how attackers try to get around it.",
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "type": "lab_blog",
+        "published": "2026-12-22"
+      },
+      "published": "2026-12-22",
+      "research_area": "agent security",
+      "uncertainty": "I saw only the blurb."
+    },
+    {
+      "id": "ru-2026-12-24-kimi-k32-flash",
+      "title": "Moonshot releases Kimi K3.2 Flash",
+      "kind": "tool",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "Moonshot says Kimi K3.2 Flash beats DeepSeek V4.1 Flash on 29 of 33 benchmarks at the same peak price.",
+      "why_it_matters": "Cheap open-weight models set what researchers can run themselves.",
+      "what_to_watch": "Independent tests.",
+      "source": {
+        "name": "Kimi blog",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "type": "lab_blog",
+        "published": "2026-12-22"
+      },
+      "published": "2026-12-22",
+      "research_area": "efficient models",
+      "uncertainty": "Results come from Moonshot's own evaluation."
+    },
+    {
+      "id": "ru-2026-12-24-projection-healing",
+      "title": "BAIR shows a runtime fix for bit flips in model weights",
+      "kind": "new_method",
+      "priority": "more",
+      "dimensions": [
+        "research",
+        "curiosity"
+      ],
+      "what_happened": "Berkeley researchers describe Projection Healing. It finds weight damage from particle hits and repairs weights and activations at inference time. They report about twice the survivability on common hardware.",
+      "why_it_matters": "It helps models run in space, reactors and detectors.",
+      "what_to_watch": "Tests on larger models and real flight hardware.",
+      "source": {
+        "name": "BAIR Blog",
+        "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+        "type": "lab_blog",
+        "published": "2026-12-21"
+      },
+      "published": "2026-12-21",
+      "research_area": "robustness and efficient AI"
+    },
+    {
+      "id": "ru-2026-12-24-oss-scanner-results",
+      "title": "Anthropic reports early results from OSS Scanner",
+      "kind": "lab_announcement",
+      "priority": "more",
+      "dimensions": [
+        "research",
+        "world"
+      ],
+      "what_happened": "Anthropic says maintainers of nearly 600 open source projects patched over 21,000 issues found by its free scanner. More than 4,000 were rated high or critical.",
+      "why_it_matters": "It shows AI finding bugs at scale in shared software.",
+      "what_to_watch": "How many fixes hold and how many reports were false.",
+      "source": {
+        "name": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+        "type": "lab_blog",
+        "published": "2026-12-22"
+      },
+      "published": "2026-12-22",
+      "research_area": "AI for security",
+      "uncertainty": "Counts come from Anthropic."
+    },
+    {
+      "id": "ru-2026-12-24-claude-dark-matter",
+      "title": "A physicist describes how Claude helps plan a dark matter experiment",
+      "kind": "resource",
+      "priority": "more",
+      "dimensions": [
+        "knowledge"
+      ],
+      "what_happened": "Ben Safdi of UC Berkeley wrote a guest post on using Claude to speed work on the Cal Axion LC experiment.",
+      "why_it_matters": "It is a concrete case of AI helping physics research.",
+      "what_to_watch": "Whether the experiment's design gains hold up.",
+      "source": {
+        "name": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+        "type": "lab_blog",
+        "published": "2026-12-22"
+      },
+      "published": "2026-12-22",
+      "research_area": "AI for physics",
+      "uncertainty": "A guest post on a lab site."
+    }
+  ],
+  "generated_at": "2026-12-24T03:16:26Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Sources: lab, newsletter and Hacker News feeds, 3 X and LinkedIn searches that found no confirmable posts. Skipped repeats of Opus 5.6, DeepSeek, Qwen4 and Muse stories already covered. Ai2 items dated 2026-12-31 skipped as bad dates."
+}

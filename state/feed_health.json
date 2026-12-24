@@ -691,7 +691,7 @@
  },
  "https://old.reddit.com/r/MachineLearning+LocalLLaMA+LocalLLM+computervision+LanguageTechnology+reinforcementlearning+deeplearning+StableDiffusion/top/.rss?t=week": {
   "checked": "2026-12-24",
-  "fails": 118,
+  "fails": 120,
   "name": "reddit papers",
   "status": "ParseError"
  },
@@ -703,7 +703,7 @@
  },
  "https://old.reddit.com/r/worldnews+geopolitics+science+economics/top/.rss?t=day": {
   "checked": "2026-12-24",
-  "fails": 130,
+  "fails": 132,
   "name": "Reddit world and science",
   "status": "ParseError"
  },
@@ -948,9 +948,9 @@
  "https://www.reddit.com/r/MachineLearning+LocalLLaMA+LocalLLM+computervision+LanguageTechnology+reinforcementlearning+deeplearning+StableDiffusion/top/.rss?t=week": {
   "checked": "2026-12-24",
   "dead_since": "2026-11-26",
-  "fails": 22,
+  "fails": 24,
   "name": "reddit papers",
-  "status": "429"
+  "status": "404"
  },
  "https://www.reddit.com/r/artificial+singularity+OpenAI+ClaudeAI+GoogleGeminiAI/top/.rss?t=day": {
   "checked": "2026-12-24",
@@ -962,7 +962,7 @@
  "https://www.reddit.com/r/worldnews+geopolitics+science+economics/top/.rss?t=day": {
   "checked": "2026-12-24",
   "dead_since": "2026-11-26",
-  "fails": 20,
+  "fails": 22,
   "name": "Reddit world and science",
   "status": "404"
  },

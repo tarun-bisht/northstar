@@ -145,6 +145,31 @@
       ],
       "status": "closed",
       "choices": []
+    },
+    {
+      "kind": "weekly",
+      "period": "2026-W53",
+      "ts": "1798084180.350249",
+      "options": [
+        {
+          "key": "1",
+          "topic": "Self-managing agent teams"
+        },
+        {
+          "key": "2",
+          "topic": "Thinking with images"
+        },
+        {
+          "key": "3",
+          "topic": "LLM judge panels and shared bias"
+        },
+        {
+          "key": "4",
+          "topic": "Sparse attention and expert routing"
+        }
+      ],
+      "status": "open",
+      "choices": []
     }
   ]
 }

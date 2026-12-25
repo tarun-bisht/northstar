@@ -170,6 +170,47 @@
       ],
       "status": "open",
       "choices": []
+    },
+    {
+      "kind": "monthly",
+      "period": "2027-01",
+      "ts": "1798170621.027219",
+      "options": [
+        {
+          "key": "R1",
+          "topic": "Diffusion and flow models in depth"
+        },
+        {
+          "key": "R2",
+          "topic": "Sparse autoencoders and feature-level interpretability"
+        },
+        {
+          "key": "R3",
+          "topic": "Test-time compute and scaling for reasoning"
+        },
+        {
+          "key": "R4",
+          "topic": "Evaluation methodology: contamination, judges and benchmark validity"
+        },
+        {
+          "key": "F1",
+          "topic": "Convex optimisation and duality"
+        },
+        {
+          "key": "F2",
+          "topic": "Concentration inequalities and generalisation bounds"
+        },
+        {
+          "key": "F3",
+          "topic": "Stochastic differential equations"
+        },
+        {
+          "key": "F4",
+          "topic": "Game theory and mechanism design"
+        }
+      ],
+      "status": "open",
+      "choices": []
     }
   ]
 }

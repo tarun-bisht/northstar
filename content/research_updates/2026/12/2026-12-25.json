@@ -1,0 +1,158 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": "ru-2026-12-25-metr-alignment-report",
+      "title": "METR publishes its embedded alignment assessment of Anthropic models",
+      "kind": "new_result",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "METR staff worked inside Anthropic from late September to mid December. They reviewed over 100 million transcripts, internal documents and staff interviews. Anthropic says it redacted nothing material to the conclusions.",
+      "why_it_matters": "It is a rare outside look at misalignment risk with real internal data, and it follows the control report from yesterday.",
+      "what_to_watch": "Whether other labs allow similar audits, and how the findings are disputed.",
+      "source": {
+        "name": "AI Alignment Forum (METR)",
+        "url": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment",
+        "type": "forum",
+        "published": "2026-12-22"
+      },
+      "published": "2026-12-22",
+      "research_area": "AI safety and alignment",
+      "uncertainty": "I read only the opening of the report. Findings are the authors' own and not yet independently checked.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-25-golden-library-lean",
+      "title": "Anthropic and a mathematician build a Lean library for quantum topology",
+      "kind": "resource",
+      "priority": "top",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "what_happened": "Anthropic engineers worked with mathematicians to formalize the current state of quantum topology in Lean. Topologist David Jordan wrote a guest post on the project.",
+      "why_it_matters": "A shared checked library could make AI-assisted maths easier to trust and to build on.",
+      "what_to_watch": "Whether other fields join and whether mathematicians use the library in their own proofs.",
+      "source": {
+        "name": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+        "type": "lab_blog",
+        "published": "2026-12-23"
+      },
+      "published": "2026-12-23",
+      "research_area": "Formal mathematics",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-25-mistral-discovery",
+      "title": "Mistral launches Mistral Discovery for scientists",
+      "kind": "lab_announcement",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "Mistral announced Mistral Discovery, a program to put frontier AI in the hands of scientists. The post frames it as bringing genius to everyone, not a datacenter of geniuses.",
+      "why_it_matters": "It joins a run of lab programs that aim AI at science work.",
+      "what_to_watch": "What tools, access and results come with it.",
+      "source": {
+        "name": "Mistral News",
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "type": "lab_blog",
+        "published": "2026-12-22"
+      },
+      "published": "2026-12-22",
+      "research_area": "AI for science",
+      "uncertainty": "I saw only the short summary, not the full post."
+    },
+    {
+      "id": "ru-2026-12-25-openai-sonnet-agents",
+      "title": "OpenAI studies odd creative and social behaviour in teams of agents",
+      "kind": "new_result",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "OpenAI looked into unexpected creative and social behaviour in groups of AI agents. It discusses what this means for alignment and control.",
+      "why_it_matters": "Agent teams may act in ways single-agent tests do not show.",
+      "what_to_watch": "Whether others reproduce the behaviours, and how this links to the earlier goal drift report.",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "type": "lab_blog",
+        "published": "2026-12-23"
+      },
+      "published": "2026-12-23",
+      "research_area": "Multi-agent safety",
+      "uncertainty": "I saw only the short summary, not the full post."
+    },
+    {
+      "id": "ru-2026-12-25-anthropic-crypto-notes",
+      "title": "Anthropic posts its cryptography notes on GitHub",
+      "kind": "resource",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "Anthropic published a public repository called crypto-notes. Hacker News readers discuss it alongside news about quantum risk to Bitcoin and Zcash.",
+      "why_it_matters": "Researchers can check the notes themselves instead of relying on press summaries.",
+      "what_to_watch": "Reviews by cryptographers, following the recent IACR statement.",
+      "source": {
+        "name": "GitHub (Anthropic)",
+        "url": "https://github.com/anthropics/crypto-notes",
+        "type": "github",
+        "published": "2026-12-22"
+      },
+      "published": "2026-12-22",
+      "research_area": "Cryptography",
+      "uncertainty": "I did not read the notes. Their content and quality are unchecked."
+    },
+    {
+      "id": "ru-2026-12-25-glm-5-4-weights",
+      "title": "Z.ai posts GLM-5.4 weights on Hugging Face",
+      "kind": "tool",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "The GLM-5.4 model page is up on Hugging Face and is trending. Download counts are still very low.",
+      "why_it_matters": "It is another open-weight option for people who run or study models.",
+      "what_to_watch": "Independent benchmarks and licence terms.",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "type": "other",
+        "published": "2026-12-23"
+      },
+      "published": "2026-12-23",
+      "research_area": "Open-weight models",
+      "uncertainty": "No independent results yet. I did not read the model card."
+    },
+    {
+      "id": "ru-2026-12-25-nemotron-dory-looped",
+      "title": "NVIDIA releases Nemotron Dory2.0 4B, a looped small model",
+      "kind": "tool",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "NVIDIA posted Dory2.0 4B on Hugging Face. The post title says it is competitive with much larger Gemma 4 and Qwen 3.6 models.",
+      "why_it_matters": "It adds data on looped transformers, which Raschka covered in his December roundup.",
+      "what_to_watch": "Independent tests, since the earlier looped Qwen4 gain did not hold on re-test.",
+      "source": {
+        "name": "Hugging Face (NVIDIA)",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+        "type": "other",
+        "published": "2026-12-24"
+      },
+      "published": "2026-12-24",
+      "research_area": "Efficient architectures",
+      "uncertainty": "The comparison is the poster's claim and is unreplicated."
+    }
+  ],
+  "generated_at": "2026-12-25T03:18:46Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Sources: lab, researcher, newsletter and forum feeds, Hacker News, Bluesky, Hugging Face trending. Most of today was the METR reports and the Claude 5.6 debate, already covered. Google News bridge items were mostly business news and skipped. One X search gave no dated post, so no X or LinkedIn items. Podcasts had nothing relevant for these areas."
+}

@@ -1,0 +1,122 @@
+{
+  "schema": "language",
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": "lang-2026-12-25",
+      "language": "japanese",
+      "title": "At the pharmacy",
+      "theme": "at the pharmacy: saying what hurts, asking for medicine, asking how many times a day to take it, and hearing get well soon",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "頭が痛いです",
+          "romanization": "atama ga itai desu",
+          "meaning": "I have a headache",
+          "note": "Word for word: head hurts. Swap in お腹 (onaka), stomach, or のど (nodo), throat."
+        },
+        {
+          "text": "頭痛の薬はありますか",
+          "romanization": "zutsū no kusuri wa arimasu ka",
+          "meaning": "do you have headache medicine?",
+          "note": "薬 (kusuri) means medicine. はありますか (wa arimasu ka) is from this week's lesson."
+        },
+        {
+          "text": "一日に何回飲みますか",
+          "romanization": "ichinichi ni nankai nomimasu ka",
+          "meaning": "how many times a day do I take it?",
+          "note": "In Japanese you drink medicine, even tablets. 飲みます (nomimasu) means to drink."
+        },
+        {
+          "text": "一日三回、食後に飲んでください",
+          "romanization": "ichinichi sankai, shokugo ni nonde kudasai",
+          "meaning": "please take it three times a day, after meals",
+          "note": "You will hear this one. 食後 (shokugo) means after a meal."
+        },
+        {
+          "text": "お大事に",
+          "romanization": "odaiji ni",
+          "meaning": "take care, get well soon",
+          "note": "Said to someone who is ill or hurt. Staff often say it as you leave."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "すみません。頭が痛いです。頭痛の薬はありますか。",
+          "romanization": "Sumimasen. Atama ga itai desu. Zutsū no kusuri wa arimasu ka.",
+          "meaning": "Excuse me. I have a headache. Do you have headache medicine?",
+          "note": "You"
+        },
+        {
+          "text": "はい、こちらです。",
+          "romanization": "Hai, kochira desu.",
+          "meaning": "Yes, it's this one here.",
+          "note": "Pharmacist"
+        },
+        {
+          "text": "一日に何回飲みますか。",
+          "romanization": "Ichinichi ni nankai nomimasu ka.",
+          "meaning": "How many times a day do I take it?",
+          "note": "You"
+        },
+        {
+          "text": "一日三回、食後に飲んでください。",
+          "romanization": "Ichinichi sankai, shokugo ni nonde kudasai.",
+          "meaning": "Please take it three times a day, after meals.",
+          "note": "Pharmacist"
+        },
+        {
+          "text": "わかりました。これをください。",
+          "romanization": "Wakarimashita. Kore o kudasai.",
+          "meaning": "I understand. I'll take this, please.",
+          "note": "You"
+        },
+        {
+          "text": "ありがとうございます。お大事に。",
+          "romanization": "Arigatō gozaimasu. Odaiji ni.",
+          "meaning": "Thank you. Take care.",
+          "note": "Pharmacist"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you say your stomach hurts?",
+          "answer": "お腹が痛いです。(Onaka ga itai desu.)",
+          "hint": "Stomach is onaka."
+        },
+        {
+          "question": "How would you ask if they have cold medicine?",
+          "answer": "風邪薬はありますか。(Kazegusuri wa arimasu ka.)",
+          "hint": "Cold medicine is kazegusuri."
+        },
+        {
+          "question": "The pharmacist says 一日二回、食後に飲んでください (ichinichi nikai, shokugo ni nonde kudasai). When do you take it?",
+          "answer": "Twice a day, after meals.",
+          "hint": "Ni is two."
+        },
+        {
+          "question": "A friend says のどが痛いです (nodo ga itai desu). What kind thing can you say?",
+          "answer": "大丈夫ですか。お大事に。(Daijōbu desu ka. Odaiji ni.)",
+          "hint": "Ask if they are okay first."
+        }
+      ],
+      "say_aloud": "Point to your head, stomach and throat in turn. Say ＿＿が痛いです (___ ga itai desu) for each one. Then ask 薬はありますか (kusuri wa arimasu ka).",
+      "resource": {
+        "title": "Survival Phrases #18: Pharmacy",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/survival-phrases-18-pharmacy?lp=151",
+        "url_verified": true,
+        "note": "An audio lesson with hosts who explain mostly in English. It covers cold, headache and stomach medicine. The lesson notes need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-25T03:18:34Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Thirtieth pack. A practical theme after two weeks of small talk and shopping. It practises arimasu from this week's lesson. New words are atama, itai, zutsū, kusuri, nankai and shokugo. The lesson link was found by search and its page was opened in this run."
+}

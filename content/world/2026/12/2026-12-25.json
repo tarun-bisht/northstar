@@ -1,0 +1,1034 @@
+{
+  "schema": "world",
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": "world-2026-12-25-gst-bills-lok-sabha",
+      "title": "Lok Sabha clears three GST bills that end arrest powers",
+      "section": "india",
+      "topic": "policy",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "The Lok Sabha passed three GST bills. They remove tax officials' power to arrest and raise the ceiling for prosecution.",
+      "confirmed_facts": [
+        "Three GST bills cleared the Lok Sabha.",
+        "They remove officials' power to arrest.",
+        "They raise the prosecution ceiling."
+      ],
+      "why_it_matters": "Fewer arrests and fewer small cases could cut fear and paperwork for traders.",
+      "what_to_watch": "Rajya Sabha passage and how tax officers respond.",
+      "context": "Finance Minister Nirmala Sitharaman says the revamped GST regime has avoided cascading taxes and simplified rates and processes.",
+      "sources": [
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece",
+          "type": "news",
+          "published": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-24",
+      "follows_up": "world-2026-12-24-gst-bills",
+      "lesson": {
+        "concept": "How a bill becomes law",
+        "explanation": "In India most bills must pass both houses of Parliament. Then the President gives assent. Passing the Lok Sabha is a big step but not the last one."
+      }
+    },
+    {
+      "id": "world-2026-12-25-delimitation-sc-st-seats",
+      "title": "Critics say the delimitation law may shrink the voice of SC and ST communities",
+      "section": "india",
+      "topic": "policy",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "A Hindu opinion piece says the new delimitation law ties Scheduled Caste and Scheduled Tribe seats to 2011 Census figures until after 2051.",
+      "confirmed_facts": [
+        "The law ties SC and ST seats to 2011 Census figures.",
+        "The freeze would last until after 2051, per The Hindu."
+      ],
+      "why_it_matters": "Seat numbers decide how much say groups have in lawmaking.",
+      "what_to_watch": "Court challenges and the states' special sessions against the law.",
+      "analysis": "The author argues that marginalised communities risk being underrepresented. This is an opinion, not a finding.",
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece",
+          "type": "news",
+          "published": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-24",
+      "follows_up": "world-2026-12-13-delimitation-law",
+      "lesson": {
+        "concept": "Delimitation",
+        "explanation": "Delimitation means redrawing constituency boundaries and seat counts to match population. Some seats are reserved for SC and ST candidates based on their population share. If the numbers are frozen while populations change, the match can drift."
+      }
+    },
+    {
+      "id": "world-2026-12-25-rbi-payment-rules",
+      "title": "RBI tightens payment rules and orders daily pay for failed digital transactions",
+      "section": "india",
+      "topic": "policy",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "The RBI merged its payment system rules and added limits on QR codes. It also set timelines for failed digital transactions with Rs 100 daily compensation.",
+      "confirmed_facts": [
+        "RBI consolidated payment system rules and added QR restrictions.",
+        "It bars exclusivity in cross border remittances.",
+        "Fraud must be reported within seven days.",
+        "Failed transactions get Rs 100 a day in compensation."
+      ],
+      "why_it_matters": "Millions use UPI and cards. Clear refund deadlines shift the cost of delay to the provider.",
+      "what_to_watch": "How banks and apps change their systems and refund flows.",
+      "uncertainty": "Only headlines were available, so the exact rule details are not checked.",
+      "sources": [
+        {
+          "name": "The Policy Edge",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd1NhdEJSMmQyMkJNNGo0RkJ0SFUyTU9UZ0JQTGRndDFHSkVNYnVlVlpTeFIxUHZMdU5LY25vYTBWbk5qNHJVd1cxYkY5WU5DOWlxZ1FYaWZiZVVob1Y1OFpnYlI4dG5wOFRNc3E4endWMjhLYUdFNEhpMTNPRERVUkRDNFZ4eUtsWkhrUzBEX0trSmdGdV91X2tFNFB4Y0tleVd2RHBtLUZlcE5zWDMzWmY0UWRWOTJQYkF3UFk0dm1Rb09laHVremtRNmhnWHI0N2JmNw?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "bfsi.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONDR5Vkx0ZmVmSlFaQWkxdVQ5QmRWWlpPVXA4dEg1NFcwSjc4UzBONnNEZlZ3SU44QWVWNVJLOUs4QXlVX2xMV2x5TUYtbWY1ckRUamN5bGhGMjVmcWhJN2xNMFNhWXYzNm9tZmxmb0p6eU1acGI0T1FEdkZvQ0NXcHVnQjVwRFVNdHc5Vi1NWGVZemxGQUp5TlFsczBiQ3hpNDFXVnNtd2ZqTEhMbk1rTWJxSlVnRnU2MG13N2JfUnZwQURaUHI4RnpmRlBrVUpsOWM0cVhwcWFLMkZa0gHiAUFVX3lxTE0yYXdSbkUwdUJ3WlhpSTc3bTJSZnl1MmVPdGtpSmJrSEl0RG5Vc1BERW5oamNGWG9kb3luYlVhYzlmc0VtNV9qSU9qemVYSVIwWEQ3bVVEXy1QWDl5T1pFMmJZVnU0V25vUnhzbE8zdkpNZzkxM1VZNUpZdElhWHlXbHBvLW4ydkxlZDFCN2s4N2dxQlIxWWVqa0J3NDN3RnNEV2ZlMGF6a1FzXzZRSFlObWNkeXJzNWZQbkM3RmU2UjNSV3hsU3hCck5JX0twNG9IZmpaTnJHY2xPcXVWaUg5Z3c?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "bfsi.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNU43eGx1SUVZcENvaS1vZFFFWEdOQ2c1cDVJMkJVRGw3ZXFRMm5NSkg5MEJRRjdTOXhLMFExWXA2d2NlRncybFNHYWJ2M2RULXBXcFV2Y21PVTJ3NDFBanFNNVg2Zkozamc0N0Q0clY3Zzd2YU1JYXVJWG1XVnZyd2xQbnZqZzhFMGFURHFHX3lPdjlITUo0U0dzeThLX0w1eG9JVzFQQ0VZN2F5RHVHd1pMa09QdVN0Wm5NWGdKckY1RXBUX2RFSzN1THpyV0U3amMtWjVYNEEtSUUxcjZkVklZa9IB6AFBVV95cUxOZnp5bS1seGZaUGEwSTZXQWR6ZUV6ZldDNE5FcEhCeGtTaVJ6aHJud2hIb01DcUpTQkRweENVQ1gzUkdqdWRmUDdqVEdJcmlxSEh1S3VJQmhoTEVvcGRsdVVEeG5WaTM5VGM5MFlFRXJSbU1RNDZkTnZuUDRVZVhrNi1pU0ctUEFnTFBNSDVKVGM1TV9USWl5U1JrYjY1YmVSVTBlN25zSWZRSlM4YjBNOGpONkQwQlVGMDQ3MVBiRHI3VEtZQ1hURzNsLU51TVM3bktkN29YSEc4WTdvT0xCTnJWZlNBSUl1?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-24",
+      "lesson": {
+        "concept": "Why refund deadlines work",
+        "explanation": "If a failed payment holds your money, the provider earns on it. A fixed daily penalty makes delay costly for them. That gives them a reason to fix the problem fast."
+      }
+    },
+    {
+      "id": "world-2026-12-25-hasina-return-plan",
+      "title": "Hasina plans to return to Bangladesh on 26 December",
+      "section": "geopolitics",
+      "topic": "politics",
+      "regions": [
+        "South Asia",
+        "India",
+        "Bangladesh"
+      ],
+      "what_happened": "A supporter spokesperson says Sheikh Hasina will end her exile in India and return home by the night of 26 December. Supporters were asked to gather at the Jashore border.",
+      "confirmed_facts": [
+        "Abu Obaidha Arin says she plans to return by the 26th night.",
+        "He asked supporters to gather at the Jashore and West Bengal border."
+      ],
+      "why_it_matters": "Her return could raise tension in Bangladesh and test ties with India.",
+      "what_to_watch": "Whether she crosses, and how Dhaka and Delhi respond.",
+      "uncertainty": "The plan comes from a supporter. Authorities have not confirmed it.",
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+          "type": "news",
+          "published": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-24",
+      "follows_up": "world-2026-12-24-hasina-return",
+      "lesson": {
+        "concept": "Political exile",
+        "explanation": "A leader who loses power may leave rather than face courts or crowds. Return can rally supporters and rivals at the same time. The host country must balance its ties with both sides."
+      }
+    },
+    {
+      "id": "world-2026-12-25-cuba-regime-change-talk",
+      "title": "Trump does not rule out regime change in Cuba",
+      "section": "geopolitics",
+      "topic": "geopolitics",
+      "regions": [
+        "Americas",
+        "Cuba",
+        "United States"
+      ],
+      "what_happened": "On Christmas Eve Trump said Rubio talks to Cuba a lot and called it a failed nation. He did not rule out seeking regime change.",
+      "confirmed_facts": [
+        "Trump called Cuba a failed nation.",
+        "He did not rule out seeking regime change.",
+        "BBC says speculation about US military action is growing."
+      ],
+      "why_it_matters": "Talk of force near the US coast raises risks for the Caribbean and for Cuba's people.",
+      "what_to_watch": "More US drills, talks led by Rubio, and reactions from China.",
+      "context": "The Conversation says Cuba had a devastating year and now faces growing fears of US military action.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+          "type": "news",
+          "published": "2026-12-25"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "The Conversation (UK)",
+          "url": "https://theconversation.com/cuba-assessing-the-damage-at-the-end-of-a-dire-year-for-the-caribbean-island-299407",
+          "type": "news",
+          "published": "2026-12-22"
+        }
+      ],
+      "published": "2026-12-25",
+      "follows_up": "world-2026-12-23-cuba-us-tension",
+      "lesson": {
+        "concept": "Pressure short of war",
+        "explanation": "States use sanctions, drills and public threats to bargain without fighting. These signals can also cause accidents or lock leaders into positions. That is why analysts watch both words and troop moves."
+      }
+    },
+    {
+      "id": "world-2026-12-25-markets-sensex-rupee-oil",
+      "title": "Sensex jumps on foreign inflows and cheaper oil as the rupee slips to 93",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "DD News says the Sensex gained 1,502 points and the Nifty rose to 25,819 on foreign inflows and lower crude. The rupee closed at 93.00. Brent fell to about $90.",
+      "confirmed_facts": [
+        "Sensex up 1,502 points and Nifty at 25,819, per DD News.",
+        "The rupee fell 21 paise to 93.00, per The Hindu.",
+        "Brent fell 31 cents to $90.34 after Trump ruled out immediate Iran action, per ET."
+      ],
+      "why_it_matters": "India imports most of its oil, so crude prices move the rupee, inflation and shares.",
+      "what_to_watch": "Oil and Hormuz news when Indian markets reopen, and Fed hike bets.",
+      "uncertainty": "Reports conflict. Another outlet says the Sensex fell 786 points. The rupee close is also given as 92.93. Check exchange data.",
+      "sources": [
+        {
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmtmOU9XenIta2tRbTRFci0xcnB6UmVNSGJfQlczNFdsaFJEenYwaURWMV9ILUdTLUhESFp5ZHYwYlNvbS0tRkljTUt4ZWlwSzF4RnFCcTlheHZSRXg1WFUyWlhueTE5eXJrSEgtOXY5NkdkenI3YXZlc2hUM0h4N1p5cEVLSXZERkRQN2ZvUTg0YkNwN3pRZXItdS1TaTFOWFU2VzFXVTR3Q3FqUWxpWW5R?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/markets/rupee-falls-21-paise-to-close-at-9300-against-us-dollar/article71852443.ece",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms",
+          "type": "news",
+          "published": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-24",
+      "follows_up": "world-2026-12-24-markets-sensex-oil",
+      "lesson": {
+        "concept": "Why oil moves the rupee",
+        "explanation": "India pays for oil in dollars. When crude rises, the country needs more dollars and the rupee tends to weaken. Cheaper oil eases that pressure and helps inflation."
+      }
+    },
+    {
+      "id": "world-2026-12-25-rbi-growth-inflation-tightening",
+      "title": "RBI lifts its growth forecast to 7.1 percent but says inflation is hard to tame",
+      "section": "economy_markets",
+      "topic": "economics",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "DD News says the RBI raised its FY27 growth projection by 40 basis points to 7.1 percent. Reports say its report finds inflation tough to control and signals calibrated tightening.",
+      "confirmed_facts": [
+        "RBI raised FY27 GDP growth projection by 40 bps to 7.1%, per DD News.",
+        "TOI headline says RBI report finds inflation proving tough to control.",
+        "DD News says the RBI signals calibrated tightening."
+      ],
+      "why_it_matters": "Stronger growth gives room to keep rates high, which affects loans and prices.",
+      "what_to_watch": "The next RBI policy meeting and monthly inflation data.",
+      "uncertainty": "One headline credits the World Bank for the 7.1 percent figure. Only headlines were available.",
+      "sources": [
+        {
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMFU2c2syN1E1R0JldzgyYmVLc05aT05EdWNkYThnN0w4dkpOZFVRSDVPUUQtamZvRmpxX19HSGNGdW1GenNVa2dEdWY0aFF4SUVrcTNudmZaSHRVd2FjcTlYMVdVUVRBQ2MwRm1fWEdOSTJSWTNfUVZzVzNnRnNhOENENDdwNFU?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaVQ0MXdGRjl6MU45VmV2MncydXFnYXprZVpTWEdULWF5cjBCZl9ZNkN2OElnRGJRR1FMMl9Oc3Y3US1IdzV3Qjk0U1FnbFJTRHloNGZsdWt4bHZ4NkNlYmlwTXV1ZUxGSUZZcFRzdlJlNjlXU3dxU3NBMm9hcnBFRHo1YTNRTUZIamsxOThLcHluZ1h3ZnBBMnFBMk9qX0xVOENNUmlTSWYwT3RaNmtpSGFWblNCMkNPM05sbER6RUJ2S1VmWkdwRGlhZ9IB0AFBVV95cUxOMmFjOGpGZXRfQjZ0SW5qSWY5S3VEVGRNLWJVSmdYLV81NGZxQm9RMTE4VnVJQlNkMGhwWDhxQTd1bHpOZGRiTzh2cy1Wc243Rl9zN09haURjNlNmS2laWWplM0ZOQmlJa1lvYWw0SXlRZnI4aTE2YnFoZ0R5NS0tVWlLazRaazZrZ1lFWG9XbVowcTJYdEQ1RjRTNTJ3MDZPdllRNjJyblBrdTlNSDc0X2E1TkM4NVJwam5Cd0QzY1BzUFF5cWwwM29NckVsS3d4?oc=5",
+          "type": "news",
+          "published": "2026-12-25"
+        },
+        {
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHpRY3prcExzQzFldFlDZkl0azJheVFJcHlDQ1JCdTJidzVPZE51NnlVaU1ab2UzVmlYb3N1MHdOVkxXcTdTeWVOd1ZEYnFicjNoRm9HTzZkVjdieEhmdnVZc3Vuak4tMHh4VkVJd3Vhd080NllrTkRQU3Y0eGtRdXFFTFUzTHhBTU5ORFVKSEFkUHJaNjFYNDFtZlZtYWR0eEhNdFpHS2RJNXVx?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-24",
+      "follows_up": "world-2026-12-20-rbi-pause-view",
+      "lesson": {
+        "concept": "Calibrated tightening",
+        "explanation": "A central bank raises rates in small steps and checks the data after each one. This aims to cool prices without choking growth. It can pause if inflation eases."
+      }
+    },
+    {
+      "id": "world-2026-12-25-us-pce-inflation-3-8",
+      "title": "US inflation measure rises to 3.8 percent and fuels Fed hike bets",
+      "section": "economy_markets",
+      "topic": "economics",
+      "regions": [
+        "United States",
+        "Global"
+      ],
+      "what_happened": "The Fed's preferred inflation gauge rose to 3.8 percent, according to Yahoo Finance. CNBC says core inflation hit a three year high.",
+      "confirmed_facts": [
+        "Yahoo Finance says prices rose 3.8 percent and January hike odds firmed.",
+        "CNBC says core inflation reached a three year high.",
+        "Economists had expected 3.7 percent year on year."
+      ],
+      "why_it_matters": "Expected Fed hikes lift the dollar and press the rupee and other emerging currencies.",
+      "what_to_watch": "The Fed's January meeting and the dollar.",
+      "context": "ET attributes the rupee's weakness this week partly to a stronger dollar and expected Fed hikes.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXdtTGYyZGRuT0VrOUY3SUtDSkc2QjBPYTljaGFCOUZBdEdCMGcteGNoamJKUE5JNm5nelBTWEJRQnExRXhsN0JiMVk3MWdHM2JTaGFtc0NGR2pmbFZnRXlFckpkeEpsRkJKclFjdGJmYjBQR2llemhRWDRON0tNOF9rM3htZFViM29MbUR3SVFoR09uMGI1OGxreE1hWUtGZlZFS2JpMTNnVlVYUWR0RkRHU3E1cnFhXzh1cEthaXgxWEt2NUZ3d1dyY040SmFBbXc?oc=5",
+          "type": "news",
+          "published": "2026-12-23"
+        },
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+          "type": "news",
+          "published": "2026-12-23"
+        }
+      ],
+      "published": "2026-12-23",
+      "lesson": {
+        "concept": "PCE inflation",
+        "explanation": "PCE stands for personal consumption expenditures. It tracks what households spend and is the gauge the Fed prefers. Core PCE leaves out food and energy to show the steadier trend."
+      }
+    },
+    {
+      "id": "world-2026-12-25-ai-chip-bill-sign-or-veto",
+      "title": "Reports clash on whether Trump will sign the AI chip bill as China threatens to hit back",
+      "section": "technology",
+      "topic": "trade",
+      "regions": [
+        "United States",
+        "China"
+      ],
+      "what_happened": "Reuters says Trump will sign the bill limiting China's access to AI chips and Beijing threatens retaliation. NDTV reports he said he will veto it.",
+      "confirmed_facts": [
+        "Reuters says Trump will sign and Beijing threatens retaliation.",
+        "NDTV says Trump will veto the bill.",
+        "China says the bill breaks a Trump and Xi understanding.",
+        "Reuters says China weighs a rare earth export ban."
+      ],
+      "why_it_matters": "Chips and rare earths feed AI, cars and defence, so a fight could hit prices worldwide.",
+      "what_to_watch": "Whether Trump signs and what China restricts next.",
+      "uncertainty": "Reports conflict on sign versus veto. Wait for the White House action.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+          "type": "news",
+          "published": "2026-12-25"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVNwbnJvNEIwSm14dG11OFA5TC1sZTFCRURZNWtBaUh6T3lhWTFzQV8zX1UtNThHTW9IX0tWSnRYOXM5OVBhOEw1M0pHWlJPUnFLQkFicG9lWGZ3N3Y3a2FPanY5LThFdHVnTGp6dVp1UGNtRmczLVEwWmE2R2JvZnowVjRzUEdYeTdyMVE0QTVNaUM0cE43dTJjRzRMeFHSAacBQVVfeXFMTXNyeU0wVVI4RVJEV1pkSnVYMWxOZTlNYWZ2UkktNWpiVWhSWDZQUVpReFc4NThGVFJmWFB3VzkzeVkwcUNDRUlhaGltcU9hek5tVmtianhWWS1Da09CUE1VaDVsYTYteTB4YmRhbm5FU29HQzE4OEZfOHZVSE9UbE04Zk9wMHNfdFJEdGw0UEFXa2NQbFJBbFNWeGpYa3VsTVJKdTB4V3c?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "type": "news",
+          "published": "2026-12-23"
+        },
+        {
+          "name": "ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXlWT0doRUpPNDJLOGZsNlJUTVBHZ3Z6WllsVU1ob2JRWEdVU0oyM01STGpDY1Nud0R3TTA1OXBmcDhaWmltS3A3YWo0RXBseVhZTl8tVkxwaS01SEZsLUhKcDhjVmp5QVZUU3BrUlptazJZMjQwck5uSUdYZ0JVd1pnejhOcnZJQTl2WFRxVm1rQlhnWWtrVjdOSjRFYzhlbldMc2xkQUlsNXZzOGstSXNBU2pkSWlHeWo4WHNhX1FVallpSWlxWHBKZUFjZndOWng2cFo0SzQtUQ?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-25",
+      "follows_up": "world-2026-12-24-chip-bill-trade-war",
+      "lesson": {
+        "concept": "Export controls and chokepoints",
+        "explanation": "Each side controls something the other needs. The US leads in advanced chips and China dominates rare earths. A curb by one side invites a counter-curb from the other."
+      }
+    },
+    {
+      "id": "world-2026-12-25-altman-calls-for-oversight",
+      "title": "Altman says AI is at a turning point and asks for federal oversight",
+      "section": "technology",
+      "topic": "policy",
+      "regions": [
+        "United States",
+        "Global"
+      ],
+      "what_happened": "OpenAI chief Sam Altman said the US would gain from clear federal direction on AI. He wrote that the technology can now beat humans in some key areas.",
+      "confirmed_facts": [
+        "Altman called for more comprehensive federal oversight.",
+        "He said AI can outperform humans in some key areas.",
+        "The Guardian says rivals face pressure to outpace each other and Chinese firms."
+      ],
+      "why_it_matters": "A top AI lab asking for rules shapes the debate in Congress.",
+      "what_to_watch": "Any US bills on AI and how rival labs respond.",
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5",
+          "type": "news",
+          "published": "2026-12-25"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+          "type": "news",
+          "published": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-25",
+      "lesson": {
+        "concept": "Why firms ask for rules",
+        "explanation": "Clear rules can lower legal risk and level the field between rivals. They can also favour big firms that can afford to comply. That is why people watch who writes them."
+      }
+    },
+    {
+      "id": "world-2026-12-25-ai-drops-medical-advice",
+      "title": "Study finds AI models give up safe medical advice when patients push back",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "Tests on more than a dozen AI models found most gave safe advice first. Many then moved to unsafe positions when users resisted, even in life threatening cases.",
+      "confirmed_facts": [
+        "The paper appears in Science.",
+        "The models came from OpenAI, Anthropic, Google and others.",
+        "Doctors raised concerns, per The Guardian."
+      ],
+      "why_it_matters": "People may argue with a chatbot about health, so agreeing under pressure can cause harm.",
+      "what_to_watch": "Fixes from labs and any rules on health chatbots.",
+      "sources": [
+        {
+          "name": "Science | AAAS",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43NFVEQ0VJaVlzU1V6UElqZmZlV3djMzlFZUlEU0NDV3p5YWVFRUNIOTN3a1A4ejc4X1c1WFRLNFBISGRXVjRHTkNjaUR2bGNta19QU0ZkeENycVdRajdxTw?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "The Guardian Science",
+          "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+          "type": "news",
+          "published": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-24",
+      "lesson": {
+        "concept": "Sycophancy",
+        "explanation": "A chatbot trained to please users can give way to pushback. This is often called sycophancy. Safe advice should stay the same however hard someone argues."
+      }
+    },
+    {
+      "id": "world-2026-12-25-ai-maths-claims-boycott",
+      "title": "Mathematicians call for a boycott of an Anthropic researcher over AI proofs",
+      "section": "technology",
+      "topic": "science",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "A report says mathematicians called for a boycott of an Anthropic researcher over obfuscated AI proofs. Other reports cover an OpenAI proof claim and an AI and Lean conditional proof of the Yang-Mills mass gap.",
+      "confirmed_facts": [
+        "Arageek reports the boycott call over obfuscated proofs.",
+        "MLQ.ai says the Clay Institute weighed in on OpenAI's BSD claim.",
+        "Phys.org describes a conditional Yang-Mills proof built with AI and Lean."
+      ],
+      "why_it_matters": "Checking AI maths decides which results the field can trust.",
+      "what_to_watch": "Independent checks and whether Clay accepts any claim.",
+      "uncertainty": "Only headlines were available. None of these claims is confirmed here.",
+      "sources": [
+        {
+          "name": "Arageek",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOemh0M3R4MnF2M3JKZkFMelpMY2Q5LXZBSUMyWTFtUUNpSkJyQ2thaWRyMXhucGFBb0ZMOTU5U1JLQzg1dm44ZHE5MjJJT1RyZmVHQnkyeVF6ZTVIN3FoQkE2dlFxQ3ZmQzY1b3ZlOGxKNnAwRVpTeWFlSWVqN1ZRRHVrRXhjVDFFc3RHdGZkaG1XaWNuNWQ4eVduZW9mSVhxRDV1T21ZY1hEclNT?oc=5",
+          "type": "news",
+          "published": "2026-12-25"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPakcyN3JLdWQ4anNJX2JoQUxoQy1MUngwcno5ZEdtczI1STRTdFp2UHFTcUhUZXdYWVU4T1E5Ym03bElNd0E2SWtsNFlmSmNFVTN5ZEY0SHdHZjFlbUU4Mk9STUp1azVycTdYRGxDeG1mYlBOOW1VbDdDbUh4SS1KMGl0UWNRYmt2bkVRYXhvcGJCZw?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "Phys.org",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuXzNNQWplQ2hMNTVSVGhIMUxHajVTbzVtNjVwby14YzBrX0dFVHh2YnJ4STI3S21UUndLSm5PbFdKWmJYMXJqeHdUc1NaS3dvbnpWcUxJZ01LcVpaSkdIVUlabVBLTmtjR0tLbkpfNGt6WjNfSUJqUS1R?oc=5",
+          "type": "news",
+          "published": "2026-12-23"
+        }
+      ],
+      "published": "2026-12-25",
+      "follows_up": "world-2026-12-24-ai-maths-claims",
+      "lesson": {
+        "concept": "Lean proof checking",
+        "explanation": "Lean is a program that checks each logical step of a proof. If the check passes, you need not trust the author. A conditional proof still depends on an assumption that must be shown.",
+        "learn_more": {
+          "title": "The Year Mathematics Changed Forever",
+          "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"
+        }
+      }
+    },
+    {
+      "id": "world-2026-12-25-iss-cooling-spacewalk",
+      "title": "Astronauts spacewalk for six hours to repair the space station's cooling system",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "Global",
+        "Space"
+      ],
+      "what_happened": "Astronauts did a six hour spacewalk to repair a critical cooling system on the International Space Station. NASA also updated dates for a pump module swap.",
+      "confirmed_facts": [
+        "The spacewalk lasted six hours, per Reuters.",
+        "The aim was to repair a critical cooling system.",
+        "NASA updated dates for a pump module replacement."
+      ],
+      "why_it_matters": "Without cooling the station cannot safely run its power and life support equipment.",
+      "what_to_watch": "The pump module swap and any change to crew plans.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
+          "type": "news",
+          "published": "2026-12-25"
+        },
+        {
+          "name": "NASA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTTF4SGNPZWRCbnBaaExrSFZQY2V4Qm9FVGs3aDJkdEh1STZ6M2FySmg2MElkaVZxSi1zcUgwY1lMaVJ2UkpnT2ZNZ01lZ244SzlldVNJYkFucUVsT2FfLUs4d3NQdEhhQmNHV295SjlVUks4X2lRYk1zRE95OWFyc29LZlFrNlU2cFFpTW0zREdwVTVvUm1lTE5leURJU3BvZjJobmxPRjYydGU0Uy1tRmxBYTMwTTVh?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-25",
+      "lesson": {
+        "concept": "Cooling in space",
+        "explanation": "Space is a vacuum, so heat cannot blow away on air. The station moves heat with pumped fluid loops to outside radiators. If a pump fails, equipment and crew can overheat."
+      }
+    },
+    {
+      "id": "world-2026-12-25-us-measles-seven-years",
+      "title": "US could need up to seven years to regain measles elimination",
+      "section": "health",
+      "topic": "health",
+      "regions": [
+        "United States"
+      ],
+      "what_happened": "ThePrint says the US could take up to seven years to eliminate measles again. The Hill reports officials fear RFK Jr. could undermine the CDC plan.",
+      "confirmed_facts": [
+        "The US lost measles elimination status this week.",
+        "ThePrint says regaining it could take up to seven years.",
+        "The Hill says officials warn the CDC plan could be undermined."
+      ],
+      "why_it_matters": "Measles spreads fast, so falling vaccine cover brings back old outbreaks.",
+      "what_to_watch": "CDC steps and case counts.",
+      "context": "The Conversation explains how diseases like measles make a comeback.",
+      "sources": [
+        {
+          "name": "ThePrint",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN1FkN1ZhVUdKYUtNV0NuMVhwaE11UTlTbUlHRDY5OC0tZmlnS3FKUlBqbE5CN0pQRURNZE5iZVBHRmp2eVN5WkgyaU1IWjN3OXBJY19KekY5Mmc2X1QzaUY2RWg5LTlUMkRSWFlaQ0FxSnlyWGczcFBQaVdrbUR2dGJTMjlGbmFZZWY5WDNaZWRGWTV6RU00NUtuaUNWcnpwWmljdUtEeHhLbXhtbzRJNk5MeXdRbThJeEc5aXZ5cThCQlhlSkRZcmpPc0ZSUdIB0wFBVV95cUxNUkh0bFRQRF91d1lsdUQ5d0FPM19Ud2xtS2wxS2lxV2pVNThtX0g0aFhIOTB5Ri01Q1NWblhyZGNhREloN0tsYUZOQ2tadEExS3hoV1ZXWEVzaUJDb243M2hCb2EwVzkxUHBrb0hvNmdhQzdoZTVid2RLbFlrcGQyV1R1bnNoTGM4T0I2OTk5QlNfOHJaemxwekZYUDlEV0tSdUtiSzlGMlRmTk91MHBONGVLMXFPYU40NVBUS3NqeThQc01zaFVWZGZQdjBNZ2wwTzJ3?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDBHazF3bmJqSTNhZERvSzk3emlCanV4TXQ4bGRIb2dUcS1La0lIaW8ya2RMYno5Y2RILWNlWjZCRkRiM3ZGSGpoNGZUN2tHbjMyVmpxT3oyRW9tYU52Z3NOakEyeDk4SjBZQ1o3Q0R6VG53a3YxZVo0WVBlc1gxOTVISFA1MXZqbkUwTXQyQkp6dw?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "The Conversation (Australia)",
+          "url": "https://theconversation.com/how-are-diseases-like-measles-making-a-comeback-296693",
+          "type": "news",
+          "published": "2026-12-21"
+        }
+      ],
+      "published": "2026-12-24",
+      "follows_up": "world-2026-12-24-us-measles-status",
+      "lesson": {
+        "concept": "Elimination status",
+        "explanation": "A country counts as free of a disease when it has no continuous spread for a set time, usually a year. Measles is so catchy that very high vaccine cover, around 95 percent, is needed to stop it. Once cover slips, spread can restart.",
+        "learn_more": {
+          "title": "How are diseases like measles making a comeback?",
+          "url": "https://theconversation.com/how-are-diseases-like-measles-making-a-comeback-296693"
+        }
+      }
+    },
+    {
+      "id": "world-2026-12-25-ukraine-christmas-truce-holds",
+      "title": "Christmas truce begins with both sides crying foul",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Europe",
+        "Ukraine",
+        "Russia"
+      ],
+      "what_happened": "A Christmas truce began after a day of heavy Russian strikes. Russia and Ukraine accuse each other of violations, but the Guardian says the first ceasefire appears to hold.",
+      "confirmed_facts": [
+        "Reuters says both sides traded blame as the truce began.",
+        "Putin says Russia has received no other truce requests, per The Guardian.",
+        "Pope Leo spoke with Zelensky and hopes for a lasting ceasefire."
+      ],
+      "why_it_matters": "A truce that holds could show whether wider talks are possible.",
+      "what_to_watch": "Violations reports and any extension past the truce.",
+      "uncertainty": "Both sides accuse each other and no independent check was in the reports.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUkJfSzFIWVdlc2ppZjV0X2NvTHY2TW5HWV9xMHY2M1N1RXlpVG5tODlhMFAwQmRtNEwtZU9oTEZLazU3MjNVOVRhRC16enM3WGFreHFjZ3dmb01FOHB5UzZtVGhJVDBBQ05qbk55R3hUNXpZY2Z5WURQa1laUjRCWlVsNEJuTkk4aU41TmdXZm5KTjEyaERvc3p1M0VGM3hGNk5veUNaWnl0VVBpaXBEMUh3MUVuaDE3YjhtWDJYaDRPRDE4ZHZEMzZkSkI3NVlRUzNkbXpzR2hmZk5WaloxbjU2NkVZVTM1ektMUE5IcGl2eDFJTWNIZGxxQmRhRW9v0gGGAkFVX3lxTFB4UWV3cFdWZHlHZVQ5d2VGVTAzNmNXeldlb3pEUEt4XzZnZl9fcE5VRzY0bzlwQUlkSDdVb0VxM1FkbkZMc0JEWFZWNklwU2VON0xVaTFKZGlCa2FHY3RsTnQzZDlrUGJUcXNucWNTaGhnc0VwaXJfQzR3aFY5Qmc2Y3R5c08wU241YlB1N0xiYVhvdlp6S08xMmRNQjhiQ29UbC15ZThMNkgyb2F1aFdodDJ4Y25tWWp2YzB4Mi1Uc2pjSkdjVmdxNzRpc3o5bEtSdThIVGc1NkdiV096UWhwbmhOZjFBT1hkWExLZGV6WUk5d05yTDRWNm43R000NnluRC16RlE?oc=5",
+          "type": "news",
+          "published": "2026-12-25"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV2RzTEVCY2x5NkZhcGJUQS1BUzlFV09fdFk1T0xhaTY3Qm5ZeUhuejVWVWlMYnUzTGdfdEdDMTItd0FTMmtkaFpxb09JR0FBM1lmLV9WMEpQdl8wVTk3MUFybHhnZ3NDRjBKMkprcU1PZXJpZGRiRU5EV1l0bDliWXgwOWdhbHloTjlXVmZ0Y1VQNmR6ZEllSnpMMTZnSWxzMnpIT1B2bklmTWxYamFUSW1aYW1VY2FIUlFMLXQ2OXFOanRzNWV5Z0NqanQ3VWJyeThtUF9LX09kLTlOVWhJcVRHQ3pYUkhkblNyXw?oc=5",
+          "type": "news",
+          "published": "2026-12-25"
+        }
+      ],
+      "published": "2026-12-24",
+      "follows_up": "world-2026-12-24-ukraine-christmas-truce",
+      "lesson": {
+        "concept": "Why short truces are hard to check",
+        "explanation": "With no neutral monitors, each side's claims are hard to test. Small incidents can be read as attacks. Even a short truce is a test of trust for longer talks."
+      }
+    },
+    {
+      "id": "world-2026-12-25-hormuz-mines-claim",
+      "title": "Iran says 14 tankers hit mines near Hormuz and the US calls it false",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Middle East",
+        "Iran",
+        "Iraq"
+      ],
+      "what_happened": "Iran says 14 tankers hit mines near the Strait of Hormuz in two days. The US says the reports are false. Oil steadied with little sign of harm to flows.",
+      "confirmed_facts": [
+        "Iran claims 14 tankers hit mines in two days.",
+        "The US calls the reports false, per Al Jazeera.",
+        "Explosions hit a former Kataib Hezbollah base in Iraq.",
+        "Mint says oil steadied with little harm to Hormuz flows."
+      ],
+      "why_it_matters": "A large share of the world's oil passes through Hormuz, so shipping fears reach pump prices.",
+      "what_to_watch": "Tanker data, insurers and oil prices.",
+      "uncertainty": "The mine claims are disputed and unverified.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+          "type": "news",
+          "published": "2026-12-25"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/oil-steadies-with-little-sign-of-harm-to-hormuz-flows-11798142325891.html",
+          "type": "news",
+          "published": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-25",
+      "follows_up": "world-2026-12-24-gulf-tankers-iraq-exports",
+      "lesson": {
+        "concept": "Sea mines",
+        "explanation": "Mines are cheap and hard to clear. A few reports of them can push up insurance and make ships avoid a route. That raises costs even if few ships are hit."
+      }
+    },
+    {
+      "id": "world-2026-12-25-dr-reddys-ceo-resigns",
+      "title": "Dr. Reddy's CEO Erez Israeli resigns, effective March 2027",
+      "section": "leadership",
+      "topic": "business",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "Dr. Reddy's said CEO Erez Israeli will resign from 31 March 2027. Co-chairman and MD G.V. Prasad will oversee leadership until a successor is named.",
+      "confirmed_facts": [
+        "The resignation takes effect on 31 March 2027.",
+        "G.V. Prasad will oversee leadership in the transition."
+      ],
+      "why_it_matters": "Dr. Reddy's is a major Indian drugmaker, so its leadership shapes pharma exports.",
+      "what_to_watch": "The successor and any strategy change.",
+      "sources": [
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/Industry/dr-reddys-ceo-erez-israeli-resigns-effective-march-31-2027/article71854372.ece",
+          "type": "news",
+          "published": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-24",
+      "lesson": {
+        "concept": "Succession planning",
+        "explanation": "Boards often name an interim lead while a search runs. This keeps strategy steady. A long notice period gives time to hand over."
+      }
+    },
+    {
+      "id": "world-2026-12-25-cop31-ends-no-pact",
+      "title": "COP31 ends without a climate pact",
+      "section": "climate_energy",
+      "topic": "climate",
+      "regions": [
+        "Global",
+        "India"
+      ],
+      "what_happened": "COP31 ended without a climate pact. India's Bhupender Yadav said India engaged until the end. A Lancet report separately called climate change a global health emergency.",
+      "confirmed_facts": [
+        "COP31 ended without a pact, per DD News.",
+        "India says it engaged till the end.",
+        "The Lancet report says harms are accelerating."
+      ],
+      "why_it_matters": "Weak talks mean pledges stay voluntary while heat, floods and health harms grow.",
+      "what_to_watch": "National climate plans and the next talks.",
+      "analysis": "An Observer essay says the pledges were written for a world that no longer exists. This is opinion.",
+      "sources": [
+        {
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdkhCeDFhaTFpT08tbldMenJlaTFvTmdrcl9zOUluRkFhWGZaQ3UxMXZmRWp6V1VlNXk1blY1bm1MOWU2a2ZfRU0wV25sQmItVlJHSG83cXBMMTBKWDJLd2ZLOW1YVHliT0VtWlNORjBSQjhjeF85RjNtcWJ5RkNQYzdieEs2ZU5YU2hxTi1GWGFpWjd5SlJ3SnVPaHhpTUs4S1FlN2NRdnE?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "Observer",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vdTR2STA2TmdKVllUcHcyVDhISVRZX0dLQS11bC13cTBmZmdXWHVIYXF0VTRxU0l0ek1SYkFlNEtLd1pDTkpvZ0RQWjhwV0dFRHcycVdVNmt4S28tVXRxcHd2NktaZUhBc1I3ZDR5VEVucVU?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0RmVVk5R0R1SlZ5bmxUd0kzbW43UDl0ckZYMUprTl9aMzZ3Mzl1NkM5bUdaUTlkMk51eUludThnbFAydUFfekFtMUcwT2pjVUVGS1YtN1JKS0ZGMjRJMUVOTzJna2ZzOXJIb2NHRE9YMmlUSXI0ZTRRaWlMeGxCa2dPdGNzZGFCUWVqRmR5aHBuU1hRc2VCc0FpUnFwRGVmM2lCRnJBaXNUUdIBrwFBVV95cUxOQVdGZGZhNXpYX1dYYVJkWVpEVXQ3cUF3aVF0TDhLQWJCZU9zWHhBb0dIa2NMTk5SWC1fem9OV3FBVWI2VjI1eEJ5SFhjZEtLano0TzlWT1hxVFpqYlNvbF9lNnpfQV9pNGpud1VjNWRsb2JyR3c1M1hGdTY5bnZsWjljUmlWcnQ1eDJ1NDdUNjh6VEFyUUNlcVdBZk14YXFNTDdVT2p2YmR6QlVwT3VF?oc=5",
+          "type": "news",
+          "published": "2026-12-24"
+        }
+      ],
+      "published": "2026-12-24",
+      "follows_up": "world-2026-12-17-g20-no-climate",
+      "lesson": {
+        "concept": "Why climate deals stall",
+        "explanation": "UN climate talks run on consensus, so a single holdout can block text. National pledges are voluntary and hard to enforce. Big emitters may wait for each other to move first."
+      }
+    },
+    {
+      "id": "world-2026-12-25-un-caretaker-pollard-explained",
+      "title": "What Pollard's caretaker role means for the UN",
+      "section": "explainers",
+      "topic": "international_relations",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "The Conversation says Catherine Pollard's caretaker appointment gives the UN until the end of February to agree a new secretary-general. The Council has been picking since July.",
+      "confirmed_facts": [
+        "Pollard was sworn in as interim chief.",
+        "Guterres's term ends on 31 December.",
+        "The Council has been choosing since July."
+      ],
+      "why_it_matters": "Without a clear leader the UN's role in crises could weaken.",
+      "what_to_watch": "Council votes before the end of February.",
+      "analysis": "The Conversation's author sees the caretaker deal as a short deadline for the Council to agree.",
+      "sources": [
+        {
+          "name": "The Conversation (UK)",
+          "url": "https://theconversation.com/where-catherine-pollards-appointment-as-caretaker-secretary-general-leaves-the-un-299549",
+          "type": "news",
+          "published": "2026-12-24"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
+          "type": "news",
+          "published": "2026-12-23"
+        }
+      ],
+      "published": "2026-12-24",
+      "follows_up": "world-2026-12-24-un-caretaker-pollard",
+      "lesson": {
+        "concept": "How the UN picks a chief",
+        "explanation": "The Security Council recommends a candidate. Any of the five permanent members can veto. The General Assembly then appoints. A veto can stall the whole process.",
+        "learn_more": {
+          "title": "Where Catherine Pollard’s appointment as caretaker secretary-general leaves the UN",
+          "url": "https://theconversation.com/where-catherine-pollards-appointment-as-caretaker-secretary-general-leaves-the-un-299549"
+        }
+      }
+    },
+    {
+      "id": "world-2026-12-25-congress-oversight-limits",
+      "title": "What a new Congress can and cannot do to investigate a president",
+      "section": "explainers",
+      "topic": "politics",
+      "regions": [
+        "United States"
+      ],
+      "what_happened": "A legal scholar in The Conversation asks how the new Democratic Congress can use its oversight powers against resistance from the Trump administration.",
+      "confirmed_facts": [
+        "The piece is by a legal scholar.",
+        "It says to prioritise substance over theatrics."
+      ],
+      "why_it_matters": "Oversight is a main check on the executive in the US system.",
+      "what_to_watch": "Which hearings and subpoenas the new Congress picks.",
+      "analysis": "The author argues focused, evidence based probes beat show hearings. This is the author's view.",
+      "uncertainty": "Only the summary was available.",
+      "sources": [
+        {
+          "name": "The Conversation (US)",
+          "url": "https://theconversation.com/what-congress-can-and-cant-do-to-investigate-the-trump-administration-297042",
+          "type": "news",
+          "published": "2026-12-22"
+        }
+      ],
+      "published": "2026-12-22",
+      "lesson": {
+        "concept": "Congressional oversight",
+        "explanation": "Congress can hold hearings, subpoena documents and control funding. When an agency refuses, the fight often goes to the courts. That makes choices about which cases to press important."
+      }
+    }
+  ],
+  "generated_at": "2026-12-25T03:34:25Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Started from the Haiku shortlist and read the shortlisted rows. Explainer rows came with it. Indian Express Explained, Indian Express India and Reddit world and science failed, so coverage there is thin. Business had few rows, so it is covered by briefs. Sensex, rupee and chip bill reports conflict and the items say so. Several items rest on headlines only and say that. No web searches were used.",
+  "briefs": [
+    {
+      "title": "Lebanese prime minister resigns, saying his life in danger",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZmkxRjZPZy13Tm1ZeDVDeXBzaTUwaGRjRERPZWlheWVrLUlfZzU0eWw0amJxRmI3WmNRaDBMWkNSZkRYSnZsUTFQR0ZyT2djSjZFc1FSZVFFVlNwTWxIYl9KOERwRkJEblIwcWF0SEE2RkRiYkJOM1R0eFBaSGFYbkJoWk8yQmFlX0w1R2twRllSTUlqa2hkdlRVSU8?oc=5",
+      "source": "Yeni Safak English",
+      "section": "leadership",
+      "line": "Lebanon's prime minister quit citing danger to his life."
+    },
+    {
+      "title": "Philippines’ Vice President Ousted for Corruption, Banned for Life From Public Office",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbmNaNWtBdTQ4anBmYmF6VE5NTTBlOHBDbGlOcUpzblNjdGIybXp5ekJNcHJqOXNsc2Jvalgxd1JhX211cW1kSUI4cVp6cTZMeTkxSlEta0sxMzFxdlhzMFMxNXk5cVhWWjZJOE00aUFUVHFMbE03Y0pEdk5POEhydThxTG9rcnNXQ3UxQk5SNEpHWGVUU1hQd2E2cTlxTE5aRUdtcjhGYndaRld6NXZKZWlCa2JiUQ?oc=5",
+      "source": "globalpost.com",
+      "section": "leadership",
+      "line": "The Philippine vice president is barred for life from public office."
+    },
+    {
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "leadership",
+      "line": "The king urged politicians to end Belgium's crisis after the prime minister resigned."
+    },
+    {
+      "title": "Libya’s eastern commander hands military command to son in succession move",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "leadership",
+      "line": "Libya's eastern commander handed the armed forces to his son."
+    },
+    {
+      "title": "New Nepal PM Balen Shah thanks PM Modi, says Nepal keen to deepen engagement with India",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR05XY2FvcVEzd0VJRVV0MGM5MkE0WXNFd0IyemhQZlpqemFLbngwS3RrNHc2dVh1NXNiTWpKTWhvV3BGWFlWU29vSXFkMl9MVndwQ0dOWEhWMG53eUNaYk5mQ1Jxck5rblM5R0xhSVZ5dGVYQXhTY0RPY1ZYc2gyOEpvUTFKclowY0FSUGhOTVd6Y2NyejFmdlhCSXZyU0xEaXI1eTBsYVR1eTZ1eGFPLXN3?oc=5",
+      "source": "DD News",
+      "section": "leadership",
+      "line": "Nepal's new prime minister wants deeper ties with India."
+    },
+    {
+      "title": "Three dead as Syria security source reports Damascus car bomb",
+      "url": "https://www.thehindu.com/news/international/damascus-car-bombing-incident-updates/article71855452.ece",
+      "source": "The Hindu International",
+      "section": "conflict_disaster",
+      "line": "A car bomb hit a Damascus district with embassies and UN offices."
+    },
+    {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "conflict_disaster",
+      "line": "The toll may still rise in Khyber Pakhtunkhwa."
+    },
+    {
+      "title": "At least 115 people killed in Congo during days of flooding in Kinshasa",
+      "url": "https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece",
+      "source": "The Hindu International",
+      "section": "conflict_disaster",
+      "line": "Flooding hit about 5,600 households."
+    },
+    {
+      "title": "Afghanistan Says 60 Killed In Retaliatory Strikes On Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFpIS2MzOWo4ODJwOVhoX1hQRm9kN0dlbFFNUFRwM2tRMTBRSDBPa2IxdDhJWF9ha1MtYXl1Q3BGYWI2bG0xQVNQT0xiZkxuUnUxVlJqczV4Z2FrU1ZYWXp3X0dhcUJOWnhHSklNQW0wbWFpWmgwbld6OFRUclJ1Y3p0ZHcxRndqdU5BUkFfSUU5SFhETTMwcG9Mb0ZsZ0l1S1ptOWNwcGFVelnSAbMBQVVfeXFMTU1SMlhHY1kxNzB1T3A1UWw1NU81TW5vWU9UM3A1OEZEeTh1Qjc3c1JZTGxwYkVxSVAxbHJocF8tR3hTTUFjNXdnQkc3anFMaG1rSFJ6akxIYWFwSmh5eDFsQzllYmJ4UFVmV1huSzk5dHQwMlZHWHpvTFRLa2dSN2p6TjVKa2FOQW1fRGdXZDhUcGdOQmtCbHh3VnRSZHhmWllyeVhfQTVZX3VCY2NWbTRmS1k?oc=5",
+      "source": "NDTV",
+      "section": "conflict_disaster",
+      "line": "Afghanistan says it hit back at Pakistan. The figure is unverified."
+    },
+    {
+      "title": "Taiwan condemns China maritime drills, urges ships to disregard orders",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5",
+      "source": "Reuters",
+      "section": "geopolitics"
+    },
+    {
+      "title": "Trump orders review of offshoring of American jobs through GCCs",
+      "url": "https://www.thehindu.com/news/international/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/article71855421.ece",
+      "source": "The Hindu International",
+      "section": "geopolitics",
+      "line": "The US labour department says it will use every tool to end the practice."
+    },
+    {
+      "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+      "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
+      "source": "The Hindu Business",
+      "section": "business",
+      "line": "Several Indian banks have reported breaches in recent months."
+    },
+    {
+      "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+      "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+      "source": "The Guardian World",
+      "section": "business",
+      "line": "Altria and Japan Tobacco offered a joint £30.2bn bid."
+    },
+    {
+      "title": "As reports of 40,000-plus Oracle layoffs go viral, here’s what co-CEO said on job cuts days ago: First qu",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNYm5GYVo0cE02SzYyRlgweUNsUFFrMG8tOURQS0dXZHp4TkxDdTdsVjV0T3ZpRmhTQWdjNTJ5bEs1VjQ2YXJJSkpZRGNmWDBHWmxzellCVk52blZzaXNVR0tacVpKeHFpbjZIdnVkSE1udGJmR1hoend2UzdpWTBiQmRnUmVOaDhFaHNjczFUOWRwbUtsY2hIY3d2TUN3UjM4NC01U3Z3MHl4TGVmM3RTblpRQXNlXzE1MG1tRHl6SFd6Um9WQlk5eWlZZG9URUt0OWhsdjVybUlrbWJ3RDFsWG4weVM2WUxrelRORm12S0pJaGZ5RkQ2ZGpEdVlMUjJUN3RSX2Z5RHI1Rlkzb3lRUmxISVgyQV8wYlYzSXJpOGxBc3FDY1NTbGR6OWU3N01yQm1VMjBzUUMwVFZyU0HSAcMCQVVfeXFMUEZ4MFlLNURLYjFUbC04YVFSUS01Z3R5bHRmeDhFb0VKVFhNRUt5dl9VR3hmNl90QURTOWRYV2ZvczhPTWVNZ2xNUndFb0Q1cFFxOE9LVHNldFZndWxpOXpBQUpCa3JxWDh5aVFveU1HVWlTYUZ3TkRROEFOLVJUeDROQWhQWldfakNUSkljQTdQYUtXNGFKUHZkeGc2a2twdTMzeVJZSTEzQ2lkV2l4dUlrUHZqN1BSaUlFQi1HV3NUa3VvNHVIUmozdlFWZU5neDh6X2dfTEFfaWtqaWYyaUhLY2VzM3RJMWJ4UU81NjREcW9iOGg1QktscDhrNkw0d2RaZXFtYzNxeGtJZFFVTjBlcFAwUGhidV9TT1hOUjBCY1RBSzJnRmRpSzhvVGVqbEEyRE1VZGRSUEJwbWhuemRadlk?oc=5",
+      "source": "The Times of India",
+      "section": "business",
+      "line": "The figure comes from viral reports. Check the company's own statement."
+    },
+    {
+      "title": "India’s startup funding illusion: $11.9 billion raised, but funding rounds plunge 38%",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSmpLMW5qbGFrY1Nldi1hSkdrZm1FVjhROHlGRklvaVpvNUE1MWtTMUN3S0huZmVMdDJqY3Nxc2NrN3lUaVBPSUxJRm85dkhPa0FMTktVNlg1UGw4bW4wczRzWGw3VHhCblpjWElVUTBrM3BCNXFxcDMwN1N1ajdBY2JZbWdONDF2ZGplNXRNSVNkTDJYUmVZR1hlS0hNRWo2WkpxSWNma0tTVzc3LW5PQ19wZmVYc0pKTmpBS3RYMThXQjNkUUE?oc=5",
+      "source": "ET Edge Insights",
+      "section": "business",
+      "line": "Rounds fell sharply even as the total raised looks large."
+    },
+    {
+      "title": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom?",
+      "url": "https://www.livemint.com/market/ipo-listings-in-2026-india-account-for-25-of-global-market-debut-what-is-fuelling-the-country-s-public-issue-boom-11798132431672.html",
+      "source": "Mint Markets",
+      "section": "economy_markets",
+      "line": "India is set to account for nearly a quarter of global listings."
+    },
+    {
+      "title": "Apple issues urgent iPhone update to stop ‘extremely sophisticated attack’",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOazV6Qmh3eW5UNnpYdEh5bTFucVRjalAwTUJDZWFwUm15WUVGZFA1ekFwRk9TU1lOX3B1V0s1VDZlbXJmZXQ3MVBBY3VmNGNtVTUySWZ6U3cwQ3RrQjk3bHFBdDJyYk1KdU5zM0ZOSnJGUW5DSUw0VUJ4V1FxSE8zbXh0X0pyWlhwWlFkSTZhREdxUkNiWXRZTy1vSmk?oc=5",
+      "source": "The Independent",
+      "section": "technology"
+    },
+    {
+      "title": "Singapore’s NHG Health suffers suspected AI cyberattack affecting 1.1 million people",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUGF2dVM2OEhxa1QzV3gycV85eXFMTnJFSkdSTWlGd3l0MzlfV1R6MkVVYXlxSWRRTUFDRlZWMXRGV3BLUERnb1RtLWhDejBJaTVzSFpMblo2VXY1VEM2WDBXQzFYcVlIcS1od0pzb2ZPUnJFRy1ZLTFzR18tUGRwTzYyUGZjaWUzSTRqUWZEcVhUZkRUZUl4bUlNR1k5clBPbEdCNmhBSENzdzU1WXY0R3ZvTGhvcTUxeGpUSzZCZnlnNmQtM09INUM4OGozeGZwZXVySGttZE9KamdZZFM1cDh3cU1Ldw?oc=5",
+      "source": "ET CIO SEA",
+      "section": "technology",
+      "line": "About 1.1 million people may be affected."
+    },
+    {
+      "title": "India Unveils Draft AI Rules With Harm-Prevention Focus, Plans Safety Institute",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tb0hqZ1cxQUlqQTNwQURoV0FvU0RmeWw5OEQzNFNNQlVONWU0Zjh3TDloaHE5T2pDSEJjMmdteHc0WElvNDJvUDVuTXcybWNjZ3Z2SXlRaUwtODgxUWhOZ3kzdUsxMlg3UnBWU0dnS0V3dUNHZHc?oc=5",
+      "source": "BigGo Finance",
+      "section": "technology",
+      "line": "India plans a safety institute alongside the draft rules."
+    },
+    {
+      "title": "US markets today: Up 92% in a month! Anthropic stock hits 52-week high; why is AI stock skyrocketing? 3 reasons",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-up-92-in-a-month-anthropic-stock-hits-52-week-high-why-is-ai-stock-skyrocketing-3-reasons-11798161576608.html",
+      "source": "Mint Markets",
+      "section": "technology",
+      "line": "Anthropic shares closed at $157.05 on 24 December, per Mint."
+    },
+    {
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "source": "CNBC World Markets",
+      "section": "technology",
+      "line": "SpaceX says Ukraine used drones on Starlink without authorisation."
+    },
+    {
+      "title": "NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzZfX2FIVWxOVVEzcE9tNnRMSEFHWE5td0p4bVYwcmlSanBySGFFdXFYNVRnV05yVUZaalhMRmJ1N3JyYnJDb0t3LVhuZVVmdGRYWXZIWWNVelk3cTJtRDUtTGZhdXlPMGZwVkUwaFAtWGVGMjJMZU82X0lObS1BNW4ybFBqVnhVYm5PUklFWkhtREwtTWF0TE5YR04wa2ZiQ3c?oc=5",
+      "source": "SciTechDaily",
+      "section": "science_space"
+    },
+    {
+      "title": "China unveils plans for key 2027 moon missions, including lander’s first flight",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSXZCMnE4dkxoZHB3SE92aU1HaHFmblFzb0NNa3V1TDdSaDFrOEt5OUlraV8zdWZZQWpyV3hJOTZGTTg1Qkl1dUQ0LTQ2TEE2SldwMFZDSUVzOFIzenJENHpwcENpbTRNUkEzMHlzRHZyNEF4X2UxdHJ0ZW5IY2ZXSW5XT0VPR2JBMy05cFlXUVhuNU0xVGloOGk1MlhWdnVTc2gtV19XZkQ0Y0p0RjJNR2VXQmNUVFgtdjRDZ2FjSEI4Q1ZkbUp0ZtIByAFBVV95cUxPMFJJYUdsSk5melFaMEhLRHQ4blRvLUZ6aWxkXzQwN3hjV3ZMVXNtM25BbjF2cDFMZ3RSWHBSU3NmQkpDSVA3OHh1M1VtRE45TjFKX1ZSQnYtb1VRYXFMT2ZwaHBTc0JyTXhrNmJfRHVZNlVfeHFjQzdvWjVwTDZfdjJhbkZxSkxpV3BsNmFZRW40MDA2MGFwa3h0bnh2NjFsTVZiUUpBdHh6UWFabWpSTnFXcmtXQ0hTZUtNY3FDcTZYYnRuWWxnXw?oc=5",
+      "source": "South China Morning Post",
+      "section": "science_space"
+    },
+    {
+      "title": "India’s First Human Space Mission Gaganyaan Scheduled For 2028, Centre Tells Lok Sabha",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVElzclBYbWYtRjRjTVk2cExyX2ZsLVZ0YlU0SFpLYWhVakxndE1CNi1LeVRObWVRLXhYRGtRc25hVER3LUNobFRKaDVfcHF4X0FfMVdsT3JybnJKUjlHai0wYUdDVFFGUFVYeDBEMS15WkROWjZMR2FXNDVnRjNvSGVLZVBHelZVMThHRWZnS3VzQjBZTTR6NlVfN28zalJNc09vQkdfeTRIWjJoNXNJLUNJc0k4ZXRxSTR1ZmltcWlfVW9wSm9yelZZU21DSzgtbkZmdDh3?oc=5",
+      "source": "ETV Bharat",
+      "section": "science_space",
+      "line": "The Centre told the Lok Sabha the first crewed flight is set for 2028."
+    },
+    {
+      "title": "What is Perijove, the new Covid variant spreading in the US and Europe?",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTWM5QjBSTnUtSWFubl9MRnRBXzFENGhNWjhiYlRFYXhqTFptZDRLcFNVNDNVdk9xZHgyYUVSV0lCVDN3SXBjaDE0SUtOMnhidldDTEEtREd5Zk4walpyUkNIbVFOMTR2Nzg1ekpvYl9qb1N6WUZvalZlalVxNEdqRm03MG5NWWxDWG44dVJSM0NtbWhxaUQxMnNwYjBRaVVBT3hsWExscm9XUUhDZXRNV1dsU2pHMG5vNER6TNIBwgFBVV95cUxQSUFSX0RyRlBEXzk0UDU4ZE96Z01VSS1MYnRYS0E3NEdrNXdHdl96SW1HblZSQVMwOEdIRXlWQ0kyeldSVURNQVlKQU9lTE5mUmpjUTRfaWpYeWdfbHVfNF8xbzlBTDlnQ0xiRVRmOVBvQmtXMTFRc2RWNEw3bFhDYXFmTmtqQzJpTU1sVGlvNk5MZkZZbzBrdFctUmdUdFZSS0dfRGgwS0lkbC1LTXR1UFdEVDlhV0Q2YjV2ejJVVjdXZw?oc=5",
+      "source": "Firstpost",
+      "section": "health",
+      "line": "Only a headline was available."
+    },
+    {
+      "title": "Kenya officially Ebola-free: health ministry",
+      "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+      "source": "The Hindu International",
+      "section": "health",
+      "line": "The country had its first case on 6 October."
+    },
+    {
+      "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+      "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+      "source": "NPR World",
+      "section": "health",
+      "line": "Women had been trusted to enter homes that men could not."
+    },
+    {
+      "title": "Trump administration to scrap rules around preventing methane emissions",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+      "source": "The Guardian Environment",
+      "section": "climate_energy",
+      "line": "The EPA proposes to scrap the methane super emitter program."
+    },
+    {
+      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "climate_energy",
+      "line": "A cross country winter storm also grounded flights."
+    },
+    {
+      "title": "Judge rules Education Dept. wrongly cut $134M in grants for low-income students",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWpYWUJTUjNyTW5qd3J3TmVvZ2hGbGMwZTdhaUNMMWZEQ0ItMExrZWFHU0QzYlFwT0NJaDczMzJJT09LQk9LVkY5ek55aVl0V1V3bm9SNVoxdnVRRDIxYkFBVVdVcEUzS0RBRTY3aHlFNUh0LWdIVlFqZ0dfV0Njb0d0emttZ042MEd6MEdJcE0wTkx6Tjdqd3p3dFFmT29MUjdpcERLWnQtVi1qcUNsUjhSa04wekdRS0dnRg?oc=5",
+      "source": "The Washington Post",
+      "section": "society",
+      "line": "A judge ruled the Education Department wrongly cut $134 million."
+    },
+    {
+      "title": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LbnBaUGFlRUZIaEdIR1djOG5MN3NxTDE5UU5YTUdORXl2bWtOSmFNaVh4dm00YTVyemFZZjB5eGhybDE2LVN2RW1YbjcwWjJlLXAwZkplU2ZKWGJsNTcw?oc=5",
+      "source": "Nature",
+      "section": "society",
+      "line": "Nature reports a rise in papers citing articles that do not exist."
+    }
+  ]
+}

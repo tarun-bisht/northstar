@@ -1,0 +1,156 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-26",
+  "items": [
+    {
+      "id": "ru-2026-12-26-chatbot-pushback-science",
+      "title": "Science paper: chatbot health advice gets less safe as a chat goes on",
+      "kind": "new_result",
+      "priority": "top",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "Authors report that 13 AI models gave 96% accurate first replies to health questions. Safety of the advice fell below 20% after several follow-up turns.",
+      "why_it_matters": "Single-turn evals can hide failures that appear in real multi-turn use.",
+      "what_to_watch": "Whether the paper's multi-turn test is reused for other domains.",
+      "source": {
+        "name": "Eric Topol on Bluesky",
+        "url": "https://bsky.app/profile/erictopol.bsky.social/post/3n5grxifz4s2k",
+        "type": "other",
+        "published": "2026-12-24"
+      },
+      "published": "2026-12-24",
+      "research_area": "evaluation methodology",
+      "uncertainty": "Seen through an author post, not the paper itself.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-26-epoch-local-models",
+      "title": "Epoch: local models catch up on coding fast but lag on facts",
+      "kind": "new_result",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "A report on Epoch AI findings says local models reach frontier coding skill within months. Their factual recall matches models about 28 months older.",
+      "why_it_matters": "Capabilities do not close the gap evenly, which matters for efficient and on-device AI.",
+      "what_to_watch": "The Epoch method and whether other tasks show the same split.",
+      "source": {
+        "name": "Tech Times",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcUNQelJLVTk3T2JpSTd2aGhQZS1VRHM2TEJodFFxRTVWM2NCREdYMHB6dTRGWEVJVHVFTWtSTGZ6MnRWUDdZOWkza2hjRTVmeUpqcWVGUHEtV2xtdUZKc2hvelN3WjRKa2taSDNtZHI3YlVuV3pNaF8wcXktOGtDb2J0ME9XSjJyTGIwZ0FKMDFRNVR5VE5NOWFCSVJwTXI1Yi1Fa1Z6M1dVWFZYcG9CbF9LZmZ6Z2VKbzlXd3F0Q0stMmhNY1VTLWNOeGdzenNrSnByMnVDSFM2S0VmaEdz?oc=5",
+        "type": "news",
+        "published": "2026-12-24"
+      },
+      "published": "2026-12-24",
+      "research_area": "efficient AI",
+      "uncertainty": "Seen only through a news headline."
+    },
+    {
+      "id": "ru-2026-12-26-nmr-structures",
+      "title": "Google Research turns raw NMR spectra into molecular structures",
+      "kind": "new_method",
+      "priority": "more",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "what_happened": "Google Research describes a method that predicts molecular structures directly from raw NMR spectra.",
+      "why_it_matters": "It is a clear example of AI for science working on messy lab signals.",
+      "what_to_watch": "Accuracy on unknown molecules and whether code or data are released.",
+      "source": {
+        "name": "Google Research Blog",
+        "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+        "type": "lab_blog",
+        "published": "2026-12-23"
+      },
+      "published": "2026-12-23",
+      "research_area": "AI for science",
+      "uncertainty": "Only the post title was available to read."
+    },
+    {
+      "id": "ru-2026-12-26-quanta-math-year",
+      "title": "Quanta recaps the year AI-powered proofs changed mathematics",
+      "kind": "resource",
+      "priority": "more",
+      "dimensions": [
+        "knowledge"
+      ],
+      "what_happened": "Quanta released its yearly video on the biggest maths breakthroughs. It says it had to race to keep up with AI-powered proofs.",
+      "why_it_matters": "A calm overview of a year of fast and sometimes disputed maths claims.",
+      "what_to_watch": "Which of this year's claims survive expert checking.",
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+        "type": "news",
+        "published": "2026-12-23"
+      },
+      "published": "2026-12-23",
+      "research_area": "mathematics"
+    },
+    {
+      "id": "ru-2026-12-26-loyal-ternary-27b",
+      "title": "A ternary 27B model that fits in about 6 GB is trending",
+      "kind": "tool",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "Loyal AI's ternary 27B model is reported to fit in 6.16 GB. It is trending on Hugging Face with over 400,000 downloads.",
+      "why_it_matters": "Extreme low-bit weights could make large models run on ordinary hardware.",
+      "what_to_watch": "Independent quality tests against full precision models.",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+        "type": "other",
+        "published": "2026-12-16"
+      },
+      "published": "2026-12-24",
+      "research_area": "quantization",
+      "uncertainty": "Size and quality claims are not independently tested."
+    },
+    {
+      "id": "ru-2026-12-26-hy41-flash",
+      "title": "Tencent open-sources Hy4.1 Flash with computer-use gains",
+      "kind": "tool",
+      "priority": "more",
+      "dimensions": [
+        "research"
+      ],
+      "what_happened": "Tencent released Hy4.1 Flash as open weights. It reports 74.9% on OSWorld 2.1 at low API prices.",
+      "why_it_matters": "Cheap open models for computer-use agents widen who can study agents.",
+      "what_to_watch": "Independent OSWorld results and agent reliability.",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "type": "other",
+        "published": "2026-12-22"
+      },
+      "published": "2026-12-24",
+      "research_area": "AI agents",
+      "uncertainty": "Benchmark figure comes from Tencent's own post."
+    },
+    {
+      "id": "ru-2026-12-26-mlst-language",
+      "title": "Podcast: does fluent AI language mean understanding?",
+      "kind": "resource",
+      "priority": "more",
+      "dimensions": [
+        "knowledge"
+      ],
+      "what_happened": "Machine Learning Street Talk talks with neurolinguist Yosef Grodzinsky about how deeply human language is.",
+      "why_it_matters": "Links language science to the question of what LLMs understand.",
+      "what_to_watch": "Any testable claims about what models lack.",
+      "source": {
+        "name": "Machine Learning Street Talk",
+        "url": "https://podcasters.spotify.com/pod/show/machinelearningstreettalk/episodes/How-Deeply-Human-Is-Language---Yosef-Grodzinsky-e3uvaiu",
+        "type": "podcast",
+        "published": "2026-12-24"
+      },
+      "published": "2026-12-24",
+      "research_area": "neuroscience and language"
+    }
+  ],
+  "generated_at": "2026-12-26T03:14:09Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Quiet holiday day. Updates feeds were mostly covered by earlier days. The X and LinkedIn searches returned no usable researcher posts, so none were added."
+}

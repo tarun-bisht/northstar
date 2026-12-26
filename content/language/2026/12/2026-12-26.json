@@ -1,0 +1,122 @@
+{
+  "schema": "language",
+  "date": "2026-12-26",
+  "items": [
+    {
+      "id": "lang-2026-12-26",
+      "language": "japanese",
+      "title": "Taking a taxi",
+      "theme": "taking a taxi: saying where you want to go, showing an address, asking how long it takes, and asking the driver to stop here",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "東京駅までお願いします",
+          "romanization": "Tōkyō eki made onegai shimasu",
+          "meaning": "to Tokyo Station, please",
+          "note": "まで (made) means as far as. Swap in any place name."
+        },
+        {
+          "text": "この住所までお願いします",
+          "romanization": "kono jūsho made onegai shimasu",
+          "meaning": "to this address, please",
+          "note": "住所 (jūsho) means address. Show it on your phone as you say this."
+        },
+        {
+          "text": "どのくらいかかりますか",
+          "romanization": "dono kurai kakarimasu ka",
+          "meaning": "how long does it take?",
+          "note": "どのくらい (dono kurai) means about how long. At the station you asked 何分 (nanpun), how many minutes."
+        },
+        {
+          "text": "次の信号を右にお願いします",
+          "romanization": "tsugi no shingō o migi ni onegai shimasu",
+          "meaning": "turn right at the next traffic light, please",
+          "note": "信号 (shingō) is a traffic light. For left, say 左 (hidari)."
+        },
+        {
+          "text": "ここで止めてください",
+          "romanization": "koko de tomete kudasai",
+          "meaning": "please stop here",
+          "note": "ここで (koko de) means here, at this spot."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "こんばんは。どちらまでですか。",
+          "romanization": "Konbanwa. Dochira made desu ka.",
+          "meaning": "Good evening. Where to?",
+          "note": "Driver"
+        },
+        {
+          "text": "東京駅までお願いします。どのくらいかかりますか。",
+          "romanization": "Tōkyō eki made onegai shimasu. Dono kurai kakarimasu ka.",
+          "meaning": "To Tokyo Station, please. How long does it take?",
+          "note": "You"
+        },
+        {
+          "text": "十五分くらいです。",
+          "romanization": "Jūgofun kurai desu.",
+          "meaning": "About fifteen minutes.",
+          "note": "Driver"
+        },
+        {
+          "text": "わかりました。",
+          "romanization": "Wakarimashita.",
+          "meaning": "I understand.",
+          "note": "You"
+        },
+        {
+          "text": "すみません、ここで止めてください。カードでお願いします。",
+          "romanization": "Sumimasen, koko de tomete kudasai. Kādo de onegai shimasu.",
+          "meaning": "Excuse me, please stop here. By card, please.",
+          "note": "You, near the station"
+        },
+        {
+          "text": "はい。ありがとうございます。",
+          "romanization": "Hai. Arigatō gozaimasu.",
+          "meaning": "Sure. Thank you very much.",
+          "note": "Driver"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask to go to Kyoto Station?",
+          "answer": "京都駅までお願いします。(Kyōto eki made onegai shimasu.)",
+          "hint": "Put made after the place."
+        },
+        {
+          "question": "The driver asks どちらまでですか (dochira made desu ka). You have the address on your phone. What do you say?",
+          "answer": "この住所までお願いします。(Kono jūsho made onegai shimasu.)",
+          "hint": "Address is jūsho."
+        },
+        {
+          "question": "How would you ask the driver to turn left at the next traffic light?",
+          "answer": "次の信号を左にお願いします。(Tsugi no shingō o hidari ni onegai shimasu.)",
+          "hint": "Left is hidari."
+        },
+        {
+          "question": "The driver says 二十分くらいです (nijuppun kurai desu). How long is the ride?",
+          "answer": "About twenty minutes.",
+          "hint": "Nijū is twenty."
+        }
+      ],
+      "say_aloud": "Pick three places you would like to visit. Say ＿＿までお願いします (___ made onegai shimasu) for each one. Then finish the ride with ここで止めてください (koko de tomete kudasai).",
+      "resource": {
+        "title": "Survival Phrases #5: Taxi",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/survival-phrases-5-taxi?lp=151",
+        "url_verified": true,
+        "note": "An audio lesson explained in English. It teaches made and onegai shimasu, and how to ask for a receipt. Some lesson notes need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-26T03:13:42Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Thirty-first pack. A practical travel theme that reuses made from the train pack and right and left from the directions pack. New words are jūsho, shingō and tomete. The lesson link was found by search and its page was opened in this run."
+}

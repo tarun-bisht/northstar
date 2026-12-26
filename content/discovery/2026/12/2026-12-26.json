@@ -1,0 +1,157 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-26",
+  "items": [
+    {
+      "id": "disc-2026-12-26-grodzinsky-language",
+      "title": "How Deeply Human Is Language? — Yosef Grodzinsky",
+      "creator": "Machine Learning Street Talk",
+      "type": "podcast",
+      "category": "AI and cognitive science",
+      "topic": "language in brains and in language models",
+      "url": "https://podcasters.spotify.com/pod/show/machinelearningstreettalk/episodes/How-Deeply-Human-Is-Language---Yosef-Grodzinsky-e3uvaiu",
+      "audio_url": "https://traffic.megaphone.fm/APO4355174941.mp3",
+      "url_verified": true,
+      "description": "A founder of neurolinguistics asks if fluent chatbots understand language the way people do.",
+      "duration": "80 min",
+      "why_recommended": "A fresh episode that tests what language models really do against what brain science says.",
+      "what_i_might_get_from_it": "You will see what linguists mean by understanding, and where chatbots may differ from the human brain. You will get sharper questions about model evaluation.",
+      "action": "listen",
+      "time_required": "2h",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "cross_domain": {
+        "fields": [
+          "AI",
+          "neurolinguistics"
+        ],
+        "connection": "Brain studies of language give a test for what language models do and do not capture."
+      },
+      "overview": true
+    },
+    {
+      "id": "yt-l36Aa1Hf5Zg",
+      "title": "Gorgeous visual proof of Cayley's gorgeous formula",
+      "creator": "Mathologer",
+      "type": "video",
+      "category": "mathematics",
+      "topic": "counting trees and Joyal's proof",
+      "url": "https://www.youtube.com/watch?v=l36Aa1Hf5Zg",
+      "url_verified": true,
+      "description": "A visual proof that n labelled dots can be joined into a tree in n^(n-2) ways. Strong like rate for a 17-minute video.",
+      "duration": "17 min",
+      "why_recommended": "A short, new upload from a trusted maths channel, good for a quiet Saturday.",
+      "what_i_might_get_from_it": "You will see how a clever bijection proves a counting result in a few steps. It is a good example of proof taste.",
+      "action": "watch",
+      "time_required": "30m",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "tier": "growth",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-26-grokking-progress-measures",
+      "title": "Progress measures for grokking via mechanistic interpretability",
+      "creator": "Neel Nanda and colleagues",
+      "type": "paper",
+      "category": "interpretability",
+      "topic": "how a network learns modular addition",
+      "url": "https://arxiv.org/abs/2301.05217",
+      "url_verified": true,
+      "description": "The authors reverse engineer a small network that learns modular addition and find that it uses Fourier-style features.",
+      "duration": "60 min",
+      "why_recommended": "A classic that shows interpretability turning a puzzle into a measurable story.",
+      "what_i_might_get_from_it": "You will understand why sudden generalisation can hide slow, steady circuit formation. You will see how maths helps read a network.",
+      "action": "read",
+      "time_required": "1h",
+      "difficulty": "medium",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "cross_domain": {
+        "fields": [
+          "interpretability",
+          "number theory"
+        ],
+        "connection": "Fourier analysis on modular arithmetic explains what the network learned."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-26-cleo-from-5-to-7",
+      "title": "Cléo from 5 to 7 (1962)",
+      "creator": "Agnès Varda",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "two hours of waiting in Paris",
+      "url": "https://www.criterionchannel.com/cleo-from-5-to-7-1",
+      "url_verified": true,
+      "description": "A singer walks through Paris while she waits for medical test results.",
+      "duration": "90 min",
+      "why_recommended": "A quiet, beautiful film for a holiday weekend that is not Japanese cinema.",
+      "what_i_might_get_from_it": "You will feel how cinema can turn fear into attention to the people and streets around us. You will notice how a camera shows a mind changing.",
+      "action": "watch",
+      "time_required": "2h",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "tier": "exploration",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-26-christmas-bird-count",
+      "title": "Join a Christmas Bird Count",
+      "creator": "Audubon",
+      "type": "experience",
+      "category": "nature observation",
+      "topic": "citizen science bird counting",
+      "url": "https://www.audubon.org/community-science/christmas-bird-count/join-or-start-christmas-bird-count",
+      "url_verified": true,
+      "description": "Audubon's long-running winter count. Volunteers count birds in local circles, and the data helps track populations.",
+      "duration": "2 hours",
+      "why_recommended": "Counts run until early January, so this is a good week to try it.",
+      "what_i_might_get_from_it": "You will learn to notice and name a few local birds. You will see how careful counting by many people becomes real data.",
+      "action": "try",
+      "time_required": "half_day",
+      "dimensions": [
+        "curiosity",
+        "world"
+      ],
+      "tier": "exploration",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-26-in-our-time-rare-earths",
+      "title": "Rare Earth Elements",
+      "creator": "In Our Time (BBC)",
+      "type": "podcast",
+      "category": "chemistry and history",
+      "topic": "the 17 rare earth metals",
+      "url": "http://www.bbc.co.uk/programmes/m0034mg5",
+      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ppttrr.mp3",
+      "url_verified": true,
+      "description": "Experts explain the 17 metals behind magnets, phones and screens, from a Swedish mine to world trade.",
+      "duration": "57 min",
+      "why_recommended": "A new episode that links chemistry to the hardware behind AI.",
+      "what_i_might_get_from_it": "You will learn why these metals are similar to each other and hard to separate. You will see why they matter for chips and magnets.",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "tier": "exploration"
+    }
+  ],
+  "generated_at": "2026-12-26T03:16:04Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos from the 2026-12-25 candidate files, as the 2026-12-26 files were not ready. Reads, film and experience from web search."
+}

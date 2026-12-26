@@ -1,0 +1,244 @@
+{
+  "schema": "reading",
+  "week": "2026-W53",
+  "start_date": "2026-12-28",
+  "end_date": "2027-01-03",
+  "papers": [
+    {
+      "id": "rl-claims-to-evidence",
+      "title": "From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation",
+      "arxiv_id": "2612.34021",
+      "url": "https://arxiv.org/abs/2612.34021",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "useful for your work"
+      ],
+      "note": "A judge favours system B on 17 of 20 items. A stricter protocol makes it 8 wins each.",
+      "authors": [
+        "Leon Yang"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "rl-training-variability",
+      "title": "Training Variability as a Threat to Conclusion Validity: A Variance-Aware Evaluation Methodology Illustrated on the CPC18 Choice Prediction Benchmark",
+      "arxiv_id": "2612.38976",
+      "url": "https://arxiv.org/abs/2612.38976",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "useful for your work",
+        "benchmark or dataset"
+      ],
+      "note": "With 800 seeds per model, a single-run leaderboard of six models is misranked 83% of the time.",
+      "authors": [
+        "Enrique Heredia-Aguado",
+        "Alejandro Rujano",
+        "David Valiente",
+        "Arturo Gil",
+        "Luis Payá"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "rl-proactive-unlearning",
+      "title": "Proactive Machine Unlearning",
+      "arxiv_id": "2612.33032",
+      "url": "https://arxiv.org/abs/2612.33032",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "note": "Predicts which interactions a user may later want forgotten and isolates them in LoRA adapters in advance.",
+      "authors": [
+        "Siddhartha Datta",
+        "Naman Goel",
+        "Reuben Binns",
+        "Jun Zhao",
+        "Michael Wooldridge",
+        "Nigel Shadbolt"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "rl-agent-handoffs",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "arxiv_id": "2612.40097",
+      "url": "https://arxiv.org/abs/2612.40097",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "useful for your work",
+        "strong result"
+      ],
+      "note": "When agents pass work on in plain text, 16.8% of handoffs quietly change the status of a claim.",
+      "authors": [
+        "Yiheng Sun",
+        "Huifei Wang",
+        "Yancheng Zhu",
+        "Zhenyu Li",
+        "Zebin Zhao",
+        "Yifan Yuan"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "rl-forgetting-optimizer",
+      "title": "The Geometry of Forgetting Depends on the Optimizer: Effective Interference Spectra in Multimodal LLM Post-Training",
+      "arxiv_id": "2612.39713",
+      "url": "https://arxiv.org/abs/2612.39713",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "theory",
+        "close to your work"
+      ],
+      "note": "Explains why gradient projection often fails to stop forgetting: the optimizer shapes the interference.",
+      "authors": [
+        "Nolan Ho",
+        "Menghan Zheng"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "rl-self-managing-agent-teams",
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "arxiv_id": "2612.34628",
+      "url": "https://arxiv.org/abs/2612.34628",
+      "source": "arxiv",
+      "kind": "trending",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "note": "Agent teams where every member can recruit, pause or retire teammates and edit a shared board.",
+      "authors": [
+        "Xinglang Zhang",
+        "Hang Li",
+        "Donglin Bai",
+        "Yiqiu Guo",
+        "Xueting Han",
+        "Jing Bai"
+      ],
+      "hf_upvotes": 201,
+      "alphaxiv_votes": 6,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "rl-websitebench",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "arxiv_id": "2612.39766",
+      "url": "https://arxiv.org/abs/2612.39766",
+      "source": "arxiv",
+      "kind": "trending",
+      "tags": [
+        "benchmark or dataset"
+      ],
+      "note": "Agents explore a live site and rebuild it. The best passes 26.1% of hidden tests.",
+      "authors": [
+        "Yuxuan Zhang",
+        "Yiwen Xie",
+        "Haoxiang Cao",
+        "Shaoyong Li",
+        "Hao Zhang",
+        "Dingjie Song"
+      ],
+      "hf_upvotes": 199,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "rl-demystifying-thinking-with-images",
+      "title": "Demystifying Thinking With Images",
+      "arxiv_id": "2612.12272",
+      "url": "https://arxiv.org/abs/2612.12272",
+      "source": "arxiv",
+      "kind": "trending",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "note": "Ablations show that cropping and zooming mostly helps on high-resolution images, not in general.",
+      "authors": [
+        "Bingyang Wang",
+        "Xinyan Velocity Yu",
+        "Yunjie Tian",
+        "Haozheng Luo",
+        "Di Fu",
+        "Nuno Vasconcelos"
+      ],
+      "hf_upvotes": 156,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "rl-hidden-positives",
+      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+      "arxiv_id": "2612.33656",
+      "url": "https://arxiv.org/abs/2612.33656",
+      "source": "arxiv",
+      "kind": "trending",
+      "tags": [
+        "benchmark or dataset",
+        "useful for your work"
+      ],
+      "note": "Many correct code matches are labelled as negatives, so benchmarks undercount good retrievers.",
+      "authors": [
+        "Maria Ivanova",
+        "Vitaly Kadulin",
+        "Dmitrii Babaev"
+      ],
+      "hf_upvotes": 115,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "rl-intellect-4",
+      "title": "INTELLECT-4: Technical Report",
+      "arxiv_id": "2612.35428",
+      "url": "https://arxiv.org/abs/2612.35428",
+      "source": "arxiv",
+      "kind": "trending",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ],
+      "note": "An open-weight 284B MoE model post-trained with asynchronous RL to work as a recursive agent.",
+      "authors": [
+        "Prime Intellect",
+        "Konstantin Dunas",
+        "Mika Senghaas",
+        "Daniel Auras",
+        "Xuan-Phi Nguyen",
+        "Fares Obeid"
+      ],
+      "hf_upvotes": 36,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "rl-gemini-4-medicine",
+      "title": "Capabilities of Gemini 4 in Medicine",
+      "arxiv_id": "2612.38225",
+      "url": "https://arxiv.org/abs/2612.38225",
+      "source": "arxiv",
+      "kind": "lab",
+      "tags": [
+        "strong result",
+        "benchmark or dataset"
+      ],
+      "note": "A 12-suite evaluation of medical tasks, from scanned charts to live clinical software.",
+      "authors": [
+        "Samuel Schmidgall",
+        "Valentin Liévin",
+        "Lin Yang",
+        "Ningren Han",
+        "Anil Palepu",
+        "Wei-Hung Weng"
+      ],
+      "group": "Google",
+      "alphaxiv_votes": 5,
+      "added": "2026-12-26"
+    }
+  ],
+  "generated_at": "2026-12-26T01:21:48Z"
+}

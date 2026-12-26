@@ -1,0 +1,1064 @@
+{
+ "schema": "weekly",
+ "week": "2026-W53",
+ "start_date": "2026-12-28",
+ "end_date": "2027-01-03",
+ "generated_at": "2026-12-26T02:30:00Z",
+ "generator": "claude-weekly",
+ "load": "normal",
+ "intro": "A week about time, as one year turns into the next. When do many AI agents beat one? That is this week's AI thread. Around it: seven shuffles, ten lost days, a date line that moves, Beethoven's Ninth in Japan, and the Sun at its closest. Pick anything, or nothing.",
+ "reflection_prompt": "Optional: which idea about time from this week would you like to keep thinking about?",
+ "notes": "No reply to the W53 poll, so New in AI uses self-managing agent teams, the first poll option and the most upvoted paper on Hugging Face this week. LLM judge panels, the third poll option, became the research exercise. Knowledge subjects rotate to ones missing recently: biology, chemistry, philosophy, history and the world, all on the theme of time and the new year. The 2026 week 53 itself is one of the curiosities. Inbox and feedback were empty.",
+ "language": {
+  "lessons": [
+   {
+    "language": "japanese",
+    "title": "When things happen: time words and the particle に",
+    "explanation": "To say when something happens, put the time first and add に (ni). Use に with clock times, dates and days, like しちじに (at seven) or いちがつついたちに (on 1 January). Do not use に with words that depend on today, like きょう (today), あした (tomorrow), ことし (this year) and らいねん (next year). To ask when, use いつ (itsu), with no に. This week you will hear one time word everywhere: ことし, this year, as in ことしもよろしくおねがいします.",
+    "examples": [
+     {
+      "text": "なんじにおきますか。",
+      "romanization": "nanji ni okimasu ka.",
+      "meaning": "What time do you get up?"
+     },
+     {
+      "text": "しちじにおきます。",
+      "romanization": "shichiji ni okimasu.",
+      "meaning": "I get up at seven."
+     },
+     {
+      "text": "いちがつついたちに じんじゃに いきます。",
+      "romanization": "ichigatsu tsuitachi ni jinja ni ikimasu.",
+      "meaning": "On 1 January I will go to a shrine."
+     },
+     {
+      "text": "いつ にほんに いきますか。",
+      "romanization": "itsu nihon ni ikimasu ka.",
+      "meaning": "When will you go to Japan?"
+     },
+     {
+      "text": "らいねん いきます。",
+      "romanization": "rainen ikimasu.",
+      "meaning": "I will go next year."
+     },
+     {
+      "text": "あけましておめでとうございます。ことしもよろしくおねがいします。",
+      "romanization": "akemashite omedetō gozaimasu. kotoshi mo yoroshiku onegai shimasu.",
+      "meaning": "Happy New Year. I look forward to your kindness this year too."
+     }
+    ],
+    "questions": [
+     {
+      "question": "Say: I eat breakfast at eight. (breakfast: あさごはん, eat: たべます)",
+      "answer": "はちじにあさごはんをたべます。(hachiji ni asagohan o tabemasu.)"
+     },
+     {
+      "question": "Fill the gap: あした___ がっこうに いきます。",
+      "answer": "Nothing. あした (ashita) does not take に."
+     },
+     {
+      "question": "Ask a friend when they will go home. (go home: かえります)",
+      "answer": "いつ かえりますか。(itsu kaerimasu ka.)"
+     },
+     {
+      "question": "Someone says あけましておめでとうございます. What do you say back?",
+      "answer": "あけましておめでとうございます。ことしもよろしくおねがいします。"
+     },
+     {
+      "question": "Which of these takes に: さんじ, ことし, にちようび?",
+      "answer": "さんじ (sanji, three o'clock) and にちようび (nichiyōbi, Sunday). ことし (kotoshi) does not."
+     }
+    ],
+    "practice": [
+     "Say your plan for New Year's Day aloud in three sentences, each with a time word",
+     "Role-play New Year greetings with Claude: greet, ask いつ…ますか, and answer with a time",
+     "Shadow the six example lines three times, slowly, then at normal speed"
+    ],
+    "resources": [
+     {
+      "title": "New Year Greetings (Newbie Lesson 5)",
+      "type": "video",
+      "url": "https://www.japanesepod101.com/lesson/newbie-5-new-year-greetings",
+      "creator": "JapanesePod101"
+     }
+    ]
+   },
+   {
+    "language": "telugu",
+    "title": "Question words: ఏమిటి, ఎక్కడ, ఎప్పుడు and friends",
+    "explanation": "Telugu question words usually sit just before the verb, where the answer would go. ఏమిటి (ēmiṭi) is what. ఎక్కడ (ekkaḍa) is where. ఎప్పుడు (eppuḍu) is when. ఎవరు (evaru) is who. ఎలా (elā) is how. ఎందుకు (enduku) is why. You do not change the word order to ask. Just put the question word in the gap and let your voice rise a little.",
+    "examples": [
+     {
+      "text": "ఇది ఏమిటి?",
+      "romanization": "idi ēmiṭi?",
+      "meaning": "What is this?"
+     },
+     {
+      "text": "మీరు ఎక్కడ ఉన్నారు?",
+      "romanization": "mīru ekkaḍa unnāru?",
+      "meaning": "Where are you? (polite)"
+     },
+     {
+      "text": "మీరు ఎప్పుడు వస్తారు?",
+      "romanization": "mīru eppuḍu vastāru?",
+      "meaning": "When will you come? (polite)"
+     },
+     {
+      "text": "ఆయన ఎవరు?",
+      "romanization": "āyana evaru?",
+      "meaning": "Who is he? (polite)"
+     },
+     {
+      "text": "మీరు ఎలా ఉన్నారు?",
+      "romanization": "mīru elā unnāru?",
+      "meaning": "How are you? (polite)"
+     },
+     {
+      "text": "ఎందుకు?",
+      "romanization": "enduku?",
+      "meaning": "Why?"
+     }
+    ],
+    "questions": [
+     {
+      "question": "Ask politely: where is the station? (station: స్టేషన్ sṭēṣan, is: ఉంది undi)",
+      "answer": "స్టేషన్ ఎక్కడ ఉంది? (sṭēṣan ekkaḍa undi?)"
+     },
+     {
+      "question": "Which word means when?",
+      "answer": "ఎప్పుడు (eppuḍu)"
+     },
+     {
+      "question": "A friend says they are not coming. Ask why in one word.",
+      "answer": "ఎందుకు? (enduku?)"
+     },
+     {
+      "question": "Answer మీరు ఎలా ఉన్నారు? with I am fine. (fine: బాగున్నాను bāgunnānu)",
+      "answer": "నేను బాగున్నాను. (nēnu bāgunnānu.)"
+     }
+    ],
+    "practice": [
+     "Point at five objects around you and ask ఇది ఏమిటి? out loud each time",
+     "Role-play with Claude: ask a new friend where they live, when they are free and how they are",
+     "Say the six question words in a row, three times, until they come without thinking"
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "w-2026-W53-self-managing-agent-teams",
+   "origin": "system",
+   "status": "suggested",
+   "title": "New in AI: self-managing agent teams, or when many agents really beat one",
+   "category": "ai_study",
+   "section": "research_reading",
+   "dimensions": [
+    "research"
+   ],
+   "tier": "established",
+   "mode": "learn",
+   "topic": "multi-agent LLM systems and collective intelligence",
+   "time_estimate": "few_hours",
+   "description": "The most upvoted paper on Hugging Face this week lets a team of coding agents organise itself. There is no fixed boss. Any member can recruit a teammate, pause, wake a peer or retire, and anyone can edit a shared board of findings and plans. On ProgramBench it beats fixed 32-agent teams by 8.9 points at 43% lower cost. Other recent work is more sceptical: teams often fail to match their own best member.",
+   "why": "Multi-agent systems are everywhere now, and the honest question is simple. When does a team add something that one agent with the same budget cannot? Learning to ask it well is good research taste.",
+   "explain": {
+    "what": "A system where several language model agents share one task. They differ in who decides the roles, the team size and what information is shared.",
+    "why": "Long tasks outgrow one context window and one plan. Parallel agents can explore more, and a team can split work that one agent would do in sequence.",
+    "how": "Most systems use a lead agent that plans and hands out subtasks, as in Anthropic's research system. The new paper spreads that power out. Every member can change the team, and a shared board keeps everyone current. On one task, fixed teams retrieved outdated claims 484 times. The self-managing team did so zero times.",
+    "components": [
+     "worker agents with tools",
+     "a rule for who can change the team",
+     "shared context: a board, memory or messages",
+     "a fair baseline: one agent or independent runs at the same cost"
+    ],
+    "limitations": "Cost is the first trap. Anthropic reports that its multi-agent system used about 15 times the tokens of a chat. A Stanford study finds that self-organising teams drift toward compromise and often fail to match their best member, even when told who the expert is. The new results are recent preprints on coding benchmarks.",
+    "research_relevance": "Useful for agents, evaluation and AI systems. A question to carry: how would you show that a gain comes from organisation, and not just from more compute?"
+   },
+   "steps": [
+    "Read Anthropic's post on its multi-agent research system. Note what the lead agent does and the stated downsides",
+    "Read the abstract and method section of the self-managing teams paper. Draw who is allowed to do what",
+    "Read the abstract and main figure of Multi-Agent Teams Hold Experts Back. Write down what a synergy gap is",
+    "Skim Why Do Multi-Agent LLM Systems Fail? and pick the two failure types you find most convincing",
+    "Design one experiment that compares a team with a single agent at exactly the same token budget. Say what result would change your mind"
+   ],
+   "resources": [
+    {
+     "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2612.34628",
+     "creator": "Xinglang Zhang et al.",
+     "year": 2026
+    },
+    {
+     "title": "How we built our multi-agent research system",
+     "type": "blog",
+     "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+     "creator": "Anthropic",
+     "year": 2025,
+     "note": "a good first read"
+    },
+    {
+     "title": "Multi-Agent Teams Hold Experts Back",
+     "type": "paper",
+     "url": "https://arxiv.org/pdf/2602.01011",
+     "creator": "Aneesh Pappu et al.",
+     "year": 2026
+    },
+    {
+     "title": "Why Do Multi-Agent LLM Systems Fail?",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2503.13657",
+     "creator": "Mert Cemri et al.",
+     "year": 2025
+    },
+    {
+     "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2305.14325",
+     "creator": "Yilun Du et al.",
+     "year": 2023,
+     "note": "the classic debate paper"
+    }
+   ],
+   "then": "Explain to a friend in two minutes why ten people in a meeting are not always smarter than the best one."
+  },
+  {
+   "id": "w-2026-W53-condorcet-correlated-judges",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Nine judges, two votes: prove Condorcet's jury theorem, then watch correlation break it",
+   "category": "research_fundamentals",
+   "section": "research_practice",
+   "dimensions": [
+    "research",
+    "knowledge"
+   ],
+   "tier": "established",
+   "mode": "practise",
+   "topic": "ensembles, LLM judge panels and correlated errors",
+   "time_estimate": "1-2h",
+   "description": "Condorcet's jury theorem says that if each judge is right with probability above one half, and judges are independent, a majority vote gets better as the panel grows. With p = 0.7, nine independent judges are right about 90% of the time. A 2026 study ran a panel of nine LLM judges from seven families. The majority was right 72.0% of the time, about the same as the best single judge. Their errors were correlated, so the panel behaved like about 2.2 independent voters.",
+   "why": "Ensembles, judge panels and agent teams all lean on the same hidden assumption. Knowing exactly where it fails is a core research skill for evaluation.",
+   "subject": "probability",
+   "steps": [
+    "Compute by hand the chance that a majority of 3 independent judges is right when p = 0.7. You should get 0.784",
+    "Prove that the majority of n independent judges is right with probability tending to 1. Hint: the number of correct votes has mean pn and spread of order the square root of n",
+    "Derive the effective number of judges, n_eff = k / (1 + (k - 1) r), for k judges whose errors have average pairwise correlation r. Check that r = 0.39 and k = 9 give about 2.2",
+    "Simulate it in 30 lines. Give each item a hidden difficulty that all judges share, then vary how much it matters. Plot majority accuracy against panel size",
+    "Read the abstract and main figure of Nine Judges, Two Effective Votes and compare your plot with theirs"
+   ],
+   "resources": [
+    {
+     "title": "Jury Theorems",
+     "type": "article",
+     "url": "https://plato.stanford.edu/ENTRIES/jury-theorems/",
+     "creator": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+     "title": "Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels",
+     "type": "paper",
+     "url": "https://arxiv.org/pdf/2605.29800",
+     "creator": "Guneet Kohli",
+     "year": 2026
+    },
+    {
+     "title": "Correlated Errors in Large Language Models",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2506.07962v1",
+     "creator": "Elliot Kim, Avi Garg, Kenny Peng, Nikhil Garg",
+     "year": 2025,
+     "note": "models agree 60% of the time when both are wrong"
+    }
+   ],
+   "hints": [
+    "Majority of 3 is right if 2 or 3 are right: 3 times 0.7 squared times 0.3, plus 0.7 cubed.",
+    "Use Chebyshev or Hoeffding on the fraction of correct votes. It concentrates around p, which is above one half.",
+    "For n_eff, write the variance of the average error of k judges with equal pairwise correlation r, and match it to the variance of an average of n_eff independent judges."
+   ],
+   "cross_domain": {
+    "fields": [
+     "political philosophy",
+     "machine learning evaluation"
+    ],
+    "connection": "An argument from 1785 about juries and voting explains why a panel of AI judges can agree and still be wrong."
+   },
+   "then": "Next time you see a result judged by several models, ask how different those models really are."
+  },
+  {
+   "id": "w-2026-W53-seven-shuffles",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Why seven riffle shuffles mix a deck, and why sloppy shufflers need about fourteen",
+   "category": "new_knowledge",
+   "section": "knowledge",
+   "dimensions": [
+    "knowledge",
+    "research"
+   ],
+   "tier": "established",
+   "mode": "learn",
+   "topic": "Markov chain mixing",
+   "time_estimate": "1-2h",
+   "subject": "maths",
+   "description": "A shuffled deck is a random walk on 52! orderings. In 1992 Dave Bayer and Persi Diaconis showed that about seven riffle shuffles bring the deck close to random, and that fewer leave it far away. The change is sudden, a cutoff. In June 2026 Mark Sellke, Jialu Shi and Jiamin Wang proved that the cutoff survives sloppy cuts. If you cut at a random place each time, you need roughly 14 shuffles.",
+   "why": "Mixing time is the question behind MCMC sampling, diffusion models and many randomised algorithms. Cards make it something you can hold.",
+   "steps": [
+    "Watch the Numberphile video on the best and worst ways to shuffle",
+    "Read the Harvey Mudd fun fact. Write down the riffle model in two sentences: how the cut is made and how cards drop",
+    "Read the first pages of Bayer and Diaconis for the idea of rising sequences",
+    "Read the Quanta story on the 2026 result and say in one sentence what changed",
+    "Simulate 1 to 10 riffle shuffles of a 10-card deck and watch the distribution of the top card flatten"
+   ],
+   "resources": [
+    {
+     "title": "The Best (and Worst) Ways to Shuffle Cards",
+     "type": "video",
+     "url": "https://numberphile.com/videos/the-best-and-worst-ways-to-shuffle-cards",
+     "creator": "Numberphile, with Persi Diaconis"
+    },
+    {
+     "title": "Seven Shuffles",
+     "type": "article",
+     "url": "https://math.hmc.edu/funfacts/seven-shuffles/",
+     "creator": "Francis Su, Math Fun Facts"
+    },
+    {
+     "title": "Trailing the Dovetail Shuffle to its Lair",
+     "type": "paper",
+     "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/bayer_diaconis.pdf",
+     "creator": "Dave Bayer, Persi Diaconis",
+     "year": 1992
+    },
+    {
+     "title": "Seven Perfect Shuffles Randomize a Deck of Cards. But How Many Sloppy Ones?",
+     "type": "article",
+     "url": "https://quantamagazine.org/seven-perfect-shuffles-randomize-a-deck-of-cards-but-how-many-sloppy-ones-20260617",
+     "creator": "Quanta Magazine",
+     "year": 2026
+    }
+   ],
+   "then": "Shuffle a real deck three times and look for runs of cards still in their old order."
+  },
+  {
+   "id": "w-2026-W53-perihelion-seasons",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Closest to the Sun in January: why distance does not make the seasons",
+   "category": "new_knowledge",
+   "section": "knowledge",
+   "dimensions": [
+    "knowledge",
+    "curiosity"
+   ],
+   "tier": "growth",
+   "mode": "learn",
+   "topic": "orbits, seasons and Milankovitch cycles",
+   "time_estimate": "30-60m",
+   "subject": "physics",
+   "description": "On 2 January 2027 Earth reaches perihelion, its closest point to the Sun, at about 147.1 million km. In early July it is about 152.1 million km away. That is a 3% difference in distance. Yet January is winter in the north. Seasons come from the 23.4 degree tilt of Earth's axis. Over tens of thousands of years, slow changes in the tilt and the orbit do shift climate. These are the Milankovitch cycles.",
+   "why": "It is a good test of a common wrong belief, and it links Kepler's laws, the inverse square law and the history of ice ages.",
+   "steps": [
+    "Read the timeanddate page on perihelion and aphelion. Note the 2027 dates",
+    "Draw Earth at two points on its orbit, with the tilt the same in both. Mark where the northern summer is",
+    "Use Kepler's second law to explain why northern winter is a few days shorter than northern summer",
+    "Read NASA's page on Milankovitch cycles and name the three cycles with their rough periods"
+   ],
+   "resources": [
+    {
+     "title": "Perihelion, Aphelion and the Solstices",
+     "type": "website",
+     "url": "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html",
+     "creator": "timeanddate.com"
+    },
+    {
+     "title": "Milankovitch (Orbital) Cycles and Their Role in Earth's Climate",
+     "type": "article",
+     "url": "https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/",
+     "creator": "NASA"
+    },
+    {
+     "title": "Earth comes closest to the Sun every year in early January",
+     "type": "article",
+     "url": "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+     "creator": "EarthSky"
+    }
+   ],
+   "cross_domain": {
+    "fields": [
+     "physics",
+     "earth science"
+    ],
+    "connection": "Tiny changes in an orbit, repeated over 100,000 years, help set the rhythm of ice ages."
+   },
+   "then": "Ask someone why it is cold in winter. If they say distance, you have a good conversation ahead."
+  },
+  {
+   "id": "w-2026-W53-gregorian-reform",
+   "origin": "system",
+   "status": "suggested",
+   "title": "The ten days that never happened: how Pope Gregory fixed the calendar in 1582",
+   "category": "new_knowledge",
+   "section": "knowledge",
+   "dimensions": [
+    "knowledge",
+    "culture"
+   ],
+   "tier": "growth",
+   "mode": "learn",
+   "topic": "history of calendars",
+   "time_estimate": "30-60m",
+   "subject": "history",
+   "description": "Julius Caesar's calendar had a leap year every four years, so its year was 365.25 days. The real solar year is about 11 minutes shorter. By the 1500s the spring equinox had drifted about ten days, which mattered for the date of Easter. In 1582 Pope Gregory XIII decreed that Thursday 4 October would be followed by Friday 15 October. Century years would be leap years only if divisible by 400. Protestant Britain waited until 1752, when 2 September was followed by 14 September.",
+   "why": "A tiny error, compounded for 1,600 years, became a political and religious problem. It is a good story about measurement, authority and change.",
+   "steps": [
+    "Read the St Andrews page on errors in the Julian calendar and check the drift: 11 minutes a year for 1,600 years",
+    "Read the JSTOR Daily piece on what happened to the 11 days in Britain",
+    "Work out the average length of a Gregorian year from the 400-year rule. You should get 365.2425 days",
+    "Read the Cambridge page on calendar reform for the astronomy behind the decision"
+   ],
+   "resources": [
+    {
+     "title": "Errors in the Julian Calendar",
+     "type": "article",
+     "url": "https://mathshistory.st-andrews.ac.uk/Extras/JulianErrors/",
+     "creator": "MacTutor, University of St Andrews"
+    },
+    {
+     "title": "Never Mind That Extra Second, What Happened to Those 11 Days?",
+     "type": "article",
+     "url": "https://daily.jstor.org/never-mind-that-extra-second-what-happened-to-those-11-days",
+     "creator": "JSTOR Daily"
+    },
+    {
+     "title": "Calendars and Calendar Reform",
+     "type": "website",
+     "url": "https://www.sites.hps.cam.ac.uk/starry/calendar.html",
+     "creator": "Whipple Museum, University of Cambridge"
+    }
+   ],
+   "then": "Tell someone at a New Year party that some countries skipped ten days. Ask what they would do with ten lost days."
+  },
+  {
+   "id": "w-2026-W53-mctaggart-time",
+   "origin": "system",
+   "status": "suggested",
+   "title": "McTaggart's strange proof that time is not real",
+   "category": "new_knowledge",
+   "section": "knowledge",
+   "dimensions": [
+    "knowledge"
+   ],
+   "tier": "growth",
+   "mode": "reflect",
+   "topic": "philosophy of time",
+   "time_estimate": "1-2h",
+   "subject": "philosophy",
+   "description": "In 1908 the Cambridge philosopher J. M. E. McTaggart split time into two orderings. The A-series is past, present and future, and events move through it. The B-series is earlier and later, and it never changes. He argued that real change needs the A-series, but that the A-series contradicts itself, because every event would be past, present and future. So, he concluded, time is unreal. Almost no one accepts the conclusion, but his two series still frame the debate.",
+   "why": "Physics treats time mostly as a B-series, while experience feels like an A-series. At the turn of a year, it is a good puzzle to sit with.",
+   "steps": [
+    "Read the Internet Encyclopedia of Philosophy entry on McTaggart, the section on time",
+    "Read the first part of The Unreality of Time, where he defines the two series",
+    "Write the argument as three numbered premises and a conclusion. Mark the premise you would reject",
+    "Read the Notre Dame course notes on the proof and see whether they reject the same premise"
+   ],
+   "resources": [
+    {
+     "title": "The Unreality of Time",
+     "type": "article",
+     "url": "https://en.wikisource.org/wiki/The_Unreality_of_Time",
+     "creator": "J. M. E. McTaggart",
+     "year": 1908
+    },
+    {
+     "title": "John McTaggart Ellis McTaggart",
+     "type": "article",
+     "url": "https://iep.utm.edu/mctaggar/",
+     "creator": "Internet Encyclopedia of Philosophy"
+    },
+    {
+     "title": "McTaggart's Proof of the Unreality of Time",
+     "type": "lecture",
+     "url": "https://www3.nd.edu/~jspeaks/courses/mcgill/370/mctaggart-time.html",
+     "creator": "Jeff Speaks"
+    }
+   ],
+   "then": "At midnight on New Year's Eve, ask yourself which series you are in."
+  },
+  {
+   "id": "w-2026-W53-circadian-clock",
+   "origin": "system",
+   "status": "suggested",
+   "title": "The clock inside every cell: how a gene switches itself off once a day",
+   "category": "new_knowledge",
+   "section": "knowledge",
+   "dimensions": [
+    "knowledge"
+   ],
+   "tier": "growth",
+   "mode": "learn",
+   "topic": "circadian rhythms",
+   "time_estimate": "30-60m",
+   "subject": "biology",
+   "description": "Jeffrey Hall, Michael Rosbash and Michael Young won the 2017 Nobel Prize for finding how cells keep time. In fruit flies, the period gene makes a protein called PER. PER builds up during the night, enters the nucleus and blocks its own gene. Then it breaks down, and the cycle starts again. One loop takes about 24 hours. Light resets the clock each day.",
+   "why": "It is a beautiful example of a negative feedback loop with a delay, the same idea that makes oscillators in electronics and control systems.",
+   "steps": [
+    "Read the 2017 Nobel press release",
+    "Use HHMI's interactive model of the mammalian clock. Change one part and see what happens to the rhythm",
+    "Draw the loop: gene, protein, delay, block. Mark where the delay comes from",
+    "Ask why a loop without delay would settle down instead of oscillating"
+   ],
+   "resources": [
+    {
+     "title": "The Nobel Prize in Physiology or Medicine 2017: press release",
+     "type": "website",
+     "url": "https://www.nobelprize.org/prizes/medicine/2017/press-release/",
+     "creator": "Nobel Assembly at Karolinska Institutet",
+     "year": 2017
+    },
+    {
+     "title": "The Mammalian Molecular Clock Model",
+     "type": "website",
+     "url": "https://www.hhmi.org/biointeractive/mammalian-molecular-clock-model",
+     "creator": "HHMI BioInteractive"
+    },
+    {
+     "title": "The Body's Daily Clock",
+     "type": "article",
+     "url": "https://www2.mrc-lmb.cam.ac.uk/groups/mha/brain3.html",
+     "creator": "MRC Laboratory of Molecular Biology"
+    }
+   ],
+   "cross_domain": {
+    "fields": [
+     "biology",
+     "control theory"
+    ],
+    "connection": "A cell keeps time the way an engineer builds an oscillator: negative feedback plus a delay."
+   },
+   "then": "Notice when you feel most awake on a holiday with no alarm. That is your clock running free."
+  },
+  {
+   "id": "w-2026-W53-international-date-line",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Who sees the New Year first? The date line that countries move when they like",
+   "category": "world_understanding",
+   "section": "knowledge",
+   "dimensions": [
+    "world",
+    "knowledge"
+   ],
+   "tier": "exploration",
+   "mode": "learn",
+   "topic": "time zones and the International Date Line",
+   "time_estimate": "30-60m",
+   "subject": "world",
+   "description": "No treaty fixes the International Date Line. Each country chooses its own date. Kiribati once straddled the line, so its two halves shared only four working days a week. On 1 January 1995 it moved the line to its eastern edge, so its Line Islands now see each new year first. Samoa had moved east of the line in 1892 to be closer in time to the United States. In 2011 it moved back west to match Australia and New Zealand, its main trading partners. Friday 30 December 2011 never happened there.",
+   "why": "A line that looks like geography is really a record of trade, politics and convenience. It shows how invisible rules shape daily life.",
+   "steps": [
+    "Read the US Naval Observatory FAQ on the date line",
+    "Read the Utrecht page on recent changes to the line, for Kiribati",
+    "Read the EarthSky story about the Samoan day that vanished",
+    "Find Kiritimati and Samoa on a map. Work out the time there when it is midnight in your city"
+   ],
+   "resources": [
+    {
+     "title": "The International Date Line",
+     "type": "website",
+     "url": "https://aa.usno.navy.mil/faq/international_date",
+     "creator": "US Naval Observatory"
+    },
+    {
+     "title": "Recent Adjustments to the International Date Line",
+     "type": "website",
+     "url": "https://webspace.science.uu.nl/~gent0113/idl/idl_recent.htm",
+     "creator": "Robert van Gent, Utrecht University"
+    },
+    {
+     "title": "Friday, December 30, 2011, struck from Samoan calendar",
+     "type": "article",
+     "url": "https://earthsky.org/human-world/friday-december-30-2011-struck-from-samoan-calendar/",
+     "creator": "EarthSky",
+     "year": 2011
+    }
+   ],
+   "then": "On New Year's Eve, check the time in Kiritimati. It is already 2027 there 14 hours ahead of UTC."
+  },
+  {
+   "id": "w-2026-W53-firework-colours",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Why fireworks have colours, and why blue is the hardest one",
+   "category": "new_knowledge",
+   "section": "knowledge",
+   "dimensions": [
+    "knowledge",
+    "curiosity"
+   ],
+   "tier": "exploration",
+   "mode": "learn",
+   "topic": "atomic emission and flame colours",
+   "time_estimate": "30-60m",
+   "subject": "chemistry",
+   "description": "Heat a metal salt and its electrons jump to higher energy levels. When they fall back, each element gives off light at its own fixed wavelengths. Strontium gives red, barium green, sodium yellow and copper blue. Blue is the hardest colour for fireworks makers. It needs copper plus several other chemicals, and a bright blue easily looks washed out against the night sky.",
+   "why": "Every firework is a quantum physics demonstration. The same fixed lines let astronomers read what distant stars are made of.",
+   "steps": [
+    "Read the article from The Conversation on fireworks colours",
+    "Read the Purdue demo sheet on flame colours and make a small table: element, colour",
+    "Look up the visible emission lines of sodium. Why is a street lamp with sodium so yellow?",
+    "Watch the fireworks on New Year's Eve and try to name the element behind each colour"
+   ],
+   "resources": [
+    {
+     "title": "Red, white but rarely blue: the science of fireworks colors, explained",
+     "type": "article",
+     "url": "https://theconversation.com/red-white-but-rarely-blue-the-science-of-fireworks-colors-explained-119284",
+     "creator": "Paul E. Smith, The Conversation",
+     "year": 2019
+    },
+    {
+     "title": "Flame Colors",
+     "type": "website",
+     "url": "https://chemed.chem.purdue.edu/genchem/demosheets/6.2.html",
+     "creator": "Purdue University"
+    },
+    {
+     "title": "Flame Tests and Atomic Spectra",
+     "type": "website",
+     "url": "https://chem.libretexts.org/Courses/Triton_College/CHM_140%3A_General_Chemistry_I_Lab_Manual/03%3A_Flame_Tests_and_Atomic_Spectra/3.01%3A_Flame_Tests_and_Atomic_Spectra_-_Experiment",
+     "creator": "LibreTexts Chemistry"
+    }
+   ],
+   "cross_domain": {
+    "fields": [
+     "chemistry",
+     "astronomy"
+    ],
+    "connection": "The colours in a New Year sky are read the same way astronomers read the light of stars."
+   },
+   "then": "Explain to someone at the fireworks why red is easy and blue is rare."
+  },
+  {
+   "id": "w-2026-W53-q-fixed-points",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Shuffle a deck well. On average, how many cards end up exactly where they started?",
+   "category": "question",
+   "section": "questions",
+   "dimensions": [
+    "knowledge",
+    "research"
+   ],
+   "tier": "established",
+   "mode": "practise",
+   "topic": "linearity of expectation",
+   "time_estimate": "10-30m",
+   "subject": "probability",
+   "difficulty": "medium",
+   "description": "Number the cards 1 to 52 and shuffle them perfectly. A card is a fixed point if it lands in its own position. What is the expected number of fixed points? As a bonus, what is the chance, roughly, that there are none at all?",
+   "why": "It follows this week's shuffling topic. The answer surprises most people, and the trick used, linearity of expectation, is one of the most useful in probability.",
+   "hints": [
+    "Write the count as a sum of 52 indicator variables, one per card.",
+    "What is the chance that card k lands in position k?",
+    "Expectation adds up even when the indicators are not independent. For the bonus, think of inclusion and exclusion."
+   ],
+   "solution": "Each card lands in its own place with probability 1/52. There are 52 cards, so the expected number of fixed points is 52 times 1/52 = 1. This holds for any deck size. The chance of no fixed point at all is close to 1/e, about 0.368, from the inclusion and exclusion series 1 - 1 + 1/2! - 1/3! + ...",
+   "source": "The hat-check problem, a classic. See Cut the Knot",
+   "source_url": "https://www.cut-the-knot.org/Probability/ExpectationOfFixedPoints.shtml"
+  },
+  {
+   "id": "w-2026-W53-q-calendar-2100",
+   "origin": "system",
+   "status": "suggested",
+   "title": "1 January 2027 is a Friday. What day of the week will 1 January 2100 be?",
+   "category": "question",
+   "section": "questions",
+   "dimensions": [
+    "knowledge"
+   ],
+   "tier": "established",
+   "mode": "practise",
+   "topic": "modular arithmetic and calendars",
+   "time_estimate": "10-30m",
+   "subject": "maths",
+   "difficulty": "easy",
+   "description": "Work it out without a calendar. Then show that the whole Gregorian calendar repeats exactly every 400 years, weekdays included.",
+   "why": "It ties this week's history topic to the arithmetic of remainders. The 400-year fact is a small, satisfying proof.",
+   "hints": [
+    "A normal year moves the weekday on by 1, because 365 = 52 times 7 plus 1. A leap year moves it on by 2.",
+    "Count the years from 2027 to 2099 and the leap years among them. Is 2100 itself a leap year, and does it matter here?",
+    "For 400 years, count the days: 400 times 365 plus the number of leap days. Divide by 7."
+   ],
+   "solution": "From 1 January 2027 to 1 January 2100 there are 73 years. The leap years among them are 2028, 2032 and so on up to 2096, which is 18 years. The weekday moves on by 73 + 18 = 91 days, and 91 is 13 times 7. So 1 January 2100 is also a Friday. 2100 is not a leap year, but its leap day would come after 1 January anyway. In 400 Gregorian years there are 97 leap days, so 400 times 365 + 97 = 146,097 days, which is exactly 20,871 weeks.",
+   "source": "Calendar arithmetic, see MathWorld",
+   "source_url": "https://mathworld.wolfram.com/CalendarArithmetic.html"
+  },
+  {
+   "id": "w-2026-W53-q-perihelion-sunlight",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Earth is about 3% closer to the Sun in January than in July. How much more sunlight does it get?",
+   "category": "question",
+   "section": "questions",
+   "dimensions": [
+    "knowledge"
+   ],
+   "tier": "growth",
+   "mode": "practise",
+   "topic": "the inverse square law",
+   "time_estimate": "10-30m",
+   "subject": "physics",
+   "difficulty": "easy",
+   "description": "At perihelion on 2 January 2027 Earth is about 147.1 million km from the Sun. At aphelion in July 2027 it is about 152.1 million km away. By what percentage is the sunlight at the top of the atmosphere stronger in January?",
+   "why": "A quick check on this week's seasons topic. It also shows why a small change in distance becomes a bigger change in energy.",
+   "hints": [
+    "Sunlight spreads over a sphere, so its intensity falls as one over the distance squared.",
+    "Take the ratio of the two distances and square it.",
+    "Compare your answer with the effect of the Sun being 20 degrees higher or lower in the sky."
+   ],
+   "solution": "The ratio of distances is 152.1 / 147.1, about 1.034. Squared, that is about 1.069. So sunlight is about 7% stronger in January. That is much smaller than the effect of tilt, which changes both the angle of sunlight and the length of the day. So the north still has winter in January.",
+   "source": "Distances from timeanddate.com",
+   "source_url": "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
+  },
+  {
+   "id": "w-2026-W53-q-sparkler",
+   "origin": "system",
+   "status": "suggested",
+   "title": "A sparkler spark is over 1,000 degrees. Why does it barely sting when it lands on your hand?",
+   "category": "question",
+   "section": "questions",
+   "dimensions": [
+    "knowledge",
+    "curiosity"
+   ],
+   "tier": "growth",
+   "mode": "practise",
+   "topic": "heat capacity and scaling",
+   "time_estimate": "10-30m",
+   "subject": "physics",
+   "difficulty": "easy",
+   "description": "A spark is a tiny glowing particle of hot metal, perhaps 0.1 mm across. Estimate how much heat it can give your skin, and compare it with a single drop of boiling water. What two effects make the spark so harmless?",
+   "why": "It is a lesson in the difference between temperature and heat. The same thinking about surface and volume explains why small things cool fast.",
+   "hints": [
+    "Heat given out is mass times specific heat times the temperature drop.",
+    "A 0.1 mm iron sphere has a volume of about 5 times 10 to the minus 13 cubic metres. Iron's density is about 7,900 kg per cubic metre and its specific heat about 450 J per kg per degree.",
+    "A small particle has a lot of surface for its volume. What does that do to how fast it cools in the air?"
+   ],
+   "solution": "The spark's mass is about 4 micrograms. Cooling it by about 1,000 degrees releases about 0.002 J. A 0.05 g drop of water cooling by 60 degrees releases about 12 J, thousands of times more. The spark also cools quickly on its way, because its surface is large compared with its volume. High temperature, very little heat. The wire of the sparkler is another story: it stays hot and burns.",
+   "source": "How do sparklers work? McGill Office for Science and Society",
+   "source_url": "https://www.mcgill.ca/oss/article/technology-you-asked-general-science/how-do-sparklers-work"
+  },
+  {
+   "id": "w-2026-W53-iso-week-53",
+   "origin": "system",
+   "status": "suggested",
+   "title": "This week has a number most years don't: why 2026 gets a week 53",
+   "category": "talking_point",
+   "section": "curiosities",
+   "dimensions": [
+    "curiosity",
+    "knowledge"
+   ],
+   "tier": "exploration",
+   "mode": "learn",
+   "topic": "calendars and standards",
+   "time_estimate": "10-30m",
+   "description": "Under the ISO 8601 standard, weeks start on Monday, and week 1 is the week with the year's first Thursday. Most years then have 52 weeks. A year that starts on a Thursday, or a leap year that starts on a Wednesday, gets 53. 2026 began on a Thursday, so this week, 28 December to 3 January, is 2026-W53, even though most of it falls in 2027. It happens 71 times in every 400 years.",
+   "why": "It is a small, true oddity hiding in every payroll and planning system. It also connects to this week's calendar maths.",
+   "steps": [
+    "Read the Wikipedia entry on ISO week dates, the section on weeks per year",
+    "Find the next year after 2026 that has a week 53"
+   ],
+   "resources": [
+    {
+     "title": "ISO week date",
+     "type": "article",
+     "url": "https://en.wikipedia.org/wiki/ISO_week_date",
+     "creator": "Wikipedia"
+    }
+   ],
+   "then": "Question to discuss: what other standards quietly decide how we count time?"
+  },
+  {
+   "id": "w-2026-W53-voyager-light-day",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Voyager 1 is now one light-day away: a hello takes a full day to arrive",
+   "category": "talking_point",
+   "section": "curiosities",
+   "dimensions": [
+    "curiosity",
+    "knowledge"
+   ],
+   "tier": "exploration",
+   "mode": "learn",
+   "topic": "space exploration",
+   "time_estimate": "10-30m",
+   "description": "On 18 November 2026 NASA's Voyager 1, launched in 1977, became the first human-made object to reach one light-day from Earth, about 25.9 billion km. A command now takes 24 hours to reach it, and the reply takes 24 hours to come back. At the time, the team was hearing its carrier signal but not science data.",
+   "why": "Almost 50 years after launch, a machine built with 1970s computers is still talking to us from interstellar space.",
+   "steps": [
+    "Read NASA JPL's news release",
+    "Watch NASA's short explainer on what one light-day means"
+   ],
+   "resources": [
+    {
+     "title": "NASA's Voyager 1 Makes History, Reaching One Light-Day From Earth",
+     "type": "article",
+     "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
+     "creator": "NASA JPL",
+     "year": 2026
+    },
+    {
+     "title": "How Far Away Is Voyager 1? One Light-Day, Explained",
+     "type": "video",
+     "url": "https://svs.gsfc.nasa.gov/15120",
+     "creator": "NASA Scientific Visualization Studio",
+     "year": 2026
+    }
+   ],
+   "then": "Question to discuss: what would you put in a message that takes a day to arrive and may never be answered?"
+  },
+  {
+   "id": "w-2026-W53-leap-second-retired",
+   "origin": "system",
+   "status": "suggested",
+   "title": "The leap second is retired: from May 2027, clocks stop waiting for the Earth",
+   "category": "talking_point",
+   "section": "curiosities",
+   "dimensions": [
+    "curiosity",
+    "world"
+   ],
+   "tier": "exploration",
+   "mode": "learn",
+   "topic": "timekeeping",
+   "time_estimate": "10-30m",
+   "description": "Since 1972, 27 leap seconds have been added to UTC to keep atomic time in step with the turning Earth. The last one came at the end of 2016. In October 2026 the General Conference on Weights and Measures voted to stop. UTC will run without leap seconds from 20 May 2027. The gap with the Earth's rotation may now grow, up to an hour. One reason: the Earth has been spinning slightly faster, and a first ever negative leap second could have broken software.",
+   "why": "A New Year fact with a twist. The world just decided that, for clocks, the Earth is no longer the boss.",
+   "steps": [
+    "Read the Euronews report on the decision",
+    "Read ScienceAlert's explainer on why the leap second caused trouble"
+   ],
+   "resources": [
+    {
+     "title": "Global timekeeping rules change: leap second scrapped from 2027",
+     "type": "article",
+     "url": "https://www.euronews.com/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027",
+     "creator": "Euronews",
+     "year": 2026
+    },
+    {
+     "title": "The World Is Going to Lose The Leap Second. Here's Why",
+     "type": "article",
+     "url": "https://www.sciencealert.com/the-world-is-going-to-lose-the-leap-second-heres-why",
+     "creator": "ScienceAlert"
+    }
+   ],
+   "then": "Question to discuss: should our clocks follow the sky or the atoms?"
+  },
+  {
+   "id": "w-2026-W53-daiku-beethoven-ninth",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Daiku: why Japan sings Beethoven's Ninth every December",
+   "category": "culture",
+   "section": "culture",
+   "dimensions": [
+    "culture"
+   ],
+   "tier": "growth",
+   "mode": "experience",
+   "topic": "music history and Japanese culture",
+   "time_estimate": "30-60m",
+   "description": "In Japan, Beethoven's Ninth Symphony is the sound of the year's end. People call it daiku, the Ninth. It was first played in full in Japan in 1918, by German prisoners of war at the Bando camp in Tokushima. Today there are up to about 150 performances each December, almost always sung in German, some with choirs of up to 10,000 amateur singers.",
+   "why": "It is a story of how a piece of music can travel, take root and mean something new. And it is a good time of year to really listen to the fourth movement.",
+   "steps": [
+    "Read the nippon.com article on how the tradition began",
+    "Listen to the fourth movement once, about 25 minutes, with nothing else to do",
+    "Listen for three things: the loud clash at the start, the low strings rejecting tunes from the earlier movements, and the joy theme first played very quietly by the cellos and basses",
+    "Notice the moment the first human voice enters, and what it seems to say no to"
+   ],
+   "resources": [
+    {
+     "title": "Can't Help But Sing of Joy",
+     "type": "article",
+     "url": "https://www.nippon.com/en/articles/-/12496",
+     "creator": "nippon.com"
+    },
+    {
+     "title": "Monumental sound as 10,000-strong Japanese megachoir sings Beethoven's Ode to Joy",
+     "type": "article",
+     "url": "https://www.classicfm.com/composers/beethoven/japanese-mega-choir-sings-ode-to-joy/",
+     "creator": "Classic FM",
+     "year": 2024
+    }
+   ],
+   "cross_domain": {
+    "fields": [
+     "music",
+     "history"
+    ],
+    "connection": "A symphony brought by prisoners of war became a national New Year ritual."
+   },
+   "then": "Learn the first line, Freude, schöner Götterfunken, and hum the tune with it."
+  },
+  {
+   "id": "w-2026-W53-girl-who-leapt",
+   "origin": "system",
+   "status": "suggested",
+   "title": "The Girl Who Leapt Through Time (2006): what would you redo, and who pays for it?",
+   "category": "culture",
+   "section": "culture",
+   "dimensions": [
+    "culture"
+   ],
+   "tier": "exploration",
+   "mode": "experience",
+   "topic": "anime and the ethics of time travel",
+   "time_estimate": "1-2h",
+   "description": "Makoto, a high school girl in Tokyo, finds that she can leap back in time. At first she uses it for small things: a better test, a longer karaoke session, avoiding an awkward talk. Slowly she sees that every redo changes things for someone else. Mamoru Hosoda's film is light, funny and summery, and it grows quietly serious.",
+   "why": "A turn of the year is when people wish they could redo things. This film asks what that would really cost, and it is set in everyday Japan.",
+   "steps": [
+    "Watch the film",
+    "Read one review afterwards, not before",
+    "Notice the summer sky and the baseball scenes. How does the film show time passing without a clock?"
+   ],
+   "resources": [
+    {
+     "title": "The Girl Who Leapt Through Time",
+     "type": "anime",
+     "url": "https://en.wikipedia.org/wiki/The_Girl_Who_Leapt_Through_Time_(2006_film)",
+     "creator": "Mamoru Hosoda",
+     "year": 2006
+    },
+    {
+     "title": "The Girl Who Leapt Through Time (review)",
+     "type": "article",
+     "url": "https://www.animenewsnetwork.com/review/the-girl-who-leapt-through-time",
+     "creator": "Anime News Network"
+    }
+   ],
+   "then": "If you could redo one small moment from this year, would you? Ask a friend the same question."
+  },
+  {
+   "id": "w-2026-W53-einsteins-dreams",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Einstein's Dreams: three short worlds where time works differently",
+   "category": "culture",
+   "section": "culture",
+   "dimensions": [
+    "culture",
+    "knowledge"
+   ],
+   "tier": "exploration",
+   "mode": "experience",
+   "topic": "literature and physics",
+   "time_estimate": "30-60m",
+   "description": "Alan Lightman is a physicist and a novelist. In this short book, the young Einstein works at the patent office in Bern in 1905. Each night he dreams of a world where time behaves differently. In one, time is stuck, and people are fixed at one moment of their lives. In another, there are two times, the clock's and the body's. Each chapter is only a few pages.",
+   "why": "It turns ideas from physics into small human stories. It is easy to read one chapter a night this week.",
+   "steps": [
+    "Read Maria Popova's piece on the book first",
+    "Read three dreams, one a night",
+    "For each, write one line: what is different about time, and what it does to people"
+   ],
+   "resources": [
+    {
+     "title": "Einstein's Dreams",
+     "type": "book",
+     "creator": "Alan Lightman",
+     "chapters": "Any three dreams, one a night"
+    },
+    {
+     "title": "Einstein's Dreams: Physicist Alan Lightman's Poetic Exploration of Time and the Antidote to Our Existential Anxiety",
+     "type": "article",
+     "url": "https://www.themarginalian.org/2021/08/28/alan-lightman-einsteins-dreams/",
+     "creator": "Maria Popova, The Marginalian",
+     "year": 2021
+    }
+   ],
+   "cross_domain": {
+    "fields": [
+     "physics",
+     "literature"
+    ],
+    "connection": "Thought experiments about time become short fables about how people live."
+   },
+   "then": "Invent your own world of time in three sentences."
+  },
+  {
+   "id": "w-2026-W53-reach-out",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Send one message to someone you have lost touch with",
+   "category": "people",
+   "section": "people_self",
+   "dimensions": [
+    "people"
+   ],
+   "tier": "growth",
+   "mode": "practise",
+   "topic": "keeping in touch and building trust",
+   "time_estimate": "real_world_practice",
+   "description": "In 2022 Peggy Liu and colleagues ran experiments with more than 5,900 people. They found that we underestimate how much others appreciate a message just to say hello. The more surprising the message, the more it is appreciated. The week of New Year is a natural moment to send one.",
+   "why": "It takes five minutes, it is a real interaction, and the research says the other person will probably value it more than you expect.",
+   "steps": [
+    "Think of one person you liked but have not talked to this year",
+    "Write two or three sentences. Include one specific memory and one simple wish for their year",
+    "Send it. Do not ask for anything, and do not wait for a reply",
+    "Notice how you feel before and after you press send"
+   ],
+   "resources": [
+    {
+     "title": "Friends enjoy being reached out to more than we think",
+     "type": "article",
+     "url": "https://www.apa.org/news/press/releases/2022/07/friends-enjoy-being-reached",
+     "creator": "American Psychological Association",
+     "year": 2022
+    }
+   ],
+   "then": "If it felt good, do the same for one more person next week."
+  },
+  {
+   "id": "w-2026-W53-pinhole-sun",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Measure the Sun with a pinhole on the day Earth is closest to it",
+   "category": "making",
+   "section": "curiosity_making",
+   "dimensions": [
+    "curiosity",
+    "knowledge"
+   ],
+   "tier": "exploration",
+   "mode": "create",
+   "topic": "simple astronomy experiments",
+   "time_estimate": "30-60m",
+   "description": "A small hole in card projects a real image of the Sun. The image is about 1/108 of the distance from the hole to the screen. At 2 metres it is about 18.6 mm across. Make one this week, near perihelion on 2 January, measure the image and keep the number. In early July the Sun should look about 3% smaller.",
+   "why": "You can see the shape of Earth's orbit with a cardboard box and a ruler. It also teaches why pinholes form images at all.",
+   "steps": [
+    "Watch NASA's short video on making a box pinhole projector",
+    "Make the hole with a pin in foil. Keep the screen at a fixed, measured distance",
+    "Measure the Sun's image three times and take the average. Write down the date and the distance",
+    "Never look at the Sun directly or through the hole"
+   ],
+   "resources": [
+    {
+     "title": "How to Make a Box Pinhole Projector",
+     "type": "video",
+     "url": "https://svs.gsfc.nasa.gov/14391",
+     "creator": "NASA Scientific Visualization Studio"
+    },
+    {
+     "title": "2027 Quadrantid meteor shower",
+     "type": "article",
+     "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+     "creator": "EarthSky",
+     "note": "the first meteor shower of 2027, peaking 03:30 UTC on 4 January"
+    }
+   ],
+   "then": "Bonus for a clear night: the Quadrantid meteors peak on 4 January, with only a thin crescent Moon. Look in the dark hours before dawn."
+  }
+ ]
+}

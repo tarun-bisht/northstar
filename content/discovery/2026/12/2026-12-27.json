@@ -1,0 +1,228 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-27",
+  "items": [
+    {
+      "id": "yt-CPYJvyDx9QE",
+      "title": "The Year Mathematics Fell",
+      "creator": "Welch Labs",
+      "type": "video",
+      "category": "AI and mathematics",
+      "topic": "AI solving hard maths",
+      "url": "https://www.youtube.com/watch?v=CPYJvyDx9QE",
+      "url_verified": true,
+      "description": "A year-end tour of how AI systems began to solve real research maths problems, and who is pushing the frontier.",
+      "duration": "48 min",
+      "difficulty": "medium",
+      "why_recommended": "A fresh year-end review from a channel that explains AI with care.",
+      "what_i_might_get_from_it": "A clear picture of what AI has and has not done in maths this year, and which open questions matter next.",
+      "action": "watch",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "cross_domain": {
+        "fields": [
+          "AI",
+          "mathematics"
+        ],
+        "connection": "Machine reasoning is now tested on proofs, which links AI research to the foundations of maths."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-27-solms-consciousness",
+      "title": "Ep. 406: Mark Solms on the Neuroscience of Consciousness (Part One)",
+      "creator": "The Partially Examined Life",
+      "type": "podcast",
+      "category": "neuroscience of consciousness",
+      "topic": "brainstem and feeling",
+      "url": "https://podcasts.apple.com/us/podcast/ep-406-mark-solms-on-the-neuroscience-of/id318345767?i=1000806103390&uo=4",
+      "url_verified": true,
+      "description": "Philosophers discuss Solms's claim that consciousness starts in the brainstem and in feeling, not the cortex.",
+      "duration": "52 min",
+      "difficulty": "medium",
+      "why_recommended": "You have met consciousness through AI talks. This gives the brain side.",
+      "what_i_might_get_from_it": "A clear view of one bold theory of consciousness, and why feeling may come before thinking.",
+      "action": "listen",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "tier": "growth",
+      "audio_url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/mgln.ai/e/802/claritaspod.com/measure/traffic.libsyn.com/secure/partiallyexaminedlife/PEL_ep_406pt1_11-22-26.mp3?dest-id=16399",
+      "cross_domain": {
+        "fields": [
+          "neuroscience",
+          "AI"
+        ],
+        "connection": "If feeling is the base of mind, it changes what we ask of machines that seem to think."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-27-calvino-invisible-cities",
+      "title": "Invisible Cities (excerpt)",
+      "creator": "Italo Calvino",
+      "type": "article",
+      "category": "literary fiction",
+      "topic": "imagined cities",
+      "url": "https://ndsu.edu/pubweb/~cinichol/CreativeWriting/323/CalvinoInvisibleCities.htm",
+      "url_verified": true,
+      "description": "Short dreamlike descriptions of cities told by Marco Polo to Kublai Khan.",
+      "duration": "15 min",
+      "difficulty": "easy",
+      "why_recommended": "A calm, slow read for the turn of the year.",
+      "what_i_might_get_from_it": "A new way to see a place: each city is an idea about memory, desire or signs.",
+      "action": "read",
+      "time_required": "15m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "tier": "growth",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-27-rashomon",
+      "title": "Rashomon (1950)",
+      "creator": "Akira Kurosawa",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "unreliable accounts",
+      "url": "https://www.criterionchannel.com/foreign-language-oscar-winners/season:1/videos/rashomon",
+      "url_verified": true,
+      "description": "Four people tell four different versions of one crime in a ruined gate.",
+      "duration": "88 min",
+      "difficulty": "medium",
+      "why_recommended": "A short classic about how people remember the same event differently. Not far from the history of how we judge evidence.",
+      "what_i_might_get_from_it": "A feel for why two honest people can disagree, and a name for it: the Rashomon effect.",
+      "action": "watch",
+      "time_required": "2h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "culture",
+        "people"
+      ],
+      "tier": "exploration",
+      "cross_domain": {
+        "fields": [
+          "cinema",
+          "human behaviour"
+        ],
+        "connection": "One event, many honest accounts, which is also a problem for evaluating evidence."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-27-kintsugi-art-of-repair",
+      "title": "The Art of Repair",
+      "creator": "Lion's Roar",
+      "type": "experience",
+      "category": "Japanese craft and culture",
+      "topic": "kintsugi",
+      "url": "https://www.lionsroar.com/the-art-of-repair/",
+      "url_verified": true,
+      "description": "An essay on kintsugi, the craft of mending broken pottery with gold, and what it says about damage.",
+      "duration": "12 min",
+      "difficulty": "easy",
+      "why_recommended": "A gentle year-end idea: mend something instead of replacing it.",
+      "what_i_might_get_from_it": "The idea behind kintsugi and a small plan to repair one cracked cup or plate this week.",
+      "action": "try",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "tier": "exploration",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-27-first-principles-diffusion",
+      "title": "EP103 - Unveiling the Canvas of Noise: The Hidden Math Behind Diffusion Models",
+      "creator": "First Principles",
+      "type": "podcast",
+      "category": "generative models",
+      "topic": "diffusion models",
+      "url": "https://podcasts.apple.com/us/podcast/ep103-unveiling-the-canvas-of-noise-the-hidden/id1842762539?i=1000809375354&uo=4",
+      "url_verified": true,
+      "description": "A short episode on why image models are not collage machines and how they turn noise into pictures.",
+      "duration": "19 min",
+      "difficulty": "easy",
+      "why_recommended": "A short, easy listen that fits a free Sunday and revisits a core idea.",
+      "what_i_might_get_from_it": "A simple story you can retell: how adding and removing noise lets a model create new images.",
+      "action": "listen",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "audio_url": "https://podcast.pengzhang.synology.me/audio/fp/EP103_2026-12-25_05-45-39.mp3"
+    },
+    {
+      "id": "yt-IKxSiuZA1c0",
+      "title": "These TikTok debaters are wrong about probability",
+      "creator": "Zach Star",
+      "type": "video",
+      "category": "probability",
+      "topic": "probability puzzles",
+      "url": "https://www.youtube.com/watch?v=IKxSiuZA1c0",
+      "url_verified": true,
+      "description": "A short maths video that checks a viral probability argument and shows where it goes wrong.",
+      "duration": "18 min",
+      "difficulty": "easy",
+      "why_recommended": "Short and sharp, with good engagement for its size.",
+      "what_i_might_get_from_it": "Practice spotting a common slip in probability reasoning, so you can explain it to someone else.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge"
+      ],
+      "tier": "growth"
+    },
+    {
+      "id": "yt-lTlqnlOp7Zk",
+      "title": "So You're Wondering Where All the Aliens Are?",
+      "creator": "PBS Space Time",
+      "type": "video",
+      "category": "astronomy",
+      "topic": "Fermi paradox",
+      "url": "https://www.youtube.com/watch?v=lTlqnlOp7Zk",
+      "url_verified": true,
+      "description": "A long compilation on the Fermi paradox, Dyson spheres and self-replicating probes.",
+      "duration": "94 min",
+      "difficulty": "medium",
+      "why_recommended": "A relaxed, long watch for a free day, with strong engagement.",
+      "what_i_might_get_from_it": "A map of the main answers to why we see no aliens, and what each one would predict.",
+      "action": "watch",
+      "time_required": "2h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "curiosity",
+        "world"
+      ],
+      "tier": "exploration"
+    }
+  ],
+  "generated_at": "2026-12-27T03:21:13Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos from fetched candidates. Reads, film and craft from web search. Japanese cinema rested per ignored hint, so the film is the Rashomon effect angle. Kintsugi link is the essay, not a kit."
+}

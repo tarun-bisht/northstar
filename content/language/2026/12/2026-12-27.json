@@ -1,0 +1,128 @@
+{
+  "schema": "language",
+  "date": "2026-12-27",
+  "items": [
+    {
+      "id": "lang-2026-12-27",
+      "language": "japanese",
+      "title": "Visiting someone's home",
+      "theme": "visiting someone's home: greeting at the door, being offered slippers and tea, saying it is a lovely home, and leaving politely",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "お邪魔します",
+          "romanization": "ojama shimasu",
+          "meaning": "hello, thank you for having me",
+          "note": "Say this as you step inside. Word for word: I will be in your way."
+        },
+        {
+          "text": "スリッパをどうぞ",
+          "romanization": "surippa o dōzo",
+          "meaning": "here are some slippers",
+          "note": "You will hear this one. どうぞ (dōzo) offers something. Take your shoes off at the door first."
+        },
+        {
+          "text": "素敵なお家ですね",
+          "romanization": "suteki na ouchi desu ne",
+          "meaning": "what a lovely home",
+          "note": "素敵な (suteki na) means lovely. お家 (ouchi) is a warm word for home."
+        },
+        {
+          "text": "そろそろ失礼します",
+          "romanization": "sorosoro shitsurei shimasu",
+          "meaning": "I should get going now",
+          "note": "そろそろ (sorosoro) means it is about time. It makes leaving sound gentle."
+        },
+        {
+          "text": "お邪魔しました",
+          "romanization": "ojama shimashita",
+          "meaning": "thank you for having me",
+          "note": "Say this as you leave. It is the past form of ojama shimasu."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "いらっしゃい。どうぞ。",
+          "romanization": "Irasshai. Dōzo.",
+          "meaning": "Welcome. Please come in.",
+          "note": "Friend, at the door"
+        },
+        {
+          "text": "お邪魔します。素敵なお家ですね。",
+          "romanization": "Ojama shimasu. Suteki na ouchi desu ne.",
+          "meaning": "Thank you for having me. What a lovely home.",
+          "note": "You"
+        },
+        {
+          "text": "ありがとうございます。スリッパをどうぞ。",
+          "romanization": "Arigatō gozaimasu. Surippa o dōzo.",
+          "meaning": "Thank you. Here are some slippers.",
+          "note": "Friend"
+        },
+        {
+          "text": "ありがとうございます。",
+          "romanization": "Arigatō gozaimasu.",
+          "meaning": "Thank you.",
+          "note": "You"
+        },
+        {
+          "text": "そろそろ失礼します。今日は楽しかったです。",
+          "romanization": "Sorosoro shitsurei shimasu. Kyō wa tanoshikatta desu.",
+          "meaning": "I should get going now. Today was fun.",
+          "note": "You, later on"
+        },
+        {
+          "text": "また来てくださいね。",
+          "romanization": "Mata kite kudasai ne.",
+          "meaning": "Please come again.",
+          "note": "Friend"
+        },
+        {
+          "text": "はい。お邪魔しました。",
+          "romanization": "Hai. Ojama shimashita.",
+          "meaning": "I will. Thank you for having me.",
+          "note": "You, at the door"
+        }
+      ],
+      "practice": [
+        {
+          "question": "Your friend opens the door and says いらっしゃい (irasshai). What do you say as you step in?",
+          "answer": "お邪魔します。(Ojama shimasu.)",
+          "hint": "It means I will be in your way."
+        },
+        {
+          "question": "You have a guest. How would you offer them tea?",
+          "answer": "お茶をどうぞ。(Ocha o dōzo.)",
+          "hint": "Tea is ocha. Use the slippers pattern."
+        },
+        {
+          "question": "It is getting late. How do you gently say you should go?",
+          "answer": "そろそろ失礼します。(Sorosoro shitsurei shimasu.)",
+          "hint": "Start with the word for it is about time."
+        },
+        {
+          "question": "What is the difference between お邪魔します (ojama shimasu) and お邪魔しました (ojama shimashita)?",
+          "answer": "Say ojama shimasu when you arrive and ojama shimashita when you leave.",
+          "hint": "One of them is the past form."
+        }
+      ],
+      "say_aloud": "Walk through a door at home and say お邪魔します (ojama shimasu). Name one thing you like with 素敵な＿＿ですね (suteki na ___ desu ne). Then walk out and say お邪魔しました (ojama shimashita).",
+      "resource": {
+        "title": "How to Visit Someone's House",
+        "creator": "JapanesePod101",
+        "type": "video",
+        "url": "https://www.japanesepod101.com/lesson/innovative-japanese-culture-for-absolute-beginners-2-how-to-visit-someones-house",
+        "url_verified": true,
+        "note": "An absolute beginner video explained in English. It covers ojama shimasu and offering things with dōzo. The vocabulary list needs a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-27T03:17:43Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Thirty-second pack. A home visit theme that suits the New Year season. It reuses dōzo and the past form shimashita. New words are ojama, surippa, suteki, ouchi and sorosoro. The lesson link was found by search and its page was opened in this run."
+}

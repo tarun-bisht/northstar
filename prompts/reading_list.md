@@ -17,6 +17,14 @@ The test for every entry: *would knowing this make me a better researcher?* (vis
 - `tags`: 1 to 3 from `config/sources.json -> paper_tags` only, most important first
 - `note`: optional, one short plain sentence saying what it is. No sales pitch. Never mention the user's projects.
 
+## Research updates this week
+
+The week's research updates in a few themes, shown above Papers of the week on the week's papers page and as one entry a week in `reading.xml`. The Saturday run writes them for `this_week`: the seven days it has seen, Saturday to Friday.
+
+1. `python scripts/dsys.py reading updates --week <this_week>` lists every update in the window, best first.
+2. Group them into **1 to 5 themes** (fewer is fine; a quiet week can have one). Each theme: a plain `title`, a `text` of two plain lines (at most 320 characters) on what happened and why it matters, and `refs`: 1 to 4 update ids, the clearest first. Merge what belongs together; leave out what doesn't add to the picture. Nothing new: only what the updates say.
+3. Write `{"themes": [...]}` to `/tmp/themes.json`, then `python scripts/dsys.py reading themes --week <this_week> --json /tmp/themes.json`. Links come from the updates themselves.
+
 ## When to add
 
 - **Weekly run (Saturday):** create next week's list with at least 3 papers (validation requires this when a weekly package exists): the for-you papers you can already see, and the trending papers of the week just ending.

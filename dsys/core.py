@@ -13,7 +13,7 @@ from typing import Any, Iterator
 DEFAULT_ROOT = Path(__file__).resolve().parent.parent
 
 DAILY_STREAMS = ["arxiv", "research_updates", "world", "discovery", "youtube_shorts", "language"]
-PERIODIC_STREAMS = ["weekly", "monthly", "reading", "quarterly"]
+PERIODIC_STREAMS = ["weekly", "monthly", "reading", "quarterly", "recap"]
 ALL_STREAMS = DAILY_STREAMS + PERIODIC_STREAMS
 
 STREAM_META = {
@@ -31,6 +31,8 @@ STREAM_META = {
                  "description": "A 5-minute daily practice in your current focus language."},
     "reading": {"title": "Papers of the week", "feed": "reading.xml",
                 "description": "Papers worth reading this week."},
+    "recap": {"title": "Monthly recap", "feed": "monthly-recap.xml",
+              "description": "Each month: a small, curated look back at what mattered."},
     "quarterly": {"title": "Quarterly review", "feed": "quarterly.xml",
                   "description": "Every three months: stats, summaries and topics."},
     "weekly": {"title": "Weekly", "feed": "weekly.xml",
@@ -71,6 +73,9 @@ FEEDS = {
                             "description": "Each month: one deep dive to experience, practise or make."},
     "monthly-languages": {"title": "Monthly languages", "file": "monthly-languages.xml",
                           "description": "Each month: a plan per language."},
+    "recap": {"title": "Monthly recap", "file": "monthly-recap.xml",
+              "description": "Each month: a small, curated look back. Up to 5 papers, 3 research themes, 3 world stories, "
+                             "3 things worth your time, one idea and 2 things worth returning to."},
     "quarterly-research": {"title": "Quarterly review: research", "file": "quarterly-research.xml",
                            "description": "Every three months: research summary, topics and numbers."},
     "quarterly-knowledge": {"title": "Quarterly review: knowledge", "file": "quarterly-knowledge.xml",

@@ -624,11 +624,23 @@ def build_site(repo: Repo, out: Path | None = None) -> Path:
         _period_pages(out, site, "weekly", wk, f"Week of {render.nice_date(start, True)}", _weekly_overview(w, r),
                       {k: render.weekly_package(w, k, r) for k, _ in render.WEEKLY_PARTS}, _weekly_counts(w, r),
                       render.WEEKLY_PARTS)
+    recaps = {r["month"]: r for r in (load_json(f) for f in repo.iter_stream_files("recap"))}
+    have = {m["month"] for m in months}
+    months = sorted(months + [{"month": k, "intro": "", "items": []} for k in recaps if k not in have],
+                    key=lambda d: d["month"], reverse=True)
     for m in months:
         label = dt.date.fromisoformat(m["month"] + "-01").strftime("%B %Y")
-        _period_pages(out, site, "monthly", m["month"], label, _monthly_overview(m),
-                      {k: render.monthly_package(m, k) for k, _ in render.MONTHLY_PARTS}, _monthly_counts(m),
-                      render.MONTHLY_PARTS)
+        rc = recaps.get(m["month"])
+        parts = render.MONTHLY_PARTS + ([("recap", "Recap")] if rc else [])
+        html = {k: render.monthly_package(m, k) for k, _ in render.MONTHLY_PARTS}
+        counts = _monthly_counts(m)
+        ov = _monthly_overview(m)
+        if rc:
+            html["recap"] = render.recap(rc)
+            counts["recap"] = sum(len(rc.get(k) or []) for k, _ in render.RECAP_SECTIONS)
+            ov = (f"<p class='stream-note'><a href='recap.html'>The {esc(label)} recap</a>: "
+                  f"{counts['recap']} thing{'s' if counts['recap'] != 1 else ''} worth knowing from the month.</p>") + ov
+        _period_pages(out, site, "monthly", m["month"], label, ov, html, counts, parts)
 
     def plist(items, href, label_fn):
         if not items:
@@ -740,6 +752,7 @@ def _home(repo, site, daily, weeks, months, feeds, readings) -> str:
     groups = [("Daily", ["updates", "research", "news", "exploration", "shorts", "languages"]),
               ("Weekly", ["reading", "weekly-research", "weekly-knowledge", "weekly-exploration", "weekly-languages"]),
               ("Monthly", ["monthly-research", "monthly-knowledge", "monthly-exploration", "monthly-languages"]),
+              ("Monthly recap", ["recap"]),
               ("Quarterly", ["quarterly-research", "quarterly-knowledge", "quarterly-exploration"])]
     b.append("<h2>RSS feeds</h2>")
     for label, keys in groups:

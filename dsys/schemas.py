@@ -23,6 +23,7 @@ STREAM_SCHEMA = {
     "weekly": "weekly.schema.json",
     "monthly": "monthly.schema.json",
     "quarterly": "quarterly.schema.json",
+    "recap": "recap.schema.json",
     "feedback": "feedback.schema.json",
     "ideas": "ideas.schema.json",
     "recommendation": "recommendation.schema.json",

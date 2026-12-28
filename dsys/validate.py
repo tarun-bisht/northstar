@@ -44,6 +44,8 @@ def guid_for(stream: str, doc: dict, item: dict | None = None) -> str:
         return f"dsys:monthly:{doc['month']}"
     if stream == "quarterly":
         return f"dsys:quarterly:{doc['quarter']}"
+    if stream == "recap":
+        return f"dsys:recap:{doc['month']}"
     return f"dsys:{stream}:{item['id']}"
 
 
@@ -407,6 +409,16 @@ def validate_repo(repo: Repo, examples: bool = False) -> Report:
                     for t in part["topics"]:
                         if not t["about"].strip():
                             rep.err(where, f"parts/{name}: topic {t['title']!r} has no 'about' line")
+
+            if stream == "recap":
+                from . import recap
+                m = doc["month"]
+                if f.name != f"{m}.json" or f.parent.name != m[:4]:
+                    rep.err(where, f"path must be recap/{m[:4]}/{m}.json")
+                if not examples:
+                    for e in recap.errors(repo, doc):
+                        rep.err(where, e)
+                continue
 
             if stream == "reading":
                 w = doc["week"]

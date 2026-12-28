@@ -8,5 +8,6 @@ Start and finish as in `prompts/runs/_common.md`. Then:
 4. **Poll answers:** follow `prompts/runs/poll_collect.md` for the weekly poll of `next_week`.
 5. Plan `next_week`: follow `prompts/weekly.md`.
 6. **Papers of the week (required):** create next week's list with at least 3 entries, following `prompts/reading_list.md`. The daily runs add to it during the week.
-7. Validate, commit `weekly: <next_week>`, push. The daily run announces it in Slack.
-8. Final message: the items grouped by part (Papers of the week, Research, Knowledge by subject, Exploration, Languages), titles only; then one line saying they can reply in `inbox/feedback.md` or a Claude chat, or ignore it.
+7. **Research updates this week:** for `this_week`, follow "Research updates this week" in `prompts/reading_list.md` (a Sonnet helper is enough).
+8. Validate, commit `weekly: <next_week>`, push. The daily run announces it in Slack.
+9. Final message: the themes of Research updates this week, then the items grouped by part (Papers of the week, Research, Knowledge by subject, Exploration, Languages), titles only; then one line saying they can reply in `inbox/feedback.md` or a Claude chat, or ignore it.

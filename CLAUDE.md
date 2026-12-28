@@ -18,12 +18,13 @@ Northstar is a public, forkable personal discovery and growth companion. GitHub 
 
 | Situation | Prompt |
 |---|---|
-| Scheduled runs | `prompts/runs/daily.md`, `weekly.md`, `monthly.md`, `quarterly.md` (each says which prompts it calls) |
+| Scheduled runs | `prompts/runs/daily.md`, `weekly.md`, `monthly.md` (plans the month and writes last month's recap), `quarterly.md` (each says which prompts it calls) |
 | Setting up a fork, or recreating the scheduled tasks | `docs/scheduled_tasks_setup.md` |
 | "Recommend me…", "I want to try…" | `prompts/on_demand_recommendations.md`, then `prompts/inbox.md` to record it |
 | User shares interests, projects, trips, how busy they are | `prompts/update_interests.md` |
 | Feedback on a week or month | `prompts/feedback.md` |
-| Papers of the week | `prompts/reading_list.md` |
+| Papers of the week, research updates this week | `prompts/reading_list.md` |
+| Monthly recap | `prompts/recap.md` |
 | Language lessons, packs, plans | `prompts/language.md` |
 | "Let's practise Japanese", "quiz me" | `prompts/language_practice.md` |
 
@@ -41,6 +42,8 @@ python scripts/dsys.py reading show|add --week W --json papers.json
 python scripts/dsys.py reputation show|suggest|add ...                 # trust registry (never edit by hand)
 python scripts/dsys.py usage start|end|show [--week W]                 # run minutes and tokens read
 python scripts/dsys.py ideas|interests|feedback|polls|stats|status ...
+python scripts/dsys.py reading updates|themes --week W [--json f]           # research updates this week
+python scripts/dsys.py recap draft|add|show --month M [--json f]           # monthly recap: shortlist, then picks
 python scripts/dsys.py quarterly draft --quarter YYYY-Qn
 python scripts/validate.py && python scripts/build.py && python -m pytest -q
 ```

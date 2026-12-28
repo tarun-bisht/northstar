@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dsys.local/schemas/recap.schema.json",
+  "title": "Monthly recap: a small, highly curated look back at the month. Written by `dsys.py recap add`. Caps are maximums, not targets.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "month", "from", "to", "generated_at", "intro", "papers", "updates", "world", "worth_your_time", "idea", "returning"],
+  "properties": {
+    "schema": {"const": "recap"},
+    "month": {"type": "string", "pattern": "^\\d{4}-\\d{2}$"},
+    "from": {"$ref": "common.schema.json#/$defs/date"},
+    "to": {"$ref": "common.schema.json#/$defs/date"},
+    "generated_at": {"$ref": "common.schema.json#/$defs/datetime"},
+    "example": {"type": "boolean"},
+    "intro": {"type": "string", "minLength": 1, "maxLength": 300},
+    "papers": {"type": "array", "items": {"$ref": "#/$defs/pick"}, "maxItems": 5},
+    "updates": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/update_theme"}, "maxItems": 3},
+    "world": {"type": "array", "items": {"$ref": "#/$defs/pick"}, "maxItems": 3},
+    "worth_your_time": {"type": "array", "items": {"$ref": "#/$defs/pick"}, "maxItems": 3},
+    "idea": {"type": "array", "items": {"$ref": "#/$defs/pick"}, "maxItems": 1},
+    "returning": {"type": "array", "items": {"$ref": "#/$defs/pick"}, "maxItems": 2}
+  },
+  "$defs": {
+    "pick": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ref", "title", "url", "why", "when"],
+      "properties": {
+        "ref": {"type": "string", "minLength": 1},
+        "title": {"type": "string", "minLength": 1},
+        "url": {"$ref": "common.schema.json#/$defs/url"},
+        "why": {"type": "string", "minLength": 1, "maxLength": 220},
+        "when": {"type": "string"},
+        "label": {"type": "string"}
+      }
+    }
+  }
+}

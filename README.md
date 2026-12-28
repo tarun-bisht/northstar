@@ -19,6 +19,7 @@ Northstar is meant to make your world richer, not your dashboard busier. There a
 - **Daily: stay aware.** What is worth knowing today?
 - **Weekly: explore.** What is worth thinking about, learning or trying this week?
 - **Monthly: go deep.** What deserves sustained attention for about a month?
+- **Monthly recap: look back.** A small, curated look back at the month just ended, for when life got in the way. Each pick passes one test: *would I be glad to know this a year from now?* It reads the same whether you followed the month or not.
 - **On demand: follow curiosity.** Tell Northstar what you want to explore, and it shapes future recommendations around it.
 
 ## What you get
@@ -26,8 +27,9 @@ Northstar is meant to make your world richer, not your dashboard busier. There a
 | | Research | Knowledge / News | Exploration | Languages |
 |---|---|---|---|---|
 | **Daily** | Research updates from labs, researchers and newsletters, and the Paper Radar | **News:** 12 to 20 explained stories plus 15 to 30 one-line briefs, from about 30 publisher feeds and Google News, in 12 categories | At least one podcast and one video that play on the page, the rest free, each with what you'll learn. Shorts on their own page | A 5-minute pack |
-| **Weekly** | Papers of the week (for you, trending, leading groups), Fundamentals, New in AI | Topics by subject (maths and physics always, plus 5 to 6 rotating subjects), each with a study plan and resources, and maths and physics questions | Curiosities, culture, people and self, curiosity and making | A lesson per language |
+| **Weekly** | Research updates this week (a few themes), Papers of the week (for you, trending, leading groups), Fundamentals, New in AI | Topics by subject (maths and physics always, plus 5 to 6 rotating subjects), each with a study plan and resources, and maths and physics questions | Curiosities, culture, people and self, curiosity and making | A lesson per language |
 | **Monthly** | A New in AI deep dive and a Fundamentals deep dive | A deep dive outside AI, and hard challenge problems by subject | An exploration deep dive | A plan per language |
+| **Monthly recap** | Up to 5 papers and 3 research-update themes | Up to 3 world stories | Up to 3 things worth your time, one idea, 2 things worth returning to | |
 | **Quarterly** | Numbers, a short summary and the topics covered, for each part | | | |
 
 ### Research Radar

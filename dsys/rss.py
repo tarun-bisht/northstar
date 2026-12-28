@@ -211,6 +211,20 @@ def collect_items(repo: Repo, feed: str, site: dict, examples: bool = False,
             break
         doc = load_json(f)
         if stream == "reading":
+            uw = doc.get("updates_week")
+            if uw and uw.get("themes"):  # one entry a week: Research updates this week
+                end = dt.date.fromisoformat(uw["end_date"])
+                entries.append({
+                    "guid": f"dsys:reading-updates:{doc['week']}",
+                    "title": f"Research updates this week, {dt.date.fromisoformat(uw['start_date']).strftime('%-d %b')} to "
+                             f"{end.strftime('%-d %b')}: " + ", ".join(t["title"] for t in uw["themes"][:3])
+                             + ("…" if len(uw["themes"]) > 3 else ""),
+                    "link": f"{site['base_url']}/weekly/{doc['week']}/papers.html#updates_week",
+                    "description": " ".join(t["text"] for t in uw["themes"][:2]),
+                    "html": render.week_updates(doc),
+                    "pub": pub_datetime(end + dt.timedelta(days=1), site, -60), "creator": None,
+                    "categories": ["Research updates"], "media": None, "thumb": cover_url(site, "updates"),
+                })
             for i, pp in enumerate(doc["papers"]):
                 group = {"trending": "Trending", "lab": pp.get("group") or "Leading group"}.get(pp.get("kind"), "For you")
                 entries.append({
@@ -254,6 +268,17 @@ def collect_items(repo: Repo, feed: str, site: dict, examples: bool = False,
                     "pub": pub_datetime(start, site), "creator": None, "categories": ["monthly", part], "media": None,
                     "thumb": cover_url(site, "monthly"),
                 })
+        elif stream == "recap":
+            mend = dt.date.fromisoformat(doc["to"])
+            label = dt.date.fromisoformat(doc["from"]).strftime("%B %Y")
+            n = sum(len(doc.get(k) or []) for k, _ in render.RECAP_SECTIONS)
+            entries.append({
+                "guid": guid_for(stream, doc), "title": f"{label} recap: {n} thing{'s' if n != 1 else ''} worth knowing",
+                "link": f"{site['base_url']}/monthly/{doc['month']}/recap.html",
+                "description": doc["intro"], "html": render.recap(doc),
+                "pub": pub_datetime(mend + dt.timedelta(days=1), site, -120), "creator": None,
+                "categories": ["monthly", "recap"], "media": None, "thumb": cover_url(site, "monthly"),
+            })
         elif stream == "quarterly":
             qend = dt.date.fromisoformat(doc["to"])
             pt = doc["parts"][part]

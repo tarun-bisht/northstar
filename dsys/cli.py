@@ -469,6 +469,15 @@ def cmd_reading(repo: Repo, args) -> int:
     if args.action == "show":
         _print(doc)
         return 0
+    if args.action in ("updates", "themes"):
+        from . import recap
+        if args.action == "updates":
+            _print(recap.week_updates(repo, week))
+            return 0
+        got = load_json(args.json)
+        block = recap.set_week_themes(repo, week, got.get("themes", got) if isinstance(got, dict) else got)
+        print(f"{path.relative_to(repo.root)}: {len(block['themes'])} themes for {block['start_date']}..{block['end_date']}")
+        return 0
     known = set()
     for f in repo.iter_stream_files("reading"):
         for pp in load_json(f)["papers"]:
@@ -486,6 +495,20 @@ def cmd_reading(repo: Repo, args) -> int:
     doc["generated_at"] = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     write_json(path, doc)
     print(f"{path.relative_to(repo.root)}: +{added} papers ({len(doc['papers'])} total)")
+    return 0
+
+
+def cmd_recap(repo: Repo, args) -> int:
+    from . import recap
+    from .core import month_of, next_month
+    month = args.month or next_month(month_of(_day(args.date)), -1)
+    if args.action == "draft":
+        _print(recap.draft(repo, month))
+    elif args.action == "show":
+        p = recap.path_for(repo, month)
+        _print(load_json(p) if p.exists() else {"month": month, "recap": None})
+    else:
+        _print(recap.add(repo, month, load_json(args.json)))
     return 0
 
 
@@ -681,12 +704,18 @@ def build_parser() -> argparse.ArgumentParser:
     s.set_defaults(fn=cmd_interests)
 
     s = sub.add_parser("reading", help="weekly paper reading list: show, or add papers from a JSON file")
-    s.add_argument("action", choices=["show", "add"])
+    s.add_argument("action", choices=["show", "add", "updates", "themes"],
+                   help="updates: the week's research updates (Sat to Fri); themes: write 1 to 5 themes from --json")
     s.add_argument("--week", help="YYYY-Www (default: this week)")
     s.add_argument("--json", help="file with a list of papers (or {papers: [...]})")
     s.add_argument("--date")
     s.set_defaults(fn=cmd_reading)
 
+
+    s = sub.add_parser("recap", help="monthly recap: draft (the shortlist to pick from) or add (write picks from --json)")
+    s.add_argument("action", choices=["draft", "add", "show"])
+    s.add_argument("--month", help="YYYY-MM (default: last month)"); s.add_argument("--json"); s.add_argument("--date")
+    s.set_defaults(fn=cmd_recap)
 
     s = sub.add_parser("quarterly", help="write the public quarterly review file with stats and topics filled in")
     s.add_argument("action", choices=["draft"])

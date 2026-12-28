@@ -602,10 +602,51 @@ def knowledge_by_subject(items: list[dict]) -> str:
     return "".join(out)
 
 
+def update_themes(themes: list[dict], heading: str = "h3") -> str:
+    """Research updates grouped into themes: a title, two plain lines, and the updates behind it."""
+    return "".join(f"<section class='entry theme'><{heading}>{esc(t['title'])}</{heading}><p>{esc(t['text'])}</p>"
+                   f"<p class='links'>" + " · ".join(a(l["url"], l["title"]) for l in t["links"]) + "</p></section>"
+                   for t in themes)
+
+
+def week_updates(reading: dict | None) -> str:
+    uw = (reading or {}).get("updates_week")
+    if not uw or not uw.get("themes"):
+        return ""
+    span = f"{nice_date(uw['start_date'])} to {nice_date(uw['end_date'])}"
+    return (f"<h2 id='updates_week'>Research updates this week</h2><p class='stream-note'>The week's updates "
+            f"({esc(span)}) in a few themes.</p>" + update_themes(uw["themes"]))
+
+
+RECAP_SECTIONS = [("papers", "Papers"), ("updates", "Research updates"), ("world", "The world"),
+                  ("worth_your_time", "Worth your time"), ("idea", "One idea"), ("returning", "From your weeks and month")]
+
+
+def recap(doc: dict) -> str:
+    """The monthly recap: few items, one line each on why it made the cut. Empty sections are left out."""
+    out = [f"<p class='lede'>{esc(doc['intro'])}</p>"]
+    for key, label in RECAP_SECTIONS:
+        its = doc.get(key) or []
+        if not its:
+            continue
+        out.append(f"<h2 id='{key}'>{esc(label)}</h2>")
+        if key == "updates":
+            out.append(update_themes(its))
+            continue
+        for p in its:
+            when = nice_date(p["when"]) if len(p["when"]) == 10 else esc(p["when"])
+            note = ", ".join(x for x in (human(p.get("label")) if p.get("label") else "", when) if x)
+            out.append(f"<article class='entry'><p class='etitle'><strong>{a(p['url'], p['title'])}</strong></p>"
+                       f"<p>{esc(p['why'])}</p><p class='links'>{note}</p></article>")
+    return "".join(out)
+
+
 def weekly_package(doc: dict, part: str | None = None, reading: dict | None = None) -> str:
     out = _week_header(doc) if doc else []
     if part in (None, "papers") and reading:
-        out.append(("<h2>Papers of the week</h2>" if part is None else "") + reading_list(reading))
+        out.append(week_updates(reading))
+        out.append(("<h2>Papers of the week</h2>" if part is None or reading.get("updates_week") else "")
+                   + reading_list(reading))
     if doc:
         for p in ("research", "knowledge", "exploration"):
             if part not in (None, p):

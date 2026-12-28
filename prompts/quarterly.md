@@ -6,6 +6,7 @@ Read `prompts/_shared.md` first.
 
 ## Steps
 
+0. If the quarter's monthly recaps exist (`python scripts/dsys.py recap show --month <YYYY-MM>`, one per month), read them first: they are the months' best, already chosen, and help the summaries.
 1. `python scripts/dsys.py quarterly draft --quarter <YYYY-Qn>`. This writes `content/quarterly/<YYYY>/<YYYY-Qn>.json` with every number filled in (`stats`) and, for each part, the weekly and monthly topics of the quarter. Never edit `stats` by hand.
 2. For each part with topics, fill `parts.<part>.summary`: two to four plain lines (at most 600 characters).
    - research: themes in the papers, reading lists and research exercises, and what to lean into next

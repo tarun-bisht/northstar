@@ -8,7 +8,7 @@
 |---|---|---|---|
 | Daily | stay aware | every day (papers too: other sources fill days when arXiv is quiet) | Daily run 08:13 (Sonnet coordinating Haiku, Sonnet and Opus helpers), which also posts the topic polls and the Slack messages |
 | Weekly | explore | Saturday 06:46, for the week starting Monday | Weekly run |
-| Monthly | go deep | 1st of the month, 06:15 | Monthly run |
+| Monthly | go deep, and look back at the month just ended (the recap) | 1st of the month, 06:15 | Monthly run |
 | Quarterly | look back | 1 Jan, Apr, Jul, Oct, 06:41 | Quarterly run |
 
 Before the runs, GitHub Actions scrapes everything at 07:17 and refetches failed sources at 07:53 (section 4). No AI runs in that step. GitHub can start these hours late, so the daily run starts the fetch itself if today's files are missing, and a late scheduled run that finds today's files exits without fetching again.
@@ -19,7 +19,8 @@ Before the runs, GitHub Actions scrapes everything at 07:17 and refetches failed
 |---|---|
 | First reading of every paper abstract, the news shortlist | Haiku |
 | Daily: final paper choice, papers of the week, research updates, World Radar, discovery recommendations (videos, podcasts, reads), shorts; the quarterly review | Sonnet |
-| The daily language pack (must be correct), the weekly and monthly runs (what to read and study, fundamentals, study plans, questions with answers, challenges) | Opus |
+| Research updates this week (weekly themes) | Sonnet |
+| The daily language pack (must be correct), the weekly and monthly runs (what to read and study, fundamentals, study plans, questions with answers, challenges), the monthly recap | Opus |
 
 The daily run only coordinates: helpers do every large read in a fresh context and merge their part, so nothing big sits in the main run's context and gets paid for again on every step. Code does the copying: `papers pick` builds full paper items (abstract word for word) from the model's short choice list, shorts are narrowed in code (no kids' content, at most 3 per creator, best engagement per interest) before a model reads them, news rows are short refs until a story is chosen, and video and podcast descriptions show their first 300 characters.
 
@@ -34,9 +35,12 @@ Every page is split into parts, so research, news and exploration never pile up 
 | Daily (be aware) | **Research**: papers, research updates. **News**: world radar by category, each explained story with the idea behind it. **Exploration**: at least one podcast and one video (they play on the page), the rest free (entertainment, free-time interests, reads), each saying what you'll learn. **Shorts**: 30 to 40, on their own page so they don't distract. **Languages**: the 5-minute pack | `daily/<date>/research.html`, `news.html`, `exploration.html`, `shorts.html`, `languages.html`, plus `index.html` |
 | Weekly (explore) | Touches all six pillars of development every week (vision §4). **Papers of the week**: for you (from the daily papers), trending, and leading groups. **Research**: Fundamentals and New in AI. **Knowledge**: topics grouped by subject, maths and physics always plus 5 to 6 rotating subjects, each with a study plan and resources, and approachable maths and physics questions. **Exploration** (the largest part): curiosities, culture, people and self, curiosity and making. **Languages**: a lesson per language | `weekly/<week>/papers.html`, `research.html`, `knowledge.html`, `exploration.html`, `languages.html`, plus `index.html` |
 | Monthly (go deep) | **Research**: a New in AI deep dive and a Fundamentals deep dive. **Knowledge**: a deep dive outside AI, and hard challenge problems (olympiad, entrance exam, university level) in maths, physics and 4 to 6 other subjects. **Exploration**: a deep dive that rotates through people and self, culture and life, and curiosity and making. **Languages**: a plan per language | `monthly/<month>/<part>.html`, plus `index.html` |
+| Monthly recap | A small, curated look back at the month just ended, for when you couldn't follow it: at most 5 papers, 3 research-update themes, 3 world stories, 3 things worth your time, one idea and 2 things worth returning to. Each pick has one line on why. The test: *would I be glad to know this a year from now?* Caps are maximums; quiet sections are left out | `monthly/<month>/recap.html` (a Recap tab on that month) |
 | Quarterly | A short summary and the topics covered, per part, plus the numbers | `quarterly/<YYYY-Qn>/<part>.html`, plus `index.html` |
 
 **Ranking and Overview.** The daily run marks up to five best items per part (`dsys.py daily overview`, field `overview`). Research shows **research updates first, then papers, every item in full and ranked best first**. They are two separate feeds, `updates.xml` (**Research updates**) and `research.xml` (**Paper Radar**), so neither entry is huge. Ranking (`dsys/overview.py rank`): the marked items, then the other top items, then the rest, each in the order the helper chose. So when time is short, read from the top. Exploration shows its marked items as an Overview section first, left out of the main list. The Slack message's Today's best lists the first three updates and the first three papers.
+
+**Recaps.** Each Saturday the weekly run groups the week's research updates (Saturday to Friday) into 1 to 5 themes, shown above Papers of the week and as one weekly entry in `reading.xml` (`dsys.py reading updates|themes`). On the 1st, before planning, the monthly run writes the previous month's recap (`prompts/recap.md`). `dsys.py recap draft` builds a cheap shortlist from what was already filtered: Papers of the week, the weekly themes, each day's best-ranked items, and the month's weekly and monthly content. Opus picks from it, and `recap add` takes titles and links from the content, so a recap never carries a made-up link. The recaps stack: the weekly themes feed the monthly recap, and the monthly recaps help the quarterly review. A recap reads the same whether you followed the month or not, so nothing about your absence is recorded.
 
 **Light days.** When `config/schedules.json` makes the week light (`dsys.py period → load_this_week`), the daily run uses the smaller sizes in `config/preferences.json → daily.light`: only the best of each part, with the daily rules still holding. Real life comes first.
 
@@ -51,9 +55,9 @@ One feed per part, so each can be followed on its own:
 | Feed | One item per |
 |---|---|
 | `updates.xml` (Research updates), `research.xml` (Paper Radar), `news.xml`, `exploration.xml`, `shorts.xml`, `languages.xml` | day |
-| `reading.xml` (papers of the week) | paper: *For you*, *Trending this week*, *From leading groups* |
+| `reading.xml` (papers of the week) | paper: *For you*, *Trending this week*, *From leading groups*; plus one *Research updates this week* entry a week |
 | `weekly-research.xml`, `weekly-knowledge.xml`, `weekly-exploration.xml`, `weekly-languages.xml` | week |
-| `monthly-research.xml`, `monthly-knowledge.xml`, `monthly-exploration.xml`, `monthly-languages.xml` | month |
+| `monthly-research.xml`, `monthly-knowledge.xml`, `monthly-exploration.xml`, `monthly-languages.xml`, `monthly-recap.xml` | month |
 | `quarterly-research.xml`, `quarterly-knowledge.xml`, `quarterly-exploration.xml` | quarter, with the numbers |
 
 The feed list lives in `dsys/core.py` (`FEEDS`), and each feed's size in `config/recommendation_policy.json → feeds`. Every feed entry uses one template (`dsys/feedhtml.py`): a small header, section headings, entry titles, a quiet meta line, the text, then "Why it matters". Inline styles give a system font stack, a type scale and spacing, with no text colours, so light and dark reader themes both work and readers that strip styles still show clean HTML. Feeds are valid RSS 2.0 and render in readers like Inoreader, FeedFlow and NetNewsWire with no JavaScript or stylesheets (`dsys/rss.py`):

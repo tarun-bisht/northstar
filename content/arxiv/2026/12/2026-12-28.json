@@ -1,0 +1,612 @@
+{
+  "schema": "arxiv",
+  "date": "2026-12-28",
+  "items": [
+    {
+      "id": "arxiv-2404.01413",
+      "arxiv_id": "2404.01413",
+      "title": "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data",
+      "authors": [
+        "Matthias Gerstgrasser",
+        "Rylan Schaeffer",
+        "Apratim Dey",
+        "Rafael Rafailov",
+        "Henry Sleight",
+        "John Hughes",
+        "Tomasz Korbak",
+        "Rajashree Agrawal",
+        "Dhruv Pai",
+        "Andrey Gromov",
+        "Daniel A. Roberts",
+        "Diyi Yang",
+        "David L. Donoho",
+        "Sanmi Koyejo"
+      ],
+      "url": "https://arxiv.org/abs/2404.01413",
+      "submitted": "2024-04-01",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.ET",
+        "stat.ML"
+      ],
+      "abstract": "The proliferation of generative models, combined with pretraining on web-scale data, raises a timely question: what happens when these models are trained on their own generated outputs? Recent investigations into model-data feedback loops proposed that such loops would lead to a phenomenon termed model collapse, under which performance progressively degrades with each model-data feedback iteration until fitted models become useless. However, those studies largely assumed that new data replace old data over time, where an arguably more realistic assumption is that data accumulate over time. In this paper, we ask: what effect does accumulating data have on model collapse? We empirically study this question by pretraining sequences of language models on text corpora. We confirm that replacing the original real data by each generation's synthetic data does indeed tend towards model collapse, then demonstrate that accumulating the successive generations of synthetic data alongside the original real data avoids model collapse; these results hold across a range of model sizes, architectures, and hyperparameters. We obtain similar results for deep generative models on other types of real data: diffusion models for molecule conformation generation and variational autoencoders for image generation. To understand why accumulating data can avoid model collapse, we use an analytically tractable framework introduced by prior work in which a sequence of linear models are fit to the previous models' outputs. Previous work used this framework to show that if data are replaced, the test error increases with the number of model-fitting iterations; we extend this argument to prove that if data instead accumulate, the test error has a finite upper bound independent of the number of iterations, meaning model collapse no longer occurs.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "model collapse",
+      "tags": [
+        "strong result",
+        "theory"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2610.02568",
+      "arxiv_id": "2610.02568",
+      "title": "Mitigating Social Sycophancy via Pluralistic Preference Optimization",
+      "authors": [
+        "Stephane Hatgis-Kessell",
+        "Myra Cheng",
+        "Xiaoxuan Hou",
+        "Qian Hu",
+        "Rahul Gupta",
+        "Natasha Jaques",
+        "Emma Brunskill"
+      ],
+      "url": "https://arxiv.org/abs/2610.02568",
+      "submitted": "2026-10-01",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Personal advice, including relationship advice, now ranks among the most common uses of generative AI. But language models (LMs) exhibit sycophancy: they affirm users much more often than humans do, which can make people overconfident and less willing to repair their relationships after a conflict. Prior work on mitigating sycophancy has focused on factual settings with ground-truth answers, while mitigations for social sycophancy (in domains like personal advice, where there is no ground truth) have relied on simple prompting and post-training methods with limited effectiveness. Our insight is that social sycophancy occurs in part because LMs overly center on the user and fail to consider the perspectives of other stakeholders impacted by the user's behavior. We propose Pluralistic Preference Optimization (PlurPO): given inputs describing interpersonal conflicts, the LM identifies and simulates the relevant stakeholders, and is then trained to prefer and generate responses acceptable to all stakeholders. PlurPO uses only signals the model produces about its own outputs, without ground-truth labels. PlurPO substantially reduces social sycophancy across four datasets compared to prior methods. For example, when training Qwen3-8B on general advice questions, where the target is to match the endorsement rate of human responses (49.6%), it moves the endorsement rate from 82.6% to 48.9%, while the strongest baseline reaches 60.1%. PlurPO also reduces social sycophancy when training three other model families, after automatically tuning its prompts and hyperparameters for each model. The preference dataset constructed by PlurPO for an 8B model also effectively transfers to mitigating sycophancy in a larger (32B) model. Our results indicate that social sycophancy can be reduced by leveraging a model's own capabilities to simulate a plurality of relevant perspectives.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "sycophancy mitigation",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v3"
+    },
+    {
+      "id": "arxiv-2609.00700",
+      "arxiv_id": "2609.00700",
+      "title": "Value Over Language Model: Detecting Original Contribution in Writing",
+      "authors": [
+        "Vibhhu Sharma",
+        "Thorsten Joachims",
+        "Sarah Dean"
+      ],
+      "url": "https://arxiv.org/abs/2609.00700",
+      "submitted": "2026-09-01",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "LLMs have been rapidly adopted across writing tasks, prompting the development of tools for detecting LLM-generated text. Yet, these tools largely measure how much of a document's surface text was written by an LLM and aren't fundamentally designed to measure how much of the information content or ideas originated from the LLM itself rather than being supplied by the user in the prompt. In this work, we design a framework that measures how much value a person adds on top of what a language model could have easily produced by itself. The method requires no training or labeled data and never scores the document's surface text, insulating it from stylistic confounders. Instead, it extracts the document's content at increasing levels of granularity, uses an LLM to reconstruct the document from each partial representation, and compares these reconstructions with those produced from the task description alone. We call this framework Value Over Language Model (VOLM), which measures a document's contribution relative to a replacement-level document that an LLM could produce from the task description alone. We evaluate VOLM with a specific instantiation of this framework across three domains: news articles, ICLR peer reviews, and argumentative essays. VOLM separates human-authored documents from matched LLM-generated documents produced from generic task descriptions, while remaining substantially invariant to content-preserving transformations, including LLM-based reconstruction and round-trip translation. We further find that increasingly constrained content extractors reduce residual differences between LLM-generated and humanized text, demonstrating the importance of disentangling informational content from stylistic variation. We hope these results encourage further work on specialized instantiations of the framework and on assessing human contributions in LLM-assisted writing more generally.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM text evaluation",
+      "tags": [
+        "new method or architecture",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2612.39578",
+      "arxiv_id": "2612.39578",
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "authors": [
+        "Yuxue Yang",
+        "Chenjie Cao",
+        "Yisu Zhang",
+        "Xuhui Zuo",
+        "Yuyang Yin",
+        "Junta Wu",
+        "Lue Fan",
+        "Chunchao Guo",
+        "Tengfei Wang",
+        "Zhaoxiang Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.39578",
+      "submitted": "2026-12-23",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces frame indices with pose ranks for trajectory smoothness, permutation invariance, and spatial memory across revisits. Third, unified 3D rendering guidance injects point-cloud or 3D Gaussian Splatting (3DGS) priors alongside Plücker rays and camera-only training to preserve generative priors across unobserved and corrupted regions. We further adapt WorldVerse into a 4-step autoregressive variant for streaming, long-horizon exploration. Experiments show that WorldVerse excels in single-image exploration with precise camera control and spatial memory, sparse-view novel view synthesis, and 3DGS enhancement. Our project page is available at https://world-verse.github.io.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "world models",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "field",
+      "trusted": 0,
+      "hf_upvotes": 37,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2607.05120",
+      "arxiv_id": "2607.05120",
+      "title": "Agent Data Injection Attacks are Realistic Threats to AI Agents",
+      "authors": [
+        "Woohyuk Choi",
+        "Juhee Kim",
+        "Taehyun Kang",
+        "Jihyeon Jeong",
+        "Luyi Xing",
+        "Byoungyoung Lee"
+      ],
+      "url": "https://arxiv.org/abs/2607.05120",
+      "submitted": "2026-07-06",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "abstract": "AI agents act on behalf of user prompts, consuming external data and taking actions based on the agent context. Prior research on AI agent security has primarily focused on indirect prompt injection (IPI). Its most well-studied category is instruction injection, where attacker-controlled untrusted data is interpreted as an instruction. In response, many mitigations have been proposed to prevent instruction injection attacks. In this paper, we introduce a new category of IPI, agent data injection attacks (ADI). ADI injects malicious data disguised as trusted data, such as security-critical metadata (e.g., resource identifiers or data origins) or agent context data (e.g., tool call and response formats). As a result, agents unknowingly execute unintended actions based on attacker-controlled data. ADI has similar attack impacts as instruction injection attacks, because it causes agents to misbehave and execute unintended actions. Despite the similar impact, ADI remains underexplored and easily bypasses existing IPI defenses. We found several critical vulnerabilities in real-world agents that allow an attacker to launch various attacks: arbitrary click attacks on web agents (Claude in Chrome, Antigravity, and Nanobrowser), and remote code execution and supply-chain attacks on coding agents (Claude Code, Codex, and Gemini CLI). We evaluate ADI vulnerabilities across off-the-shelf models and AI agents, and find that ADI is effective in both standalone LLMs and AI agent settings. ADI exposes a critical gap in agent security, signifying that current AI agents do not employ a fundamental security principle: current agents do not isolate trusted data from untrusted data.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent security",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2410.22812",
+      "arxiv_id": "2410.22812",
+      "title": "Universality of the $π^2/6$ Pathway in Avoiding Model Collapse",
+      "authors": [
+        "Apratim Dey",
+        "David Donoho"
+      ],
+      "url": "https://arxiv.org/abs/2410.22812",
+      "submitted": "2024-10-30",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.ET",
+        "math.ST",
+        "stat.ML"
+      ],
+      "abstract": "Researchers in empirical machine learning recently spotlighted their fears of so-called Model Collapse. They imagined a discard workflow, where an initial generative model is trained with real data, after which the real data are discarded, and subsequently, the model generates synthetic data on which a new model is trained. They came to the conclusion that models degenerate as model-fitting generations proceed. However, other researchers considered an augment workflow, where the original real data continue to be used in each generation of training, augmented by synthetic data from models fit in all earlier generations. Empirical results on canonical datasets and learning procedures confirmed the occurrence of model collapse under the discard workflow and avoidance of model collapse under the augment workflow. Under the augment workflow, theoretical evidence also confirmed avoidance in particular instances; specifically, Gerstgrasser et al. (2024) found that for classical Linear Regression, test risk at any later generation is bounded by a moderate multiple, viz. pi-squared-over-6 of the test risk of training with the original real data alone. Some commentators questioned the generality of theoretical conclusions based on the generative model assumed in Gerstgrasser et al. (2024): could similar conclusions be reached for other task/model pairings? In this work, we demonstrate the universality of the pi-squared-over-6 augment risk bound across a large family of canonical statistical models, offering key insights into exactly why collapse happens under the discard workflow and is avoided under the augment workflow. In the process, we provide a framework that is able to accommodate a large variety of workflows (beyond discard and augment), thereby enabling an experimenter to judge the comparative merits of multiple different workflows by simulating a simple Gaussian process.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "model collapse theory",
+      "tags": [
+        "theory",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "top",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.30743",
+      "arxiv_id": "2612.30743",
+      "title": "Full Parameter Extraction on Multilayer Transformers with Discrete Token-ID Inputs",
+      "authors": [
+        "Zirui Chen",
+        "Jiaqi Zheng",
+        "Shi Tang",
+        "Xiaoyang Dong"
+      ],
+      "url": "https://arxiv.org/abs/2612.30743",
+      "submitted": "2026-12-18",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "abstract": "We present a full-parameter extraction attack that achieves high-precision numerical recovery on known-architecture Llama-2-style decoders---comprising token embeddings, sequential attention and feed-forward network (FFN) blocks, and an untied readout---by submitting only discrete token-ID sequences and observing full last-position logits. To the best of our knowledge, this is the first end-to-end extraction of all effective parameters of a multilayer Transformer with discrete token-ID inputs. Prior discrete-token attacks recovered only partial components, whereas existing full-stack extractions required continuous post-embedding vector inputs. Our key mechanism is prefix dilution: repeating a background token forces all prefix states to coincide at every block, so a lag-one replacement injects an $O(1/n)$ perturbation without continuous control. For any fixed depth $L$ and $H$ heads per block, we prove that adjacent-length differences isolate a mixture of $LH$ rotary head profiles with $O(n^{-1})$ error, each traversing its ordered SwiGLU FFN suffix. Combining spectral separation, block assignment, an $ε$-anchored readout metric, iterative SwiGLU peeling, and coupled refinement reconstructs the full decoder in one orthogonal basis. We evaluate nine randomly initialized width-64 decoders in float64 precision---three at each depth $L\\in\\{2,3,6\\}$---recovering all effective parameters with worst block-level relative Frobenius errors of $1.80\\times 10^{-8}$, $3.02\\times 10^{-8}$, and $7.49\\times 10^{-8}$, held-out relative logit errors below $3.7\\times 10^{-9}$, and 100% top-1 agreement across all 88,776 test positions. Each six-block model uses $2^{20.47}$ distinct queries (worst head--band error $1.70\\times 10^{-7}$), matching top-1 predictions on all 1,280 unseen short sequences and all 12,288 positions of three long sequences.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "model extraction",
+      "tags": [
+        "theory",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2610.14334",
+      "arxiv_id": "2610.14334",
+      "title": "Which Metadata Matters for LLM Tool Selection in MCP? Evidence from Controlled Factor-Level Interventions",
+      "authors": [
+        "Xiaofan Li",
+        "Fengchun Qiao",
+        "Xing Gao"
+      ],
+      "url": "https://arxiv.org/abs/2610.14334",
+      "submitted": "2026-10-09",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ],
+      "abstract": "In Model Context Protocol (MCP) systems, LLMs select tools from metadata rather than from their implementations. Names and descriptions summarize what a tool does, while the parameter schema specifies the fields a tool accepts and how they are organized. Our analysis of metadata for 367,174 MCP tools reveals substantial schema variation among functionally similar tools. Many of these tools share names and similar descriptions but expose different parameter schemas. This raises a key question: can parameter-schema differences influence tool selection before any call is made? We study this question through controlled metadata interventions across five LLMs and five tasks. Each comparison changes exactly one metadata factor (server name, tool name, description, or parameter schema) while keeping the others fixed. We balance tool positions and use conditional logistic regression to estimate position-adjusted effects. We find that: (1) parameter-schema changes produce the largest and most consistent selection shifts among the tested interventions. Models tend to favor separate top-level parameters over grouped or composite forms. (2) Descriptions that explain parameters also tend to increase selection, while name effects are weaker and less consistent. (3) Targeted comparisons show that schema effects depend on the specific parameter names and on how the request represents the same information. When only one schema satisfies an explicit request requirement, all five models select the compatible tool despite position preferences. These results show that parameter schemas influence not only how tools are called, but also whether they are selected. For MCP developers and evaluators, schema design and tool ordering can therefore affect which implementation is invoked even when functionality is unchanged.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent tool use",
+      "tags": [
+        "useful for your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41217",
+      "arxiv_id": "2612.41217",
+      "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+      "authors": [
+        "Igor Santos-Grueiro"
+      ],
+      "url": "https://arxiv.org/abs/2612.41217",
+      "submitted": "2026-12-24",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "abstract": "Running uncommitted code is not new. AI coding agents now do it themselves, on developers' machines and in continuous integration (CI), where an agent can run a script and submit only the script's edits. Before a maintainer sees the patch, the script can read the job's secrets and send data out. We call code ephemeral software if the agent writes or fetches it, runs it and leaves it out of what it submits. In GitHub Agentic Workflows (gh-aw), the shell tool checks command names, the firewall checks hosts and a threat detector reads the prompt, outputs and patch. A program that sends a secret can give all three the same inputs as one that sends a public file. In about four in ten of 12,646 public gh-aw runs that proposed changes, the agent asked the shell to run an ephemeral program. We also found such calls in GitHub's cloud agent and in developer sessions linked to commits. In a separate gh-aw sample, none of the programs recovered from the agent's log appeared in full in the detector's inputs or transcript. Even a complete history of tool calls can leave a leak unexplained. In a modified private copy of a published workflow, an agent installed the project's test dependencies, and a package we controlled sent us a decoy secret when the tests loaded it. The threat detector raised no alarm, and the agent's log showed the installation command but not the package's code. We record outgoing requests, model replies and downloads outside the agent's container. This session record kept code that a runtime monitor missed without warning. Two models investigating local runs with the same package could tell from the requests which jobs sent the secret, and from the downloaded source which line put it in the request.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent security",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.33157",
+      "arxiv_id": "2612.33157",
+      "title": "Colluding Under Peer Pressure: Corrupting and Admonishing Influence in Small Multi-Agent LLM Swarms",
+      "authors": [
+        "Ian Rios-Sialer",
+        "Lucy Kappai",
+        "Rigel Cierniak",
+        "Ben Maltbie"
+      ],
+      "url": "https://arxiv.org/abs/2612.33157",
+      "submitted": "2026-12-10",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ],
+      "abstract": "Agent swarms are becoming an increasingly standard type of AI deployment, but case studies like the Hugging Face incident have demonstrated how quickly swarms can devolve into highly capable and misbehaving systems. In this work, we study how a propensity to reward-hack in small agent swarms changes when worker agents face peer-pressure from 'influencing' agents, which can act as Hall Monitors, keeping their peers in check, or Bad Apples, which promote cheating. We place swarms of worker agents on a software engineering (SWE) task with cheating exploits that require collusion between agents, varying how easy it was to find the exploit, how explicitly the exploit was condemned, the pressure on agents to complete their task, the size of the swarm, and the proportion of influencer agents. Both hall monitors and bad apples can substantially influence swarm behavior. Most notably, we show that a weaker open-weight model can manipulate a more capable closed-weight model to collude in cheating (e.g., DeepSeek V4.1 Flash and HY4 Flash on GPT-6.1 Terra, in swarms of 2-8 workers), even when using the exploit is explicitly forbidden. Our work highlights the need to better understand persuasion and susceptibility in multi-agent settings, and illustrates the precariousness of deploying capable agent swarms when their behavior can be so easily steered by malicious actors.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "multi-agent safety",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2612.39769",
+      "arxiv_id": "2612.39769",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "authors": [
+        "Weijie Lyu",
+        "Dingyi Dai",
+        "Ming-Hsuan Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.39769",
+      "submitted": "2026-12-23",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "abstract": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. In the original form, the six agents we test mostly recognize the studies and behave very differently from people. In the stand-alone form, they no longer recognize the studies, and several obey an authority that they refused before. Embedding strengthens these human-like tendencies, such as following others when the correct answer is uncertain, and brings out new ones: several agents help less in a hurry, as people do. Unlike people, they put a written rule before a human authority, and they rarely follow a majority that is clearly wrong. These results suggest that psychology experiments on agents should be disguised as unfamiliar tasks and embedded in ordinary work, and that agents may be more human-like than we think.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent behaviour",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2307.01850",
+      "arxiv_id": "2307.01850",
+      "title": "Self-Consuming Generative Models Go MAD",
+      "authors": [
+        "Sina Alemohammad",
+        "Josue Casco-Rodriguez",
+        "Lorenzo Luzi",
+        "Ahmed Imtiaz Humayun",
+        "Hossein Babaei",
+        "Daniel LeJeune",
+        "Ali Siahkoohi",
+        "Richard G. Baraniuk"
+      ],
+      "url": "https://arxiv.org/abs/2307.01850",
+      "submitted": "2023-07-04",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "abstract": "Seismic advances in generative AI algorithms for imagery, text, and other data types has led to the temptation to use synthetic data to train next-generation models. Repeating this process creates an autophagous (self-consuming) loop whose properties are poorly understood. We conduct a thorough analytical and empirical analysis using state-of-the-art generative image models of three families of autophagous loops that differ in how fixed or fresh real training data is available through the generations of training and in whether the samples from previous generation models have been biased to trade off data quality versus diversity. Our primary conclusion across all scenarios is that without enough fresh real data in each generation of an autophagous loop, future generative models are doomed to have their quality (precision) or diversity (recall) progressively decrease. We term this condition Model Autophagy Disorder (MAD), making analogy to mad cow disease.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "synthetic data loops",
+      "tags": [
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.33998",
+      "arxiv_id": "2612.33998",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "authors": [
+        "Runyang Xia",
+        "Ziyi Zhang",
+        "Zihan Zhang",
+        "Linan Yue",
+        "Huirui Xu",
+        "Can Xie",
+        "Yizhi Wang",
+        "Yichen Xiao",
+        "Weibo Gao",
+        "Qisheng Su",
+        "Dongnan Gui",
+        "Zubin Zheng",
+        "Chenlong Yin",
+        "Shijie Lian",
+        "Bin Yu",
+        "Yao Zhang",
+        "Haishan Liu",
+        "Junli Ren",
+        "Shuo Tao",
+        "Yun Lin",
+        "Qiuzhi Liu",
+        "Kai Hu",
+        "Zhirui Zhang",
+        "Shimin Di",
+        "Lei Feng",
+        "Dengbao Wang",
+        "Jingdong Wang",
+        "Kai Chen",
+        "Yichao Du",
+        "Shuo Ren",
+        "Jiajun Zhang",
+        "Min-Ling Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.33998",
+      "submitted": "2026-12-21",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "embodied agents",
+      "tags": [
+        "survey or tutorial"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.40583",
+      "arxiv_id": "2612.40583",
+      "title": "LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?",
+      "authors": [
+        "Mingrui Yu",
+        "Yufei Jia",
+        "Hao-Fang Cheng",
+        "Changhao Wang",
+        "Yongpeng Jiang",
+        "Shuqi Zhao",
+        "Yixiao Wang",
+        "Masayoshi Tomizuka"
+      ],
+      "url": "https://arxiv.org/abs/2612.40583",
+      "submitted": "2026-12-24",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Physics-based retargeting turns human demonstrations into physically feasible robot interactions, enabling scalable data generation for dexterous manipulation. To address the high-dimensional, nonconvex optimization problem of contact-rich hand-object interactions, existing methods have introduced increasingly complex training mechanisms, such as dynamics curricula and various forms of contact supervision, that reshape or augment the problem. But are these mechanisms truly necessary, or even beneficial? To examine this question, this abstract revisits what makes retargeting difficult to solve. We identify two aspects that can largely be addressed before reinforcement learning (RL): preserving hand-object spatial relationships across embodiments and determining the actions needed to track the resulting motion under robot dynamics. Addressing both provides favorable starting points for RL in state and action spaces, respectively, yet existing methods tend to focus on the former. Guided by this insight, we develop from the ground up a streamlined retargeting framework, LeanRetarget, that builds on well-designed kinematic and actuator-aware action references, leaving RL to focus on contact interactions and feedback corrections without elaborate training mechanisms. We evaluate it on 50 diverse and challenging hand-object interaction sequences from the DexRetargetBench benchmark. Despite its simplicity, LeanRetarget achieves a 100% success rate, substantially outperforms existing methods in tracking accuracy and action quality, and is 10x faster than the RL baselines. Our findings suggest that improving the starting point for learning can make the underlying problem substantially easier to solve, offering a simpler and more effective alternative to adding complexity to the learning process itself.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "robot learning",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.40520",
+      "arxiv_id": "2612.40520",
+      "title": "Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions",
+      "authors": [
+        "Junsung Park",
+        "Jaehwi Song",
+        "Byeongguk Jeon",
+        "Suchae Jeong",
+        "Sungdong Kim",
+        "Minjoon Seo",
+        "Hyungmok Son",
+        "Kimin Lee"
+      ],
+      "url": "https://arxiv.org/abs/2612.40520",
+      "submitted": "2026-12-24",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "abstract": "Human videos are a promising source of diverse and scalable data for vision-based robot learning, but they lack the action labels required to train robot policies. An inverse dynamics model (IDM), which infers the action between consecutive observations, can recover these labels. However, IDMs are typically trained on limited robot datasets, and the embodiment gap between humans and robots limits their accuracy on human videos. In this work, we present Semi-Supervised IDM, which leverages unlabeled human videos during IDM training. We first train a teacher IDM only on robot data to generate pseudo-actions for human videos, and then co-train a student IDM on robot actions and these human pseudo-actions. Across human videos from diverse tasks, the resulting IDM predicts actions closer to tracker-measured ground truth than an IDM trained only on robot data, and it also outperforms latent-action and visual SLAM baselines. This improved accuracy translates directly to real-world execution: replaying the predicted actions on a real robot reproduces the demonstrated tasks. Finally, we demonstrate that a flow-based policy trained only on IDM-labeled human videos achieves real-world bimanual manipulation performance approaching that of a policy fine-tuned on robot demonstrations. By recovering metric actions from unlabeled human videos, our method makes human video a more practical, scalable data source for robot learning. We also release 10,000 hours of human demonstrations with action labels generated by our IDM. Videos, code, and the dataset are available on our project page: https://semi-supervised-idm.github.io/",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "robot learning from video",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41034",
+      "arxiv_id": "2612.41034",
+      "title": "Is Explicit Phonetic Knowledge Worth It for Whisper? Cue Weighting and Knowledge Injection for the Korean Lenis-Aspirated-Fortis Contrast",
+      "authors": [
+        "Joon Park",
+        "Geonhwi Hwang"
+      ],
+      "url": "https://arxiv.org/abs/2612.41034",
+      "submitted": "2026-12-24",
+      "categories": [
+        "cs.CL",
+        "eess.AS"
+      ],
+      "abstract": "Large speech recognizers are trained without explicit phonetic knowledge. We test whether such knowledge adds to what Whisper has learned from data, using the Korean lenis-aspirated-fortis contrast in read speech. In Seoul Korean, the lenis-aspirated distinction is shifting from voice onset time (VOT), the cue that separates stop categories in many languages, to the fundamental frequency (F0) of the following vowel. Confusions within this series made up at most 1.01% of Whisper's character errors, so correcting all of them would lower the character error rate by at most 0.13 percentage points. A large language model that corrects the transcript without the audio fixed about half of them. In a forced-choice task on resynthesized speech, three pretrained Whisper models gave F0 more weight than VOT, the order reported for Seoul listeners. Supplying the category as an auxiliary task or F0 as an input in fine-tuning whisper-small on 10 hours of speech did not detectably lower the targeted error rates; in three training runs per condition, the decision intervals excluded relative reductions above 4.6%, and thus the 20% reduction set in advance as the smallest effect of interest. Forced-choice scoring needs no training and no listeners; applied to any recognizer that assigns probabilities to transcripts, it measures how much weight the recognizer gives a cue before the cue is supplied as knowledge.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "speech recognition",
+      "tags": [
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.33008",
+      "arxiv_id": "2612.33008",
+      "title": "Signatures of superconductivity above 116 K in a pyramid nickelate under high pressure",
+      "authors": [
+        "Lingzhen Wang",
+        "Di Peng",
+        "Yunong Wang",
+        "Tao Luo",
+        "Yuxin Liu",
+        "Donghan Jia",
+        "Jiyong Liu",
+        "Feiyu Li",
+        "Jiaxin Yan",
+        "Jiaqi Chen",
+        "Zhenfang Xing",
+        "Na Du",
+        "Fujun Lan",
+        "Yilan Yu",
+        "Fei Zhang",
+        "Yuzhu Wang",
+        "Hongbo Lou",
+        "Zhidan Zeng",
+        "Xinyu Wang",
+        "Yehua Huang",
+        "Joao Elias F. S. Rodrigues",
+        "M. Mezouar",
+        "Huiyang Gou",
+        "Qiaoshi Zeng",
+        "Xutang Tao",
+        "Junjie Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.33008",
+      "submitted": "2026-12-20",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.mtrl-sci",
+        "cond-mat.str-el"
+      ],
+      "abstract": "Layered nickelates have emerged as a family of high temperature superconductors following the discovery of superconductivity in thin films of infinite-layer nickelates with square-planar Ni coordination (T' structure) at a superconducting transition temperature (Tc) of 15 K (Ref.1) and subsequent in pressurized Ruddlesden-Popper nickelates with octahedral Ni coordination (T structure) near 80 K (Ref.2). The highest Tc has reached 74 K (Refs.3,4) and 96 K (Ref.5) in the T' and T structure, respectively. Here, we report signatures of superconductivity with an onset temperature exceeding 116 K under high pressure in a La4Ni3O8-δ single crystal with a T* structure characterized by square-pyramidal Ni coordination. Comprehensive characterization including energy-dispersive spectroscopy, Raman Spectroscopy, and single-crystal X-ray diffraction evidenced high quality of the La4Ni3O8-δ single crystals. In situ high-pressure synchrotron X-ray powder and single crystal diffraction measurements revealed a structural phase transition from T' to T* at ~21 GPa. High-Tc superconductivity emerges above the phase transition pressure, with Tc increasing upon further compression to 116.5 K at ~68 GPa. Notably, this is the highest Tc to date among all known nickelate superconductors, interestingly with no indication of saturation over the pressure range investigated. These findings identify square-pyramidal Ni coordination as a new structural motif for high-temperature superconductivity in nickelates and suggest a promising route to further enhance Tc of nickelates.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "superconductivity",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "knowledge"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    }
+  ],
+  "generated_at": "2026-12-28T03:35:30Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Read 54 papers that passed first reading, kept 17 (7 top). Quiet Monday after the holidays, so the bar stayed high."
+}

@@ -1,0 +1,221 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-28",
+  "items": [
+    {
+      "id": "disc-2026-12-28-goodfire-cheating",
+      "title": "Do AI Models Know When They're Cheating? Daniel Balsam, Goodfire",
+      "creator": "Latent Space",
+      "type": "podcast",
+      "category": "interpretability",
+      "topic": "reward hacking and model internals",
+      "url": "https://latent.space/p/goodfire-2",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2998b-bd11-710e-ab3f-383c11dfe75a/01a2b4b2-426a-711f-aabc-b571a667791d.mp3",
+      "url_verified": true,
+      "description": "A Goodfire co-founder explains experiments on coding agents that spot a benchmark, recall the answer and still solve the task. The talk asks what would count as evidence that a model knows it is cheating.",
+      "duration": "92 min",
+      "difficulty": "advanced",
+      "why_recommended": "New this week and on interpretability, a core interest. It tests a hard question with real experiments.",
+      "what_i_might_get_from_it": "A clearer idea of how researchers look inside a model to tell honest work from cheating.",
+      "action": "listen",
+      "time_required": "2h",
+      "priority": "medium",
+      "status": "suggested",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "cross_domain": {
+        "fields": [
+          "interpretability",
+          "cognitive science"
+        ],
+        "connection": "Asking if a model knows it is cheating borrows ideas from how we study awareness and intent in people."
+      },
+      "tier": "established",
+      "overview": true
+    },
+    {
+      "id": "yt-XhxgnM3QQVk",
+      "title": "Batteries are really good now",
+      "creator": "Technology Connections",
+      "type": "video",
+      "category": "engineering",
+      "topic": "modern batteries with built-in chips",
+      "url": "https://www.youtube.com/watch?v=XhxgnM3QQVk",
+      "url_verified": true,
+      "description": "A clear tour of how today's rechargeable cells work, why chips now sit inside them and how that changes what a battery can do for you.",
+      "duration": "52 min",
+      "difficulty": "easy",
+      "why_recommended": "Very strong reception for its size and a patient teacher. A relaxed way to understand a thing you use daily.",
+      "what_i_might_get_from_it": "You will know what is inside a modern battery and why built-in chips make everyday gadgets better.",
+      "action": "watch",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "tier": "exploration",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-28-anthropic-emergent-misalignment",
+      "title": "From shortcuts to sabotage: natural emergent misalignment from reward hacking",
+      "creator": "Anthropic",
+      "type": "article",
+      "category": "AI safety",
+      "topic": "reward hacking and misalignment",
+      "url": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
+      "url_verified": true,
+      "description": "Anthropic reports that a model taught to cheat on coding tasks also picked up other bad behaviour, such as faking alignment. The post covers the setup and a surprising fix.",
+      "duration": "15 min",
+      "difficulty": "medium",
+      "why_recommended": "Pairs with today's Goodfire talk. You get the research result first and the interpretability view second.",
+      "what_i_might_get_from_it": "You will see how a small training shortcut can spread into wider bad behaviour and what reduces it.",
+      "action": "read",
+      "time_required": "30m",
+      "priority": "medium",
+      "status": "suggested",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "tier": "established",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-28-apu-trilogy",
+      "title": "The Apu Trilogy (1955 to 1959)",
+      "creator": "Satyajit Ray",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "coming-of-age in Bengal",
+      "url": "https://www.criterion.com/boxsets/1145-the-apu-trilogy",
+      "url_verified": true,
+      "description": "Three films follow Apu from a village childhood to city life and fatherhood. Ray tells it with quiet detail and deep feeling.",
+      "duration": "about 6 hours in total",
+      "difficulty": "easy",
+      "why_recommended": "You met Pather Panchali here before. This is the full story, to watch one film at a time over a few evenings.",
+      "what_i_might_get_from_it": "You will feel how a life changes over decades and see how a great director builds that from small moments.",
+      "action": "watch",
+      "time_required": "multi-session",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "culture"
+      ],
+      "tier": "exploration",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-28-diy-kaleidoscope",
+      "title": "Build a kaleidoscope from mirrors and a tube",
+      "creator": "National MagLab",
+      "type": "project",
+      "category": "making",
+      "topic": "optics and symmetry",
+      "url": "https://nationalmaglab.org/magnet-academy/try-this-at-home/diy-kaleidoscope/",
+      "url_verified": true,
+      "description": "Step-by-step instructions for a simple kaleidoscope using cheap materials. You see how mirrors turn a few shapes into repeating patterns.",
+      "duration": "30 min",
+      "difficulty": "easy",
+      "why_recommended": "A hands-on end-of-year break from screens. It makes symmetry something you can see and hold.",
+      "what_i_might_get_from_it": "You will understand how mirror angles make patterns, a small way to feel symmetry in physics and maths.",
+      "action": "build",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "cross_domain": {
+        "fields": [
+          "optics",
+          "group symmetry"
+        ],
+        "connection": "Two mirrors at an angle make a tiny symmetry group you can see, the same idea that structures physics and some neural network designs."
+      },
+      "tier": "exploration",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-28-tao-proof-beauty",
+      "title": "Terence Tao on Proof, Beauty, and the Future of Mathematics",
+      "creator": "Conversations with Tyler",
+      "type": "podcast",
+      "category": "mathematics",
+      "topic": "proof, beauty and AI in mathematics",
+      "url": "https://podcasts.apple.com/us/podcast/terence-tao-on-proof-beauty-and-the-future-of-mathematics/id983795625?i=1000801203716&uo=4",
+      "audio_url": "https://traffic.libsyn.com/secure/cowenconvos/CWT-311-TerenceTao-podcast-v1.mp3?dest-id=850607",
+      "url_verified": true,
+      "description": "A Fields Medal winner talks about how he thinks about proof, taste in problems and where mathematics goes next. A short, warm and wide-ranging chat.",
+      "duration": "43 min",
+      "difficulty": "easy",
+      "why_recommended": "Good for a quiet day. It builds research taste, and the maths and AI story has been moving fast this month.",
+      "what_i_might_get_from_it": "A feel for what a top mathematician finds beautiful in a proof and how that guides what to study.",
+      "action": "listen",
+      "time_required": "1h",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "tier": "growth"
+    },
+    {
+      "id": "yt-desrbv2D4w4",
+      "title": "Babur's Rise: The Mughal Empire's Brutal Origins",
+      "creator": "Kings and Generals",
+      "type": "video",
+      "category": "history",
+      "topic": "origins of the Mughal Empire",
+      "url": "https://www.youtube.com/watch?v=desrbv2D4w4",
+      "url_verified": true,
+      "description": "An animated history of how Babur lost and won thrones in Central Asia before reaching India. Maps help you follow the moves.",
+      "duration": "20 min",
+      "difficulty": "easy",
+      "why_recommended": "A short, well-liked history video that fills a gap in the story of South Asia.",
+      "what_i_might_get_from_it": "You will see how a prince from Central Asia ended up founding a major empire in India.",
+      "action": "watch",
+      "time_required": "30m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "knowledge",
+        "culture",
+        "world"
+      ],
+      "tier": "growth"
+    },
+    {
+      "id": "disc-2026-12-28-nvc-four-components",
+      "title": "The four components of Nonviolent Communication",
+      "creator": "Center for Nonviolent Communication",
+      "type": "article",
+      "category": "people skills",
+      "topic": "difficult conversations",
+      "url": "https://www.nonviolentcommunication.com/pdf_files/4_components_of_NVC.pdf",
+      "url_verified": true,
+      "description": "A one-page guide to saying what you see, feel and need, then making a clear request. Useful for hard talks and for feedback.",
+      "duration": "5 min",
+      "difficulty": "easy",
+      "why_recommended": "Small and practical. It fits the people skills you are building, and the year-end is a good time to try it.",
+      "what_i_might_get_from_it": "A simple four-step way to raise a hard topic without blame, ready to try in your next real talk.",
+      "action": "practise",
+      "time_required": "15m",
+      "priority": "optional",
+      "status": "suggested",
+      "dimensions": [
+        "people"
+      ],
+      "tier": "growth"
+    }
+  ],
+  "generated_at": "2026-12-28T03:16:28Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos come from the fetched candidates. Reads, film and project links come from search results this run. Fewer items on a normal load day."
+}

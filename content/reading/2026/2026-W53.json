@@ -238,7 +238,50 @@
       "group": "Google",
       "alphaxiv_votes": 5,
       "added": "2026-12-26"
+    },
+    {
+      "id": "rl-pluralistic-sycophancy",
+      "title": "Mitigating Social Sycophancy via Pluralistic Preference Optimization",
+      "arxiv_id": "2610.02568",
+      "url": "https://arxiv.org/abs/2610.02568",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "note": "Training a model to weigh other stakeholders moves its endorsement rate from 82.6% to 48.9%.",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "rl-value-over-lm",
+      "title": "Value Over Language Model: Detecting Original Contribution in Writing",
+      "arxiv_id": "2609.00700",
+      "url": "https://arxiv.org/abs/2609.00700",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "new method or architecture",
+        "useful for your work"
+      ],
+      "note": "Measures how much a writer adds beyond what an LLM could write from the task alone.",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "rl-worldverse",
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "arxiv_id": "2612.39578",
+      "url": "https://arxiv.org/abs/2612.39578",
+      "source": "arxiv",
+      "kind": "trending",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ],
+      "note": "A video-diffusion world model with precise camera control and memory across revisits.",
+      "hf_upvotes": 37,
+      "added": "2026-12-28"
     }
   ],
-  "generated_at": "2026-12-26T01:21:48Z"
+  "generated_at": "2026-12-28T03:35:30Z"
 }

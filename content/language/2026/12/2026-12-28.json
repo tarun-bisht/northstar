@@ -1,0 +1,122 @@
+{
+  "schema": "language",
+  "date": "2026-12-28",
+  "items": [
+    {
+      "id": "lang-2026-12-28",
+      "language": "japanese",
+      "title": "What time do you get up?",
+      "theme": "daily routine: asking what time someone gets up, saying when you get up and go to bed, what you always do in the morning, and reacting with that's early",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "何時に起きますか",
+          "romanization": "nanji ni okimasu ka",
+          "meaning": "what time do you get up?",
+          "note": "何時 (nanji) is what time. に (ni) marks the time something happens."
+        },
+        {
+          "text": "七時に起きます",
+          "romanization": "shichiji ni okimasu",
+          "meaning": "I get up at seven",
+          "note": "Swap in any time before に (ni)."
+        },
+        {
+          "text": "朝はいつもコーヒーを飲みます",
+          "romanization": "asa wa itsumo kōhī o nomimasu",
+          "meaning": "in the morning I always drink coffee",
+          "note": "いつも (itsumo) means always. It does not need に (ni)."
+        },
+        {
+          "text": "十一時ごろ寝ます",
+          "romanization": "jūichiji goro nemasu",
+          "meaning": "I go to bed at about eleven",
+          "note": "ごろ (goro) after a time means about. You can leave out に (ni) here."
+        },
+        {
+          "text": "早いですね",
+          "romanization": "hayai desu ne",
+          "meaning": "that's early, isn't it",
+          "note": "A friendly reaction. For late, say 遅いですね (osoi desu ne)."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "朝は何時に起きますか。",
+          "romanization": "Asa wa nanji ni okimasu ka.",
+          "meaning": "What time do you get up in the morning?",
+          "note": "Friend"
+        },
+        {
+          "text": "六時に起きます。",
+          "romanization": "Rokuji ni okimasu.",
+          "meaning": "I get up at six.",
+          "note": "You"
+        },
+        {
+          "text": "早いですね。朝ごはんを食べますか。",
+          "romanization": "Hayai desu ne. Asagohan o tabemasu ka.",
+          "meaning": "That's early. Do you eat breakfast?",
+          "note": "Friend. 朝ごはん (asagohan) is breakfast."
+        },
+        {
+          "text": "はい。いつもパンを食べます。何時に寝ますか。",
+          "romanization": "Hai. Itsumo pan o tabemasu. Nanji ni nemasu ka.",
+          "meaning": "Yes. I always eat bread. What time do you go to bed?",
+          "note": "You, asking back"
+        },
+        {
+          "text": "一時ごろ寝ます。",
+          "romanization": "Ichiji goro nemasu.",
+          "meaning": "I go to bed at about one.",
+          "note": "Friend"
+        },
+        {
+          "text": "遅いですね。",
+          "romanization": "Osoi desu ne.",
+          "meaning": "That's late, isn't it.",
+          "note": "You"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask someone what time they go to bed?",
+          "answer": "何時に寝ますか。(Nanji ni nemasu ka.)",
+          "hint": "Go to bed is nemasu."
+        },
+        {
+          "question": "Respond to 何時に起きますか (nanji ni okimasu ka). You get up at about eight.",
+          "answer": "八時ごろ起きます。(Hachiji goro okimasu.)",
+          "hint": "Eight o'clock is hachiji. About comes after the time."
+        },
+        {
+          "question": "How would you say you always drink tea in the morning?",
+          "answer": "朝はいつもお茶を飲みます。(Asa wa itsumo ocha o nomimasu.)",
+          "hint": "Tea is ocha. Swap it for coffee."
+        },
+        {
+          "question": "A friend says 五時に起きます (goji ni okimasu). How do you react?",
+          "answer": "早いですね。(Hayai desu ne.)",
+          "hint": "Five o'clock is early."
+        }
+      ],
+      "say_aloud": "Say your own day in three short lines. Use ＿＿に起きます (___ ni okimasu), then 朝はいつも＿＿を飲みます (asa wa itsumo ___ o nomimasu), then ＿＿ごろ寝ます (___ goro nemasu).",
+      "resource": {
+        "title": "Can You Talk About Your Daily Routine in Japanese",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/lower-beginner-s2-1-can-you-talk-about-your-daily-routine-in-japanese?lp=117",
+        "url_verified": true,
+        "note": "An audio lesson explained in English. It covers everyday verbs and words like always and sometimes. It is a small step up. The lesson notes need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-28T03:15:54Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Thirty-third pack. A daily routine theme. It reuses clock times and practises the time particle ni from this week's lesson. New words are okimasu, nemasu, itsumo, goro, hayai and osoi. The lesson link was found by search and its page was opened in this run."
+}

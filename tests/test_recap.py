@@ -98,3 +98,14 @@ def test_recap_page_and_feed(repo, tmp_path):
     page = (out / "monthly" / "2026-12" / "recap.html").read_text()
     assert "A clean result." in page
     assert "recap.html" in (out / "monthly" / "2026-12" / "index.html").read_text()
+
+
+def test_every_page_has_the_theme_toggle_and_css_follows_system_unless_chosen(repo, tmp_path):
+    from dsys.site import CSS, build_site, dimension_css
+    out = build_site(repo, tmp_path / "site")
+    for f in ("index.html", "feeds.html") if (out / "feeds.html").exists() else ("index.html",):
+        html = (out / f).read_text()
+        assert 'class="theme"' in html and "localStorage.getItem('theme')" in html
+        assert html.index("localStorage.getItem('theme')") < html.index("<style>")  # set before paint: no flash
+    for css in (CSS, dimension_css()):
+        assert ":root[data-theme=dark]" in css and ":root:not([data-theme=light])" in css

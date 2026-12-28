@@ -46,6 +46,8 @@ Every page is split into parts, so research, news and exploration never pile up 
 
 The part maps live in one place, `dsys/render.py` (`DAILY_PARTS`, `WEEKLY_PARTS`, `MONTHLY_PARTS`, `QUARTERLY_PARTS`, `WEEKLY_SECTIONS`, `MONTHLY_SECTIONS`, `SUBJECTS`, `WORLD_SECTIONS`, `DISCOVERY_SECTIONS`). The site, the feeds, validation and the quarterly review all read them.
 
+**Dark mode** follows the system setting. A button at the top of every page switches theme; the choice is kept in that browser, and choosing the theme the system already uses goes back to following the system (`dsys/site.py`, `THEME_*`). Feeds carry no colours, so readers use their own theme.
+
 Links that leave the site open in a new tab (`target="_blank"`), in the feeds too. YouTube videos, Spotify and Apple Podcasts episodes, and podcast audio files (`audio_url`) play on the page behind a "Play here" fold, so nothing loads until you open it.
 
 ## 3. RSS feeds

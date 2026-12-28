@@ -33,12 +33,13 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
 
 CSS = """
 :root{
-  --paper:#edf1f2;--paper-2:#e1e8ea;--ink:#15243a;--ink-2:#4b5a6b;--rule:#c4cfd3;--link:#21507f;--brass:#9a772b;
+  --paper:#edf1f2;--paper-2:#e1e8ea;--ink:#15243a;--ink-2:#4b5a6b;--rule:#c4cfd3;--link:#21507f;--brass:#9a772b;color-scheme:light;
   --serif:"Literata",Georgia,"Times New Roman",serif;--sans:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
   --measure:40rem;
 }
-@media (prefers-color-scheme:dark){:root{
-  --paper:#0f1a26;--paper-2:#16253a;--ink:#e2e8ec;--ink-2:#97a5b3;--rule:#2a3b50;--link:#8fb9e2;--brass:#cfa955;}}
+/* dark: follows the system unless the toggle chose a theme (html[data-theme]) */
+:root[data-theme=dark]{--paper:#0f1a26;--paper-2:#16253a;--ink:#e2e8ec;--ink-2:#97a5b3;--rule:#2a3b50;--link:#8fb9e2;--brass:#cfa955;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#0f1a26;--paper-2:#16253a;--ink:#e2e8ec;--ink-2:#97a5b3;--rule:#2a3b50;--link:#8fb9e2;--brass:#cfa955;color-scheme:dark}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--serif);
@@ -51,6 +52,11 @@ header.site{border-bottom:1px solid var(--rule)}
 .bar{max-width:68rem;margin:0 auto;padding:.85rem 1.25rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
 .mark{display:flex;align-items:center;gap:.55rem;color:var(--ink);text-decoration:none;font:600 1.3rem/1 var(--serif);letter-spacing:.01em}
 .mark svg{width:22px;height:22px}
+.theme{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;width:2.2rem;height:2.2rem;padding:0;
+  border:1px solid var(--rule);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer}
+.theme:hover{border-color:var(--ink)}.theme svg{width:1.05rem;height:1.05rem}
+.theme .sun{display:none}:root[data-dark] .theme .sun{display:block}:root[data-dark] .theme .moon{display:none}
+header.home{border-bottom:0}header.home .bar{padding-bottom:0}
 main{max-width:68rem;margin:0 auto;padding:2.25rem 1.25rem 5rem}
 .col{max-width:var(--measure)}
 h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;letter-spacing:-.005em}
@@ -82,7 +88,8 @@ def dimension_css() -> str:
     light = "".join(f"--p-{p}:{LIGHT[i % len(LIGHT)]};" for i, p in enumerate(DIMENSIONS))
     dark = "".join(f"--p-{p}:{DARK[i % len(DARK)]};" for i, p in enumerate(DIMENSIONS))
     cls = "".join(f".pl-{p},.e-{p}{{--c:var(--p-{p})}}" for p in DIMENSIONS)
-    return f":root{{{light}}}@media (prefers-color-scheme:dark){{:root{{{dark}}}}}{cls}"
+    return (f":root{{{light}}}:root[data-theme=dark]{{{dark}}}"
+            f"@media (prefers-color-scheme:dark){{:root:not([data-theme=light]){{{dark}}}}}{cls}")
 
 
 CSS += """
@@ -207,19 +214,41 @@ def page(site: dict, title: str, body: str, depth: int = 0, current: str = "") -
     head_title = esc(site["title"]) if title == "Home" else f"{esc(title)} | {esc(site['title'])}"
     alt = "".join(f'<link rel="alternate" type="application/rss+xml" title="{esc(site["title"])}: {esc(m["title"])}" '
                   f'href="{up}feeds/{m["file"]}">' for m in FEEDS.values())
-    header = ("" if current == "home" else
-              f'<header class="site"><div class="bar"><a class="mark" href="{up}index.html">{mark_svg()}'
-              f'{esc(site["title"])}</a></div></header>')
+    mark = "" if current == "home" else f'<a class="mark" href="{up}index.html">{mark_svg()}{esc(site["title"])}</a>'
+    header = f'<header class="site{" home" if current == "home" else ""}"><div class="bar">{mark}{THEME_BUTTON}</div></header>'
     fork = f'<a href="{esc(site["repository"])}">Fork on GitHub</a>' if site.get("repository") else ""
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<meta name="description" content="{esc(site["description"])}">'
             f'<meta name="color-scheme" content="light dark"><title>{head_title}</title><!--CANONICAL-->'
-            f'<link rel="icon" href="data:image/svg+xml,{_favicon()}">{FONTS}<style>{CSS}{dimension_css()}</style>{alt}</head><body>'
+            f'{THEME_HEAD}<link rel="icon" href="data:image/svg+xml,{_favicon()}">{FONTS}<style>{CSS}{dimension_css()}</style>{alt}</head><body>'
             f'<a class="skip" href="#content">Skip to content</a>{header}'
             f'<main id="content">{body}</main>'
             f'<footer class="site"><div class="bar"><span>{esc(site["title"])}</span>{fork}</div></footer>'
-            f'{COPY_JS if current == "home" else ""}</body></html>\n')
+            f'{THEME_JS}{COPY_JS if current == "home" else ""}</body></html>\n')
+
+
+# Dark mode follows the system. The toggle flips to the other theme and remembers it in this browser
+# (localStorage); choosing the theme the system already uses forgets the choice, so the page follows the
+# system again. The head script runs before the page paints, so there is no flash of the wrong theme.
+THEME_HEAD = ("<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')"
+              "document.documentElement.dataset.theme=t}catch(e){}</script>")
+THEME_BUTTON = ('<button class="theme" type="button" hidden aria-label="Switch to dark mode" title="Switch to dark mode">'
+                '<svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+                'aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>'
+                '<svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+                'aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8'
+                'M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg></button>')
+THEME_JS = ("<script>(function(){var r=document.documentElement,b=document.querySelector('button.theme');if(!b)return;"
+            "var m=window.matchMedia('(prefers-color-scheme: dark)');"
+            "function dark(){var t=r.dataset.theme;return t?t==='dark':m.matches}"
+            "function show(){var d=dark();if(d)r.setAttribute('data-dark','');else r.removeAttribute('data-dark');"
+            "var l=d?'Switch to light mode':'Switch to dark mode';b.setAttribute('aria-label',l);b.title=l}"
+            "b.hidden=false;show();"
+            "b.addEventListener('click',function(){var want=dark()?'light':'dark';"
+            "if((want==='dark')===m.matches){delete r.dataset.theme;try{localStorage.removeItem('theme')}catch(e){}}"
+            "else{r.dataset.theme=want;try{localStorage.setItem('theme',want)}catch(e){}}show()});"
+            "if(m.addEventListener)m.addEventListener('change',show)})()</script>")
 
 
 COPY_JS = ("<script>document.querySelectorAll('button[data-copy]').forEach(function(b){b.addEventListener('click',"

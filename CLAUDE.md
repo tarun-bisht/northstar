@@ -12,7 +12,8 @@ Northstar is a public, forkable personal discovery and growth companion. GitHub 
 5. Everything is public. Never store private details (project names, unpublished work, people, institutions, health, relationships, finances, schedules, travel dates, raw feedback, reflections). **Translate, never record**: save only general topics.
 6. Finish every change with `python scripts/dsys.py history rebuild && python scripts/validate.py`. Never commit invalid content. Never force-push. Only commit to `main`.
 7. Slack is the only notification (`config/notifications.json`). Never post about failed sources.
-8. When you change how the system works, update `docs/how_it_works.md`. When you change a task, time, connector or channel, update `docs/scheduled_tasks_setup.md` and the live task to match.
+8. **Latest models.** Tasks use the newest Opus or Sonnet, and helpers the plain names `haiku`, `sonnet` and `opus`. Never pin an older version (`docs/scheduled_tasks_setup.md`).
+9. When you change how the system works, update `docs/how_it_works.md`. When you change a task, time, connector or channel, update `docs/scheduled_tasks_setup.md` and the live task to match.
 
 ## Which prompt
 

@@ -46,6 +46,8 @@ Use a Claude Code environment that can push to your fork (the Claude GitHub app 
 Set up the Northstar scheduled tasks for https://github.com/OWNER/REPO.
 1. Read docs/scheduled_tasks_setup.md in that repo.
 2. Delete any existing Northstar scheduled tasks.
+**Models: always the latest.** Newer Opus, Sonnet and Haiku models cost the same as the ones they replace and are smarter, so use the newest. The helpers inside a run are named `haiku`, `sonnet` and `opus` and always get the newest. A task's model is fixed when it is set: choosing `opus` or `sonnet` saves the newest exact version. So when a new model comes out, set each task's model to `opus` or `sonnet` again (in a chat: "switch the Northstar tasks to the latest models").
+
 3. Create the four tasks under "The tasks", with each name, cron, model and prompt exactly as written, replacing tarun-bisht/northstar with OWNER/REPO. Give every task my Slack and alphaXiv connectors, automatic approval, and push and email notifications off.
 4. List each task with its schedule, next run, model and approval mode.
 ```
@@ -71,7 +73,7 @@ The prompts only get the repo and name a runbook. Everything else, including the
 
 ### Daily northstar schedule
 
-Cron `CRON_TZ=Asia/Kolkata 13 8 * * *` · Model `claude-sonnet-5-5`
+Cron `CRON_TZ=Asia/Kolkata 13 8 * * *` · Model `sonnet` (latest Sonnet; now `claude-sonnet-5-6`)
 
 ```
 You are running the DAILY run of Northstar in the GitHub repo tarun-bisht/northstar.
@@ -82,7 +84,7 @@ You are running the DAILY run of Northstar in the GitHub repo tarun-bisht/norths
 
 ### Weekly northstar schedule
 
-Cron `CRON_TZ=Asia/Kolkata 46 6 * * 6` (Saturday) · Model `claude-opus-5-5`
+Cron `CRON_TZ=Asia/Kolkata 46 6 * * 6` (Saturday) · Model `opus` (latest Opus; now `claude-opus-5-6`)
 
 ```
 You are running the WEEKLY run of Northstar in the GitHub repo tarun-bisht/northstar.
@@ -93,7 +95,7 @@ You are running the WEEKLY run of Northstar in the GitHub repo tarun-bisht/north
 
 ### Monthly northstar schedule
 
-Cron `CRON_TZ=Asia/Kolkata 15 6 1 * *` · Model `claude-opus-5-5`
+Cron `CRON_TZ=Asia/Kolkata 15 6 1 * *` · Model `opus` (latest Opus; now `claude-opus-5-6`)
 
 ```
 You are running the MONTHLY run of Northstar in the GitHub repo tarun-bisht/northstar.
@@ -104,7 +106,7 @@ You are running the MONTHLY run of Northstar in the GitHub repo tarun-bisht/nort
 
 ### Quarterly northstar schedule
 
-Cron `CRON_TZ=Asia/Kolkata 41 6 1 1,4,7,10 *` · Model `claude-sonnet-5-5`
+Cron `CRON_TZ=Asia/Kolkata 41 6 1 1,4,7,10 *` · Model `sonnet` (latest Sonnet; now `claude-sonnet-5-6`)
 
 ```
 You are running the QUARTERLY run of Northstar in the GitHub repo tarun-bisht/northstar.

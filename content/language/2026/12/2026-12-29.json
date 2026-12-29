@@ -1,0 +1,122 @@
+{
+  "schema": "language",
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "lang-2026-12-29",
+      "language": "japanese",
+      "title": "When is your birthday?",
+      "theme": "birthdays and dates: asking when someone's birthday is, saying the month and day, reacting with that's soon, and wishing a happy birthday",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "誕生日はいつですか",
+          "romanization": "tanjōbi wa itsu desu ka",
+          "meaning": "when is your birthday?",
+          "note": "いつ (itsu) means when. It never takes に (ni)."
+        },
+        {
+          "text": "一月十五日です",
+          "romanization": "ichigatsu jūgonichi desu",
+          "meaning": "it's 15 January",
+          "note": "Say the month first, then the day. A month is a number plus 月 (gatsu)."
+        },
+        {
+          "text": "もうすぐですね",
+          "romanization": "mō sugu desu ne",
+          "meaning": "that's soon, isn't it",
+          "note": "A warm reaction to any date that is close."
+        },
+        {
+          "text": "私の誕生日は八月です",
+          "romanization": "watashi no tanjōbi wa hachigatsu desu",
+          "meaning": "my birthday is in August",
+          "note": "The month alone is a fine answer. Three to remember are April 四月 (shigatsu), July 七月 (shichigatsu) and September 九月 (kugatsu)."
+        },
+        {
+          "text": "お誕生日おめでとうございます",
+          "romanization": "otanjōbi omedetō gozaimasu",
+          "meaning": "happy birthday",
+          "note": "The お (o) makes it polite. With close friends, stop at おめでとう (omedetō)."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "誕生日はいつですか。",
+          "romanization": "Tanjōbi wa itsu desu ka.",
+          "meaning": "When is your birthday?",
+          "note": "You"
+        },
+        {
+          "text": "一月十五日です。",
+          "romanization": "Ichigatsu jūgonichi desu.",
+          "meaning": "It's 15 January.",
+          "note": "Friend"
+        },
+        {
+          "text": "もうすぐですね。",
+          "romanization": "Mō sugu desu ne.",
+          "meaning": "That's soon, isn't it.",
+          "note": "You"
+        },
+        {
+          "text": "はい。誕生日はいつですか。",
+          "romanization": "Hai. Tanjōbi wa itsu desu ka.",
+          "meaning": "Yes. When is your birthday?",
+          "note": "Friend, asking back"
+        },
+        {
+          "text": "八月です。夏が好きです。",
+          "romanization": "Hachigatsu desu. Natsu ga suki desu.",
+          "meaning": "It's in August. I like summer.",
+          "note": "You. 夏 (natsu) is summer."
+        },
+        {
+          "text": "いいですね。",
+          "romanization": "Ii desu ne.",
+          "meaning": "That's nice.",
+          "note": "Friend"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask someone when their birthday is?",
+          "answer": "誕生日はいつですか。(Tanjōbi wa itsu desu ka.)",
+          "hint": "Birthday is tanjōbi. When is itsu."
+        },
+        {
+          "question": "Respond to 誕生日はいつですか (tanjōbi wa itsu desu ka). Your birthday is 12 May.",
+          "answer": "五月十二日です。(Gogatsu jūninichi desu.)",
+          "hint": "Month first. Five is go and twelve is jūni."
+        },
+        {
+          "question": "It is late December. A friend says 一月です (ichigatsu desu). How do you react?",
+          "answer": "もうすぐですね。(Mō sugu desu ne.)",
+          "hint": "January is close."
+        },
+        {
+          "question": "Today is a colleague's birthday. What do you say?",
+          "answer": "お誕生日おめでとうございます。(Otanjōbi omedetō gozaimasu.)",
+          "hint": "Use the full, polite version."
+        }
+      ],
+      "say_aloud": "Say the month of your own birthday. Use 私の誕生日は＿＿月です (watashi no tanjōbi wa ___gatsu desu). Then ask back with 誕生日はいつですか (tanjōbi wa itsu desu ka).",
+      "resource": {
+        "title": "When Is Your Birthday? in Japanese",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/top-25-japanese-questions-you-need-to-know-12-when-is-your-birthday-in-japanese?lp=694",
+        "url_verified": true,
+        "note": "An audio lesson explained in English. It teaches this same question and how to answer with a month and day. The lesson notes need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-29T03:10:43Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Thirty-fourth pack. A birthdays and dates theme. It practises itsu from this week's lesson, which never takes ni. New words are tanjōbi, gatsu, mō sugu and natsu. The lesson link was found by search and its page was opened in this run."
+}

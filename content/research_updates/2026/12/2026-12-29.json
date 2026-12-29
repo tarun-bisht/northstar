@@ -1,0 +1,53 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "ru-2026-12-29-gemini-cryptanalysis-safeguards",
+      "title": "DeepMind adds dedicated cryptanalysis safeguards to Gemini",
+      "kind": "lab_announcement",
+      "priority": "top",
+      "what_happened": "Google DeepMind posted about dedicated cryptanalysis safeguards for Gemini on Dec 27. The feed gave no summary, so details are not confirmed here.",
+      "why_it_matters": "Anthropic and others limited AI help with attacks on widely used cryptography earlier this month. This suggests more labs are following.",
+      "what_to_watch": "What the safeguards block, and whether defenders get an exception.",
+      "source": {
+        "name": "Google DeepMind Blog",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "type": "lab_blog",
+        "published": "2026-12-27"
+      },
+      "published": "2026-12-27",
+      "research_area": "AI safety and cryptography",
+      "uncertainty": "Only the post title was seen. Contents not checked.",
+      "dimensions": [
+        "research"
+      ],
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-29-epoch-euv-share",
+      "title": "Epoch: Nvidia AI chips use 6 to 9% of world EUV capacity",
+      "kind": "new_result",
+      "priority": "more",
+      "what_happened": "Epoch AI reports Nvidia's AI chips now use about 6 to 9% of global EUV chip-making capacity, up from 1% in 2023.",
+      "why_it_matters": "Chip-making capacity is a hard limit on how fast AI compute can grow.",
+      "what_to_watch": "Whether other chip makers and new fabs change the share.",
+      "source": {
+        "name": "Epoch AI",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "type": "other",
+        "published": "2026-12-27"
+      },
+      "published": "2026-12-27",
+      "research_area": "AI compute",
+      "uncertainty": "Estimate. Method not checked here.",
+      "dimensions": [
+        "research"
+      ],
+      "overview": true
+    }
+  ],
+  "generated_at": "2026-12-29T03:10:57Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Quiet day after the holidays. Most candidates were repeats or product and business news. Ai2 posts dated 12-31 were already covered earlier. Searches for X and LinkedIn posts found nothing confirmable. Google DeepMind item rests on the post title only."
+}

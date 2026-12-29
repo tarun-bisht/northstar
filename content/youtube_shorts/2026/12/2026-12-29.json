@@ -1,0 +1,864 @@
+{
+  "schema": "youtube_shorts",
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "yt-u8AvlH4Bnws",
+      "video_id": "u8AvlH4Bnws",
+      "title": "Differentiability vs Continuity: Why Unbroken Curves Break Slope #Calculus #Math",
+      "channel": {
+        "name": "LearningB1t0"
+      },
+      "url": "https://www.youtube.com/shorts/u8AvlH4Bnws",
+      "embed_url": "https://www.youtube.com/embed/u8AvlH4Bnws",
+      "thumbnail": "https://i.ytimg.com/vi/u8AvlH4Bnws/hqdefault.jpg",
+      "duration_seconds": 51,
+      "published": "2026-12-23",
+      "topic": "calculus and analysis",
+      "category": "maths",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "why_it_matches": "Why continuous is not the same as differentiable, with the ReLU kink as the link to machine learning.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "established"
+    },
+    {
+      "id": "yt-kN4jhAWF9co",
+      "video_id": "kN4jhAWF9co",
+      "title": "Topological Sort in under a minute | Traversed",
+      "channel": {
+        "name": "Traversed"
+      },
+      "url": "https://www.youtube.com/shorts/kN4jhAWF9co",
+      "embed_url": "https://www.youtube.com/embed/kN4jhAWF9co",
+      "thumbnail": "https://i.ytimg.com/vi/kN4jhAWF9co/hqdefault.jpg",
+      "duration_seconds": 39,
+      "published": "2026-12-17",
+      "topic": "algorithms",
+      "category": "computer science",
+      "dimensions": [
+        "research",
+        "curiosity"
+      ],
+      "why_it_matches": "Kahn's algorithm in under a minute, a core idea behind dependency graphs and compute pipelines.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "established"
+    },
+    {
+      "id": "yt-CuC78GDBHwE",
+      "video_id": "CuC78GDBHwE",
+      "title": "Are You Using AI to Learn or Just Copy? | Psychology #Shorts",
+      "channel": {
+        "name": "Dr. Nardi | Psychology"
+      },
+      "url": "https://www.youtube.com/shorts/CuC78GDBHwE",
+      "embed_url": "https://www.youtube.com/embed/CuC78GDBHwE",
+      "thumbnail": "https://i.ytimg.com/vi/CuC78GDBHwE/hqdefault.jpg",
+      "duration_seconds": 41,
+      "published": "2026-12-25",
+      "topic": "learning with AI",
+      "category": "AI and learning",
+      "dimensions": [
+        "research",
+        "people"
+      ],
+      "why_it_matches": "Cognitive offloading and a simple try, hint, explain routine for using AI to learn.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "established"
+    },
+    {
+      "id": "yt-OUX9-fLjSRs",
+      "video_id": "OUX9-fLjSRs",
+      "title": "How This Shape \"Proves\" Pi = 4 - Spot the Lie! (3D Proof)",
+      "channel": {
+        "name": "Wait, Really?"
+      },
+      "url": "https://www.youtube.com/shorts/OUX9-fLjSRs",
+      "embed_url": "https://www.youtube.com/embed/OUX9-fLjSRs",
+      "thumbnail": "https://i.ytimg.com/vi/OUX9-fLjSRs/hqdefault.jpg",
+      "duration_seconds": 37,
+      "published": "2026-12-28",
+      "topic": "real analysis paradox",
+      "category": "maths",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "why_it_matches": "The staircase paradox shows why limits of shapes and limits of lengths can differ.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "established"
+    },
+    {
+      "id": "yt-fGoSqfDfz_w",
+      "video_id": "fGoSqfDfz_w",
+      "title": "Quantum Entanglement Explained Without Sci-Fi Myths",
+      "channel": {
+        "name": "Quantum Visualized 3D"
+      },
+      "url": "https://www.youtube.com/shorts/fGoSqfDfz_w",
+      "embed_url": "https://www.youtube.com/embed/fGoSqfDfz_w",
+      "thumbnail": "https://i.ytimg.com/vi/fGoSqfDfz_w/hqdefault.jpg",
+      "duration_seconds": 38,
+      "published": "2026-12-13",
+      "topic": "quantum entanglement",
+      "category": "physics",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "why_it_matches": "A 3D view of entanglement and why it cannot send faster than light messages.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "established"
+    },
+    {
+      "id": "yt-3qKQczi3JYs",
+      "video_id": "3qKQczi3JYs",
+      "title": "What Is Topology? Why a Mug Is a Donut #topology #mathematics #homeomorphism #shorts",
+      "channel": {
+        "name": "Scianim"
+      },
+      "url": "https://www.youtube.com/shorts/3qKQczi3JYs",
+      "embed_url": "https://www.youtube.com/embed/3qKQczi3JYs",
+      "thumbnail": "https://i.ytimg.com/vi/3qKQczi3JYs/hqdefault.jpg",
+      "duration_seconds": 88,
+      "published": "2026-11-28",
+      "topic": "topology",
+      "category": "maths",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "Clear intuition for topology and homeomorphism through the mug and donut.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-tDJKtJ4mm2E",
+      "video_id": "tDJKtJ4mm2E",
+      "title": "Can a Microtubule Compute?",
+      "channel": {
+        "name": "UltraDAO"
+      },
+      "url": "https://www.youtube.com/shorts/tDJKtJ4mm2E",
+      "embed_url": "https://www.youtube.com/embed/tDJKtJ4mm2E",
+      "thumbnail": "https://i.ytimg.com/vi/tDJKtJ4mm2E/hqdefault.jpg",
+      "duration_seconds": 125,
+      "published": "2026-12-01",
+      "topic": "consciousness and neurons",
+      "category": "neuroscience",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "A look at the microtubule idea of neural computation, a debated claim worth knowing.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-Mmb4xXKkxhg",
+      "video_id": "Mmb4xXKkxhg",
+      "title": "🌌 Why Is There Something Instead of Nothing?",
+      "channel": {
+        "name": "SeeScienceLab"
+      },
+      "url": "https://www.youtube.com/shorts/Mmb4xXKkxhg",
+      "embed_url": "https://www.youtube.com/embed/Mmb4xXKkxhg",
+      "thumbnail": "https://i.ytimg.com/vi/Mmb4xXKkxhg/hqdefault.jpg",
+      "duration_seconds": 79,
+      "published": "2026-12-20",
+      "topic": "why anything exists",
+      "category": "philosophy of science",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "Connects the Big Bang with the question of why there is a universe at all.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-OuAAdn3KtXw",
+      "video_id": "OuAAdn3KtXw",
+      "title": "Cosmic Web: Every Dot Is a Galaxy",
+      "channel": {
+        "name": "UNIVERSIA"
+      },
+      "url": "https://www.youtube.com/shorts/OuAAdn3KtXw",
+      "embed_url": "https://www.youtube.com/embed/OuAAdn3KtXw",
+      "thumbnail": "https://i.ytimg.com/vi/OuAAdn3KtXw/hqdefault.jpg",
+      "duration_seconds": 6,
+      "published": "2026-12-23",
+      "topic": "cosmic web",
+      "category": "cosmology",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "The Millennium Simulation image of the cosmic web, with its source named.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-ZHdTm_DNI-g",
+      "video_id": "ZHdTm_DNI-g",
+      "title": "You Learned the Circle of Fifths Wrong",
+      "channel": {
+        "name": "Andrew Sheron"
+      },
+      "url": "https://www.youtube.com/shorts/ZHdTm_DNI-g",
+      "embed_url": "https://www.youtube.com/embed/ZHdTm_DNI-g",
+      "thumbnail": "https://i.ytimg.com/vi/ZHdTm_DNI-g/hqdefault.jpg",
+      "duration_seconds": 65,
+      "published": "2026-12-19",
+      "topic": "circle of fifths",
+      "category": "music theory",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "why_it_matches": "Rethinks the circle of fifths as a map of intervals instead of rote key signatures.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-0JdPip6TEVw",
+      "video_id": "0JdPip6TEVw",
+      "title": "How many beats are in a bar of 6/8?",
+      "channel": {
+        "name": "Bandroom | Learn to Read Music"
+      },
+      "url": "https://www.youtube.com/shorts/0JdPip6TEVw",
+      "embed_url": "https://www.youtube.com/embed/0JdPip6TEVw",
+      "thumbnail": "https://i.ytimg.com/vi/0JdPip6TEVw/hqdefault.jpg",
+      "duration_seconds": 16,
+      "published": "2026-12-22",
+      "topic": "rhythm and meter",
+      "category": "music theory",
+      "dimensions": [
+        "culture"
+      ],
+      "why_it_matches": "Explains 6/8 with a song you already know. A gentle step in reading music.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-MME6gG2Qb5Q",
+      "video_id": "MME6gG2Qb5Q",
+      "title": "8 rules of composition for better photos 📸 Photo tips",
+      "channel": {
+        "name": "Luke Lucis"
+      },
+      "url": "https://www.youtube.com/shorts/MME6gG2Qb5Q",
+      "embed_url": "https://www.youtube.com/embed/MME6gG2Qb5Q",
+      "thumbnail": "https://i.ytimg.com/vi/MME6gG2Qb5Q/hqdefault.jpg",
+      "duration_seconds": 24,
+      "published": "2026-12-23",
+      "topic": "photo composition",
+      "category": "photography",
+      "dimensions": [
+        "culture"
+      ],
+      "why_it_matches": "Eight composition rules in 23 seconds, none needing a better camera.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-frNwrqbrulE",
+      "video_id": "frNwrqbrulE",
+      "title": "The First Architects? Göbekli Tepe, 9500 BC | A Short History of Architecture 01",
+      "channel": {
+        "name": "Sixthart Architectural Design Studio"
+      },
+      "url": "https://www.youtube.com/watch?v=frNwrqbrulE",
+      "embed_url": "https://www.youtube.com/embed/frNwrqbrulE",
+      "thumbnail": "https://i.ytimg.com/vi/frNwrqbrulE/hqdefault.jpg",
+      "duration_seconds": 108,
+      "published": "2026-12-22",
+      "topic": "Gobekli Tepe",
+      "category": "history and architecture",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "why_it_matches": "A short drawn history of one of the oldest known built sites.",
+      "discovery_source": "youtube_data_api",
+      "format": "short_form",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-gBNFhzo0vtk",
+      "video_id": "gBNFhzo0vtk",
+      "title": "How Elevators Became Safe 🛗",
+      "channel": {
+        "name": "Chitikelo Charitra"
+      },
+      "url": "https://www.youtube.com/shorts/gBNFhzo0vtk",
+      "embed_url": "https://www.youtube.com/embed/gBNFhzo0vtk",
+      "thumbnail": "https://i.ytimg.com/vi/gBNFhzo0vtk/hqdefault.jpg",
+      "duration_seconds": 69,
+      "published": "2026-12-25",
+      "topic": "Elisha Otis and the safe elevator",
+      "category": "history of invention",
+      "dimensions": [
+        "knowledge"
+      ],
+      "why_it_matches": "How a safety brake made tall buildings possible.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-JXn3C7HWkIs",
+      "video_id": "JXn3C7HWkIs",
+      "title": "The Ice Crushed Your Ship in Antarctica. Now What?",
+      "channel": {
+        "name": "EVPStory"
+      },
+      "url": "https://www.youtube.com/shorts/JXn3C7HWkIs",
+      "embed_url": "https://www.youtube.com/embed/JXn3C7HWkIs",
+      "thumbnail": "https://i.ytimg.com/vi/JXn3C7HWkIs/hqdefault.jpg",
+      "duration_seconds": 171,
+      "published": "2026-12-28",
+      "topic": "Shackleton and Endurance",
+      "category": "history",
+      "dimensions": [
+        "knowledge",
+        "people"
+      ],
+      "why_it_matches": "A step by step survival story that shows leadership under pressure.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-mLLYrjpD2IQ",
+      "video_id": "mLLYrjpD2IQ",
+      "title": "How to become a better listener (people skills 101)",
+      "channel": {
+        "name": "Luxe"
+      },
+      "url": "https://www.youtube.com/shorts/mLLYrjpD2IQ",
+      "embed_url": "https://www.youtube.com/embed/mLLYrjpD2IQ",
+      "thumbnail": "https://i.ytimg.com/vi/mLLYrjpD2IQ/hqdefault.jpg",
+      "duration_seconds": 90,
+      "published": "2026-12-17",
+      "topic": "listening",
+      "category": "people skills",
+      "dimensions": [
+        "people"
+      ],
+      "why_it_matches": "A short, practical talk on being a better listener.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-cOyZwNoLv0Q",
+      "video_id": "cOyZwNoLv0Q",
+      "title": "3 Signs Someone Isn't Really Listening",
+      "channel": {
+        "name": "Mind Unlocked 🧠"
+      },
+      "url": "https://www.youtube.com/shorts/cOyZwNoLv0Q",
+      "embed_url": "https://www.youtube.com/embed/cOyZwNoLv0Q",
+      "thumbnail": "https://i.ytimg.com/vi/cOyZwNoLv0Q/hqdefault.jpg",
+      "duration_seconds": 29,
+      "published": "2026-12-23",
+      "topic": "listening",
+      "category": "people skills",
+      "dimensions": [
+        "people"
+      ],
+      "why_it_matches": "Three signs someone is not really listening, useful for self-checking.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-yvgbfwyznGc",
+      "video_id": "yvgbfwyznGc",
+      "title": "Japanese Greetings Every Anime Fan Should Know!  #shorts",
+      "channel": {
+        "name": "Nmas_Diary"
+      },
+      "url": "https://www.youtube.com/shorts/yvgbfwyznGc",
+      "embed_url": "https://www.youtube.com/embed/yvgbfwyznGc",
+      "thumbnail": "https://i.ytimg.com/vi/yvgbfwyznGc/hqdefault.jpg",
+      "duration_seconds": 63,
+      "published": "2026-12-27",
+      "topic": "Japanese greetings",
+      "category": "language learning",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "why_it_matches": "Beginner Japanese greetings explained in English, matching a language I am learning.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-ipki2DUQOSU",
+      "video_id": "ipki2DUQOSU",
+      "title": "🙏 Learn How To Say Thank You In Telugu",
+      "channel": {
+        "name": "kakatiya kala thoranam 3519"
+      },
+      "url": "https://www.youtube.com/shorts/ipki2DUQOSU",
+      "embed_url": "https://www.youtube.com/embed/ipki2DUQOSU",
+      "thumbnail": "https://i.ytimg.com/vi/ipki2DUQOSU/hqdefault.jpg",
+      "duration_seconds": 11,
+      "published": "2026-12-23",
+      "topic": "Telugu thank you",
+      "category": "language learning",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "why_it_matches": "A beginner Telugu phrase explained in English, matching a language I am learning.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-b7gmQwhHVhc",
+      "video_id": "b7gmQwhHVhc",
+      "title": "Telugu Is Easy, Right? 😅🇮🇳 | #telgu",
+      "channel": {
+        "name": "CrumbleToons"
+      },
+      "url": "https://www.youtube.com/shorts/b7gmQwhHVhc",
+      "embed_url": "https://www.youtube.com/embed/b7gmQwhHVhc",
+      "thumbnail": "https://i.ytimg.com/vi/b7gmQwhHVhc/hqdefault.jpg",
+      "duration_seconds": 45,
+      "published": "2026-12-24",
+      "topic": "Telugu words quiz",
+      "category": "language learning",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "why_it_matches": "A light Telugu word guessing game in English for a beginner.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "growth"
+    },
+    {
+      "id": "yt-yTaoLALFNOQ",
+      "video_id": "yTaoLALFNOQ",
+      "title": "How Do You Dig Under a City Without Sinking It? #engineering",
+      "channel": {
+        "name": "Tales Unfolded 3D"
+      },
+      "url": "https://www.youtube.com/shorts/yTaoLALFNOQ",
+      "embed_url": "https://www.youtube.com/embed/yTaoLALFNOQ",
+      "thumbnail": "https://i.ytimg.com/vi/yTaoLALFNOQ/hqdefault.jpg",
+      "duration_seconds": 86,
+      "published": "2026-12-27",
+      "topic": "tunnel boring machines",
+      "category": "engineering",
+      "dimensions": [
+        "curiosity"
+      ],
+      "why_it_matches": "A 3D explainer of how a TBM digs under a city without sinking it.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-ykVrArT3T6c",
+      "video_id": "ykVrArT3T6c",
+      "title": "How Does a Tiny Flame Make an Igloo Stronger? #shorts #3danimation #engineeringexplained",
+      "channel": {
+        "name": "Echoes of Thought"
+      },
+      "url": "https://www.youtube.com/shorts/ykVrArT3T6c",
+      "embed_url": "https://www.youtube.com/embed/ykVrArT3T6c",
+      "thumbnail": "https://i.ytimg.com/vi/ykVrArT3T6c/hqdefault.jpg",
+      "duration_seconds": 74,
+      "published": "2026-12-23",
+      "topic": "igloo physics",
+      "category": "engineering",
+      "dimensions": [
+        "curiosity"
+      ],
+      "why_it_matches": "How a small flame strengthens an igloo. An unusual physics fact.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-WlEBwet9UTM",
+      "video_id": "WlEBwet9UTM",
+      "title": "The Secret Power of Hydraulic Jacks #science #engineering",
+      "channel": {
+        "name": "EngineerON"
+      },
+      "url": "https://www.youtube.com/shorts/WlEBwet9UTM",
+      "embed_url": "https://www.youtube.com/embed/WlEBwet9UTM",
+      "thumbnail": "https://i.ytimg.com/vi/WlEBwet9UTM/hqdefault.jpg",
+      "duration_seconds": 11,
+      "published": "2026-12-25",
+      "topic": "hydraulic jacks",
+      "category": "engineering",
+      "dimensions": [
+        "curiosity"
+      ],
+      "why_it_matches": "A clean cutaway animation of how a hydraulic jack works.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-2EZm33fsgMM",
+      "video_id": "2EZm33fsgMM",
+      "title": "This Bird Builds a Clay House With Its Beak! | Rufous Hornero",
+      "channel": {
+        "name": "Silent Wild Pulse"
+      },
+      "url": "https://www.youtube.com/shorts/2EZm33fsgMM",
+      "embed_url": "https://www.youtube.com/embed/2EZm33fsgMM",
+      "thumbnail": "https://i.ytimg.com/vi/2EZm33fsgMM/hqdefault.jpg",
+      "duration_seconds": 141,
+      "published": "2026-12-24",
+      "topic": "hornero clay nest",
+      "category": "nature",
+      "dimensions": [
+        "curiosity"
+      ],
+      "why_it_matches": "A bird that builds a clay oven nest, shown step by step.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-aLNhdJUukIY",
+      "video_id": "aLNhdJUukIY",
+      "title": "He Searched 13 Years For a Flower No One Could Find | #truestory  #shorts",
+      "channel": {
+        "name": "Altus"
+      },
+      "url": "https://www.youtube.com/shorts/aLNhdJUukIY",
+      "embed_url": "https://www.youtube.com/embed/aLNhdJUukIY",
+      "thumbnail": "https://i.ytimg.com/vi/aLNhdJUukIY/hqdefault.jpg",
+      "duration_seconds": 43,
+      "published": "2026-12-28",
+      "topic": "Rafflesia bloom",
+      "category": "nature",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "why_it_matches": "A 13 year search for a rare flower, told briefly.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-k_zB_C26aKQ",
+      "video_id": "k_zB_C26aKQ",
+      "title": "Why Doesn't A Cobra Bite Stop This Animal? 🦡 #shorts #animalfacts #honeybadger",
+      "channel": {
+        "name": "Milo Noticed"
+      },
+      "url": "https://www.youtube.com/shorts/k_zB_C26aKQ",
+      "embed_url": "https://www.youtube.com/embed/k_zB_C26aKQ",
+      "thumbnail": "https://i.ytimg.com/vi/k_zB_C26aKQ/hqdefault.jpg",
+      "duration_seconds": 56,
+      "published": "2026-12-28",
+      "topic": "honey badger anatomy",
+      "category": "nature",
+      "dimensions": [
+        "curiosity"
+      ],
+      "why_it_matches": "Why a honey badger survives cobra bites, built up in 3D.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-2e6HDC6DB3w",
+      "video_id": "2e6HDC6DB3w",
+      "title": "Uzbekistan Is Way Bigger Than You Think #shorts #geography",
+      "channel": {
+        "name": "Drowsy Atlas"
+      },
+      "url": "https://www.youtube.com/shorts/2e6HDC6DB3w",
+      "embed_url": "https://www.youtube.com/embed/2e6HDC6DB3w",
+      "thumbnail": "https://i.ytimg.com/vi/2e6HDC6DB3w/hqdefault.jpg",
+      "duration_seconds": 18,
+      "published": "2026-12-21",
+      "topic": "true size of countries",
+      "category": "geography",
+      "dimensions": [
+        "world",
+        "knowledge"
+      ],
+      "why_it_matches": "Corrects a common mental map of Central Asia with a size comparison.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-1lswSfSFiME",
+      "video_id": "1lswSfSFiME",
+      "title": "In Japan, You Bring Your Own Towel to the Bathroom",
+      "channel": {
+        "name": "Japan Decoded"
+      },
+      "url": "https://www.youtube.com/shorts/1lswSfSFiME",
+      "embed_url": "https://www.youtube.com/embed/1lswSfSFiME",
+      "thumbnail": "https://i.ytimg.com/vi/1lswSfSFiME/hqdefault.jpg",
+      "duration_seconds": 42,
+      "published": "2026-12-29",
+      "topic": "Japan daily life",
+      "category": "culture",
+      "dimensions": [
+        "culture"
+      ],
+      "why_it_matches": "A small everyday custom from Japan, the hankachi.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-Xg5de0T4Gpg",
+      "video_id": "Xg5de0T4Gpg",
+      "title": "See Your 18650 Charge in Real Time ⚡ DIY USB-C Charger #diyelectronics #nikolatech #charger",
+      "channel": {
+        "name": "Nikola Tech"
+      },
+      "url": "https://www.youtube.com/shorts/Xg5de0T4Gpg",
+      "embed_url": "https://www.youtube.com/embed/Xg5de0T4Gpg",
+      "thumbnail": "https://i.ytimg.com/vi/Xg5de0T4Gpg/hqdefault.jpg",
+      "duration_seconds": 17,
+      "published": "2026-12-28",
+      "topic": "DIY electronics",
+      "category": "making",
+      "dimensions": [
+        "curiosity"
+      ],
+      "why_it_matches": "A simple USB-C charger build with a live voltage and current display.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "exploration"
+    },
+    {
+      "id": "yt-trzHg3K6USY",
+      "video_id": "trzHg3K6USY",
+      "title": "This is how glasses were ACTUALLY invented 😂 #shorts #invention",
+      "channel": {
+        "name": "Poly_Problems77"
+      },
+      "url": "https://www.youtube.com/shorts/trzHg3K6USY",
+      "embed_url": "https://www.youtube.com/embed/trzHg3K6USY",
+      "thumbnail": "https://i.ytimg.com/vi/trzHg3K6USY/hqdefault.jpg",
+      "duration_seconds": 55,
+      "published": "2026-12-26",
+      "topic": "invention of glasses",
+      "category": "history of invention",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "why_it_matches": "A light story of how glasses evolved over several failed designs.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2026-12-29T03:11:06Z"
+      },
+      "language": "en",
+      "tier": "exploration"
+    }
+  ],
+  "generated_at": "2026-12-29T03:11:06Z",
+  "generator": "claude-scheduled-task",
+  "notes": "English only. Beginner Japanese and Telugu lessons are taught in English. No native content in learning languages.",
+  "candidates_considered": 250
+}

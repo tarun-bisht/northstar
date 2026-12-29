@@ -1,0 +1,30 @@
+{"t": "2026-12-29T02:44:52+00:00", "run": "daily", "event": "start"}
+{"t": "2026-12-29T02:44:52+00:00", "run": "daily", "read": "runbook and prompts", "chars": 82687}
+{"t": "2026-12-29T03:06:34+00:00", "run": "daily", "read": "polls list --open", "chars": 965}
+{"t": "2026-12-29T03:10:01+00:00", "run": "daily", "read": "papers stage1 batches (Haiku)", "chars": 294225}
+{"t": "2026-12-29T03:10:01+00:00", "run": "daily", "read": "papers stage1 --date", "chars": 930}
+{"t": "2026-12-29T03:10:13+00:00", "run": "daily", "read": "context language --date", "chars": 9131}
+{"t": "2026-12-29T03:10:14+00:00", "run": "daily", "read": "context research_updates --date", "chars": 57838}
+{"t": "2026-12-29T03:10:14+00:00", "run": "daily", "read": "candidates updates --date", "chars": 78002}
+{"t": "2026-12-29T03:10:15+00:00", "run": "daily", "read": "context youtube_shorts --date", "chars": 16485}
+{"t": "2026-12-29T03:10:15+00:00", "run": "daily", "read": "context discovery --date", "chars": 113084}
+{"t": "2026-12-29T03:10:16+00:00", "run": "daily", "read": "candidates podcasts --date", "chars": 80293}
+{"t": "2026-12-29T03:10:16+00:00", "run": "daily", "read": "candidates videos --date", "chars": 111297}
+{"t": "2026-12-29T03:10:17+00:00", "run": "daily", "read": "candidates news --date", "chars": 279579}
+{"t": "2026-12-29T03:10:18+00:00", "run": "daily", "read": "context youtube_shorts --date", "chars": 16485}
+{"t": "2026-12-29T03:10:18+00:00", "run": "daily", "read": "candidates youtube --date", "chars": 192626}
+{"t": "2026-12-29T03:10:23+00:00", "run": "daily", "read": "candidates hf --date", "chars": 17157}
+{"t": "2026-12-29T03:10:23+00:00", "run": "daily", "read": "candidates podcasts --date", "chars": 80293}
+{"t": "2026-12-29T03:10:44+00:00", "run": "daily", "read": "history rebuild", "chars": 98}
+{"t": "2026-12-29T03:10:57+00:00", "run": "daily", "read": "history rebuild", "chars": 98}
+{"t": "2026-12-29T03:11:06+00:00", "run": "daily", "read": "history rebuild", "chars": 98}
+{"t": "2026-12-29T03:11:09+00:00", "run": "daily", "read": "history rebuild", "chars": 98}
+{"t": "2026-12-29T03:11:43+00:00", "run": "daily", "read": "context world --date", "chars": 62437}
+{"t": "2026-12-29T03:11:44+00:00", "run": "daily", "read": "candidates news --date", "chars": 134126}
+{"t": "2026-12-29T03:13:57+00:00", "run": "daily", "read": "history rebuild", "chars": 98}
+{"t": "2026-12-29T03:14:19+00:00", "run": "daily", "read": "papers merge --date", "chars": 776}
+{"t": "2026-12-29T03:18:43+00:00", "run": "daily", "read": "papers stage2 --date", "chars": 135753}
+{"t": "2026-12-29T03:19:06+00:00", "run": "daily", "read": "reading show --week", "chars": 8753}
+{"t": "2026-12-29T03:19:12+00:00", "run": "daily", "read": "history rebuild", "chars": 98}
+{"t": "2026-12-29T03:19:30+00:00", "run": "daily", "read": "history rebuild", "chars": 98}
+{"t": "2026-12-29T03:19:55+00:00", "run": "daily", "event": "end"}

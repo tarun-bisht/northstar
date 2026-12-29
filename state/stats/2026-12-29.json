@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-29",
+  "streams": {
+    "papers": {
+      "fetched": 516,
+      "unseen": 294,
+      "read_stage1": 186,
+      "skipped_no_interest_no_signal": 108,
+      "passed_stage1": 63,
+      "strong": 49,
+      "field": 14,
+      "read_stage2": 63,
+      "enriched": 50
+    },
+    "research_updates": {
+      "fetched": 167,
+      "dropped_recent": 3,
+      "read": 164,
+      "picked": 2
+    },
+    "discovery": {
+      "podcasts_fetched": 89,
+      "videos_fetched": 118,
+      "picked": 7
+    },
+    "world": {
+      "headlines": 1705,
+      "dropped_recent": 5,
+      "stories": 1543,
+      "picked": 18,
+      "briefs": 30
+    },
+    "youtube_shorts": {
+      "candidates": 557,
+      "prefiltered": 250,
+      "picked": 30
+    },
+    "language": {
+      "picked": 1
+    },
+    "arxiv": {
+      "picked": 27
+    }
+  }
+}

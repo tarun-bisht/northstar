@@ -1,0 +1,959 @@
+{
+  "schema": "world",
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "world-2026-12-29-us-strikes-cuba",
+      "title": "The US strikes Cuba and Havana cuts diplomatic ties",
+      "section": "geopolitics",
+      "topic": "geopolitics",
+      "regions": [
+        "Americas",
+        "Caribbean"
+      ],
+      "what_happened": "The US hit a naval shipyard in Havana in the early hours of Monday. Trump said it targeted Cuba's drone and missile programme and that the US 'may go all the way'. Cuba cut diplomatic ties.",
+      "why_it_matters": "It is the sharpest US move against Cuba in decades. Many governments condemned it as a breach of international law.",
+      "what_to_watch": "The UN Security Council meets today. Watch for a war powers vote in Congress.",
+      "confirmed_facts": [
+        "Trump called it a precision strike and did not rule out more action.",
+        "Foreign minister Bruno Rodriguez said Cuba broke off diplomatic ties.",
+        "Democrats in Congress are pushing a war powers measure.",
+        "Wall Street ended lower and the dollar rose."
+      ],
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hd01YZ3ZZY05wVnJKcVRhRy1oMUZyM3Q3Zm9PTGt6cXM1cUZ2X29BY0ZfUXhDLV9nNndaaEk0NDQ4eER6UTl0MHlmcEhYTUJMS2l6ZW1qb001Yk0?oc=5",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "The Hindu  International",
+          "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "War powers and the Monroe Doctrine",
+        "explanation": "In the US, Congress can declare war but the president commands the military. A 1973 law lets Congress demand an end to hostilities that it never approved. The Monroe Doctrine of 1823 is the old claim that the US has special rights in the Americas. Trump has cited it here.",
+        "learn_more": {
+          "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine"
+        }
+      },
+      "context": "Tensions had been rising for months. The US had also stepped up economic pressure on Cuba.",
+      "uncertainty": "Trump's claim about a Cuban missile programme has not been independently confirmed in these reports.",
+      "follows_up": "world-2026-12-28-cuba-us-tension"
+    },
+    {
+      "id": "world-2026-12-29-iran-rejects-direct-talks",
+      "title": "Iran says no direct talks with the US without an end to sanctions and the blockade",
+      "section": "geopolitics",
+      "topic": "conflict",
+      "regions": [
+        "Middle East"
+      ],
+      "what_happened": "Iran said it got a US message on direct talks but will not talk unless sanctions are lifted and the naval blockade ends. Trump said the war is in its 'final period' and claimed 'total control' of Hormuz.",
+      "why_it_matters": "The two sides disagree on who moves first. That keeps shipping and oil prices on edge.",
+      "what_to_watch": "Watch whether Gulf states or Oman offer to mediate.",
+      "confirmed_facts": [
+        "Reuters reported Iran's conditions of sanctions relief and an end to the blockade.",
+        "Trump said the US has total control of the Strait of Hormuz.",
+        "The WSJ reported that Iran rejected the US move for direct talks."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "The Economic  Times",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPLVp6bkZiNWN3WkJCWXJuaE1xeTl6NVBmc1RleFU1OXB3YndydjJPTU9NajVXMnhuRWV5c2tOWTJRX3ZXQ19FOXNrdGNVYkdfY0lDc19fU1RzNUtlR0NiMmdaOWlnZ05FZXZSYjVRbXplVWJiXzdpVjdqTHFDTWM4SDk1TlE1YnhXb1AtNHRRNDZ4c1cxUmdRN1VTUUI0cV8yZXhpYWZUNThPUUtGSGhPUDdCSGNoSEVTQXNKbGdNUnNFSUxhdEo0ZHozWVM1V1pyR1VIQjZvNXJuZlpsVnFLNjRfbGtOTjlKdktoQjZRVERRZ1BYMzBn0gH8AUFVX3lxTE5haGVjdUxHR19EQ2MzQld5Z1VncDVBZ3I4UU9oWk04dDByNjcxLTRwOFBodm1TTG5ldTZXUUxpcjlRc29tR2wxdkRBVmtNQzJIQ3I5a0dyZkJjZnpZRVpKdGVHV2FfbEdYNnQyUkRhQTN1TmlnVkxqS1pXekFDMzJBMHhIeXltd0pBZTROZEY4MzNyZS02MUVjWXRKUjg2a0k2dVloMzN0NnV3SEplWkk3OThwRm9sa21FX0F2cHJWRFRtSFl0ZF9rWjlPSFdTTlR0STFVRWJLc054WmtsUFZWaWJhdTFZS084M3ZxWVFGYklyZkhkOUdxZDBOYg?oc=5",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGo2MmlqZ1pDSEJFdGE3LUhsREtTYmdWdE1RTDcwbHpSQVVWYWdJaWllWS1oQndBN3liUWtDVjZYZ1pYU01HSWU5WUpIVm81WVBjZWthQWsxNk5BZ2E1a2tJUmlZT3dTYUhVUWR1Zm9uQ1FUVlZ1aElOVXEtN3ZPRVFWX2E5bU1xeWZDYS1rYmYydkp4Y2R1ZW5CdkJEWnVab3pr?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "Why talks stall on preconditions",
+        "explanation": "Each side wants the other to concede before talks begin. A concession made first looks like weakness at home. So both set preconditions, and talks only start when a go-between finds a way to move both steps at once."
+      },
+      "uncertainty": "Trump's claim of total control is his own statement. Iran has said ships were still hit.",
+      "follows_up": "world-2026-12-28-us-iran-direct-talks"
+    },
+    {
+      "id": "world-2026-12-29-sudan-ethiopia-border-fighting",
+      "title": "Thousands flee Sudan's border as Sudan calls Ethiopia an aggressor",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Africa",
+        "East Africa"
+      ],
+      "what_happened": "Thousands of people fled fighting on the Sudan border as tensions with Ethiopia rose. Sudan declared Ethiopia an aggressor state. The Arab League chief and Saudi Arabia's foreign minister rejected foreign interference in Sudan.",
+      "why_it_matters": "Sudan's war now risks pulling in a neighbour. That could widen a crisis that is already one of the world's worst.",
+      "what_to_watch": "Watch for African Union or UN steps to calm the border.",
+      "confirmed_facts": [
+        "Al Jazeera reported thousands fleeing the border fighting.",
+        "The Hindu reported Sudan declared Ethiopia an aggressor state.",
+        "Sudan earlier called Ethiopia's backing of the RSF a declaration of war."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSUlvWGRqWEI1dVdkS3pDVWtNLXdEWEhRYnJLeHFrZ2JqNXQ2bVp4YWpBMU5WdGZqN3pxdk1pSHU2TmZ0dUotT3RoMEVHRG1aYXE4V3lMY3c4UTRFa2EtSWJBYzdfLUVneVZwalQ1d3JnZ0ROSWtCNWJOYmtUQVZmQkpWaHlQZGRBUk1sRnBoWEJfdzd5d1pxNDB3eF9MeTJtR2ZXQkp2d9IBrAFBVV95cUxQNWE0eXRPT1dxLXFkRUpOU0NZdWZJMk1uWnlQMVowWkxhc3NHcHRFVXFsZlhpUkkteEtmZmdrNzQ1MTB3SzdLY0VFdFlmNkRoR081V2NjOGdNMzJ3cTdRMDF0SGYzbS1LU1dyQVZURDRwLVE1UFVLNEVudU1MbjBtWE1PZmZTcDZXUzZWZlpPMVozdkF5N1RKVVhTMEdTaVhxUWs3c05IZU5SV0ZL?oc=5",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "Arab News",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQREdnd0h1NXpuRk16ekFjTEdXdDNKc20xZGJhODhETC01TDZMNHNWMnZudEVxbEc3M1E1LTZLeTFwVjVZWkxkandCSkVuMl9IWnpKSlA3Z1VhanR2dUNRSTZMOXkxaTZ2WWY1eVltZGo1cUpjWFJ2WWozSG96dnYzWU5nZWpBYk5Sck1McHFVc0VfRkJlSnBfQTFoWXc3eERhSEU2bWxUdzVwOWxBWXZSbEZCRUtDNjFkOFVJbGNmVmkzd3NMMTFWQUJpOA?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "How civil wars spill across borders",
+        "explanation": "Armed groups use neighbouring land for supply routes and shelter. Neighbours then pick sides, and refugees cross the border. Each step makes a local war harder to end because more governments have a stake."
+      },
+      "uncertainty": "The reports give few details on who is fighting where.",
+      "follows_up": "world-2026-12-27-sudan-ethiopia-rsf"
+    },
+    {
+      "id": "world-2026-12-29-hasina-foiled-return",
+      "title": "Hasina's attempt to return to Bangladesh is stopped at the border",
+      "section": "india",
+      "topic": "geopolitics",
+      "regions": [
+        "South Asia"
+      ],
+      "what_happened": "Sheikh Hasina went to the border from India but her homecoming did not happen. BBC says it tests India's bet on the Awami League. Three men, one called a BNP leader, were held with firearms near Petrapole.",
+      "why_it_matters": "Bangladesh has a death sentence on her. India's help for her trip may strain ties with Dhaka.",
+      "what_to_watch": "Watch how Dhaka responds and whether she tries again.",
+      "confirmed_facts": [
+        "BBC called her homecoming foiled.",
+        "Experts quoted by New Age BD say India's help may strain ties.",
+        "Indian officials were to stamp her passport for travel, India Today reported."
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "New Age BD",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTlk5aGo5eXNmZFQya2RZTEw3YzlWdlgwamt0aFN5THM0WlZOZHAxZjRBYXVXTGtBT0hYd0tWWFROUks4Q0VxT1lvRS1qOS1XVldUZ0F4eTR2V2ozRzJjZkE5QlJYdEQteWZiQ2Jra296ZEo1VmtKTV90V0hlQ0lxdHRicDZ1cmJjWFk4N0ZvNHhjTXhEcW5DNTB6aVJzSjR5ZHlCcnBRNnFncEtQa2hoc0RfRkQtUEZsbFRfTnpWZTA0WjExQXY3WHBPTQ?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/alleged-bnp-leader-among-three-held-with-firearms-ahead-of-hasinas-planned-bangladesh-return/article71864056.ece",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "Extradition and asylum politics",
+        "explanation": "A country can shelter a leader who fled and still keep good ties with the new government. That gets hard when the leader tries to go home. Hosting her then looks like taking sides in a neighbour's politics."
+      },
+      "uncertainty": "The sources differ on what exactly stopped her at the border.",
+      "follows_up": "world-2026-12-28-hasina-kolkata"
+    },
+    {
+      "id": "world-2026-12-29-kashmir-record-snow",
+      "title": "Kashmir has its heaviest snowfall in a decade and at least nine die",
+      "section": "india",
+      "topic": "disaster",
+      "regions": [
+        "South Asia"
+      ],
+      "what_happened": "Kashmir has had up to two metres of snow, more than any winter in the last decade. Avalanches and rockfall killed at least nine people. Four soldiers died when an avalanche hit an army post in Kupwara.",
+      "why_it_matters": "Snow cuts roads, power and supplies. Mountain regions are most at risk in the first days.",
+      "what_to_watch": "Watch for more avalanche warnings and road reopening.",
+      "confirmed_facts": [
+        "The weather department said snowfall passed any winter total of the past decade.",
+        "The Guardian reported at least nine deaths.",
+        "NDTV reported four soldiers killed in Kupwara."
+      ],
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "BBC India",
+          "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX0tXTG5MaWlsWWhYak14VWczVHlic0g4ZnZPOWpFWnIwbkM5cHVXSTJkUUk1X016bTBrci02S1o1SGFleXpZVFUzS0lBXzMwZjlsb3FjV0JyX19DTzh6Z0lqYjF2cFc0XzgyZ2ZXV0xLeVdjMUpqR2FxYllaaXZQMzgydEZ0OUxpelV3NlR4UXhqTktnSmNlNS1BUFlxVjhqRFU3WtIBrAFBVV95cUxNNktTZlA5UXFzajVrc3NGWWRxWnBuRDFPell0VW1rOEQyU0pTZFRiSVpFdTJRTy1CYXJ4S1Z4V3FqRDN3VjgyX2F6YmI5X2R1MVVMS05wSzdFZFM1djJTSzVZbVhGS0hQSUhPZ0ZfaWRZQi1PaGkxaVJZaWREazU2Ym1Vcmx2RkRwTHkwbnkxeElySFVIV2VCTjF1WkNHR2x6S1F0U2VzSUt6Z1Va?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "Western disturbances",
+        "explanation": "A western disturbance is a storm that forms over the Mediterranean and travels east. It brings winter rain and snow to north India. When one is strong, snow piles up fast on steep slopes and avalanches follow."
+      }
+    },
+    {
+      "id": "world-2026-12-29-markets-sensex-rupee-cuba",
+      "title": "Sensex gains 340 points but the rupee falls to 93.51 on a strong dollar",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India",
+        "Global"
+      ],
+      "what_happened": "The Sensex ended 340 points higher and the Nifty closed at 25,391 after early losses. The rupee fell 50 paise to 93.51, its biggest daily drop since July. The dollar rose as the Cuba strike lifted safe haven demand.",
+      "why_it_matters": "A weaker rupee makes oil and other imports dearer, which feeds inflation.",
+      "what_to_watch": "Watch Brent crude, the Fed and RBI action on the rupee.",
+      "confirmed_facts": [
+        "Business Standard reported Sensex up 340 and Nifty at 25,391.",
+        "The Hindu reported the rupee closed at 93.51.",
+        "BusinessLine said Hormuz tanker attacks lifted crude above 91 dollars."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNM2R4R0U4eEc3M2VWQVZPWU83cWpFckVYSE0tUnRQU1BadERsaEJmRnAtSl9ENXpGVzVOeXJwXzZKSHpzMk1MZUt3bFZUTk95aVBwbnFMVDVZUVJlcWtPSmJTMGNXTjlwQkNaNjVfNDF6dDh3M1NELV82d2txSjBkUTNwMXh4X3ZzZ25xQmQ4REFvMDVSU0tMQ19ZR1RaVWZua095eUhPdGIwcGNFOWdkLTNZX3VZN3FCY0dkSHhERVVTOFAtU01ObHhmMHNNa29lRkZCSXg0UUJUdjAtOEFDaWJFbExGNFFlN3Vzc3ZEVEtTblNGTWk4N0NTc1pQLXhZVElR0gGIAkFVX3lxTE1MdmduWENWTXotNU9qT1Rpdml3LU02ZGdMZWMwanhFZUVCT01NVVVGYzdmbUJ3eGhNNDY1RGk0U2dITjZ0UnJ3VUVqS2lmMVNiMXJvRnJ6NFhlX0dsQTEtV1JOYmE0bUJJN2V1NmhHOFViZ0lJZVFYVlRhZzZJMzJlMXpoVVBSQnFfWUpfZ3B2Yjc1RHBzRVlrX1dXd251aDVIcUJpZktYSURjWV9kSkR0alJ6SFFxRGlBQ1V1MFIyME5kYjhGVm5zdlRpeWg1eWF1dWtaVy1LbDlTcnVSa0R1MXg1OXNhT3hjVDQwQ1RIT24wckIxcWhnUE1yOTVDMzVUb21hMmtaYg?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/markets/rupee-slumps-50-paise-to-close-at-9351-against-us-dollar/article71864810.ece",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/upbeat-dollar-drags-rupee-to-one-month-low-forward-premiums-slide/articleshow/137107008.cms",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd3NSVU91ZzNqUmNLUUViWXJuSWhmbTlKNUZQSU5VR0hQVEhEV1d1eG5jelAxR0tEcFljNTUtNDEyQU5OWW5VV0RSb3pxWmZUNjA2a0F5MFI3VDZYTGcwanNIc2dnSDZfMWwzaUljWmwwVnREejJNbEI0MUFrc2tBdzlQMk9EdXJLelFuWG5oQ0MtY3dxRy05aElVV1FWdGZJSFV0UHVfS0dPWFRVODRUSjBzbGoxdWRrWF9BTEVyYXRheWVodlJNLXhrbkI0TXV5U19N0gHaAUFVX3lxTE9sbXBMcF9jMWJza0VkcHYybThCSHRodmExaV9WenVCWnhaZmNXTC1BUTdfZmxJd3I3LVQ1UzNYVHNLQUIxM19EMTYybnhnX3FNeHdSTWxoMXVWWWcwWm9pdmpkMTZkT2ktVGZiaVN0RWxJc1Zad2c3VFJ3RW1pcXFmUWp4ZWh6VHhkNldjRWNjTDBmR1ZuZjZuZTlwanBKbHpjaVJTR25zUXlMRVBvNGJYYzFuOE52dXBqZW9KbmczZERWYk9NTVRhV2NiTE1adXRaZDJWa2xBTDVR?oc=5",
+          "type": "news",
+          "published": "2026-12-29"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "Why a safe haven bid weakens the rupee",
+        "explanation": "When fear rises, investors sell riskier assets in emerging markets and buy dollars. India also buys oil in dollars, so dearer oil raises demand for dollars. Both pull the rupee down."
+      },
+      "context": "The Nifty and Sensex fell earlier in the day, so the close hides a rocky session.",
+      "follows_up": "world-2026-12-28-markets-monday-fed-rupee"
+    },
+    {
+      "id": "world-2026-12-29-rbi-financial-stability-report",
+      "title": "RBI says bad loans are at a multi decade low but flags bank and NBFC links and cyber risk",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "The RBI's stability report says banks' bad loans are at a multi decade low. It also flags bank and NBFC linkages and cyber threats as key risks. Banks' exposure to sensitive sectors has grown.",
+      "why_it_matters": "Strong bank balance sheets help growth. The risks show where trouble could come from next.",
+      "what_to_watch": "Watch for RBI rules on cyber safety and on bank lending to NBFCs.",
+      "confirmed_facts": [
+        "Reuters reported bad loans at a multi decade low.",
+        "The Economic Times said the RBI flagged bank NBFC links and cyber threats.",
+        "Livemint reported cyberattacks on SBI, BoI and six other banks."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUHc2dTAwZFVUREdvZFNmYVMxY0FILTFCcHZ1MmZza2cycUV6T3B3LWpsdGdQR3dyQ19yRFlrR0JySkhGaUtwUlZTaFVUWG1QWnVWRXpCUVRreU4zaVVFMlRQNU1WMG93dFhJczNCMkF1RXdrZDZTMjh4cERlNVlYeE5Kb055NnpHTDJmN0VHd2Fmbl9Ba004cC03WHA0NkZIZ1BVdFJpZmx5S1J5d2dXVncwOGNnaGZHTUVFZVkyWlJMRkJ3a3c?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "The Economic  Times",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcXZScGNHZEx3Ty1ELW5NdEVPRFFJTHRTVkVneEJ3OGxsYUdPRWVhR3ZhRjVNNGdVT3ViUXVRR1FleHRhdGthSURwX2RTaEI1SnY2aXhhN2VRM25ZYlN2c2NnQXd2ZFJ3MlZKRTFwUHg0SV9hNXZIV1JONTBHaG1HVWhPSjNSVWtGWndRUjQzR0YwTG1zci15LTV2NEdDZFNjOWV2QS1VMXBZTEdYcWFxeTFKaVJSOE54dDdmaXdGdExEUmZCZ3NobDQzeEhWOEJkRlFNWGltUjZ3M0JSUHBLeW1UVERpVlNkQmx6TmNn0gHzAUFVX3lxTE9hRmtkUXFmamJ5bUVndms3dGM3V2xUSFlHb3BiQktDTDl3V1d4eTdCVnpTUFdVWVRNSzdSNFlUQXRxS252eEdWN3RpOG14ZUN2TUVFS0ZadHU5cEpOT1poaVd0S3l6R2xITjVMbmhIaEIzOGI1ZnVwZFBpSWhCSzluV1RPNlRKQ2lzXzRvd3J1MEJGQ1J3MDBUX19JSThJaVVlVXhDZElCZ2Fwd0FONFVfTEFaZFlUNXVTWWg4N0l3TlFhcmZtLWt5YkJzRHAxaFRkN3EtS1Rud1ppV3JVdlo1NE0xXzNlVzc1Zm13WlVoZEdqNA?oc=5",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWkVMVUpoY3cxdkZvemNmWElvVUNreWsyalBDa2NHSFRYQjk3eEZVd2RxM3AtekR4bVNRanh5Y0hrVFEzd2xlMmJGcV9Ec1dDOTg4a2RkcDVnOU9WN1NtdURRcm83MmxkeFBXN3M4Vl9QeW9sNGNlcG1fSzBTVmxyRG5wLWtkcGdFMWhfWnRLUTNxQ3dRZlJDaVZia2F6WWJMa0xVbjBiN3BjZy1DVWppdlh6S1VvLXZmTnVCaDQ1UVFKMU14djhBV1BLTmNfU2Zwc3N2N0pDdEgtR293T1AtZzhQWmZaSkRPR19FWHJCS2Y1ajY4am5lN2daQkxvVGFna0xYNdIBigJBVV95cUxPbTlKUTNBV1hVTmlmSzlZcEg2NzdRcG03Tm4yZFJMbVZkU2hYQS1GOGoxSnN6VzZpYzE1UlI3YTRwX3ROeTFfdHdVY0VmMzd4WmFhRWlpdDFrNG5CQUJ0MTJ6ZjNVYkVCTHdINmZJeVp0bHU4a0hra0JOMkhCOENyTnVwdXY3NG9TY2o5Wm55R21FVXNFZ1ZrUkpyUk9tTzlqUmgxRk14Tk9PbnExeXpuLVJ0bWlWMzlJaHlNVE1YR2U4cFgtbl95WTBlZ1FKenNvbGx3NWR0cHFDNFNvUy1LQkJqMEs2TmNtQXhycXFzZXRCYnA1dXpXNkt0Z3BCeVVnU2xjNU5YSnIwQQ?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "What a financial stability report is",
+        "explanation": "Twice a year the central bank checks how safe the whole financial system is. It tests banks against shocks and names weak spots. It is a warning list, not a forecast."
+      },
+      "uncertainty": "The Livemint story lists the banks hit but the reports do not say how much damage was done."
+    },
+    {
+      "id": "world-2026-12-29-iip-november-2-8",
+      "title": "Industrial output growth slows to 2.8% in November, a 13 month low",
+      "section": "economy_markets",
+      "topic": "economics",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "India's industrial output grew 2.8% in November, the slowest in 13 months. Economists blame the calendar. The festival season fell in October this year and in November last year.",
+      "why_it_matters": "Output data tells how factories and mines are doing. A base effect can make a good trend look weak.",
+      "what_to_watch": "Watch the December reading to see if the slowdown is real.",
+      "confirmed_facts": [
+        "The Hindu reported the 2.8% IIP print.",
+        "Some economists said the shifted festive calendar lifted October and cut November."
+      ],
+      "sources": [
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/markets/iip-growth-slows-to-13-month-low-of-28-in-november-2026-due-to-unfavourable-base-effect/article71865593.ece",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "Base effect",
+        "explanation": "Growth compares this month with the same month a year ago. If last year's month was unusually strong, this year's growth looks weak even when output is fine. So one month of data can mislead."
+      }
+    },
+    {
+      "id": "world-2026-12-29-anthropic-desktop-detection-test",
+      "title": "Anthropic ends a Claude desktop device detection test after a privacy backlash",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "Anthropic admitted its Claude desktop app collected extensive user data and ended a device detection test. It said the test covered fewer than 10% of individual users. Reports criticised it as spying.",
+      "why_it_matters": "Desktop apps can see more of a computer than a web page can. People need to know what is collected.",
+      "what_to_watch": "Watch for a fuller disclosure and any regulator interest.",
+      "confirmed_facts": [
+        "TradingView reported the test ended and covered under 10% of individual users.",
+        "Anadolu reported Anthropic's admission of extensive data collection.",
+        "Search Engine Journal reported backlash."
+      ],
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbnBiVEtmTGtCYUhKWFc2SjA3THBmSmVPMExaVDQ3eEMtelNzMVlYR1dvcGdXdlJSMUFlWmZXc0ZQUlpHTjNqTlpHbTNEV0xoYmtSa2VpdWhvLWh1SDRVT21ELXdJbWFGdFhGdE8yMU1SZDlzdmh4TXNEQkswdGdUOWJjMk9xRW9OZFQ0aXpQUk9fOEF1TlFlR3p4RWJaZnZIeGxSaHFBU3pnR2dBUURqdHZtWDlxMEhhZW83d1RRMlJ5cVBENFRFYVVsVjd4MTlsZ2pqa09FNllSYjgyTW5sMmZ3Wl9FNmFjVDBqNQ?oc=5",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRmxIb0VoOUt3aHIxOXNjVHhDQ3FRbDVJMDFlYTlWRU05NVdsYWlCdGJMWHZOQzRQaTNPR1ZoSUMwR2ZzMklVSDFfQnlGRUh5WEQxSV9XQm5sUDhkc3prYTMxM1lKQXNsNWdlMU10c0hZZ3RiZDhQTmlwbEo3TmluSHNFdTU2RzY4UFlKWTZxVXdPYVdrNFl1eWJwMENBU214QTJmS0hTdHQzUnZCR3NLTEpR?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "Search  Engine Journal",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQW9vT3lMRTRrODBPRGltbXBOeWY3UFhNc3Rnd01vcVM5b1B5Nm9EajkxMzI0LXBVbjRQcm5RNnlzaUdMQWxqdDY4OXk0a2VYMEJhWVByV1BxazVjV09SeGwxTzlTbloyNXdldVRGQmpvSGdRRkhjZE1HOHlVcHNKMTBNV3hlNlFCN0ctcUlUZERhVktGSWFBb0xTSQ?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "Telemetry and consent",
+        "explanation": "Telemetry means an app sends data about itself and your device back to its maker. It helps fix bugs. It becomes a privacy problem when users are not told what is sent or cannot opt out."
+      },
+      "uncertainty": "The reports do not give the full list of data collected."
+    },
+    {
+      "id": "world-2026-12-29-lt-nvidia-ai-factory-india",
+      "title": "L&T and Nvidia plan a gigawatt scale AI factory in India",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "Larsen and Toubro and Nvidia will build a gigawatt scale AI factory in India. The new LTN Compute will offer power, AI infrastructure, cloud, software and managed services for firms building AI applications.",
+      "why_it_matters": "India has few large AI compute sites. Local capacity could cut costs and keep data in the country.",
+      "what_to_watch": "Watch for site, timing and chip supply, given US export curbs.",
+      "confirmed_facts": [
+        "The Hindu Business reported the L&T and Nvidia tie up.",
+        "LTN Compute will cover power, AI infrastructure, cloud and managed services."
+      ],
+      "sources": [
+        {
+          "name": "The Hindu  Business",
+          "url": "https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "What an AI factory is",
+        "explanation": "An AI factory is a large data centre built to train and run AI models. Its main input is electric power, so a gigawatt site needs the power of a small city. Chips, power and cooling decide how fast it can be built."
+      },
+      "uncertainty": "The report gives no cost, location or date."
+    },
+    {
+      "id": "world-2026-12-29-meity-frontier-ai-safety-checks",
+      "title": "India asks for views on mandatory safety checks for frontier AI models",
+      "section": "technology",
+      "topic": "policy",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "The IT ministry is seeking public views on mandatory safety and security evaluations before frontier AI models are released. The Economic Times says Indian startups that tweak global models could face checks too.",
+      "why_it_matters": "This could put legal duties on AI builders in India. Startups would have to plan for testing costs.",
+      "what_to_watch": "Watch for the consultation deadline and what counts as a frontier model.",
+      "confirmed_facts": [
+        "MediaNama reported MeitY seeks views on pre release evaluations.",
+        "The Economic Times reported startups that tweak global models could face checks."
+      ],
+      "sources": [
+        {
+          "name": "MediaNama",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0xIS1FRNlNoaFZDWUE2cmpwT2VpV3o4NjRSVElfYzZzSXhvaU0xVXhIUG9JQklPRE5xR19nSVJiUUVTb2o0Mnc2T21FMUtJV0V6NHRRdDBCd2o0bVVmTlVROEJVTUNHREQteUx2MTFyb0hCY0N3dzJ6Wks1WnN5Z0N6NmZfX2hnWDg1TQ?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "The Economic  Times",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOW03LUNEajdqS3dQVXhyMnNPMFdTRXZHUlBJQlpOMjh1b1VjckIxT2s1RXFlQ2JKZE5HYUF1N1hFZEFsZ05wbG1FLXd5cW5aWHNPelg0MERqOTZfTktjUDNyaGZxaWh6cHc1Ul96SDFjUE42UGxIcTR6TVRUZUlxNjhTbmlJdEVxS2J1Y1UySnN0c2hBajNoUFJVNkQ2Um92SVZJQVV1NDVHMDJMeXRwNGdKckQ0YjZCRU9MeFQxM2t3U1dfN3ZENnNJYjNoSFF4OHViZmhGeWlfV1FCWXRGSUQxM0NmX0JvQXJR0gHwAUFVX3lxTE8xZ2ZQazhqT3pxdEVvZi0zcjlkREsxelNfYzFSMlFMZUg0Z3ExYlVxamRSOUlhNGVGUjlKYmdkQTVDTDNmMTJud1plNnRLYkdHSjNiWDVuMWoyRUFLSjlkQmZBUlJSOE44REtPQjFLOGlwMkZvNzhtR0MwNDhYUDhlT2QwUVFubzBMNWRTTFd1b2thLXlwaEZiZGdMdnhrOXlhRGxmNVB0NXJiTTlBVVZORFdLWlo1OVM4TzhxOVJ5dzJ1Z1c4RVVwMC1jQmhTd1BOczJaT2pxZXg2R0ZNbmRpUFV5bXhZN3lPREh0UERyUg?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "Pre deployment safety evaluation",
+        "explanation": "Testers probe a model before launch for harms such as help with cyberattacks or weapons. A rule can require this and set who tests. The hard part is agreeing what to test and how to judge a pass."
+      },
+      "uncertainty": "The details of the proposal are not in the headlines I could read."
+    },
+    {
+      "id": "world-2026-12-29-earth-core-hydrogen-oceans",
+      "title": "Lab tests suggest Earth's core may hold 9 to 45 oceans' worth of hydrogen",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "Scientists squeezed samples to the pressure of Earth's core and heated them to about 8,670 F. The results suggest the core holds enough hydrogen to make 9 to 45 oceans.",
+      "why_it_matters": "It points to where Earth's water may have come from and how deep it was stored.",
+      "what_to_watch": "Watch for other labs repeating the work.",
+      "confirmed_facts": [
+        "Futura reported the high pressure experiment and the 9 to 45 oceans estimate.",
+        "The samples were heated to about 8,670 F."
+      ],
+      "sources": [
+        {
+          "name": "Futura, le média qui explore le monde",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOckJwQnFNRVVuRUJ6SW1NMnhWUGdvN1czSG1BYVowN0x5dVh3T0xxQVN1dUp1MjJKV0JZTWtteUNBQjlJVnN5WGE4b29KeXZfUEFuQV9JY0NCSFllUTZPSzV6VDQ0MXN3a3I2ZEhxcC1MaEhUMl9vZWMzNjAtam51dERvYjUzcmowMTBaWXdWSHZ1ZlMzNElpTVNvYjRENnBMbHAyWVlDQS02SnNpNWlldl9BLUdsWm9ENGs2X2lfMF81WndjX2padnFOQXJLTXpOOFZMVTZkRkVBSFo5MFRzTE9oZVZYS0pZeGlzbTVHTndPSFdKMWx6cDdFbFB0UmZrUkt5a2h4bTJKeUZ1cjlYMzFlYVF5X0ctdjF3UWxDT3lCc1l0aEVXTA?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "How we study Earth's core",
+        "explanation": "No one can drill to the core, so scientists recreate its heat and pressure in small lab samples. They then compare the results with seismic waves that cross the planet. A match makes a composition more likely."
+      },
+      "uncertainty": "The range is wide and rests on one lab study that I could only read as a headline."
+    },
+    {
+      "id": "world-2026-12-29-sabarimala-cardiac-deaths",
+      "title": "Sabarimala records 45 deaths this season, 44 from cardiac events",
+      "section": "health",
+      "topic": "health",
+      "regions": [
+        "India",
+        "South Asia"
+      ],
+      "what_happened": "Kerala health data shows 45 deaths at Sabarimala this season, 44 of them cardiac, and 243 heart attacks. Steep climbs and long queues raise the risk. Kolkata hospitals also report more cardiac cases in the cold.",
+      "why_it_matters": "Many pilgrims climb long distances in crowds. Exertion and cold can set off heart events in people who have not been tested.",
+      "what_to_watch": "Watch for new health checks and rest points on the route.",
+      "confirmed_facts": [
+        "The Hindu reported 45 deaths and 243 heart attacks.",
+        "Times of India reported a rise in cardiac cases in Kolkata."
+      ],
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS09YWXpwRFQtRDgwTEZHbEhkclh2VVEtZkZBVWtMYW9DYlRLcXVMVDFRbi1TUDVKVHg4cFpnRnVfOGFkTG9TM3hXbURXTUlBSDd6bUlBX2R0dW4tejJMU2NjODZwVDM4UGhnWXFvZkZVVHYwMExyd215anU4Z3BkVzdsY0ZpSjBpY0t0T2lNNEhmM3p0Zk1GODZXakV2S1pVd3ZON0cteTRLUXRFNnAydm04ak80QXdVcFBTNTM0SC02THM2OW1UNTE2OWNudmt1OHdfMW53ZmhSM1JZanF4YXhuOHFDSG120gHuAUFVX3lxTE8wWklRZTREd1lsRU1GeV91eEFqVzF1R1FXdUlrNXd0RlVfQnpyQkxtNHc0b1o0U2NfN3FtM0lVRDVHMTRnMW9DWmhLR0d0QjRweGdseDRDUF81UVg2el9welh0dlZiRXljWXZkdkVld015S01rcDZmWFduZW9hVTd1V25xZFVFdThTTDRjWUZFbmRfaTNJS1UxaGxnZENTT1dKaFBRYlFUWG9HMXVIM0VZSjMxU1JMb0F0QV8wVFVIcUdsNGhkNE0tcTVMNVNXTXNpOGhrX1o3Z0dnWUIwQ2FwYzlGMnV6QjFGeHE2dXc?oc=5",
+          "type": "news",
+          "published": "2026-12-29"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "Why cold and exertion strain the heart",
+        "explanation": "Cold narrows blood vessels and raises blood pressure. Hard climbing makes the heart pump more. Together they can overload a heart that has hidden disease."
+      },
+      "uncertainty": "The data comes from health authorities and the sources give no age split."
+    },
+    {
+      "id": "world-2026-12-29-oil-jumps-uae-port-hormuz",
+      "title": "Oil jumps 6% as Iran sets a UAE oil port ablaze and hits ships near Hormuz",
+      "section": "climate_energy",
+      "topic": "energy",
+      "regions": [
+        "Middle East",
+        "Global"
+      ],
+      "what_happened": "EnergyNow reported oil prices jumped 6% after Iran set a UAE oil port ablaze and struck vessels in the Strait of Hormuz. Pump prices in the US kept rising.",
+      "why_it_matters": "About a fifth of the world's oil moves through Hormuz. Attacks lift prices for every importer, including India.",
+      "what_to_watch": "Watch for Brent levels and any port or shipping closures.",
+      "confirmed_facts": [
+        "EnergyNow reported a 6% jump in oil.",
+        "US pump prices worsened after more US Iran fighting.",
+        "The US plans to loan about a third of its heating oil reserve to tame prices."
+      ],
+      "sources": [
+        {
+          "name": "EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMDkwVmRyeVVoMDB2N3dYVFFmeERKajZmVWJLWWRaM2ZKMV8zODdGSGFEOHpqWEpHSG1wM1JpOW5CMUV3angxLUtSNzRTMGFwSmJPQUNuUzFnZWUwTlIwRFNpcWk4OE9nZ1l0N2ZvamxZVl9zSE1lVWpyNWthdmJEUXlpeDQtaWd0R0lTbXZ5OWhzbTBNbVd5bC1sTVk2T3dvazFMWTZvUzlybTNOTmRGYWlTM280Ynl5?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY0lMbnZ0dUdpSkN1VTNPZm5TMlNLVVBsTkVrRUE3TUhPdE9McXlEWGp0Tkpsc3d2S1I3dF95QkFhTHFKMldlRXNSWmJqR2hpYjNOOXlGcHBZS09qdy0zSHg3bGM2bWpXSXNGdUNOWnpLT0hpRVRCajRBR0NQRlhDTU53MzlYZk5hcS14QnM3YzJXazhTLVlTQkc4eTBKcVhFSUZzUy1n?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWEgzUmMwa3kzaV9pZkVUTWk1b0VvbzZ0WU1icHIta3ZNaE9iR0NvY0tFWjd6cEo4MkxrMzFPdVpHQTNhT0NmbVljSTdnR3FlTDdIQ3Rub2F0NjRUOU8ySXJoODdnNU5PQWRhSG1xNnNVNmw4QXI1Zi1HR0pKV3lrMFRpa1o4cWZLMnlqNTRIWmM2Tm1TNDhNaTREYUw2UzJrZnF2OEZVWVI?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "Chokepoints and oil prices",
+        "explanation": "A chokepoint is a narrow sea lane that much trade must pass through. Hormuz is one. Even a threat to it makes buyers pay more for oil and for ship insurance."
+      },
+      "uncertainty": "Prices moved through the day and sources quote different levels."
+    },
+    {
+      "id": "world-2026-12-29-serbia-new-president-saicic",
+      "title": "Radomir Saicic, backed by Serbia's student movement, is elected president",
+      "section": "leadership",
+      "topic": "politics",
+      "regions": [
+        "Europe"
+      ],
+      "what_happened": "Serbia elected Radomir Saicic as president. He was the preferred candidate of the student movement.",
+      "why_it_matters": "A candidate from a protest movement winning the top job is a big change for Serbian politics.",
+      "what_to_watch": "Watch who forms the government and how Saicic works with it.",
+      "confirmed_facts": [
+        "Democracy Now reported Saicic's election as the student movement's preferred candidate.",
+        "Al Jazeera ran a profile asking who he is."
+      ],
+      "sources": [
+        {
+          "name": "Democracy Now!",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb185LTVORk9GaHlnMTA1ekF3NzM4UUUwVnBuN0tydjdqcVA3V1Y5LVNBYlRHeloxWjk0VDFDWHM4YnpKcXBJVmtBdXVJODdaQm9UN0tXeGwyXzI5TklHUWlzUEJrOVlnMmtSZFk0Zk5CN2xlbm1PNWR1cl90cjZBMnp5VzJTMlNxbi1HR2tpVU1pNUhLbzczMlJpVlBYM1VyTEQwTUxUZmhNaTNieXBmX0E5N2F3QndtVmV4X0h1UGdQclpOM3g5U1lIQQ?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "Al  Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbzZqOWYtWmlmRGJ4MGhyMUZhYjVzd2J4Y0xkMzlCWmdkMU83N2VoWktNdGRIYS1LeTNJQWxNWWZ6d3hpeEUxeXVQX3ZlbkM2YnpQc0gzVE9LdmdBVjg2blRNMUdBUmphc0Y3bUtLQVdPc1Y1WnpLYkJSMXVwWWxWZ01fNXU3aEtZcTNZcEZR0gGTAUFVX3lxTE4zZjRxM0RSbXc5ekFweGhBQ0E4dHYyTk4zN0JLWG1BUmlPYzdCMVBCcUw1Q3JUZmFrbjV2dmNqc1l2b01zS1BlUVZnRmtrTjBscko4RmRlbS1EbjRlWEV2ZlhhSkRVNHNVeFFySFpZWWdpbDktODh6RUlWMWlDRFI1WFA2bnBOSThGM1ZtdWY0Mk00UQ?oc=5",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "How Serbia picks a president",
+        "explanation": "Serbia's president is chosen by a direct vote of the people. The post is mostly formal, while the prime minister runs the government. So the result matters most for the signal it sends and for the president's powers over the army and appointments."
+      },
+      "uncertainty": "The sources I read give no vote figures."
+    },
+    {
+      "id": "world-2026-12-29-london-exodus-oecd",
+      "title": "London has lost 1.8 million residents to the rest of the UK since 2006",
+      "section": "society",
+      "topic": "demographics",
+      "regions": [
+        "Europe"
+      ],
+      "what_happened": "An OECD report says London has had the biggest exodus of residents among rich world capitals. It lost about 1.8 million people to the rest of the UK from 2006 to 2025, over 130,000 in the last year alone.",
+      "why_it_matters": "High housing costs outweigh higher pay for many. Cities that lose workers lose tax income and skills.",
+      "what_to_watch": "Watch for housing and transport plans that aim to bring people back.",
+      "confirmed_facts": [
+        "The OECD found a net loss of about 1.8 million domestic residents.",
+        "More than 130,000 left in the year to mid 2025.",
+        "Housing costs outweighed the benefits of higher pay."
+      ],
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "Internal migration",
+        "explanation": "People move within a country for jobs, housing and schools. Rising rents push families out of expensive cities. Foreign arrivals can fill the gap, so a city can lose residents and still grow overall."
+      }
+    },
+    {
+      "id": "world-2026-12-29-conversation-cuba-not-a-threat",
+      "title": "Explainer: why yesterday's Cuban menace is not today's danger",
+      "section": "explainers",
+      "topic": "geopolitics",
+      "regions": [
+        "Americas",
+        "Caribbean"
+      ],
+      "what_happened": "A Conversation expert piece says Cuba once had Soviet weapons 90 miles from Florida. It argues there is no evidence it poses a military threat now.",
+      "why_it_matters": "The US case for the strike rests on a threat claim. This piece tests it.",
+      "what_to_watch": "Watch for evidence the US offers at the UN.",
+      "confirmed_facts": [
+        "The piece says Cuba was once a military threat because of its Soviet alliance.",
+        "It argues there is no such evidence now."
+      ],
+      "sources": [
+        {
+          "name": "The Conversation (Global)",
+          "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "The Conversation (US)",
+          "url": "https://theconversation.com/us-attack-on-cuba-follows-decades-of-hostility-and-months-of-escalation-299653",
+          "type": "news",
+          "published": "2026-12-28"
+        },
+        {
+          "name": "The Conversation (Global)",
+          "url": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "Threat inflation",
+        "explanation": "Governments sometimes justify force by pointing to an old danger. A good test asks what weapons exist now and who holds them. Past events do not prove present risk."
+      },
+      "analysis": "The author argues the old Cold War picture of Cuba no longer fits. Other experts may weigh the facts differently."
+    },
+    {
+      "id": "world-2026-12-29-conversation-fitness-trackers",
+      "title": "Explainer: fitness trackers swap scores for health goals and can stress users",
+      "section": "explainers",
+      "topic": "society",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "A Conversation piece says wearables estimate health from a few trackable numbers. It asks if people trust the score over how they feel.",
+      "why_it_matters": "Chasing a score can add stress and weaken our own judgement about our bodies.",
+      "what_to_watch": "Try checking how you feel first and the score second.",
+      "confirmed_facts": [
+        "The piece argues scores replace health goals.",
+        "It says users may trust a wearable more than their own feelings."
+      ],
+      "sources": [
+        {
+          "name": "The Conversation (US)",
+          "url": "https://theconversation.com/fitness-trackers-substitute-scores-for-health-goals-stressing-users-and-undermining-their-judgment-297602",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "lesson": {
+        "concept": "Goodhart's law",
+        "explanation": "When a measure becomes the target, it stops being a good measure. A step count is a rough sign of activity. Once you chase it, you can hit the number and miss the point, which is feeling well."
+      },
+      "analysis": "This is the authors' argument. Trackers help some people, for example in managing diabetes."
+    }
+  ],
+  "generated_at": "2026-12-29T03:13:56Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Started from the Haiku shortlist and read the full rows. Failed sources: Indian Express Explained, Indian Express India, Nature News, Reddit. No web searches were run, so facts come only from fetched rows and many rows had no summary. Where only a headline was available the item says so in uncertainty. Skipped repeats from yesterday such as the chip bill, Ebola, Megaspeed and SMFG Yes Bank. Health and business had little new news.",
+  "briefs": [
+    {
+      "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+      "url": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
+      "source": "The Hindu International",
+      "section": "geopolitics",
+      "published": "2026-12-29",
+      "line": "Democrats say they will restrain Trump on Cuba once they control Congress."
+    },
+    {
+      "title": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS1V6NnVQWVlUeWhDOFNDMlh0bFFmcHJObWVGU2dHVE81TUlwdVg0a2NTcWxTOU1zYmN0bThiZGRyc2VTTHZVQkplUUdvVjE0R1ZFbkdQLW5FWXloTnFpeC1PWnpwZXpjM1R3akpqWFg3Q3djd0Flc2tadEE1RlFBQm9zdHhsZVZtNjBRR0JYS29DM3RJdFlUcGttczdCbzNxek9WR2t3?oc=5",
+      "source": "The Guardian",
+      "section": "geopolitics",
+      "published": "2026-12-29",
+      "line": "Putin said a Russian missile that entered Finland was unintentional."
+    },
+    {
+      "title": "Hezbollah’s top military commander Bilal Abu Issa targeted in airstrike, says Israeli military",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX24tMTU5bWc0VEVSTTVvWFh4Q3IyNzN0SEJ6SGlKQUVyb25WWmNoSUl0TlEyMjBleDZyX25VemZhZ3YyUjZUQkRVb1c1OEZzSzF6dTJKRFF5Nk5BV1JqSzRSY21qZGJya0FuMGZ0d0VKWlV5bFRnMkNZUktMNkxSWGdBQ0Zkd3BKOVhGYy1nWnNWVUd6NDF1RUlUM0J6YUZESm9BMXUta1RMcHVsUnBoUjVFT3dRTWVYRXc?oc=5",
+      "source": "News On  AIR",
+      "section": "conflict_disaster",
+      "published": "2026-12-28",
+      "line": "Israel said it targeted Hezbollah's top military commander in an airstrike."
+    },
+    {
+      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "conflict_disaster",
+      "published": "2026-12-28",
+      "line": "The attack in Zamfara came before an election rally."
+    },
+    {
+      "title": "At least 21 killed in Cameroon stadium crush ahead of  concert",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5",
+      "source": "Reuters",
+      "section": "conflict_disaster",
+      "published": "2026-12-28",
+      "line": "A crush before a concert."
+    },
+    {
+      "title": "Number of deaths in Gaza since start of war reaches 75,000, health ministry  says",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUVVTY0FlZGliYkdHZzh6dHVEMUF5S3pDbHI4SjNNNGh5cURnMU5NS19BNWpVcl9TS2J0UjhjaUltcHFWWERCYkJRd3ZEY0c3Y0VrZkR6azNITHJnYl9JcjJEbmNuYnVfSVFIc2JDRnNBRjRHS1RBdm5NZ3UzQlJoQ0MzWQ?oc=5",
+      "source": "The Japan Times",
+      "section": "conflict_disaster",
+      "published": "2026-12-29",
+      "line": "Gaza's health ministry gave the figure."
+    },
+    {
+      "title": "Bengal mine blast: Rescue operations enter 15th day, 20 still feared trapped",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNEhqb090eDE0YjV3UkZ1TXBtNXhKMjNJcTZyRG05MXgxdFowbVlFM3VSb053ZFd4UjR2X3JveDhseTdCMHMxSG9ncnJScGVSNC1VYkNKZ21UWTRnUXVwYVRpVWNUMU5NTV91djR2MTJNa1ZWRTJITndwSkRMUWpzeUdIYTJ4OU5PRGVhdjhZd3RiS1AxbTRwY2hjX1NhNmJ4Ukl5cHZxTUx3ZU9wVHc3OTdwal9CRlJtckgySjJuMlFKcVR2RGt1TGtWVnZWM2RGUDNrREVzeXg0anfSAeIBQVVfeXFMTUFBQVd1eVlCMVFWRFgyVlBqX2NxQ1BxaEI0eW1aT1EwN1gtWERsTGx2YmM4S3VYVnJJU29lVlM1MXBTcEROcmhqam5ld0s5X2d3d3FUZ1ZmRzVLWUJjOUVCdlJiX295emNQelJMT0I4X3dkcFJNRDAzdnNOU2lxT2hFQjVfNlh1N2JLVWRnbGR5Rzk2TEpCNk9FWGR3VkJvSFU1cU81WkxfTmhZSXU5YUhqVlVhU0tTbHNpRF9KczQxbS1kSm0yNERTTHJ1SVp0Yk1sSGdpZURtRUdaVkdFOWZBdw?oc=5",
+      "source": "The Hindu",
+      "section": "india",
+      "published": "2026-12-28",
+      "line": "Rescue at the Bengal coal mine blast enters its 15th day."
+    },
+    {
+      "title": "Manipur: Several feared dead in reported ambush in Kamjong",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX3ZzRnVJY05Ea094cnZNWHd0eF9oQXJ2UVYzLVpzSGhvZDRtTV9vSHdKSUV0S24xN1VJb3RVckJQOVhpdEJKczNwR0VDdmstT1BObFpud0VDcDMtY1dxcG55UnM1VFRUYW1oekpOcVY0WFRwN2k5dzlLUDRyR0FvM1Y2Q3hESnhTeFFnODZqR1RUdk1xNDVzd0I1ZmpqalE?oc=5",
+      "source": "EastMojo",
+      "section": "india",
+      "published": "2026-12-28",
+      "line": "Reports say several are feared dead in Kamjong."
+    },
+    {
+      "title": "Key facts: Kotak Anup Saha set to lead; RBI clears Jaideep Hansraj, Paritosh Kashyap as joint MDs",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTGtZZ2pfa2w1RVNTTDdMcGhYYlB3MEF3UXI4Q1RTUF9VLWtnUnpnVF9oNFNCQjV2c2FEemF3eVBlX2U3enFIbGpTYXFIRHR4SFdPd25pYmt2b2dmUUh4VURsdnRLQk9nN2VJZjNORTBMYkNMbHlIamUwLVFSVUFWVE44eXI5Ykc1YzJLRGUwNFdPbzRieERsQWVhWEY1dWE3NWJ3bGlIcUNHTGU2OTNUX0QxekY0WDhkQzdQWWNielBlSlJqd0RZbXREMl9Ia2J1dWhxYm5VMkkwVDJmSVk2SURRd3luRm9TQVJDaQ?oc=5",
+      "source": "TradingView",
+      "section": "leadership",
+      "published": "2026-12-29",
+      "line": "The RBI also cleared two joint managing directors."
+    },
+    {
+      "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "leadership",
+      "published": "2026-12-29",
+      "line": "Eastern Libya has a new military commander."
+    },
+    {
+      "title": "Embattled education minister Yoshihiro Seki resigns",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGFuWDNHUkpQekJvamFQdS15OG5LOXMtWHFQcWUyQkhaLV9zMkUyVHZEMV9vdXgwVG95MEFQRGJoNlpycEtJRmdHeDBfZElydU96VWN2SU52d1VXY1pjMmloT1Zmc3ZZb19wd3hQbllkSWdDTWxOUGhtYXRiSU40OHpnRjc0eHl6STRGY3l1U1NyZ1FxN2xB?oc=5",
+      "source": "The Japan Times",
+      "section": "leadership",
+      "published": "2026-12-28",
+      "line": "Japan's education minister quit under pressure."
+    },
+    {
+      "title": "US goods trade deficit hits a record on AI-led imports surge",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFBCc1J1bS11Y0dWbUNYVmJlYWxaMU1WQkF3WDRxM2RuRG82Ni1qLXM1QUNfb3pVckFXRjROQk8xUkdUNFk4WGNnUjBKVVNBWThxQ3pYc2YyZEJBQWI0N1FVSWttM3EtYjdfd2JBMmNoel9kU3RhOF9ZQ2dCSlB1T0d3SDNFSF9MMG10RjdwWEFzQjJxai0ycUFmRm9raU5TTkE?oc=5",
+      "source": "Reuters",
+      "section": "economy_markets",
+      "published": "2026-12-28",
+      "line": "AI related imports drove the record."
+    },
+    {
+      "title": "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
+      "source": "Economic Times Markets",
+      "section": "economy_markets",
+      "published": "2026-12-28",
+      "line": "Jio Platforms and NSE accounted for Rs 52,782 crore."
+    },
+    {
+      "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth  Group",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObThhdWZWWE42cTlZYzFRdE9mbVQzc05BXzBCQXppWFlqZXBxSDg5M3dmcmtjdEhMYlIwQkE3RFh2dktzb0hkRE1rbGRoMjNjSXpvbFNZOEhxazd4dXp6RGw2dXdtU2tCS0dLd1JwTV9WYkFYTndFNnlBQ3FBeXNaV2lwLVlrZXpLLUpndzhxTS00ZXZzTmxfUmlpUVNrNmNhMVA1N09yZlJlV2d3YXRpMlNQbm1Ja3JsemtaYjdn?oc=5",
+      "source": "WSJ",
+      "section": "business",
+      "published": "2026-12-28",
+      "line": "UnitedHealth made an unsolicited offer."
+    },
+    {
+      "title": "End power struggle by January 15 or face action: Ultimatum to Tata Trusts",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZjhra1VPVlZhSnhtbm1qNVZtRmQxZmxMcFhoSGxMeXNyNE4xMUh5eUdLVGJRSkJaYXVDX3hzUHRiUjdCaHNMYWc5dl9kYms3LVd1QUZabmI0bEo3TG9aUXlNaFJEV2toaHNTOFhzZDRydHpvb2hzdzVVYXJzZ1NWZWd0dV9KZFhtVkhCdDJsY1lnT0xtanZkNktLZmVlaVdfUkZscUxlclNkTDRUSnh4LUo4VDhlUk44RTZlQmltLVZOdHpvOHhLUjE1eVV0V05mVk01bWx30gHcAUFVX3lxTE1VTHFRVzk0NkZlREdWVkg1RXRuZlViR1l2UEJxVjhlamVBUUwwZXNOU2Ywd0VZSEIzX3lYcWQ1ZFpVVFIxdzNEc1pCQzJMTEd5WU56TVltX2F0YWl6OHRQR1VkQThwSVFEOG1LX3ZCYjRHYTBXemFQc1BVeUYtbzRQQXFoT1JWSmxiVF92TFVIQTVfSnVfNG9XZ2QzcUdaR3hwUjVHRUtDRUo0YWdVYnNjZEIyYWgwVm9GUDNvNEEzdjgzSUlSUks2TEUxUTFmaVdNR2N2cUYxZnhZaFo?oc=5",
+      "source": "The Indian Express",
+      "section": "business",
+      "published": "2026-12-28",
+      "line": "Tata Trusts face a January 15 deadline."
+    },
+    {
+      "title": "U.S. Congress passes the Export Controls Modernization Act of 2026 codifying and expanding advanced semiconductor and remote access restrictions",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVk2cllLSHFGVXp2eDVHeFFYSTk2cjJBeTV6TDFFWGo2ODNQMDVwSk01OFRtNUJpU0xRV1NMNl9kYXNleXNVWWJWSkRpOHN6OVhwTHg0d3NBbGltLVduOWZXSzZzc0JaUy1aWHM4a2l3YXRpcjNKNnRaUjlydHg1SjF4YVQwcXRobjBFcFJmS1dTX2V4dWUybE1SNkdnVnhieVE?oc=5",
+      "source": "Hogan Lovells Cadwalader",
+      "section": "technology",
+      "published": "2026-12-28",
+      "line": "It codifies and expands chip and remote access limits."
+    },
+    {
+      "title": "Investigations deepen around Nvidia and Jensen Huang",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+      "source": "The Verge",
+      "section": "technology",
+      "published": "2026-12-29",
+      "line": "The Verge says investigations around Nvidia are deepening."
+    },
+    {
+      "title": "Former OpenAI, Anthropic Researchers Testify in Court That AI Safety Reviews Were Cut Short",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UeTR5UzNaSDhDak5RVnk5QTJ3OXpjejdzVWVmQ3JVVDhnWUtmSm5fMTMwaU9VQnU5VUJCQ0pCejBCX1Jwc2YwamRMRDZqNkx3LXFBUXdpMU0zU3ZDTEpjMmdrTXJNODYtR1BwRDZaeXZBX1QtSnc?oc=5",
+      "source": "BigGo Finance",
+      "section": "technology",
+      "published": "2026-12-29",
+      "line": "Former staff said safety reviews were cut short."
+    },
+    {
+      "title": "OpenAI Unveils 2478-Page Manuscript: Claims Breakthrough on Millennium Prize Problem & Pioneers Entirely New Mathematical Framework",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91aHUwRUNWTm5wYl8tMksxZG04RmVYRFJ2MkNBMnlzaGVMdGdURHRIRVBaaGFfaVFsMnV2SHQ3X0lRcjBNamtnQlh5N1BWUkppRWxR?oc=5",
+      "source": "36Kr",
+      "section": "technology",
+      "published": "2026-12-29",
+      "line": "OpenAI claims a Millennium Prize breakthrough that mathematicians have not checked."
+    },
+    {
+      "title": "NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU1NHcEdCdlBwU24zRkNLVzd6eVE1d2x5TmR2bFlOR0J3MTVyTWo4enEzdUgtQXg0blUxN0NOS1h5c2NsbVlld3djNTBDejVCQ0NpdGdxWTRFMndoWjJuNnZXaUJ1WHNtTXNtRmwwc0x1a2MzQ2I1bi1wQkxDdHdNMl9nMkRUS1lsQUNHUFJ6anY5R0xxcF9zRUJ5Y3o3SzM2LWZSSnlXdnNYYnNXbkZreVc0T1lxeWVVM3I0YlprQ2ZGMDhyeF9xWDFRR2Q1a3ZVcnc?oc=5",
+      "source": "Space",
+      "section": "science_space",
+      "published": "2026-12-29",
+      "line": "The rocket reached the pad for a fuelling test."
+    },
+    {
+      "title": "Gaganyaan Launch Delay Pushes Timeline to 2027",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN1hyaHZTdy1QLXlENjg4MzJ0UVZLTmdaRUNmaDBzMmtYTjQ0NlZkNkdjVDBEejEwWDJnUHQ0NnZ4ZXcyTl9kMURiX01EVWtjU294QUJvQ0UyQnBGckNRUXhkN2xMb1dMMkFWM2RHLWRoNHhDd3Jfazl1T1BjU0V1ZjRITGc?oc=5",
+      "source": "The CSR  Journal",
+      "section": "science_space",
+      "published": "2026-12-29",
+      "line": "The report says the crewed mission slips into 2027."
+    },
+    {
+      "title": "Rapid, Single-Shot Learning Mechanism Discovered in the Neocortex",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONVVSQUdMSEJib3ZyamY3dnNTYTVOZDBjQ2JXMzk1MFhpT1Z3V0ZYUHBrRWVCbEJLNGwzRmRuUWFjQmo3UTh1dzRHXzBTVmNFdkRYQWxDQTJoWHBDV3ZuMHItcVVwT3dMbUEyd09qdG84LW9yb3VRNnloTDg5VkVBWEt1a3pCMm1veVpj?oc=5",
+      "source": "Neuroscience  News",
+      "section": "science_space",
+      "published": "2026-12-28",
+      "line": "A report on a fast learning mechanism in the brain."
+    },
+    {
+      "title": "Weight-loss drugs could slow ageing process, say scientists",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYUJpR01vYVl2NVh4XzdjcEYwUlZicWI5dFc5UDR0YnEzQXpwRTV4dVlhOTV4QlNtN0kyakFVMnhoRHFPcnM2VDdLclB2cmk2cWRPN3VWeTcxYm9kSmlZeTZHMlhfX0dRbGFIMldnelA1Z281a2NYTG9aMDU1TzVsV2d1akVrSVpWMWtidWZVQzR5SWlrTTU0VjVNOTFhYy11Zkc0NkpLV0RWZw?oc=5",
+      "source": "The Guardian",
+      "section": "health",
+      "published": "2026-12-28",
+      "line": "Scientists say these drugs might slow ageing."
+    },
+    {
+      "title": "India Adds Record Renewable Energy Capacity in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNVNIcENqaWxaSDdWa1Z2NVNjbFltMXJPczg3a3A5dEUxVDFkalVGYUtiNnhLbnUwQURQN1luNUlveHNSdTAyVlVGX1NYX1RVOFR5ZEJuVllWWVNPVG9IUHh0NEUzLWFjWXVDbHBBd0JiZ3ZhclN1Y01xbm1BSDI2VmNvVjE1MEJ1ZnNfMnpFRVg0WXU3RDRVd1Q2d0MtcnNmLWkzWWVTMHFlTzDSAbABQVVfeXFMTlNWNkdhR2pQczBRVUQ4ay1rSEtjMURGQmdWV0xIVGRoNEVwNWkxQnZQaGJqTEJrMGhCMnF6eTA2UXBEd1FQY2R5eHV4cGs0WkF3aUZhQU1FT1lUU3pjT19JN29NcjBVVVZsYVFDV2RHYVAxWkZtd0ZtaUpuX0tIMnhuY1FoTUJ3d0tBeW9lTUp5U3lQRnBOM0ptSzF2dzg5WjBtRDlfQnpDVDJVSW93WWk?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "section": "climate_energy",
+      "published": "2026-12-28",
+      "line": "India set a renewable capacity record in 2026."
+    },
+    {
+      "title": "As Trump Shreds Climate Rules, China’s Emissions Start to Fall",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRl9CZ3V0OWU4ZFJ1bnl0RWlnUHM2c0hVOGdLSlFlVHY2bEJTVlhKZW00TWVRTkMxYlRrSzVRQUFkdlY3cHZrSXVzTjk4YnZBQmMwblc3cFh4RGxEM0JHWUNLaVB5OE1nd1F6ODNzdUNxZjJEMlpaMEZ5SkZjNWxBSzhpRjFUanZncWZTdm1nUC1wNnd1ZXc?oc=5",
+      "source": "EnergyNow.com",
+      "section": "climate_energy",
+      "published": "2026-12-28",
+      "line": "China's emissions are starting to fall."
+    },
+    {
+      "title": "Bots are writing 5-star reviews. Here’s how to spot the fakes",
+      "url": "https://theconversation.com/bots-are-writing-5-star-reviews-heres-how-to-spot-the-fakes-297637",
+      "source": "The Conversation (Australia)",
+      "section": "explainers",
+      "published": "2026-12-28",
+      "line": "How to spot fake reviews."
+    },
+    {
+      "title": "From hacking scandals to death threats to mathocalypse – a look back at 2026 in AI",
+      "url": "https://theconversation.com/from-hacking-scandals-to-death-threats-to-mathocalypse-a-look-back-at-2026-in-ai-297394",
+      "source": "The Conversation (Australia)",
+      "section": "explainers",
+      "published": "2026-12-28",
+      "line": "A look back at the AI year."
+    },
+    {
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "society",
+      "published": "2026-12-29",
+      "line": "Canada's cultural hits and soft power."
+    },
+    {
+      "title": "US: Several killed after bomb cyclone batters East Coast; over 1,000 flights cancelled",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS1Y3eDZyTnprQ1Noa2Z3LUJ6SWZ2NndsbjVQc3U1VmoxaDZtT0x5REFzbGEtQ2x6bzQzVW5kWW82WmlzVFlIem9HelE0WHk3Nm9uSzM5LXdXdmx2bmFyUlNIZzR5VnRiT19sUFUwY0Y2UDNNU0lyUUJIbDdEdEg2RVpDa1c4Yl9YeWRzelNJS2hmb05jQVN1dG1XanlqXzVta3lDTlJuQ2NtdGNrYjNkR1NvOFFhd2dqcVljRU5ZcGpYS3FlYVF0d1hNYU1PWUY2N3J0NmZKWDc3TV9xZDRtR01hNmVGcElXYlHSAe8BQVVfeXFMTkVoMkR5cUNkMUpyUUJDQkN4NV8yV041N2RubkRTYVh2eXlGcTI5TEFRekFGSDk1NVNJQV9FRkphYTN0R2dENkJ4ampReWpidnNiRmVycU5qS3ExUHBnSm5YS0pDR3VfM0l2YmN6WUZuOVo4Si1zSXFheXk4OTBVT0dRbk9DNXBHMlFENENZek0xSXItVmt2R2MwRVY1TDFIeWwzZWM0eHJPcWxWazExYkFSVkJndzd2UHBTb2RTZW8ycWlPZWF3ZTQ2VTdBbUE4WmVieG43Q3UzODl5bDB6SDdBT0xyVk50UzRZRUNBVTQ?oc=5",
+      "source": "The Times of India",
+      "section": "conflict_disaster",
+      "published": "2026-12-29",
+      "line": "Several died and over 1,000 flights were cancelled."
+    },
+    {
+      "title": "One person killed and others injured in California Sikh temple shooting",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+      "source": "The Guardian World",
+      "section": "conflict_disaster",
+      "published": "2026-12-29",
+      "line": "One man died and five were hurt in French Camp."
+    }
+  ]
+}

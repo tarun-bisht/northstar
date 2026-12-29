@@ -281,7 +281,54 @@
       "note": "A video-diffusion world model with precise camera control and memory across revisits.",
       "hf_upvotes": 37,
       "added": "2026-12-28"
+    },
+    {
+      "id": "rl-narrow-neurons-misalignment",
+      "title": "Narrow Neurons Mediate Broad Misalignments",
+      "arxiv_id": "2612.41736",
+      "url": "https://arxiv.org/abs/2612.41736",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "note": "A tiny set of neurons drives broad misalignment after narrow fine-tuning.",
+      "authors": [
+        "Yuejia Li",
+        "Hao Wu",
+        "Ke He",
+        "Xiyuan Yang",
+        "Chenhao Yang",
+        "Yan Lu",
+        "Jiachen Luo",
+        "Björn W. Schuller",
+        "Shuicheng Yan",
+        "Mang Ye",
+        "Fangzhao Wu"
+      ],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "rl-nope-position-mechanism",
+      "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+      "arxiv_id": "2612.41896",
+      "url": "https://arxiv.org/abs/2612.41896",
+      "source": "arxiv",
+      "kind": "for_you",
+      "tags": [
+        "theory",
+        "strong result"
+      ],
+      "note": "Explains how transformers without positional embeddings still know position.",
+      "authors": [
+        "Matan Avitan",
+        "Ido Nachum",
+        "Yanai Elazar",
+        "Yoav Goldberg"
+      ],
+      "added": "2026-12-29"
     }
   ],
-  "generated_at": "2026-12-28T03:35:30Z"
+  "generated_at": "2026-12-29T03:19:11Z"
 }

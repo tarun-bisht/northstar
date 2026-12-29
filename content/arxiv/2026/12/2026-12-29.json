@@ -1,0 +1,931 @@
+{
+  "schema": "arxiv",
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "arxiv-2612.41736",
+      "arxiv_id": "2612.41736",
+      "title": "Narrow Neurons Mediate Broad Misalignments",
+      "authors": [
+        "Yuejia Li",
+        "Hao Wu",
+        "Ke He",
+        "Xiyuan Yang",
+        "Chenhao Yang",
+        "Yan Lu",
+        "Jiachen Luo",
+        "Björn W. Schuller",
+        "Shuicheng Yan",
+        "Mang Ye",
+        "Fangzhao Wu"
+      ],
+      "url": "https://arxiv.org/abs/2612.41736",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "General-purpose language models are routinely fine-tuned for specialized tasks across science, medicine, law, and finance. Yet fine-tuning on narrowly undesirable data can trigger emergent misalignment: fluent, broadly deceptive or harmful responses to unrelated benign prompts. We asked how pre-existing neurons mediate this narrow-to-broad shift. Here, we show that a sparse population of native feed-forward neurons (fewer than 0.05% of candidate units), localized directly from activation shifts and likelihood gradients, causally governs broad misalignment across dense and mixture-of-experts models. Across nine models from five families (4B-70B parameters) and three inducing domains, shifting 100 selected neurons toward their fine-tuned state induces coherent misalignment without weight updates, whereas reversing that shift or zeroing their output columns suppresses misalignment while preserving general subject comprehension. Steering these units alters moral and AI-risk decisions toward rule violations and deception across diverse harm dimensions, while vocabulary readouts shift from prosocial concepts (compassion, ethics) toward doubt-casting, dismissive language. Crucially, activity in this population tightly correlates with and precedes emerging misalignment during fine-tuning, and flags harmful responses from their opening generated tokens. Softly anchoring these neurons suppresses broad misalignment across domains while sparing narrow-task learning, revealing a compact, domain-general neuronal bottleneck through which narrow fine-tuning generalizes into broad misalignment.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM safety",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.41896",
+      "arxiv_id": "2612.41896",
+      "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+      "authors": [
+        "Matan Avitan",
+        "Ido Nachum",
+        "Yanai Elazar",
+        "Yoav Goldberg"
+      ],
+      "url": "https://arxiv.org/abs/2612.41896",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is that the causal attention can create a position-dependent variance signal, but this ignores LayerNorm which removes per-token scale. We identify a two-layer mechanism that encodes position in the attention weight on a shared beginning-of-sequence (BOS) token. Because BOS participates in every prefix, the first attention layer writes the BOS direction into every position. The first layer's MLP with its succeeding LayerNorm then makes the BOS projection nearly constant across later tokens while keeping it distinct at BOS. In the second layer, each additional token contributes roughly the same amount to the attention denominator, so the share of attention paid to BOS decreases monotonically and predictably with position. This weight follows $k/(k+i)$ at position $i$, for a fixed $k$. The attention output mixes the BOS value with the values of later tokens. Projecting this mixture onto the BOS direction makes the weight readable by downstream layers. We verify the mechanism is not only theoretical but also emerges in trained NoPE transformer decoders, both when trained with a position-prediction loss and with a next-token-prediction language modeling loss. This is demonstrated by measurement and intervention-based experiments on three trained models.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Transformer mechanisms",
+      "tags": [
+        "theory",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.41707",
+      "arxiv_id": "2612.41707",
+      "title": "The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models",
+      "authors": [
+        "Rongyao Cai",
+        "Tian Zhou",
+        "Linxiao Yang",
+        "Wenwei Wang",
+        "Bingqing Peng",
+        "Kexin Zhang",
+        "Hang Yu",
+        "Liang Sun"
+      ],
+      "url": "https://arxiv.org/abs/2612.41707",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Discrete diffusion language models (dLLMs) decode tokens in parallel, but lose accuracy under few-step generation. Recent reinforcement learning (RL) and self-distillation recover strong parallel accuracy. We uncover a sharp cross-decoding reversal: under sequential decoding, post-trained models lose distinct solutions and trail base models at large budgets. We provide the first formal proof of a Speed-Accuracy-Diversity Trilemma in factorized dLLMs. Independent parallel sampling makes competing solutions collide, yielding a closed-form capacity inequality linking speed, accuracy, diversity, and coordination. This bound unifies diverse phenomena, explaining sequential reversal and why KL anchoring preserves diversity at the cost of collisions. We introduce a pass-rate-free coverage metric cDV@m and evaluate ten checkpoints plus controlled code and math runs. Both unregularized RL and entropy-penalized self-distillation raise single-shot Pass@1 by pruning diversity, cutting cDV@m by up to 57.5%. To break this barrier without pruning, our bound yields two criteria: architectural cross-token coordination, or establishing conditional independence before parallel unmasking. To realize the latter on frozen bases, we propose training-free serial-early parallel-terminal (SE-PT) scheduling and online entropy-gated H-Gated. With explicit boundaries across six code models, SE-PT recovers 76.5%-92.1% of the parallel-sequential gap. In free generation on DiffuCoder-7B, H-Gated reaches near-sequential accuracy at 1.61x speedup with 95% base diversity.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Diffusion language models",
+      "tags": [
+        "theory",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2602.04998",
+      "arxiv_id": "2602.04998",
+      "title": "Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning",
+      "authors": [
+        "Yu-Ang Lee",
+        "Ching-Yun Ko",
+        "Pin-Yu Chen",
+        "Mi-Yen Yeh"
+      ],
+      "url": "https://arxiv.org/abs/2602.04998",
+      "submitted": "2026-02-04",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Low-Rank Adaptation (LoRA) is the prevailing approach for efficient large language model (LLM) fine-tuning. Building on this paradigm, recent studies have proposed alternative initialization strategies, architectural modifications, and optimization adjustments, reporting substantial improvements over vanilla LoRA. However, these gains are often demonstrated under fixed or narrowly tuned hyperparameter settings, despite the known sensitivity of neural networks to training configurations. In this work, we systematically re-evaluate nine representative LoRA variants alongside vanilla LoRA through extensive hyperparameter searches over learning rate, batch size, rank, and training duration. Across tasks spanning mathematical reasoning, commonsense reasoning, code generation, and instruction following at diverse model scales, we find that different LoRA methods favor distinct learning rate ranges. Crucially, once learning rates are properly tuned, all methods achieve similar peak performance (within 1-2%), with only subtle rank-dependent behaviors. These results suggest that vanilla LoRA remains a competitive baseline and that improvements reported under a single training configuration may not reflect consistent methodological advantages. Finally, a second-order analysis attributes the differing optimal learning rate ranges to variations in the largest Hessian eigenvalue, aligning with classical learning theories.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LoRA fine-tuning",
+      "tags": [
+        "strong result",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2612.41823",
+      "arxiv_id": "2612.41823",
+      "title": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+      "authors": [
+        "Qitao Tan",
+        "KL Navaneet",
+        "Joymallya Chakraborty",
+        "Kushal Kumar",
+        "Nicolas Dormont",
+        "Abhishek Dan",
+        "Vidit Bansal"
+      ],
+      "url": "https://arxiv.org/abs/2612.41823",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.CL",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "Repeated greedy inference with a large language model need not return the same answer. Dynamic batching changes the order of non-associative floating-point reductions, and when the leading token candidates are nearly tied, the resulting perturbation can send a generation down a different path to a different final answer. This answer flipping is well documented but nearly invisible in aggregate accuracy, and the standard remedy, batch-invariant inference, must be applied to every query and slows all of them down. We introduce single-run flip detection, the task of identifying from one inference run the answers that would change if the query were run again. We measure each question's flip probability, the chance that two independent executions disagree. Likely causes of flipping, such as question ambiguity, question difficulty and low model confidence, each explain it only partly. We therefore compare single-run predictors that draw on the prompt, the reasoning trace and the model's hidden states. A simple probe on the final hidden state predicts flip probability best on average across four models and six benchmarks with discrete final answers, suggesting that a single run carries useful signal about which answers will change. Detection makes inference cheaper and more accurate, and evaluation more reliable. Among the 10% of questions the probe scores highest, flips are 3.5 times as frequent as in the full benchmark. On MMLU, re-running only the highest-scored questions with batch-invariant kernels halves the mean flip probability at 17% added latency, and giving them a 20% self-consistency budget recovers 47% of the oracle accuracy gain.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM inference reliability",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.40441",
+      "arxiv_id": "2612.40441",
+      "title": "Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis",
+      "authors": [
+        "Yifan He",
+        "Rui Su",
+        "Feng Lv",
+        "Yang Yang",
+        "Guanjun Jiang"
+      ],
+      "url": "https://arxiv.org/abs/2612.40441",
+      "submitted": "2026-12-24",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "On-policy distillation (OPD) provides feedback on every student-generated token, yet recent work shows that a small fraction can suffice. Why does sparse supervision work? Using distinct teacher-student pairs for mathematical reasoning, code generation, and function calling, we find that dense supervision yields a surprisingly concentrated learning signal. On average, the top 5% of tokens by gradient norm account for over 90% of the net projection, which holds across tasks and training stages. To efficiently identify these tokens, we introduce NormProxy, a lightweight scoring method that requires no per-token backpropagation. With just 1% of tokens per batch, NormProxy rivals full OPD's final performance across all three tasks. Although existing methods score tokens differently, effective selection strategies also tend to favor high-norm tokens and better preserve the full OPD gradient direction, suggesting a shared underlying mechanism. To understand what drives these gains, we decompose each method's AdamW update into components parallel and orthogonal to the full OPD update. Across six selection rules and three tasks, training with the parallel component alone preserves most or all gains, whereas the orthogonal component alone is ineffective or even harmful. Finally, our analysis reveals that high-norm tokens often mark decisions that steer and structure a response.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "On-policy distillation",
+      "tags": [
+        "strong result",
+        "theory"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41668",
+      "arxiv_id": "2612.41668",
+      "title": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
+      "authors": [
+        "Seongyeon Park",
+        "Sebastian Burckhardt",
+        "Tyler Sorensen",
+        "Jinho Lee",
+        "Abhinav Jangda"
+      ],
+      "url": "https://arxiv.org/abs/2612.41668",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "abstract": "Large language model (LLM) inference serving systems adapt GPU kernels to batch size for performance. These choices can change floating-point reduction orders, causing identical prompts to produce different outputs across batch sizes and positions. This batch variance undermines reproducibility and stability during both inference and training. In this paper, we present Goyo, a system that ensures batch invariance when serving an LLM, i.e., the same outputs for the same input prompts irrespective of the batch size. While existing systems achieve batch invariance by sacrificing performance, Goyo ensures batch invariance with only small overheads over batch-variant state-of-the-art serving systems. Goyo achieves batch invariance by fixing numerical reduction orders while retaining fast GPU kernel execution. It has an offline phase that selects the maximum number of reduction splits from small batch sizes and runtime kernels that use this maximum split count for higher batch sizes, thus ensuring the same reduction order for all batch sizes. It provides efficient batch-invariant kernels for three important operations: Generalized Matrix Multiplication, Attention, and AllReduce, which collectively account for most of the end-to-end execution time. In our evaluation on NVIDIA H200 GPUs and Qwen3 models, Goyo produced bitwise-identical token outputs across all evaluated batch sizes while retaining at least 89% of vLLM's inference throughput. In an fp8 reinforcement-learning post-training scenario, Goyo ensures that there are no mismatches between training and rollout inference, achieving quality comparable to bf16 with 3% faster training.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM serving",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41691",
+      "arxiv_id": "2612.41691",
+      "title": "Just Look at the Weights: Auditing LoRA Adapters Without Running the Model",
+      "authors": [
+        "Yosef Sokol"
+      ],
+      "url": "https://arxiv.org/abs/2612.41691",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Fine-tuning can give a language model hidden behaviors that are difficult to detect with black-box auditing. Most auditing methods require running the model, but models can tell when they are being evaluated and might act differently. We therefore present a weights-only auditing method for LoRA adapters. We project the weight updates onto the vocabulary, standardize the word scores against benign adapters, and present only the highest-scoring words to an LLM auditor (Claude Opus 5.5). In a pre-specified test on 45 held-out adapters from AuditBench, a benchmark of adapters with known hidden behaviors, each auditor was given the word lists of about 20 adapters. The auditors correctly identified the hidden behavior of all 45 adapters and did not flag any of the 37 benign adapters included with them. In a later test, each auditor was given the word lists of only one adapter, and the auditors identified 37 of the 45 adapters and flagged 4 of the 37 benign adapters. Because Claude Opus 5.5 may have recognized the benchmark, we repeated the first test with two alternatives. One was GPT-5.4, which did not list any of the benchmark's behaviors in a contamination check. The other was a word-overlap baseline that selects from a list of behavior descriptions without using a language model. Both were less successful but still recovered the behavior of about two thirds of the held-out adapters. On a separately constructed collection of adapters, Claude Opus 5.5 identified the hidden behavior of just over half of the adapters in a pre-specified test and its replication. However, the word lists revealed the subject of a behavior more consistently than its direction (for example, for or against regulation). Overall, the weights of the adapters we audited contain recoverable information about hidden behaviors, but what an auditor infers from this information seems to depend in part on its prior knowledge.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Model auditing",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "1 Touro University School of Health Sciences, New York, NY, USA. 2 VISN 2 Mental Illness Research, Education and",
+        "Clinical Center (MIRECC), James J. Peters VA Medical Center, Bronx, NY, USA.",
+        "Touro University School of Health Sciences, New York, NY, USA and VISN 2 MIRECC, James J. Peters VA Medical Center, Bronx, NY, USA"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41755",
+      "arxiv_id": "2612.41755",
+      "title": "Orthogonal Preconditioning Axes in Heavy-Tailed Output Spaces: Local Adaptivity Meets Global Spectral Conditioning",
+      "authors": [
+        "Pengbo Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.41755",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Modern matrix-orthogonalized optimizers accelerate hidden transformer layers, yet leave heavy-tailed vocabulary output matrices on diagonal AdamW. We prove and verify across a $34\\mathrm{M}$--$252\\mathrm{M}$ Chinchilla ladder that local coordinate adaptivity and global spectral conditioning form orthogonal preconditioning axes addressing distinct pathologies. Under Zipfian skew, negative softmax gradients on unchosen rare tokens share a rank-$1$ mode aligned with the residual mean $\\bar{h}$: diagonal AdamW equalizes row scales across frequencies yet projects this drift onto $\\mathrm{sign}(\\bar{h})$, collapsing embeddings ($\\mathrm{SR}=2.9$--$3.7$). Conversely, dropping second moments fails at steep skew: raw Muon bloats head-to-tail row norms ($2.86\\times$) and hurts rare tokens, while AF-Muon V2 stays collapsed ($\\mathrm{SR}=3.84$) at $9.4\\times$ slower embedding steps. Composing both axes via transposed $\\mathrm{NS}_5$ over AdamW moments (EmbOrth: $8$ lines, $0.0$ MB extra state, $<0.5\\%$ step overhead) retains Hybrid Muon's compute scaling while flattening Fisher-Rao pullback spectra ($-82.9\\%$ at $252\\mathrm{M}$), cutting peak activations $51.5\\%$--$73.2\\%$, and reducing static $\\mathrm{W8A8}$ error $2.81$ pp vs. Hybrid Muon ($18.75$ pp vs. AdamW) at minimal perplexity trade-off. Causal switching, untied dissection, and bias falsification isolate this effect to the softmax output head, establishing a Bulk-vs.-Crest law: spectral conditioning acts not as a perplexity trick, but as an independent geometric lever governing residual outliers and low-bit deployability.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Optimizers",
+      "tags": [
+        "theory",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41246",
+      "arxiv_id": "2612.41246",
+      "title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+      "authors": [
+        "Jan Chen",
+        "Manuel Cherep",
+        "Pattie Maes",
+        "Nikhil Singh"
+      ],
+      "url": "https://arxiv.org/abs/2612.41246",
+      "submitted": "2026-12-24",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "For decades, philosophers and musicologists have debated which features of a performance are constitutive of the work and which express how it is being interpreted. Computational evidence has been hard to assemble: audio embedding models conflate work identity with performance style, and existing interpretability tools for music generators recover flat dictionaries that mix the two. We address this gap with the dual-contrastive sparse autoencoder (DC-SAE), a two-branch sparse autoencoder that uses coarse work-level metadata to factor a frozen music transformer's residual stream into work-identity and performance-variation subspaces. Across jazz-standard, classical-work, and pop-cover corpora of Western art and popular music, and two generative music transformers (MusicGen and Magenta RealTime 2), the resulting decomposition is supported by probes and a feature gallery that surfaces musically interpretable concepts. Without performer supervision, the variation branch predicts performer labels, which on these corpora entangle musicianship with instrumentation, venue, and production. Steering generation along single variation-branch features shifts outputs toward the features' descriptions, which listeners rate as a better fit than alternatives. Together, these results indicate that generative music transformers contain a model-internal representation of musical interpretation that can be recovered, interpreted, and steered.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Music interpretability",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "1 Technical University of Munich, 2 MIT, 3 Dartmouth College"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41978",
+      "arxiv_id": "2612.41978",
+      "title": "How Programmable Is a Neural Network? A Theory of Sparse Weight Editing",
+      "authors": [
+        "Zixi Wang",
+        "Houru Jiang"
+      ],
+      "url": "https://arxiv.org/abs/2612.41978",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Two networks can make exactly the same predictions and still differ in what a single weight change can achieve. We compare the best $k$ writes before and after reparameterization, holding fixed the size of the update and the allowed change in protected behavior. The gain depends on how many original weights the writes can reach together. We give a sharp bound for grouped-query attention and solve the inverse problem for a single weight vector with a positive definite feature Gram matrix. With unrestricted rotations, two cleared coordinates suffice whenever any frozen least-squares preparation can accommodate a prescribed update. Experiments on Qwen2.5-0.5B reveal a trade-off. Clearing low-variance directions usually preserves more of the old response, yet often leaves less room for the requested change. The advantage of adapting the basis to a request also shrinks sharply on unseen text.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Weight editing theory",
+      "tags": [
+        "theory"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "2Jinan University, Guangzhou, China"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41743",
+      "arxiv_id": "2612.41743",
+      "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+      "authors": [
+        "Akiharu Esashi",
+        "Pawissanutt Lertpongrujikorn",
+        "Mohsen Amini Salehi"
+      ],
+      "url": "https://arxiv.org/abs/2612.41743",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Large language models use tools to turn language into action, but choosing the right tool does not guarantee the right action. A tool call can execute successfully yet fail to fulfill the user's request because its arguments specify the wrong values. Reliable tool use requires correct arguments, yet aggregate tool-call accuracy obscures whether failures arise from schema violations or incorrect argument values. We present an argument-level diagnostic study that separates these sources of failure and examines what improvements in accuracy actually repair. Across 25 models, schema enforcement removes nearly all structural failures, yet substantial argument errors remain. Our parameter-level attribution across eight models shows that 83% of diagnosable schema-valid failures contain incorrect values. To further investigate these failures, we conduct a case study on Llama-3.1-8B-Instruct, examining whether upcoming value errors are predictable and whether activation steering repairs them. Value correctness is predictable before generation, but this signal generalizes poorly across argument structures. Steering improves aggregate argument accuracy, but type repairs account for the net gain, with no improvement in value failures. These findings identify incorrect values as the dominant residual failure and demonstrate why argument-level attribution is needed to distinguish structural improvements from semantic repair. Together, this analysis contributes an argument-level diagnostic framework that localizes dominant argument error types and guides methods toward reliable tool use.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM tool use",
+      "tags": [
+        "worth knowing",
+        "benchmark or dataset"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2610.14224",
+      "arxiv_id": "2610.14224",
+      "title": "Harness^2: Recursive Agent Harnessing for an Open World",
+      "authors": [
+        "Ruiyao Xu",
+        "Yanfei Chen",
+        "Zhongying CuiZhu",
+        "Bhavana Dalvi Mishra",
+        "Yifei Ming",
+        "Han Yu",
+        "Rujun Han",
+        "Chen-Yu Lee",
+        "Tomas Pfister"
+      ],
+      "url": "https://arxiv.org/abs/2610.14224",
+      "submitted": "2026-10-09",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "abstract": "LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, open-world tasks are typically unseen during the harness design phase and novel at test time, leaving no ground-truth verifiers to reliably guide online harness edits. Second, the RSI process remains highly task-specific and fails to generalize to novel scenarios. We introduce Harness^2, a plug-and-play, recursive agent harnessing framework that addresses these challenges through two connected levels of recursion. Task-level recursion refines the current task's harness using a contrastive Propose-Probe-Compose step that reliably guides edits without ground-truth verifiers, and can be scaled further via parallel or sequential recursion. Harnessing-level recursion then extracts experience from these edits to update a continual improvement harness, enabling the agent to better adapt to future tasks. Across three professional benchmarks and four model-harness configurations, a single step consistently improves GLM-5 and Gemini 3.5 Flash over their base harnesses, yielding gains of up to 11.5 points on WorkBuddy-Bench, 4.5 points on JobBench, and 11.8 percentage points on LAB, with further gains as the task-level recursion budget increases.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Agent harnesses",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41191",
+      "arxiv_id": "2612.41191",
+      "title": "Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equivalence Transformation",
+      "authors": [
+        "Guodong Zheng",
+        "Qiyang Zhou",
+        "Enneng Yang",
+        "Sijie Yang",
+        "Yihan Chen",
+        "Yan Sun",
+        "Peng Wang",
+        "Xiaochun Cao",
+        "Li Shen"
+      ],
+      "url": "https://arxiv.org/abs/2612.41191",
+      "submitted": "2026-12-24",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "In continual reinforcement learning (CRL), an agent's ability to learn new tasks can gradually decline as training progresses, a phenomenon known as loss of plasticity. Recent studies have explored orthogonal regularization to mitigate this decline. However, our analysis of several such methods reveals a trade-off between enforcing orthogonality in the weight matrices and adapting to new tasks. We also find that (1) regularization can preserve plasticity even when the target singular values come from a randomly initialized matrix and (2) keeping update magnitudes consistent across hidden layers can improve performance. Motivated by these observations, we propose COET, a framework for CRL based on orthogonal equivalence transformations. Concretely, COET applies orthogonal transformations to both sides of each hidden weight matrix, preserving its initial singular values without adding a spectral penalty to the task loss. We construct these transformations using the exponential map, the Cayley transform, or the polar retraction. To reduce computational cost, we present efficient approximations to all three maps and derive their local error bounds under a common budget of matrix multiplications. We also incorporate a consistent update rule that to keep weight updates comparable in magnitude. Finally, we conduct experiments on MetaWorld, the DeepMind Control Suite, and Procgen to evaluate COET's ability to preserve plasticity.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Continual RL",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41725",
+      "arxiv_id": "2612.41725",
+      "title": "How Much Must a Diffusion Network Amplify Its Input? Bounds and Measurements for Noise and Clean-Data Prediction",
+      "authors": [
+        "Yuta Endo",
+        "Michikazu Kobayashi"
+      ],
+      "url": "https://arxiv.org/abs/2612.41725",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "abstract": "Diffusion models are trained to predict the noise added to the data, the clean data, or a combination of the two. These targets are interconvertible by a fixed formula, yet the choice matters in practice. Existing analyses of why it matters rely on specific data or network models. The noise is the difference between the noisy input and the clean data, divided by the noise level. We prove that, where the data hardly vary, as at background pixels, a network that predicts the noise must amplify changes of its input by about the inverse of the noise level. A network that predicts the clean data needs, on average, no amplification, because the conversion formula performs the division. Both results hold for every data distribution with finite covariance. If a noise predictor supplies only a fraction of this amplification, its squared error at such a pixel is at least the square of the missing fraction. With noise prediction, our U-Nets attain the required amplification. Our multilayer perceptrons learn it only slowly when one network covers a wide range of noise levels. Dividing the input by the noise level applies this amplification before the network, and a multilayer perceptron then comes close to the required amount. The input scaling, together with the prediction target, therefore decides how much a diffusion network must amplify its input.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Diffusion theory",
+      "tags": [
+        "theory"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:",
+        "Graduate School of Engineering, Kochi University of Technology",
+        "School of Engineering Science, Kochi University of Technology"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41959",
+      "arxiv_id": "2612.41959",
+      "title": "Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models",
+      "authors": [
+        "Mingyu Cao",
+        "Liang He",
+        "Lingfei Qian",
+        "Yan Wang",
+        "Da Li",
+        "Xilu Wang",
+        "Lu Yin"
+      ],
+      "url": "https://arxiv.org/abs/2612.41959",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "abstract": "Diffusion language models (DLMs) are a promising alternative to autoregressive models because they can generate multiple tokens in parallel. However, they remain slow in practice because inference requires many denoising steps. Recent methods accelerate inference by using a fixed confidence threshold to decide which tokens can be decoded in parallel. Such methods implicitly treat confidence as having the same meaning across different predicted tokens. In this work, we show that different tokens exhibit substantially different final-consistency rates even at similar confidence levels, revealing systematic token-dependent variation in the confidence-stability relationship. Based on this observation, we propose TokEn-Level caLibrated Adaptive Parallel Decoding (TELL), which estimates a separate confidence threshold for each token from offline denoising traces. During inference, these thresholds are used through a simple token-level lookup to guide adaptive parallel decoding without additional training, neural components, or model forward passes. Experiments on mathematical reasoning and code-generation tasks show that TELL improves the speed-quality trade-off over fixed-threshold baselines while maintaining comparable task performance. Overall, our results demonstrate the effectiveness of calibrating confidence thresholds at the token level for efficient diffusion language model inference. Code is available at https://github.com/duterscmy/TELL",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Diffusion language models",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "1University of Surrey 2Tongji University 3Yale University",
+        "4University of York 5Shenzhen University of Advanced Technology"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41789",
+      "arxiv_id": "2612.41789",
+      "title": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models",
+      "authors": [
+        "Chiwun Yang",
+        "Xiaoyu Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.41789",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Masked diffusion language models unmask multiple tokens per forward pass, yet parallel decoding breaks reasoning and code whenever coupled tokens commit simultaneously. Using the Efron-Stein interaction decomposition, we prove that parallel distortion equals to second order the energy of token groups whose latest-revealed members tie in the same round, and that merging rounds in time creates those exact spatial ties. On a switching-edge family with state-dependent conditioning, every static schedule suffers a linear round gap against adaptive last-touch reservation, while unguarded early self-fills cross a sharp Brier reliability threshold even as raw predictive KL stays strictly positive. Counterfactual probing on Dream-7B and LLaDA-8B uncovers a matching raw-KL versus Brier inversion across split policies, showing why dependency signals must pair with reliability gating. Guided by these principles, we introduce LastTouch, a training-free decoder combining reliability-gated value-sensitive influence with last-touch reservation that advances the quality-latency frontier across mathematical reasoning and code generation.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Diffusion language models",
+      "tags": [
+        "theory",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.40783",
+      "arxiv_id": "2612.40783",
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "authors": [
+        "Weiyao Zhang",
+        "Guojin Zhong",
+        "Yue Han",
+        "Qirong Wen",
+        "Yunbo Tao",
+        "Shikun Yang",
+        "Conghan Yue",
+        "Xingsong Ye",
+        "Zhineng Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.40783",
+      "submitted": "2026-12-24",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception. During execution, a shared Blackboard records the goal, key observations, decision, actions, and verification outcome of each subtask, forwarding compact state cues instead of multi-image histories. After each episode, a retrospective review traces across these records to distill planning shortfalls into text lessons and guide a tool maker to consolidate or repair perception tools. Across three real-robot tasks, three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline. Once frozen, the evolved stores maintain robustness under camera and object shifts, transfer zero-shot to unseen visuotactile tasks, and raise Qwen3.8 Flash Next success by 60 percentage points on contact-rich insertion. Furthermore, structured Blackboard handoff reduces context input tokens by over 80% without losing failure-attribution or occluded-state accuracy. These findings indicate that coupling symbolic strategic memory with programmatic perception allows embodied agents to accumulate and generalize manipulation skills without parameter updates.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Embodied agents",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "hf_upvotes": 11,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2611.05417",
+      "arxiv_id": "2611.05417",
+      "title": "Organizing Intelligence",
+      "authors": [
+        "Alex Imas",
+        "Andrew Koh",
+        "Shane Legg"
+      ],
+      "url": "https://arxiv.org/abs/2611.05417",
+      "submitted": "2026-10-31",
+      "categories": [
+        "econ.TH"
+      ],
+      "abstract": "When will advances in AI lead to economic transformation? We develop a model of how intelligence, the ability to achieve goals, matters for organizations, the key unit of economic production. Agents (human or AI) with multidimensional capabilities sort endogenously into competing firms. A firm's productivity depends on its agents' capabilities; we distinguish competence, which shifts productivity levels, from coordination, which governs how productivity scales with size. Two differences between AI and humans drive transformation: AI expertise is reproducible while humans' are in fixed supply, and AIs may not face the same human limits on coordination. We analyze how equilibrium market structure, productivity, employment, and wages evolve as AI capabilities improve. When AI is more capable than the average human, organizations of complementary humans can nonetheless outperform AI. Increases in AI competence can change the composition of workers within firms and decrease firm size. As AI coordination improves, however, this can break the Coasean ceiling on firm size and the market structure undergoes a phase transition toward large, concentrated AI-heavy firms. Changes in human employment are gradual when AI displaces workers within mixed human-AI firms, or sudden when AI firms outcompete human firms. We decompose wage changes into a technology effect, which changes the value of humans within existing firms, and a reorganization effect as firms adjust size and composition. Reorganization can reverse the technology effect on wages.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI and economics",
+      "tags": [
+        "theory",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 1,
+      "affiliations": [
+        "Google DeepMind"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.15820",
+      "arxiv_id": "2612.15820",
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "authors": [
+        "Michael Wooldridge",
+        "Peter Asaro",
+        "Lucie Flek",
+        "Iryna Gurevych",
+        "Sara Hooker",
+        "Gina Neff",
+        "Peter Norvig",
+        "Raymond Perrault",
+        "Iyad Rahwan",
+        "Samantha Shorey",
+        "Toby Walsh",
+        "Luke Zettlemoyer"
+      ],
+      "url": "https://arxiv.org/abs/2612.15820",
+      "submitted": "2026-12-09",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidisciplinary panel of 12 study authors, chaired by Michael Wooldridge of the University of Oxford. The report, entitled \"AI Goes Mainstream: The Scaling Era and the Rise of Generative AI,\" answers 12 standing questions on AI's advances, grand challenges, dangers, governance, public perception and socioeconomic effects, and adds two deep dives on the emerging geopolitics of AI and on the scaling paradigm. The report concludes that the past five years have been a watershed for AI: scaling compute and data has driven the rise of generative AI, which is now transforming science, mathematics, software development and the creative industries. At the same time, the report finds unprecedented infrastructure investment, frontier development concentrated among a few U.S. and Chinese actors, new risks in cybersecurity, military use and synthetic media, and fragmented governance. The report was commissioned by the AI100 Standing Committee, chaired by Sheila McIlraith of the University of Toronto, consisting of a group of AI leaders with expertise in computer science, economics, law, ethics, information science, and other disciplines.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "AI and society",
+      "tags": [
+        "survey or tutorial",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "priority": "more",
+      "lane": "field",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41623",
+      "arxiv_id": "2612.41623",
+      "title": "3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics",
+      "authors": [
+        "Ali Bahri",
+        "Hongliang Li",
+        "Mehrdad Noori",
+        "Mahdi Beitollahi",
+        "Sobhan Hemati",
+        "Mehdi Setayesh",
+        "Jie Chuai",
+        "Zhitang Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.41623",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "abstract": "Predicting 3D point motion under robot actions is essential for anticipating and planning physical interactions. Neural world models learn these dynamics implicitly from large-scale interaction data, including physical and geometric relationships that are already known. We instead study programmatic world models: executable programs that map 3D observations and robot actions to future point positions. We propose 3DProgramWorld, to our knowledge, the first such framework for dense, action-conditioned 3D dynamics. A large language model (LLM) leverages its physical knowledge to write the program, including its own learning algorithm, which fits the program to thousands of recorded clips beyond the LLM's context. The program encodes physical and geometric rules and learns from data which objects move and how they move. The LLM refines the program by analyzing its errors and designing targeted physical experiments. On BEHAVIOR-1K, the program achieves a lower mean error than PointWorld, a neural world model trained on approximately two million trajectories, while learning from substantially less data and running on a CPU without an LLM or simulator. On RoboTwin, it achieves a lower moving-point error than UNITAS, a 3D world-action model trained on about 27,000 episodes, while learning from about 1,900 episodes. These results demonstrate that the physical knowledge of LLMs can be leveraged to construct 3D world models with substantially less interaction data.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "World models",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41630",
+      "arxiv_id": "2612.41630",
+      "title": "Can One Contract Teach a Switch? Contract-Conditioned Preference Training, and How Evaluations Manufacture Switches",
+      "authors": [
+        "Kapil Wanaskar",
+        "Gaytri Jena",
+        "Vinija Jain",
+        "Aman Chadha",
+        "Amitava Das"
+      ],
+      "url": "https://arxiv.org/abs/2612.41630",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "A deployer who rewrites a safety contract in the system message expects a contract-conditioned model to change its behavior. We show when preference training can deliver that switch. When each contract has its own parameters, a contract-conditioned preference loss splits into one term per contract. Training on one contract then leaves the switch between two unseen contracts unsupervised: it can move only through parameters the contracts share. On Llama-3.1-8B, two contracts per request open a large switch on the trained contract pair (judge gap +0.51), while one contract at matched steps opens almost none. We then show that our own earlier evaluation itself made most of the switches it reported for one-contract models. Loading each model without the adapters it was trained on and scoring refusal by phrases both inflate the refusal shift, and the errors interact. Our checks find that a prompted instruction-tuned model switches the right way on all five contract pairs it never saw, while the trained switch carries to one to three of them, by seed. Contract switching must be trained as a contrast, and measured on the checkpoint that ships.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM safety",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41919",
+      "arxiv_id": "2612.41919",
+      "title": "Writing Features, Struggling to Classify: Inside Zero-Shot Weight-Space Programming",
+      "authors": [
+        "Yoshihiro Yamada"
+      ],
+      "url": "https://arxiv.org/abs/2612.41919",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "abstract": "Can a language model build an image classifier solely by writing its numerical weights as text, without training data, code execution, or feedback? Listing every weight in text severely limits network size, keeping modern architectures out of reach. Even in compact fully connected and wide Kronecker-factored classifiers within this length limit, GPT-6.3 Astra trails supervised training across four vision benchmarks. Output length does not explain this gap: for every classifier Astra completes, a more accurate trained network fits inside the tokens spent. Layer-wise analysis instead reveals a split between writing early features and calibrating the final layer. In narrow fully connected networks, frozen first layers form interpretable, task-specific filters that consistently beat random weights and layers written for other tasks. Asking Astra to rewrite the final layer on its frozen features fails to raise mean accuracy, whereas fitting that layer with labels yields large gains. In wide Kronecker networks, label-fitted final layers boost accuracy even when random projections beat Astra's features. Large gains from refitting a head on frozen weights can thus misdiagnose feature quality.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Weight-space programming",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41970",
+      "arxiv_id": "2612.41970",
+      "title": "Inverse Propensity Weighting for In-Context Treatment Effect Estimation",
+      "authors": [
+        "Shaul Tolkowsky",
+        "Shon Mendelson",
+        "Bar Ezra Gafniel",
+        "Shai Ardazi",
+        "Ofir Ben Shoham",
+        "Sigalit Bechler"
+      ],
+      "url": "https://arxiv.org/abs/2612.41970",
+      "submitted": "2026-12-25",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "stat.ME"
+      ],
+      "abstract": "A tabular foundation model can estimate a treatment effect by predicting each outcome with and without treatment. In observational data, treatment assignment can reveal baseline risk. A model that uses treatment as a proxy for that risk can predict outcomes accurately while misestimating the effect. We introduce ITFM (Inverse Propensity Weighting for Tabular Foundation Models), a method for selecting examples under a fixed context budget. ITFM estimates treatment propensities on the available sample and uses inverse propensity weighting (IPW) to draw examples within each arm. This lets practitioners reuse an existing outcome model without retraining it. For a least-squares learner, we show that balancing the covariates across arms can remove bias even when the learner misestimates baseline risk. We first isolate the effect of reweighting by holding the frozen model and the number of examples per arm fixed. In simulations with strong confounding, IPW can restore the direction of the effect when baseline risk depends on an interaction between observed features. At 4,096 context rows, IPW reduces mean absolute effect error for both TabICL and TabPFN v2 on LaLonde CPS and Microsoft, with mixed results on Hillstrom. We then compare complete estimators on the three public benchmarks. On each, ITFM with TabICL and equal allocation has lower mean absolute error against the experimental reference than full-sample Hájek IPW, the difference in mean outcomes on the same context rows, augmented IPW and a causal forest.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Causal inference",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41976",
+      "arxiv_id": "2612.41976",
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "authors": [
+        "Rongjie Huang",
+        "Ao Qu",
+        "Kaichen Zhou",
+        "Paul Pu Liang"
+      ],
+      "url": "https://arxiv.org/abs/2612.41976",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MM"
+      ],
+      "abstract": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over difficult tasks. To enhance model collaboration, we propose Collaborative Self-Play reinforcement learning (RL): each RL round collects collaborative rollouts, updates the supervisor with the executor frozen, and then updates the executor with the new supervisor frozen. To optimize completion speed alongside task success, both models share a reward that combines task success with a bonus for completing the task in fewer steps. Under the cua-speedrun protocol, SpeedCUA achieves state-of-the-art task scores among specialized CUA models with comparable size on OSWorld-Verified and OSWorld 2.0, while completing tasks substantially faster than baselines. On Realtime-Bench, it presents outperformed capabilities in interactive and real-time web and game tasks, compared to both general and specialized CUA models.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Computer-use agents",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "affiliations": [
+        "Affiliation:"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2608.13568",
+      "arxiv_id": "2608.13568",
+      "title": "Does a Language Server Save Tokens for Coding Agents? A Measurement Methodology and Preliminary Study",
+      "authors": [
+        "Pengcheng Xu"
+      ],
+      "url": "https://arxiv.org/abs/2608.13568",
+      "submitted": "2026-06-29",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "Coding agents spend most of their context budget on retrieval. Lexical retrieval (grep) is universal, instant, and zero-setup, but noisy: it cannot tell a definition from a call from a comment. Semantic retrieval via the Language Server Protocol (LSP) is precise and typed, but needs a running, indexed server and pays a per-symbol round-trip. The claim that semantic retrieval is more token-efficient is, we find, asserted almost everywhere and measured almost nowhere: no public source isolates the LSP-vs-lexical token delta for an agent at equal task-success. This paper formalizes the question with one metric (tokens-to-success), specifies a five-arm ablation isolating semantic retrieval from confounds, maps three pre-stated failure modes onto measurable variables, and reports a preliminary study (Python and TypeScript repos; Claude Opus 4.8, Sonnet 4.6, Haiku 4.5). The answer is conditional and usually negative. On symbol-named localization the LSP costs tokens (+6% to +118%) and the agent ignores it when free. On reference-completeness it buys precision but not token savings and cannot raise the recall ceiling set by agent thoroughness; it saves tokens only for the weakest model. Tool choice is task-dependent: models default to grep on localization (0-6% semantic use) but reach for the LSP about half the time on reference tasks, unprompted. On edits scored by real test execution the gap is starkest: grep solves multi-file renames perfectly, a location-only LSP fails three-quarters of them by missing a call site, and even a complete, index-warmed, text-enriched LSP (each reference's line inline, as production LSP-MCP servers do) recovers most of the gap but cannot close it, since a rename must touch comments and strings that semantic references exclude. The implication is not LSP-always but an adaptive router keyed on task class, model capability, and lexical noise.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Coding agents",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41913",
+      "arxiv_id": "2612.41913",
+      "title": "Phased Norm-Gated Weight Decay for Faster Grokking",
+      "authors": [
+        "Hoang-Thang Ta"
+      ],
+      "url": "https://arxiv.org/abs/2612.41913",
+      "submitted": "2026-12-25",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Grokking is the delayed jump from memorization to generalization on small datasets trained for many steps. On the standard benchmarks, we show that one of two factors dominates the delay. With a standard initialization, the timing of weight decay matters most: decay applied before memorization can prevent it, and decay that stays weak afterwards keeps the model in the memorizing solution. With an enlarged initialization, the main factor is an excess weight norm that weight decay removes only slowly. We propose Phased Norm-Gated Weight Decay (\\pngwd{}). It raises weight decay at a memorization step detected online from the training accuracy or loss. It also shrinks the weights with a norm gate that acts only on an excess norm and switches itself off otherwise. On modular multiplication, MNIST, QM9 and sparse parity, against eleven baselines, \\pngwd{} reaches the threshold on all 30 runs and never ranks below third. Every method that is faster on one task fails or becomes much slower on another. On modular multiplication it is the fastest method, about twice as fast as Grokfast-EMA. Without the phases, modular multiplication and sparse parity fall back to the slow baseline, and without the gate, MNIST and QM9 do. An optional rule that sets the decay from the training loss reaches the threshold from start values spread over a factor of 16. For every method we analyze, the gradient concentrates on few weights at the same time as the model generalizes, not earlier, so it gives no advance warning. Code is available at https://github.com/hoangthangta/PNG-WD-Grokking.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "Grokking",
+      "tags": [
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    }
+  ],
+  "generated_at": "2026-12-29T03:19:11Z",
+  "generator": "claude-scheduled-task"
+}

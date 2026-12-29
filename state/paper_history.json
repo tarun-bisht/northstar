@@ -104,6 +104,14 @@
         "notable researcher"
       ]
     },
+    "2602.04998": {
+      "date": "2026-12-29",
+      "title": "Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning",
+      "tags": [
+        "strong result",
+        "useful for your work"
+      ]
+    },
     "2602.05842": {
       "date": "2026-12-04",
       "title": "Reinforcement World Model Learning for LLM-based Agents",
@@ -194,6 +202,13 @@
       "title": "Non-asymptotic implicit bias of logistic regression at early-stage gradient descent dynamics",
       "tags": [
         "theory"
+      ]
+    },
+    "2608.13568": {
+      "date": "2026-12-29",
+      "title": "Does a Language Server Save Tokens for Coding Agents? A Measurement Methodology and Preliminary Study",
+      "tags": [
+        "worth knowing"
       ]
     },
     "2608.16753": {
@@ -412,6 +427,14 @@
         "notable researcher"
       ]
     },
+    "2610.14224": {
+      "date": "2026-12-29",
+      "title": "Harness^2: Recursive Agent Harnessing for an Open World",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
     "2610.14334": {
       "date": "2026-12-28",
       "title": "Which Metadata Matters for LLM Tool Selection in MCP? Evidence from Controlled Factor-Level Interventions",
@@ -566,6 +589,14 @@
       "tags": [
         "worth knowing",
         "strong result"
+      ]
+    },
+    "2611.05417": {
+      "date": "2026-12-29",
+      "title": "Organizing Intelligence",
+      "tags": [
+        "theory",
+        "notable researcher"
       ]
     },
     "2611.06910": {
@@ -4940,6 +4971,14 @@
         "strong result"
       ]
     },
+    "2612.15820": {
+      "date": "2026-12-29",
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "tags": [
+        "survey or tutorial",
+        "worth knowing"
+      ]
+    },
     "2612.15908": {
       "date": "2026-12-11",
       "title": "Can Weight-Space Programming Misalign LLMs?",
@@ -8770,6 +8809,14 @@
         "new method or architecture"
       ]
     },
+    "2612.40441": {
+      "date": "2026-12-29",
+      "title": "Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis",
+      "tags": [
+        "strong result",
+        "theory"
+      ]
+    },
     "2612.40453": {
       "date": "2026-12-26",
       "title": "Titrate: Evaluating LLM agents with fewer executions",
@@ -8905,6 +8952,14 @@
         "benchmark or dataset"
       ]
     },
+    "2612.40783": {
+      "date": "2026-12-29",
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ]
+    },
     "2612.40834": {
       "date": "2026-12-27",
       "title": "WorldPACE: Physically Aligned Post-Training for Reliable World Modeling",
@@ -8991,6 +9046,13 @@
         "strong result"
       ]
     },
+    "2612.41191": {
+      "date": "2026-12-29",
+      "title": "Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equivalence Transformation",
+      "tags": [
+        "new method or architecture"
+      ]
+    },
     "2612.41217": {
       "date": "2026-12-28",
       "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
@@ -9003,6 +9065,14 @@
       "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
       "tags": [
         "strong result",
+        "worth knowing"
+      ]
+    },
+    "2612.41246": {
+      "date": "2026-12-29",
+      "title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+      "tags": [
+        "new method or architecture",
         "worth knowing"
       ]
     },
@@ -9114,6 +9184,141 @@
         "survey or tutorial",
         "notable researcher"
       ]
+    },
+    "2612.41623": {
+      "date": "2026-12-29",
+      "title": "3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics",
+      "tags": [
+        "new method or architecture"
+      ]
+    },
+    "2612.41630": {
+      "date": "2026-12-29",
+      "title": "Can One Contract Teach a Switch? Contract-Conditioned Preference Training, and How Evaluations Manufacture Switches",
+      "tags": [
+        "worth knowing"
+      ]
+    },
+    "2612.41668": {
+      "date": "2026-12-29",
+      "title": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ]
+    },
+    "2612.41691": {
+      "date": "2026-12-29",
+      "title": "Just Look at the Weights: Auditing LoRA Adapters Without Running the Model",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ]
+    },
+    "2612.41707": {
+      "date": "2026-12-29",
+      "title": "The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models",
+      "tags": [
+        "theory",
+        "new method or architecture"
+      ]
+    },
+    "2612.41725": {
+      "date": "2026-12-29",
+      "title": "How Much Must a Diffusion Network Amplify Its Input? Bounds and Measurements for Noise and Clean-Data Prediction",
+      "tags": [
+        "theory"
+      ]
+    },
+    "2612.41736": {
+      "date": "2026-12-29",
+      "title": "Narrow Neurons Mediate Broad Misalignments",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ]
+    },
+    "2612.41743": {
+      "date": "2026-12-29",
+      "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+      "tags": [
+        "worth knowing",
+        "benchmark or dataset"
+      ]
+    },
+    "2612.41755": {
+      "date": "2026-12-29",
+      "title": "Orthogonal Preconditioning Axes in Heavy-Tailed Output Spaces: Local Adaptivity Meets Global Spectral Conditioning",
+      "tags": [
+        "theory",
+        "strong result"
+      ]
+    },
+    "2612.41789": {
+      "date": "2026-12-29",
+      "title": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models",
+      "tags": [
+        "theory",
+        "new method or architecture"
+      ]
+    },
+    "2612.41823": {
+      "date": "2026-12-29",
+      "title": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+      "tags": [
+        "new method or architecture",
+        "worth knowing"
+      ]
+    },
+    "2612.41896": {
+      "date": "2026-12-29",
+      "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+      "tags": [
+        "theory",
+        "strong result"
+      ]
+    },
+    "2612.41913": {
+      "date": "2026-12-29",
+      "title": "Phased Norm-Gated Weight Decay for Faster Grokking",
+      "tags": [
+        "new method or architecture"
+      ]
+    },
+    "2612.41919": {
+      "date": "2026-12-29",
+      "title": "Writing Features, Struggling to Classify: Inside Zero-Shot Weight-Space Programming",
+      "tags": [
+        "worth knowing"
+      ]
+    },
+    "2612.41959": {
+      "date": "2026-12-29",
+      "title": "Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models",
+      "tags": [
+        "new method or architecture"
+      ]
+    },
+    "2612.41970": {
+      "date": "2026-12-29",
+      "title": "Inverse Propensity Weighting for In-Context Treatment Effect Estimation",
+      "tags": [
+        "new method or architecture"
+      ]
+    },
+    "2612.41976": {
+      "date": "2026-12-29",
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "tags": [
+        "new method or architecture"
+      ]
+    },
+    "2612.41978": {
+      "date": "2026-12-29",
+      "title": "How Programmable Is a Neural Network? A Theory of Sparse Weight Editing",
+      "tags": [
+        "theory"
+      ]
     }
   },
   "seen": {
@@ -9126,18 +9331,24 @@
     "1803.10791": "2026-12-08",
     "1806.02404": "2026-11-26",
     "1806.08395": "2026-12-22",
+    "1901.04085": "2026-12-29",
     "1901.10995": "2026-12-21",
     "1905.02175": "2026-12-24",
     "2005.08100": "2026-12-24",
+    "2005.11401": "2026-12-29",
     "2104.13478": "2026-12-07",
     "2110.01963": "2026-12-10",
     "2110.09485": "2026-12-10",
     "2202.07646": "2026-12-07",
     "2206.11922": "2026-12-05",
+    "2212.10496": "2026-12-29",
+    "2301.05062": "2026-12-29",
     "2304.03442": "2026-12-28",
+    "2306.04637": "2026-12-29",
     "2310.13548": "2026-12-07",
     "2310.19780": "2026-11-26",
     "2410.02642": "2026-12-21",
+    "2410.10714": "2026-12-29",
     "2501.15654": "2026-12-07",
     "2502.03527": "2026-12-03",
     "2505.06120": "2026-12-21",
@@ -9168,8 +9379,10 @@
     "2605.15383": "2026-12-03",
     "2605.31433": "2026-12-07",
     "2606.01898": "2026-12-01",
+    "2606.23130": "2026-12-29",
     "2606.28990": "2026-11-28",
     "2606.30414": "2026-12-10",
+    "2607.03374": "2026-12-29",
     "2607.04590": "2026-12-07",
     "2607.05577": "2026-12-19",
     "2607.13498": "2026-12-13",
@@ -9215,6 +9428,7 @@
     "2611.12164": "2026-11-24",
     "2611.12795": "2026-12-24",
     "2611.13275": "2026-11-26",
+    "2611.13709": "2026-12-29",
     "2611.13730": "2026-11-24",
     "2611.15449": "2026-11-24",
     "2611.15941": "2026-11-24",
@@ -18065,6 +18279,7 @@
     "2612.29117": "2026-12-19",
     "2612.29118": "2026-12-21",
     "2612.29121": "2026-12-19",
+    "2612.29124": "2026-12-29",
     "2612.29125": "2026-12-20",
     "2612.29127": "2026-12-19",
     "2612.29131": "2026-12-20",
@@ -18382,6 +18597,7 @@
     "2612.31665": "2026-12-22",
     "2612.31670": "2026-12-22",
     "2612.31672": "2026-12-22",
+    "2612.31674": "2026-12-29",
     "2612.31686": "2026-12-22",
     "2612.31708": "2026-12-22",
     "2612.31719": "2026-12-22",
@@ -19501,6 +19717,7 @@
     "2612.38362": "2026-12-25",
     "2612.38365": "2026-12-25",
     "2612.38367": "2026-12-25",
+    "2612.38369": "2026-12-29",
     "2612.38370": "2026-12-26",
     "2612.38375": "2026-12-25",
     "2612.38377": "2026-12-26",
@@ -19764,6 +19981,7 @@
     "2612.39846": "2026-12-26",
     "2612.39859": "2026-12-25",
     "2612.39880": "2026-12-25",
+    "2612.39883": "2026-12-29",
     "2612.39885": "2026-12-25",
     "2612.39894": "2026-12-25",
     "2612.39907": "2026-12-26",
@@ -19857,6 +20075,7 @@
     "2612.40400": "2026-12-28",
     "2612.40401": "2026-12-26",
     "2612.40413": "2026-12-28",
+    "2612.40423": "2026-12-29",
     "2612.40435": "2026-12-26",
     "2612.40446": "2026-12-26",
     "2612.40454": "2026-12-26",
@@ -20047,6 +20266,28 @@
     "2612.41448": "2026-12-26",
     "2612.41449": "2026-12-28",
     "2612.41455": "2026-12-26",
-    "2612.41456": "2026-12-26"
+    "2612.41456": "2026-12-26",
+    "2612.41613": "2026-12-29",
+    "2612.41621": "2026-12-29",
+    "2612.41627": "2026-12-29",
+    "2612.41708": "2026-12-29",
+    "2612.41720": "2026-12-29",
+    "2612.41733": "2026-12-29",
+    "2612.41741": "2026-12-29",
+    "2612.41791": "2026-12-29",
+    "2612.41807": "2026-12-29",
+    "2612.41831": "2026-12-29",
+    "2612.41849": "2026-12-29",
+    "2612.41870": "2026-12-29",
+    "2612.41888": "2026-12-29",
+    "2612.41890": "2026-12-29",
+    "2612.41918": "2026-12-29",
+    "2612.41930": "2026-12-29",
+    "2612.41934": "2026-12-29",
+    "2612.41935": "2026-12-29",
+    "2612.41943": "2026-12-29",
+    "2612.41944": "2026-12-29",
+    "2612.41951": "2026-12-29",
+    "2612.41966": "2026-12-29"
   }
 }

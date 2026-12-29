@@ -498,6 +498,13 @@ def cmd_reading(repo: Repo, args) -> int:
     return 0
 
 
+def cmd_slack(repo: Repo, args) -> int:
+    from . import slackbot
+    from pathlib import Path
+    _print(slackbot.send(repo, args.channel, args.key, Path(args.file).read_text(encoding="utf-8"), args.thread_ts))
+    return 0
+
+
 def cmd_recap(repo: Repo, args) -> int:
     from . import recap
     from .core import month_of, next_month
@@ -711,6 +718,14 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--date")
     s.set_defaults(fn=cmd_reading)
 
+
+    s = sub.add_parser("slack", help="send a message as the Northstar bot (or say to use the connector)")
+    s.add_argument("action", choices=["send"])
+    s.add_argument("--channel", required=True, help="daily, polls, ask, general or random")
+    s.add_argument("--key", required=True, help="unique per message, e.g. daily-2026-12-30; a key is posted once")
+    s.add_argument("--file", required=True, help="the message in Markdown (**bold**, [text](url))")
+    s.add_argument("--thread-ts", default="")
+    s.set_defaults(fn=cmd_slack)
 
     s = sub.add_parser("recap", help="monthly recap: draft (the shortlist to pick from) or add (write picks from --json)")
     s.add_argument("action", choices=["draft", "add", "show"])

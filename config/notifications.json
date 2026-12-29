@@ -1,5 +1,7 @@
 {
   "_doc": "Slack is Northstar's only notification channel. All channels are public. Mobile and email notifications are off for every scheduled task. Replace the ids with your own channels if you fork.",
+  "via": "connector",
+  "_via": "bot: runs post with `dsys.py slack send` as the Northstar Slack bot (needs the SLACK_BOT_TOKEN secret), so Slack notifies you. connector: they post with the Slack connector, as you (Slack never notifies you about your own messages).",
   "slack": {
     "daily": {"name": "#northstar-daily", "id": "C0CLWS7EHD3", "use": "Daily, weekly and monthly 'ready' messages with stats, and one line when a part is missing"},
     "polls": {"name": "#northstar-polls", "id": "C0CM1VBAK26", "use": "Weekly New in AI poll (Thursdays) and monthly research and fundamentals poll (the 25th)"},

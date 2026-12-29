@@ -122,6 +122,8 @@ Research updates are read the same way: one compact pass (`candidates updates --
 
 ## 7. Slack: the one notification channel
 
+**Posts come from the Northstar bot**, because Slack never notifies you about your own messages and the connector posts as you. A run writes the message in Markdown and calls `dsys.py slack send --channel … --key …` (`dsys/slackbot.py`). That starts `.github/workflows/slack-send.yml`, which posts with the `SLACK_BOT_TOKEN` secret (`scripts/slack_post.py`, Markdown to Slack's mrkdwn, no link previews) and saves the message's ts to `state/slack/<key>.json`. A key is posted once, so a rerun never posts twice, and polls keep their ts for reading answers. The connector still reads replies, and posts as you only while `config/notifications.json → via` is `connector`.
+
 Mobile and email notifications are off for every task. All channels are public (`config/notifications.json`):
 
 | Channel | What |

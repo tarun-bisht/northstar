@@ -1,0 +1,61 @@
+name: Slack send
+
+# Posts one message as the Northstar Slack bot, so Slack notifies you (it never notifies you
+# about your own messages). Started by `python scripts/dsys.py slack send`. Needs the
+# SLACK_BOT_TOKEN secret (docs/scheduled_tasks_setup.md, "Slack bot"). Posts once per key and
+# saves the message's ts to state/slack/<key>.json, so polls can be read back.
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "daily, polls, ask, general or random (config/notifications.json)"
+        type: string
+        required: true
+      key:
+        description: "Unique key, e.g. daily-2026-12-30. A key is posted once."
+        type: string
+        required: true
+      text:
+        description: "The message, in Markdown (**bold**, [text](url))"
+        type: string
+        required: true
+      thread_ts:
+        description: "Optional: reply in this thread"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: slack-send
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Post
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          CHANNEL: ${{ inputs.channel }}
+          KEY: ${{ inputs.key }}
+          TEXT: ${{ inputs.text }}
+          THREAD_TS: ${{ inputs.thread_ts }}
+        run: python scripts/slack_post.py
+      - name: Save the ts
+        run: |
+          git config user.name "dsys-bot"
+          git config user.email "dsys-bot@users.noreply.github.com"
+          git add state/slack
+          git diff --cached --quiet && exit 0
+          git commit -qm "slack: ${{ inputs.key }}"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1

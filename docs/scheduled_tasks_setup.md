@@ -30,7 +30,31 @@ In [Google Cloud Console](https://console.cloud.google.com/), enable **YouTube D
 1. Create a Slack workspace (free is fine).
 2. Create four public channels: `#northstar-daily`, `#northstar-polls` and `#northstar-ask`. `#general` and `#random` already exist.
 3. Put each channel id in `config/notifications.json` (open the channel, then **channel name → About**, the id is at the bottom). Commit.
-4. Connect Slack to Claude: **claude.ai → Settings → Connectors → Slack**.
+4. Connect Slack to Claude: **claude.ai → Settings → Connectors → Slack**. Runs use it to read poll answers.
+5. **The Northstar bot**, so Slack notifies you. Slack never notifies you about your own messages, and the connector posts as you, so posts go out as a bot through a GitHub workflow (`.github/workflows/slack-send.yml`):
+   1. At [api.slack.com/apps](https://api.slack.com/apps): **Create New App → From a manifest**, pick your workspace, choose YAML and paste:
+      ```yaml
+      display_information:
+        name: Northstar
+        description: Your daily, weekly and monthly Northstar messages
+      features:
+        bot_user:
+          display_name: Northstar
+          always_online: true
+      oauth_config:
+        scopes:
+          bot:
+            - chat:write
+            - chat:write.public
+      settings:
+        org_deploy_enabled: false
+        socket_mode_enabled: false
+        token_rotation_enabled: false
+      ```
+   2. **Install to Workspace**, then copy the **Bot User OAuth Token** (`xoxb-…`) from **OAuth & Permissions**.
+   3. In your fork: **Settings → Secrets and variables → Actions → New repository secret**, name `SLACK_BOT_TOKEN`, the token as value. Never put it in a file: the repo is public.
+   4. Set `"via": "bot"` in `config/notifications.json` and commit. Test with `python scripts/dsys.py slack send --channel random --key test-1 --file <a file with "hello">`.
+   Until then (`"via": "connector"`), runs post with the connector, as you.
 
 ### 5. alphaXiv (optional)
 

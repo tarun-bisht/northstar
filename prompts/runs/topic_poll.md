@@ -35,6 +35,7 @@ Channel: **#northstar-polls** (`config/notifications.json → slack.polls.id`). 
 
    Reply in this thread with e.g. "R2 F1", or your own topics. No reply is fine.
    ```
+Post each poll to **#northstar-polls** as in "Posting to Slack" (`prompts/runs/_common.md`), key `poll-<weekly|monthly>-<period>`.
 4. Record each poll you posted: `python scripts/dsys.py polls open --kind weekly|monthly --period <next_week|next_month> --ts <message ts> --options /tmp/options.json`, where the options file is a JSON list of `{"key": "1", "topic": "..."}` (monthly keys `R1`..`R4`, `F1`..`F4`). Then `python scripts/validate.py`, commit `polls: open <period>` and push.
 5. Add the polls you posted to the daily run's final message.
 

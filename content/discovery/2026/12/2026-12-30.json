@@ -1,0 +1,255 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-30",
+  "items": [
+    {
+      "id": "yt-oQ8UC3-3BKw",
+      "title": "The two puzzles nobody noticed were the same",
+      "type": "video",
+      "category": "mathematics",
+      "topic": "random walks and electric networks",
+      "tier": "growth",
+      "url": "https://www.youtube.com/watch?v=oQ8UC3-3BKw",
+      "url_verified": true,
+      "description": "Matt Parker links two puzzles through random walks and electric networks.",
+      "why_recommended": "New today, with an unusually warm response for Stand-up Maths.",
+      "what_i_might_get_from_it": "How a question about random walks can be answered as a question about circuits.",
+      "duration": "26 min",
+      "time_required": "30m",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "action": "watch",
+      "creator": "Stand-up Maths",
+      "cross_domain": {
+        "fields": [
+          "probability",
+          "physics"
+        ],
+        "connection": "Random walks on a network behave like current in a circuit."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-30-99pi-time-flies",
+      "title": "Time Flies",
+      "type": "podcast",
+      "category": "design and craft",
+      "topic": "clocks and passing time",
+      "tier": "exploration",
+      "url": "https://99percentinvisible.org/?p=49133",
+      "url_verified": true,
+      "description": "Two brothers with over 700 clocks in their home wonder where the time has gone. A Falling Tree story on 99% Invisible.",
+      "why_recommended": "A quiet story about time, just before the year turns.",
+      "what_i_might_get_from_it": "A feel for why people collect and care for old things, and what clocks can mean to them.",
+      "duration": "30 min",
+      "time_required": "30m",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "action": "listen",
+      "creator": "99% Invisible",
+      "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/e884f63e-1b91-4175-b369-c9143e961f98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=e884f63e-1b91-4175-b369-c9143e961f98&feed=BqbsxVfO",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-30-carlini-evaluating-defenses",
+      "title": "Recommendations for Evaluating Adversarial Example Defenses",
+      "type": "article",
+      "category": "robustness and evaluation",
+      "topic": "adaptive attacks",
+      "tier": "established",
+      "url": "https://nicholas.carlini.com/writing/2018/evaluating-adversarial-example-defenses.html",
+      "url_verified": true,
+      "description": "A 2018 checklist for testing a defence by really trying to break it. The author notes parts are now out of date.",
+      "why_recommended": "The habit applies to any safety or unlearning claim, not only image attacks.",
+      "what_i_might_get_from_it": "A list of sanity checks that catch a defence which only looks strong.",
+      "duration": "about 2,000 words",
+      "time_required": "15m",
+      "dimensions": [
+        "research"
+      ],
+      "action": "read",
+      "creator": "Nicholas Carlini",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-30-marclay-the-clock",
+      "title": "The Clock (2010)",
+      "type": "artwork",
+      "category": "video art",
+      "topic": "time in cinema",
+      "tier": "exploration",
+      "url": "https://www.moma.org/collection/works/152288",
+      "url_verified": true,
+      "description": "A 24-hour montage of film and TV clips showing the time, synced to the real clock.",
+      "why_recommended": "A striking work to discover as the year runs out.",
+      "what_i_might_get_from_it": "A new way to see how films use time, built from thousands of small moments.",
+      "duration": "a few minutes to read",
+      "time_required": "5m",
+      "dimensions": [
+        "culture"
+      ],
+      "action": "explore",
+      "creator": "Christian Marclay",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-30-joya-no-kane",
+      "title": "Joya no Kane: 108 bells on New Year's Eve",
+      "type": "experience",
+      "category": "Japanese culture",
+      "topic": "New Year traditions",
+      "tier": "exploration",
+      "url": "https://en.wikipedia.org/wiki/Joya_no_Kane",
+      "url_verified": true,
+      "description": "Japanese temples ring a great bell, usually 108 times, as the year turns.",
+      "why_recommended": "It is tomorrow night, and you can read about it or listen in.",
+      "what_i_might_get_from_it": "The meanings behind the number 108, and a calm way to mark midnight.",
+      "duration": "15 min",
+      "time_required": "15m",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "action": "explore",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-30-voice-agents-latency",
+      "title": "The Future of Computing Is a Conversation",
+      "type": "podcast",
+      "category": "AI agents",
+      "topic": "voice agents and latency",
+      "tier": "established",
+      "url": "https://latent.space/p/dailygram/",
+      "url_verified": true,
+      "description": "Kwindla Hultman Kramer on a benchmark for voice agents, speech-to-speech versus pipelines, and what a transcript loses.",
+      "why_recommended": "Fresh, concrete evaluation work where speed counts as much as accuracy.",
+      "what_i_might_get_from_it": "Why the most accurate model can fail in a live call, and how to measure the delay a caller feels.",
+      "duration": "1 h 16 min",
+      "time_required": "2h",
+      "dimensions": [
+        "research"
+      ],
+      "action": "listen",
+      "creator": "Latent Space",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c1c0-c9e7-7c18-9c91-2cc637efba91/01a2c3c7-787a-7707-9009-8a7db049e245.mp3"
+    },
+    {
+      "id": "disc-2026-12-30-ordinal-data",
+      "title": "Ordinal Data and Extended Reality",
+      "type": "podcast",
+      "category": "research methodology",
+      "topic": "ordinal regression",
+      "tier": "established",
+      "url": "https://dataskeptic.com/blog/episodes/2026/ordinal-data-and-extended-reality",
+      "url_verified": true,
+      "description": "Brandon Syiem on ordinal regression in human-computer interaction research, and on adaptive interfaces.",
+      "why_recommended": "Rating scales show up in many evaluations and are often averaged without care.",
+      "what_i_might_get_from_it": "Why ratings on a scale need ordinal methods, not just a mean.",
+      "duration": "36 min",
+      "time_required": "1h",
+      "dimensions": [
+        "research"
+      ],
+      "action": "listen",
+      "creator": "Data Skeptic",
+      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/35/traffic.libsyn.com/secure/dataskeptic/Brandon_No_ads_V1.mp3?dest-id=201630"
+    },
+    {
+      "id": "yt-9CInK8_yy5k",
+      "title": "We Tagged Neurons Before Birth, Then Watched Them Learn",
+      "type": "video",
+      "category": "neuroscience",
+      "topic": "memory and learning",
+      "tier": "growth",
+      "url": "https://www.youtube.com/watch?v=9CInK8_yy5k",
+      "url_verified": true,
+      "description": "A researcher walks through their own study of whether neurons born on the same day learn together.",
+      "why_recommended": "A first-hand account of a real experiment, including its dead ends.",
+      "what_i_might_get_from_it": "How birthdate tagging and neural decoding test a question about memory circuits.",
+      "duration": "29 min",
+      "time_required": "30m",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "action": "watch",
+      "creator": "Artem Kirsanov",
+      "cross_domain": {
+        "fields": [
+          "neuroscience",
+          "machine learning"
+        ],
+        "connection": "Decoders and contrastive PCA read learning signals from brain activity."
+      }
+    },
+    {
+      "id": "yt-H7_d_sgui6o",
+      "title": "Panel: AI in Mathematical Research",
+      "type": "lecture",
+      "category": "AI and mathematics",
+      "topic": "how AI changes research",
+      "tier": "established",
+      "url": "https://www.youtube.com/watch?v=H7_d_sgui6o",
+      "url_verified": true,
+      "description": "Michael Harris, Peter Scholze, Jacob Tsimerman and Geordie Williamson discuss AI and the future of mathematics.",
+      "why_recommended": "Leading mathematicians give different views on a fast change.",
+      "what_i_might_get_from_it": "A grounded sense of what AI can do in research maths now, and what worries experts.",
+      "duration": "1 h 33 min",
+      "time_required": "2h",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "action": "watch",
+      "creator": "Heidelberg Laureate Forum"
+    },
+    {
+      "id": "disc-2026-12-30-nanda-research-process",
+      "title": "How I Think About My Research Process",
+      "type": "article",
+      "category": "research methodology",
+      "topic": "explore, understand, distil",
+      "tier": "established",
+      "url": "https://www.lesswrong.com/posts/hjMy4ZxS5ogA9cTYK/how-i-think-about-my-research-process-explore-understand",
+      "url_verified": true,
+      "description": "Neel Nanda splits research into ideation, exploration, understanding and distillation.",
+      "why_recommended": "A clear map of research taste, written with interpretability work in mind.",
+      "what_i_might_get_from_it": "A way to tell whether you are still exploring or ready to test a claim.",
+      "duration": "one post",
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "action": "read",
+      "creator": "Neel Nanda"
+    },
+    {
+      "id": "disc-2026-12-30-three-ragas",
+      "title": "Three Ragas (1956)",
+      "type": "album",
+      "category": "Indian classical music",
+      "topic": "ragas",
+      "tier": "exploration",
+      "url": "https://en.wikipedia.org/wiki/Three_Ragas",
+      "url_verified": true,
+      "description": "Ravi Shankar's early long-playing record of three ragas, led by a 28-minute Raga Jog.",
+      "why_recommended": "Long, unhurried music that rewards one full sitting.",
+      "what_i_might_get_from_it": "An ear for how a raga grows slowly from a quiet opening into fast rhythm.",
+      "duration": "55 min",
+      "time_required": "1h",
+      "dimensions": [
+        "culture"
+      ],
+      "action": "listen",
+      "creator": "Ravi Shankar"
+    }
+  ],
+  "generated_at": "2026-12-30T03:16:12Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos from the 2026-12-30 fetch."
+}

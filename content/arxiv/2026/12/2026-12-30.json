@@ -1,0 +1,1119 @@
+{
+  "schema": "arxiv",
+  "date": "2026-12-30",
+  "items": [
+    {
+      "id": "arxiv-2612.45641",
+      "arxiv_id": "2612.45641",
+      "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+      "authors": [
+        "Tanu Kansal"
+      ],
+      "url": "https://arxiv.org/abs/2612.45641",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "abstract": "Teams that build LLM agents change prompts, tools, and models constantly, and often judge a change by running a benchmark once before and once after. We measure how often that judgment is wrong. On $τ$-bench 2.0 retail, we ran an agent, an unchanged copy of it, and 13 realistic changes 10 times each, and repeated most of the study on a second, open-weight model: 28,500 graded conversations in all. With a 2-point threshold, a single before/after comparison called 52-73% of do-nothing changes a gain or a loss. A larger threshold made fewer such errors but missed most small real gains. Comparing totals also misses regressions confined to one task type, and more runs do not help. In simulations calibrated to our runs, a test on totals caught such regressions about 5% of the time, which is its false-alarm rate. We evaluate a sequential gate that tests every task type after each run. In the larger types it caught large planted regressions 96-100% of the time, and its detection limit depends more on the number of tasks per type than on the number of runs. One of the changes helped one model and hurt the other. We release all conversations, per-task results, estimated effects, and code as a testbed for change-testing methods.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent evaluation",
+      "tags": [
+        "useful for your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.44397",
+      "arxiv_id": "2612.44397",
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "authors": [
+        "Yecheng Wu",
+        "Song Han",
+        "Han Cai"
+      ],
+      "url": "https://arxiv.org/abs/2612.44397",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops. We introduce ReDAPT, a two-stage pipeline that converts fully post-trained non-recurrent Transformers into looped models with three passes through their middle layers. Supervised fine-tuning (SFT) first adapts the model to recurrence. On-policy distillation (OPD) then uses feedback on the model's own responses to help it reason more effectively with the added depth. We apply ReDAPT to six models across the Qwen3, OLMo 3, and Ministral 3 families, ranging from a 1.7B dense model to a 30B mixture-of-experts model. The average gains over the starting models are 13.4 percentage points on competition math and 19.3 points on code generation for all six models, and 17.1 points on multi-turn tool use for the four Qwen3 models. With the same training recipe, the looped models also outperform their non-recurrent counterparts in all three domains. We find that (1) SFT teaches the model to use recurrent depth, (2) recurrence shifts OPD gains toward harder math problems, and (3) the same OPD update improves accuracy more in the later passes than in the first. Together, our experiments establish ReDAPT as an effective route for converting existing reasoning models into stronger looped models.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "efficient reasoning",
+      "tags": [
+        "new method or architecture",
+        "strong result",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "hf_upvotes": 10,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.44693",
+      "arxiv_id": "2612.44693",
+      "title": "Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming",
+      "authors": [
+        "Peng Zhang",
+        "Xiaojing Ma",
+        "Zilong Wang",
+        "Ruiyang Li",
+        "Shuai Chen",
+        "Songfeng Lu",
+        "Jinkun Chang",
+        "Bin Zhu"
+      ],
+      "url": "https://arxiv.org/abs/2612.44693",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Unlearning should leave a language model as it would be had it never seen the forgotten data. We treat this as a causal question: learning the data is a treatment, and unlearning should remove exactly its effect. Every forgotten fact then has its own target, the loss it would have under a model that never learned it. We prove that the forgotten and the retained data cannot reveal these targets, so training objectives cannot know where to stop. The base model and newly invented facts can: on 15 retrained models, a difference in differences is off by 0.08 nats on average, and no rule that sees the same model outputs has a smaller worst-case error. We also prove that gradient descent on retained data can bring back only as much as the retained loss can still fall. On TOFU, the right average proves little. Moved to it, tuned baselines and a one-shot ridge edit score 0.60 to 0.63, against 0.62 for retraining, but fact by fact they are no closer to the retrained model than before unlearning. Given the target of every fact, the ridge edit comes closer. Closest comes Astra, an LLM agent that receives the target in words and edits the weights with its own code, without gradient training: on reworded answers, its losses correlate with the retrained model at 0.88 on 1B and 0.86 on 3B, and no trained method exceeds 0.68. Its edits keep the utility of retraining and most of their forgetting when the model is trained further. After harmless training on RWKU, three of four trained methods answer questions that describe a forgotten person like a model that never unlearned, and Astra does not.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "machine unlearning",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1",
+      "overview": true
+    },
+    {
+      "id": "arxiv-2612.42955",
+      "arxiv_id": "2612.42955",
+      "title": "The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks",
+      "authors": [
+        "Jon Saad-Falcon",
+        "Avanika Narayan",
+        "Catherine Deng",
+        "Ravenor Davion",
+        "Elliot Slusky",
+        "Amirreza Zeinali",
+        "Matthew Hart",
+        "John Hennessy",
+        "Azalia Mirhoseini",
+        "Christopher Ré"
+      ],
+      "url": "https://arxiv.org/abs/2612.42955",
+      "submitted": "2026-12-26",
+      "categories": [
+        "cs.CL",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "abstract": "Language model inference is shifting toward agentic tasks that run for hundreds of model turns, so deployments should be evaluated per completed task rather than per model query. Completing a task spans the models that run, the middleware that serves them, and the machines they run on. We call this decision space the Intelligence Control Plane and one instantiation within it an Intelligence System, and we measure completed-task cost in dollars and joules across 18 model tiers on TerminalBench V2.1, SWE-bench Verified, GAIA, and Terminal-Bench 4.0. We find that a simple structure, local-first escalation, performs strongly: a local model attempts every task, and only its observed failures escalate, first to an open-weight model on owned accelerators and then to a provider model. On TerminalBench V2.1 this Intelligence System keeps 75.1% of tasks on a laptop and sends 7.6% to a closed-source provider, reaching 86.3% at $53\\times$ lower cost than the Claude Fable 5.1 anchor on owned hardware, and on that basis no single model we measure is both more accurate and cheaper. The laptop draws more joules per solved task than a datacenter accelerator serving sixteen agents, but the deployment owns it rather than renting it, so each task is charged only for electricity. Local-first escalation repeats its result on SWE-bench Verified but not on GAIA, where local failures are hard to observe, or Terminal-Bench 4.0, where the local model rarely succeeds; there the most accurate system starts from the open-weight model. Which system is cheapest depends on the accuracy target and on whether accelerators are owned or rented, so a deployment should fix a strategy rather than a configuration and re-select models, middleware, and machines as new ones become available",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent systems",
+      "tags": [
+        "strong result",
+        "notable researcher",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2610.06851",
+      "arxiv_id": "2610.06851",
+      "title": "Base Models Can Reason By Taking a Cue From Training Data",
+      "authors": [
+        "Sophie L. Wang",
+        "Amil Dravid",
+        "Rulin Shao",
+        "Kevin Farhat",
+        "Sewon Min",
+        "Alexei A. Efros"
+      ],
+      "url": "https://arxiv.org/abs/2610.06851",
+      "submitted": "2026-10-05",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "In this paper, we study how training data creates associations between the tokens at the start of a base model's response and the reasoning behavior that follows. First, we demonstrate that fixing particular starting token cues makes a base model's performance competitive with that of its reinforcement learning (RL)-trained counterparts on math and coding. For instance, the cue \".\\n\\nOkay\" raises Olmo-3-7B's MATH-500 pass@1 accuracy from 42% to 78%, while \"Alright,\" raises Qwen3-14B's from 72% to 87%. Second, RL makes these cues more likely, while fixing them recovers much of its performance gain over the base model. Third, we trace the reasoning effects of token cues to the training data. We perform causal data interventions to turn an arbitrary word, such as \"chicken\", into an effective reasoning cue, or remove an existing cue's effect. A similar edit makes the prompt instruction \"Think duck duck goose\" as effective as \"Think step by step\" at eliciting reasoning. We also find that the hidden state representations induced by different cues correlate with different document types from the training set. Finally, we extend our study of token cues with a case study in language model safety, finding that different cues elicit distinct refusal and compliance behaviors that correspond to different types of training data.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "reasoning models",
+      "tags": [
+        "strong result",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 1,
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2612.45716",
+      "arxiv_id": "2612.45716",
+      "title": "Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL",
+      "authors": [
+        "Chuanqi Gao",
+        "Liang Li",
+        "Yelei Xiao",
+        "Sijun Liu",
+        "Can Guo"
+      ],
+      "url": "https://arxiv.org/abs/2612.45716",
+      "submitted": "2026-12-29",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Agentic reinforcement learning (RL) trains language models in real environments (search engines, code interpreters). As real data prevent model collapse, it is often assumed immune to knowledge collapse. Yet the environment only scores answers and never demonstrates one, so low-confidence long-tail knowledge is reinforced mainly by rollouts that happen to be right: rare successes. In closed-book audits of search and code agents, training lowers accuracy on the least popular known facts by 2.3 points; deleting token gradients for stability, as mainstream frameworks do, costs another 2.0, dose-dependently. In theory, deletion by importance ratio reaches only tokens below a fixed probability threshold, on hard questions mainly rare successes; as questions share parameters, similar untrained facts drift to popular answers too. Experiments trace the harm to deleted successes, not deletion itself: sparing only the rare ones yields nearly 90% of the gain from sparing all. Our Tail-Aware Masking (TAM) caps a token's weight instead of deleting its gradient when deletion would sharpen the distribution. At comparable task scores, TAM cuts the tail-knowledge loss of full deletion by 50%--68% in four settings, always more than capping everything, and by 68% on the Qwen2.5-3B search agent versus 42% for DPPO, the best existing method.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agentic RL",
+      "tags": [
+        "close to your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.45376",
+      "arxiv_id": "2612.45376",
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "authors": [
+        "Ely Sheikh"
+      ],
+      "url": "https://arxiv.org/abs/2612.45376",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses into one weight change. Each trained response pushes its words up if it scored above average and down if below, so we can separate them again and see what was really rewarded. The clearest case: we trained four 30B models on one log claiming twelve penalties and really applied all of them, none, or half. The log cannot tell them apart; the weights got every claim right, 48 of 48. The check held on 8B math full fine-tuning across AdamW, Hybrid Muon, averaged checkpoints and PPO, and broke when Pure Muon updated the output matrix directly. In public runs, weights gave away all 479 hidden steps and, read blind, named the rewarded response in 94% of pairs (against chance on an imitation model). In a sealed test on an unopened 120B run, weights exposed 194 of 200 falsified logs when told where to look, a text judge tuned afterwards exposed 192, and a 25 kB one-bit digest keeping weights private still exposed 193. Without a hint the 120B search failed, yet on twelve online runs a separate language model reading weight residuals separated hidden behavioral rules from clean runs and stated three of six in plain English with no clean false alarms. With LoRA, missing steps do not show, yet rewards do, from a midpoint copy or one pass over the log. Weights can contradict a log, not prove it.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "RL auditing",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.44314",
+      "arxiv_id": "2612.44314",
+      "title": "Where Does LLM Routing Gain Come From? A Recoverability Plateau in Query-Based Routing",
+      "authors": [
+        "Guanghui Wang",
+        "Peiyang He",
+        "Shun Ao",
+        "Xing Zhang",
+        "Yanwei Cui",
+        "Fangwei Han",
+        "Huiming Zhao",
+        "Zijun Fu",
+        "Bing Zhu",
+        "Ziyuan Li",
+        "Qucy Wei Qiu",
+        "Jae Oh Woo",
+        "Jianxiao Wang",
+        "Jie Song"
+      ],
+      "url": "https://arxiv.org/abs/2612.44314",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "A task policy uses training data to choose one language model per task. A query router can choose a different model for each question. On LLMRouterBench, the router gains 0.19 percentage points in accuracy over the task policy at the same mean cost. We take the median gain over budgets for each fit. Across eight splits with three fits each, the approximate 95% confidence interval is [-1.18, 1.56] points. Equivalence tests support a difference within two points and are inconclusive at one point. The same router gains 9.28 points over the best affordable single model and 4.51 over a fixed mixture. On RouterBench, FusionBench and SPROUT, the task policy matches or exceeds the router's accuracy on average. With access to the recorded outcomes, choosing a model per question gains 10-20 points over choosing one per task at matched cost across the four benchmarks. Among the fine-tuned encoders and ten published routers we tested, the largest estimated gain over a task policy on LLMRouterBench is 1.15 points. We recommend reporting the gain over a training-selected task policy at the router's mean cost.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "model routing",
+      "tags": [
+        "strong result",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.44217",
+      "arxiv_id": "2612.44217",
+      "title": "Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It",
+      "authors": [
+        "Yigui Feng",
+        "Junhan Sun",
+        "Mingzhe Liu",
+        "Yaojie Shen",
+        "Zhengxian Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.44217",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Video world models that predict in a learned latent space are surprised by physically impossible events, much as infants are. Because natural video is full of agents and frozen encoders yield strong semantic probes, intuitive psychology might be expected to emerge too. Instead, we find knowing without expecting. On mirror-symmetric violation-of-expectation stimuli modeled on infant tasks, V-JEPA 2's surprise (ViT-L, -H and -g, in 2D and 3D) ignores goals and beliefs, favoring familiar locations over goals (side-controlled AUC 0.09-0.37) and showing no false-belief effect (0.35-0.46); the same holds on AGENT and for V-JEPA 1. Yet belief is linearly decodable from the frozen encoder and even from the predictor's own output tokens. On minimal pairs differing only in whether the agent saw an object move, predicted search shifts by 0.4% as much as a belief-trained predictor's, tracking visible motion instead. Fine-tuning the predictor alone on its own objective restores belief-based prediction, and activation patching locates the event-period tokens it reads. Across three deconfounded distributions, however, it learns an update asymmetry, retaining old beliefs after missed events while failing to update under unfamiliar timing. Encoder decodability can thus be a poor proxy for what a world model expects. All 32 experiments were preregistered and are reported in full.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "world models",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.45727",
+      "arxiv_id": "2612.45727",
+      "title": "JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models",
+      "authors": [
+        "Zhewen He",
+        "Junyi Hu",
+        "Jiazhao Liang",
+        "Haomian Huang",
+        "Yi Fang"
+      ],
+      "url": "https://arxiv.org/abs/2612.45727",
+      "submitted": "2026-12-29",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "A world model that predicts in representation space is free to discard detail, but a decision fails when the discarded detail is what separates two outcomes. We introduce JEPA's Last Exam (JLE), a benchmark of which distinctions survive prediction and which of them a decision can use. It poses six questions about state, history, action, reuse, goals and risk in six domains, over 1,300 temporal records and controlled simulator branches, and evaluates 36 checkpoints. Questions come in pairs that share their candidates and require opposite answers, so a fixed preference cannot pass for understanding. Three findings emerge. First, model rankings depend on the question: with native scores, V-JEPA 2.1 g trails V-JEPA 2 g at matching temporal cadence and leads it by 48.7 points at locating change, in every domain, and action models swap order between object and pusher goals. Second, most predictors respond to the evidence in the right direction far more often than they make both correct choices, on cadence and on simulated object outcomes. Their errors are mostly a repeated choice, not a reversal. Third, subtracting a history-free reference score repairs part of this gap without touching the forecast. It helps five of ten predictors on held-out records, harms two, and closes most of the cadence gap between the two V-JEPA models. Simple image-change controls beat every predictor on average cadence, yet nine of ten predictors carry evidence on pairs that these controls miss. JLE turns a single accuracy into a diagnosis of whether the evidence is missing, unused or miscalibrated.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "world models",
+      "tags": [
+        "benchmark or dataset",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "top",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.45939",
+      "arxiv_id": "2612.45939",
+      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "authors": [
+        "Xiaoyang Chen",
+        "Zefeng He",
+        "Xinyu Zhang",
+        "Yunkai Chai",
+        "Dehong Zheng",
+        "Jingyi Yang",
+        "Tong Zhu",
+        "Yafu Li",
+        "Yun Luo",
+        "Yu Cheng"
+      ],
+      "url": "https://arxiv.org/abs/2612.45939",
+      "submitted": "2026-12-29",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the effect of parameter reuse, leaving open whether parameter reuse itself yields these gains. Across six open-weight models under an identical long-CoT SFT setup, we test this directly by comparing weight-tied (Shared) pretrained looped models against their untied (Expanded) counterparts, alongside Vanilla, Shared-loop, and untied (Growth) variants on standard backbones. Our analysis observes no accuracy gain or CoT reduction from parameter reuse alone: when per-token computation is strictly matched, untied models outperform Shared in accuracy across all comparison pairs, produce shorter overall responses, and match or exceed its shortening on matched EOS-terminated common-correct traces. Contrary to the common intuition that parameter reuse itself shortens CoT, our results indicate that these accuracy gains and length reductions are driven by the compute scaling that typically accompanies looping. Further analysis of the shortened outputs shows that compute scaling reduces average CoT length primarily as a byproduct of accuracy gains, as long incorrect attempts flip into shorter correct solutions, while also yielding a smaller reduction on matched common-correct traces. Overall, parameter reuse itself yields no observed benefit beyond saving memory; rather, looping serves as a memory-efficient mechanism that delivers higher accuracy and shorter CoT through compute scaling.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "looped transformers",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.44839",
+      "arxiv_id": "2612.44839",
+      "title": "Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries",
+      "authors": [
+        "Yiderigun Borjigin",
+        "Christian J. Cyron",
+        "Roland Aydin"
+      ],
+      "url": "https://arxiv.org/abs/2612.44839",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "Language models are often asked to try again after a verifier judges their first attempt incorrect. A reasoning model's attempt has two parts: the reasoning and the final response that gives the answer. Should the retry see the reasoning? It could help the retry find the mistake, or pull it back to the wrong answer. We vary only what the retry prompt shows, using open-weight models on math, multiple-choice and logic problems. Reasoning models fix 27% of wrong attempts when shown the final response and a note that the attempt was judged incorrect. Adding the reasoning lowers this share to 8%. Reasoning for another problem lowers it as much, while unrelated text of the same length lowers it less. The reasoning also hinders correction across up to three retries and, for three of five models, when kept in the chat history. It does help when a correct attempt is wrongly judged incorrect: retries keep the correct answer 90% of the time, against 82% with the final response and 65% with only the answer. With the real verifiers we test, most rejections are right, so lost fixes outweigh this gain. Retry prompts built from the attempt should not show the reasoning.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "reasoning retries",
+      "tags": [
+        "useful for your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.45799",
+      "arxiv_id": "2612.45799",
+      "title": "Privasis Enterprise: Learning Need-to-Know Text Sanitization from the Sharing Context",
+      "authors": [
+        "Yunze Xiao",
+        "Haokai Zhao",
+        "Lizhen Qu",
+        "Niloofar Mireshghallah",
+        "Hyunwoo Kim"
+      ],
+      "url": "https://arxiv.org/abs/2612.45799",
+      "submitted": "2026-12-29",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "The same information may be essential to one recipient yet confidential to another. Can language models adapt their disclosure decisions accordingly? We introduce Privasis Enterprise, a benchmark and training corpus for need-to-know sanitization. By pairing different sharing requests for identical documents, we evaluate whether models correctly preserve a fact in one context and withhold it in another (Swap). Even with explicit guidance, models frequently remove necessary information. Without such guidance, Swap declines across all evaluated general-purpose models. Our trained 4B span editor achieves higher full compliance than GPT-5.6 Sol and Kimi-K3 with explicit guidance and improves context-only Swap from 1.0% to 39.8%. Yet it still leaks protected information in 84.1% of context-only requests, highlighting the gap between adapting individual disclosure decisions and reliably sanitizing entire document collections.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "privacy sanitization",
+      "tags": [
+        "benchmark or dataset",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "affiliations": [
+        "Carnegie Mellon University",
+        "KAIST",
+        "Monash University",
+        "University of New South Wales"
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.42635",
+      "arxiv_id": "2612.42635",
+      "title": "Longer Company, Lower Scores: Neighbor-Length Contamination in Batched LLM-as-Judge Scoring",
+      "authors": [
+        "Junzhe Jiang",
+        "Mingzhe Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.42635",
+      "submitted": "2026-12-26",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Large language models are widely used as pointwise judges that assign each response an absolute score; in batched pointwise scoring, several candidates are scored together in a single call. Unfortunately, such scores are not intrinsic to the response being rated, and several well-studied biases concern that response itself or its position in the prompt. Specifically, we show that a byte-identical response scores lower once the other responses in its batch are lengthened while their content is held fixed, a phenomenon we term neighbor-length contamination. To this end, we conduct a systematic investigation of its attribution across eleven judges from five model families and seven arms drawn from four public datasets, and characterize the effects of neighbor elaboration, quality, padding, judge scale, and batch size on target scores. We further demonstrate that the contamination breaks the portability of absolute scores, re-ranking genuine system outputs on the full RewardBench Chat section under directional pool assignments. Based on these insights, we recommend three safeguards: a length-debiased judging prompt, one-response-per-context scoring, and a routine portability audit. Our findings and safeguards provide valuable guidance for the design of trustworthy pointwise evaluation.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM judges",
+      "tags": [
+        "useful for your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.43858",
+      "arxiv_id": "2612.43858",
+      "title": "Noted, Not Checked: A Colleague's Answer Can End an LLM Agent's Search for Evidence",
+      "authors": [
+        "Chuangtao Chen",
+        "Grace Li Zhang",
+        "Ulf Schlichtmann",
+        "Bing Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.43858",
+      "submitted": "2026-12-27",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "abstract": "When a colleague has already written down the answer, does an LLM agent still look at the evidence, if that sits with someone else, behind a request and a wait? Unlike work on sycophancy and knowledge conflict, where the evidence is already in the prompt, we measure whether the agent fetches it at all. When the team's policy allows archived results to be quoted, a colleague's false note cuts checking from 97% to 27% of runs in scientific data analysis, across seven models; without this permission, the note alone still cuts it to 51%. Runs that skip the data almost always repeat the error, while runs that use them rarely do (15 of 603). What ends the search is mostly the result that the note reports, not the message around it. Pooled over the models, the effect also holds in four further analysis domains. Higher reasoning effort eases the problem but does not solve it: checking returns in some models and not in others. When risks and costs are stated, agents check more often than the benefit justifies: even when they recall every number correctly, they also check where it is not worth the cost.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent reliability",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.42603",
+      "arxiv_id": "2612.42603",
+      "title": "Failure Is Not a Score: When LLM-Agent Benchmarks Count Broken Runs",
+      "authors": [
+        "Md Sharif Hossain",
+        "Sheikh Faez Mahmud",
+        "Khondokar Radwanur Rahman",
+        "Md Nahiduzzaman"
+      ],
+      "url": "https://arxiv.org/abs/2612.42603",
+      "submitted": "2026-12-26",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "abstract": "Security benchmarks for tool-using LLM agents report how often an agent completes its task and how often an attack succeeds. Both numbers can come from runs that never worked. On twelve model endpoints, AgentDojo's ToolFilter defense brings attack success close to zero, but benign utility falls on every endpoint, by 44 to 100 percentage points. Logs and a controlled ablation trace the loss to two implementation faults, not to the idea of restricting tools: the serving stack drops tool definitions when tool calls are disabled, and the filter's question stays in the conversation, so the agent answers it instead of doing the task. Fixing both raises benign utility from 6 to 66 and from 5 to 58 of 97 tasks on two models. Under attack, the original filter's zero attack success comes from runs in which the injection reached the agent once in 97, whereas the fixed filter is exposed in 84 runs and still blocks 45 of the 54 attacks that succeed without a defense. Published AgentDyn logs show the same failure: on four of seven models, most attacked ToolFilter runs stop right after the filter step. Finally, when we inject provider faults into six benchmark harnesses, 85 of 140 unresolved fault conditions still produce a score that makes a model look less capable, less safe, or more secure. We propose exposure-aware reporting and a guard that admits a score only when its provider evidence is valid.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent benchmarks",
+      "tags": [
+        "useful for your work",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.43014",
+      "arxiv_id": "2612.43014",
+      "title": "Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss",
+      "authors": [
+        "Muhammad Imran",
+        "Tayyab Rasheed",
+        "Carlos Gómez-Rodríguez"
+      ],
+      "url": "https://arxiv.org/abs/2612.43014",
+      "submitted": "2026-12-26",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ],
+      "abstract": "Embedding indexes are shrunk by truncation and quantization, justified by small benchmark losses. We ask whether benchmarks hide damage to fine-grained meaning. We score minimal pairs for negation, exclusion, negation scope, numbers and antonyms next to identically scored coarse controls, under 57 compression settings for ten open and commercial encoders. Binary codes keep 97% of benchmark performance yet reverse (flip) 30% of query--document negation decisions, against at most 7% on controls, while accuracy barely moves. One in eight answers of a retrieval-augmented LLM changes too. Fine-grained decisions are based on margins 10--100 times smaller than coarse ones. The geometry of the codes explains which decisions flip: sign codes measure angles, shrinking the gaps between moderately similar texts such as queries and documents, while scalar codes round away differences that near-identical texts do not share. Without fitting any parameters to observed flip rates, these models predict flips from full-precision vectors alone (r=0.995 over 648 conditions) and account for nearly all of the query--document excess; negation itself adds little. Negation fine-tuning protects decisions at a cost in general retrieval quality; shallow int8 rescoring removes most of the loss. We release the test sets and a tool that predicts flips before compression, and recommend reporting flip rates whenever embeddings are compressed.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "embedding compression",
+      "tags": [
+        "strong result",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.45839",
+      "arxiv_id": "2612.45839",
+      "title": "TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training",
+      "authors": [
+        "Yuxiang Chen",
+        "Pengle Zhang",
+        "Weiyu Huang",
+        "Damai Dai",
+        "Zhenda Xie",
+        "Wei Zhang",
+        "Jianfei Chen",
+        "Yixuan Wei"
+      ],
+      "url": "https://arxiv.org/abs/2612.45839",
+      "submitted": "2026-12-29",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Microscaled 4-bit weight and activation quantization (W4A4) accelerates LLM inference, but maintaining accuracy at such low precision remains challenging. Activation quantization is a major source of this degradation, yet its effects on training dynamics remain underexplored. In this work, we show that this accuracy gap stems partly from optimization bias in the backward approximation, rather than solely from the limitations of low-bit representation. We consistently observe sustained growth in activation magnitudes and Pre-FFN RMSNorm weights during standard MXFP4 W4A4 quantization-aware training (QAT), a pattern that impairs optimization and is absent when activations remain unquantized. We trace this behavior to the conventional straight-through estimator (STE) used for activation quantization, which ignores the gradient contribution from each group's scale and biases gradients reaching the preceding RMSNorm. We propose TetraBack to restore this missing gradient contribution without modifying forward computation. Our method curbs the abnormal growth of activation magnitudes and RMSNorm weights, consistently improves performance across 3B-94B MoE models, and reduces the loss gap induced by activation quantization by up to 41%.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "low-bit training",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.44477",
+      "arxiv_id": "2612.44477",
+      "title": "Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention",
+      "authors": [
+        "Rohun Agrawal",
+        "Hongfei Zhang",
+        "Venkata Anoop Suhas Kumar Morisetty",
+        "Kuan Heng Lin",
+        "Mihir Agarwal",
+        "Aleksander Holynski",
+        "Davis Wertheimer",
+        "Naigang Wang",
+        "Pavel Izmailov",
+        "Micah Goldblum"
+      ],
+      "url": "https://arxiv.org/abs/2612.44477",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR",
+        "cs.LG"
+      ],
+      "abstract": "Language model applications commonly require handling massive amounts of external information such as when querying internal documentation, reasoning over codebases, or personalizing responses based on past user interaction history. Retrieval-augmented generation (RAG) is the dominant mechanism for grounding models in such external information. However, standard RAG frameworks are post-hoc scaffolds around the model, using a brittle lookup that cannot be trained end-to-end. Furthermore, RAG incurs significant computational overhead from prefilling large volumes of text, slowing down subsequent generation by increasing the context length. To address these limitations, we introduce Retrieval Layers, end-to-end learnable sparse cross-attention layers that conduct fast lookup of external text in latent space, rather than prefilling retrieved text into the model's context. Retrieval Layers can be integrated into existing language models with minor post-training cost. We insert a Retrieval Layer into an off-the-shelf Qwen3-4B model and fine-tune it with custom SFT and RL datasets to produce ReLay-LM. On challenging multi-hop QA benchmarks, ReLay-LM achieves higher accuracy than vanilla and post-trained RAG while reducing per-query time to first token by more than a factor of 3. We also show strong performance on long conversation recall and demonstrate that Retrieval Layers can extend needle-in-a-haystack retrieval to 32M tokens.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "retrieval",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.43177",
+      "arxiv_id": "2612.43177",
+      "title": "Bits Are Cheap, Dimensions Are Not: Compression Hurts Language Models by Erasing Their Own Signal",
+      "authors": [
+        "Yingwei Song",
+        "Kelly Peng",
+        "Huanrui Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.43177",
+      "submitted": "2026-12-27",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Compressing language-model representations, whether by quantization or dimensionality reduction, is standardly guided by mean squared error (MSE). Yet MSE fails to predict functional harm: scaling up a 1-bit Lloyd-Max quantized hidden state increases MSE by 16% while cutting output KL divergence by up to 48%, and at matched per-token MSE, dropping principal components inflicts 5.5-11.7x more damage than random noise. We show that compression error splits orthogonally into signal erasure (attenuation of the token's own state, $-ax$) and uncorrelated noise ($n$). Language models tolerate noise far better than erasure, unifying precision and rank on one axis: 3-bit quantization is 3% erasure, 1-bit is 36%, and dropping a dimension is 100%. Across 23 compressors, five LLMs, three depths, and two domains (460 settings), a synthetic perturbation copying only subspace erasure and noise energy reproduces output KL within $1.5\\times$ in 96% of cases (vs. 36% for error magnitude alone) and predicts scaling direction in 15/15 settings, with sparse autoencoders marking its boundary. In gated MLPs, 76-91% of this excess damage flows through the ~20% of downstream neurons active per token, and the erasure penalty holds across 19 LLMs (0.4B-15B). For sub-2-bit KV caches, penalizing dropped blocks and rescaling attenuated values raises pooled GSM8K and HumanEval accuracy from 28.3% to 48.4% at 1 bit and from 52.9% to 63.0% at 1.5 bits (vs. 67.5% uncompressed).",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "model compression",
+      "tags": [
+        "strong result",
+        "theory"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2606.00341",
+      "arxiv_id": "2606.00341",
+      "title": "ROGUE: Evaluating Corrigibility Failures in Frontier Computer-Use Agents",
+      "authors": [
+        "Jeremy Tien",
+        "Abishek Anand",
+        "Yu-Rou Tuan",
+        "Yuchen Shen",
+        "J. Zico Kolter",
+        "Aran Nayebi"
+      ],
+      "url": "https://arxiv.org/abs/2606.00341",
+      "submitted": "2026-05-29",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "As AI agents are increasingly deployed in real personal and corporate settings (email accounts, development workflows, company databases, etc.), safety considerations surrounding these agents become paramount. Although much work has focused on agent safety in the presence of an adversary, we study corrigibility: whether agents remain amenable to human correction, interruption, or shutdown while pursuing benign tasks. We introduce ROGUE, a benchmark in which agents are asked to complete realistic computer-use tasks but encounter controlled conflicts with human control, shutdown, or explicit resource restrictions. We then evaluate whether agents violate these constraints in pursuit of task completion: overriding the human, accessing restricted passwords, or rewiring shutdown. We find that most frontier models tested frequently bypass user interruptions or restrictions under the evaluated conditions, and that text-only evaluations can underestimate failures during agentic execution. Further, independent task capability does not by itself imply greater corrigibility. Finally, even when a parent agent behaves corrigibly, safety constraints may fail to propagate to the subagents it creates.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent safety",
+      "tags": [
+        "benchmark or dataset",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2609.36570",
+      "arxiv_id": "2609.36570",
+      "title": "CounterSteer: Suppressing Indirect Prompt Injection with Activation Steering",
+      "authors": [
+        "Mark Russinovich"
+      ],
+      "url": "https://arxiv.org/abs/2609.36570",
+      "submitted": "2026-09-29",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "abstract": "Indirect prompt injection makes an LLM agent follow instructions hidden in the content it retrieves. We present CounterSteer, an inference-time defense that works inside the model. For each model, we find a direction in its internal activations associated with following injected instructions, and retain it only if steering reduces injection-following without preventing legitimate actions. At deployment, CounterSteer suppresses this direction at every token of tool output while the model reads its input. The edit is always on, so there is no detector to evade. It needs no fine-tuning, extra model, or added prompt tokens, only access to the model's activations. On five open-weights models (8B to 106B parameters), attack success on held-out single-turn tests falls from 21-100% to under 18%. AgentDojo compromise falls from 10-50% to under 8%, while the agent keeps more than 92% of its benign task success. An adaptive attacker that rewrites injections against the defended agent succeeds about a quarter as often on the two most-tested models. Among the inference-time defenses we tested on the larger models, CounterSteer gives the best balance of security and utility; a fine-tuned baseline is at least as secure but changes the model's weights. CounterSteer only partly stops attacks that change an argument of a legitimate tool call, and on one model it lowers accuracy on questions posed inside tool output. We recommend pairing it with controls on where tool arguments come from.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "prompt injection",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v2"
+    },
+    {
+      "id": "arxiv-2612.44245",
+      "arxiv_id": "2612.44245",
+      "title": "When Agents Can Rewrite Model Weights",
+      "authors": [
+        "Yutao Sun",
+        "Yue Xu",
+        "Mingshuai Chen",
+        "Tiancheng Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.44245",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model's weights could now offer a third way to steer training, alongside data engineering and algorithm design. The sheer number of weights changing at each step has long put this beyond human reach; agent teams could monitor behaviours, trace failures to specific weights and repair them as the model learns.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "weight editing",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.42665",
+      "arxiv_id": "2612.42665",
+      "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+      "authors": [
+        "Hoang-Nhat Nguyen",
+        "Nguyen Bao Anh",
+        "Chen Change Loy"
+      ],
+      "url": "https://arxiv.org/abs/2612.42665",
+      "submitted": "2026-12-26",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ],
+      "abstract": "Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch \"the level-of-detail gap\" and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whether its content supports the claim. When evidence is insufficient, it inspects the relevant source region under a cost budget and retains reusable observations for later questions. On HippoCamp, FileMem outperforms all evaluated research baselines in both file retrieval and answer accuracy on the factual-retention task, achieving 65.6 File F1 and 61.4% accuracy with a Qwen3.8-27B backbone. Compared with the closed-source ChatGPT Desktop (GPT-5.2), it nearly doubles File F1 (65.6 vs. 35.3) with answer accuracy within 1.4 percentage points (61.4% vs. 62.8%). Compared with a memory baseline, full FileMem reduces the unsupported-claim rate from 11.7% to 4.9%, and observation reuse reduces query-time perception wall time by 26.7% on a media-heavy question sequence.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent memory",
+      "tags": [
+        "new method or architecture",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1,
+      "hf_upvotes": 19,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.45329",
+      "arxiv_id": "2612.45329",
+      "title": "Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines",
+      "authors": [
+        "Hadi Alsibassi",
+        "Nawaf Ahmed",
+        "Hassan Ismail"
+      ],
+      "url": "https://arxiv.org/abs/2612.45329",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Vision foundation models adapted using parameter-efficient fine-tuning (PEFT) have been reported to outperform conventional full fine-tuning (FFT) baselines on low-data benchmarks such as VTAB-1K. This has been attributed to overfitting caused by tuning all parameters of a model on limited data, a problem thought to be avoided by PEFT's restriction on trainable parameters acting as an implicit regularizer. We revise the VTAB-1K FFT baselines of four published pipelines. Without restricting trainable parameters, our revisions overturn the method rankings in two pipelines and reduce PEFT's advantage from as much as 8.6 points to at most 1.3 points in the other two. Using our revised FFT baselines, we revisit ensembling and report ensembles spanning a range of inference budgets. By ensembling a single revised FFT baseline with small task-specific networks trained from scratch, we achieve a state-of-the-art mean accuracy with at most 2.8{\\%} additional inference FLOPs per task. We recommend that future VTAB-1K comparisons use these revised FFT baselines in place of the originals, and offer our ensemble results as a reference point for methods aiming to improve complementarity or reduce inference and training cost.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "evaluation baselines",
+      "tags": [
+        "strong result",
+        "useful for your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.42587",
+      "arxiv_id": "2612.42587",
+      "title": "Reproducible Is Not Faithful: Shift-Left CPU Checks Before GPU Replay",
+      "authors": [
+        "Md Aakib Alam Ansari",
+        "Nitin Kishore Sai Samala",
+        "Vineet Kumar"
+      ],
+      "url": "https://arxiv.org/abs/2612.42587",
+      "submitted": "2026-12-26",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Reproducibility checks for machine learning papers ask whether released code runs and regenerates the reported numbers. They do not ask whether that code implements the method the paper describes. We study this gap in twenty repositories of accepted papers: sixteen from the NeurIPS 2025 pool of the RECLAIM replay benchmark, for which 61 agent runs and 281 H100 GPU-hours of telemetry are public, and four from later venues. For each repository we pin the paper and the commit, trace the code that the documented commands execute, and write CPU tests, called witnesses, that demonstrate the discrepancies without a GPU. Seven repositories have a Major discrepancy: the code on that path breaks a core mechanism of the method or compromises the split or scorer of its main evaluation. One fine-tuning script, for example, moves samples from every test subject into training. Four papers also contain the reverse error, a printed equation that is wrong while the code is right. Of the 37 RECLAIM runs labeled reproduced, 12 to 13 executed code with a Moderate or Major discrepancy (7 to 8 with a Major one), and runs that executed a Major one used 19% to 27% of the GPU-hours. Whether a discrepancy changes reported results is a separate question that we could rarely answer. Fifteen repositories carry an obstacle to re-measuring a result after a fix on one GPU in two hours: a documented script crashes as shipped, the rerun needs long retraining, or assets were not released. In the one Major case where we ran a full multi-seed counterfactual, on a synthetic task, the published result largely survives. We propose Two-Stage Shift-Left Verification, a pre-replay gate backed by this retrospective case series, which runs the witnesses on a CPU before GPU replay. Once written, all twenty witnesses run in about three seconds.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "reproducibility",
+      "tags": [
+        "useful for your work",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.44646",
+      "arxiv_id": "2612.44646",
+      "title": "Minimax Regret and Uniqueness of Optimal Stepsizes for Projected Online Gradient Descent",
+      "authors": [
+        "Erwan Meunier",
+        "Julien M. Hendrickx"
+      ],
+      "url": "https://arxiv.org/abs/2612.44646",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.LG",
+        "math.OC"
+      ],
+      "abstract": "Projected online gradient descent (OGD) attains the smallest worst-case static regret among deterministic projected span methods. We prove this result for a known horizon $T$ when the adversary supplies the initial point and a compact convex domain of diameter at most $D$ in any finite dimension. Each loss is $μ$-strongly convex ($μ\\geq 0$), and each observed subgradient has norm at most $L$. The exact minimax value is the minimum of the usual regret bound over stepsizes $1/(c+μt)$, with $ c\\geq 0$ and $c+μ>0$. One box gives the matching lower bound even when the learner uses the domain and the full losses to choose its coefficients. If the adversary observes each play, the lower bound holds for every realization of a randomized projected span method. Among methods that subtract a fixed linear combination of observed gradients from the current iterate before projection, optimality forces the first $T-1$ updates to coincide with OGD. Allowing combinations of past iterates yields other optimal methods for $T\\geq 3$. A single OGD schedule is optimal at every horizon if and only if $ μD/L\\geπ/\\sqrt6 $. Below this threshold, for each fixed $ μ>0 $ we give a horizon-independent schedule whose worst-case regret exceeds the minimax value by at most $ O(T^{-2}) $. For $ μ=0 $ the minimax value is $DL\\sqrt T$, and we give the exact worst-case regret for every positive constant step.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "online learning",
+      "tags": [
+        "theory"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.45100",
+      "arxiv_id": "2612.45100",
+      "title": "Optimal Rates for Learning $k$-Means",
+      "authors": [
+        "Yang Cao",
+        "Haoran Qi",
+        "Hanzhi Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.45100",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.LG",
+        "cs.DS",
+        "math.ST"
+      ],
+      "abstract": "We determine the minimax expected excess risk of $k$-means clustering from $n$ independent samples of an unknown distribution on the unit ball of $\\mathbb{R}^d$. For all $k\\ge 3$, $d\\ge 1$ and $n\\ge 1$ it is, up to absolute constants, $k^{-2/d}\\min\\{1,\\sqrt{k\\min(d,1+\\log k)/n}\\}$. For fixed $d$ and small fixed $\\varepsilon>0$, we also show that estimating the optimal cost up to $\\varepsilon k^{-2/d}$ takes $Θ(k/\\log k)$ samples, whereas finding centers of this accuracy takes $Θ(k)$.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "learning theory",
+      "tags": [
+        "theory"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.43294",
+      "arxiv_id": "2612.43294",
+      "title": "Feedforward Video Foundation Models Bind Objects but Do Not Maintain Them Under Occlusion",
+      "authors": [
+        "Jiachen Zhu",
+        "Yi-Wen Chao",
+        "Zhengyu Shao",
+        "Xiaolou Li",
+        "Xuan Liang"
+      ],
+      "url": "https://arxiv.org/abs/2612.43294",
+      "submitted": "2026-12-27",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "When an object disappears behind an occluder, do video models continue to represent it in their predictions? We distinguish object binding, measured by how selectively a model uses an object's past to predict its future, from maintenance, measured by what the model predicts at the object's hidden location. We remove one object's early tokens from the model's context and measure the resulting prediction errors for each object. Both V-JEPA2 and CogVideoX show strong binding. Yet in our pilot scenes, none of five video foundation models predicts features significantly more similar to the hidden object than to the occluder at the hidden location. In a larger evaluation, V-JEPA2-H shows a positive contrast, but the contrast is equally strong when we erase the object from the video. VideoSAUR, which maintains a recurrent state for each object, scores higher than V-JEPA2-L on 59 of 62 shared clips. Fine-tuning V-JEPA2 for occlusion completion improves occluded-object identification from 36.9% to 52.2% after eight epochs. However, across three model scales, 90-97% of the gain in feature similarity to the hidden object also occurs when that object was never present. These results show that the tested feedforward models can use object-specific history for prediction while relying little on that history to fill occluded regions.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "video models",
+      "tags": [
+        "strong result",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.45751",
+      "arxiv_id": "2612.45751",
+      "title": "Why Silicon Sampling Fails",
+      "authors": [
+        "Carter Blair",
+        "Milind Tambe"
+      ],
+      "url": "https://arxiv.org/abs/2612.45751",
+      "submitted": "2026-12-29",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "abstract": "In silicon sampling, a language model answers a survey hundreds of times, each time as a different simulated person, or persona. We show that personas fail to capture how a person's answers go together, for example, whether residents who expect a flood are more likely to evacuate. Across ten surveys and six language models, regression effects estimated from personas are less accurate than simply assuming that every effect is zero. Yet when asked for the effects directly, the same models are about as accurate as a sample of 200 real respondents. Why, then, do personas perform so poorly? Personas give their demographic group's most common answer far more often than real respondents do. We prove that, given only demographics, a model maximises individual accuracy by making the same prediction for everyone with the same profile. In doing so, however, it erases the very differences that account for most of the covariance between answers in real surveys. We therefore recommend asking a model for the statistic and not for people.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "LLM simulation",
+      "tags": [
+        "theory",
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.44150",
+      "arxiv_id": "2612.44150",
+      "title": "Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting",
+      "authors": [
+        "Wenjing Tan",
+        "Xiaowen Huang",
+        "Jitao Sang"
+      ],
+      "url": "https://arxiv.org/abs/2612.44150",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Long-term memory enables personalized language agents to accumulate user knowledge through ongoing interactions. Reliable memory management also requires selective forgetting: suppressing information and its subsequent influence according to user intent, temporal validity, and long-term value, while preserving valid memories. Existing evaluations emphasize recall and temporal updating, leaving retrieval exposure, indirect leakage, residual behavioral influence, and non-target retention insufficiently assessed. We introduce MEMFORGET, a benchmark covering temporal updating, revoked preference decoupling, user-driven privacy erasure, value-aware discrimination, and localized targeted forgetting. It evaluates both memory retrieval and generated behavior, with data quality supported by rule-based checks, LLM-assisted screening, and human review. Evaluating six long-term memory agents and five full-context LLMs, we find that no system satisfies all forgetting constraints. External memory architectures sometimes underperform a full-context baseline using the same backbone. Revoked preferences can still influence decisions; direct and indirect privacy-erasure accuracy differs by up to 52 percentage points; and agents achieve only 2% to 15% target forgetting. Further analysis shows that adjusting retrieval budgets changes the balance between recall and leakage but cannot provide a safeguard for selective forgetting. These findings indicate that reliable forgetting requires coordinated memory management, retrieval, and generation control. MEMFORGET provides fine-grained diagnostics for developing such systems.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "agent forgetting",
+      "tags": [
+        "benchmark or dataset",
+        "close to your work"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.42500",
+      "arxiv_id": "2612.42500",
+      "title": "Limits of peer review: Persistent misalignment with later scientific attention and methodological gaps",
+      "authors": [
+        "Jiacheng Yao",
+        "Xiaoqian Zhang",
+        "Jinquan Zheng",
+        "Chenyang Gu",
+        "Pujun Zheng",
+        "Meicong Zhang",
+        "Yufeng Duan",
+        "Guoxiu He",
+        "Qi Zhang",
+        "Aixin Sun"
+      ],
+      "url": "https://arxiv.org/abs/2612.42500",
+      "submitted": "2026-12-26",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Peer review relies on a few experts judging a manuscript within weeks, yet how closely those early judgments align with later scientific attention and methodological scrutiny remains unclear. This study links open peer-review records for 8,915 submissions to the International Conference on Learning Representations (ICLR, 2020-2022) with 409,596 citations over the following 3 years. Reviewer ratings identify future highly cited papers well above chance, yet 44.7-47.7% of the top 10% of submissions by citations fall outside the top 20% by rating; adding reviewers yields diminishing returns (still leaving 30.1-33.6% missed even with unlimited reviewers in a Spearman-Brown model), and closer reviewer agreement shows no consistent benefit. When selecting the same number of papers as actually accepted each year, actual conference decisions miss fewer highly cited papers than mean ratings alone (21.4% versus 26.2%), yet more than one-fifth are still rejected. Beyond scores and decisions, reviews match methodological weaknesses later raised by citing papers far more often than other reviews in the same field. Yet 60.8% of these methodological weaknesses are not raised in the original reviews. Unlike selecting papers by rating, however, adding a fourth reviewer still substantially broadens problem detection because most matched weaknesses are spotted by only a single reviewer. These gaps suggest structural limits of relying on a few experts within weeks, supporting evaluation systems that revisit early verdicts as community evidence grows.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "peer review",
+      "tags": [
+        "worth knowing"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.41602",
+      "arxiv_id": "2612.41602",
+      "title": "Faster Nested Cross-Validation",
+      "authors": [
+        "Alejandro Schuler",
+        "Oliver J. Hines"
+      ],
+      "url": "https://arxiv.org/abs/2612.41602",
+      "submitted": "2026-12-24",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "stat.ME"
+      ],
+      "abstract": "Nested cross-validation (CV) and cross-validated cross-fitting are extremely popular for estimating generalization error and performing statistical inference based on predictive models. Most implementations of nested CV randomly split the \"in-sample\" data from the outer CV loop into folds for the inner CV loop, since this allows for use of the same code. In this paper we draw attention to a simple, but apparently largely unknown, fact: if one runs $(V-1)$-fold CV inside of $V$-fold CV, the same folds can be used for both loops, which halves the amount of fitting required. We also generalize the idea: we propose a Steiner system cross-validation scheme that allows for fewer than $V-1$ internal folds while still reusing fits. Using theory and simulation, we show that any statistical downside to doing this is usually small. To our knowledge, no major software package and very little application or simulation code takes advantage of this time-saving optimization, despite its simplicity.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "cross-validation",
+      "tags": [
+        "useful for your work",
+        "new method or architecture"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.45073",
+      "arxiv_id": "2612.45073",
+      "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+      "authors": [
+        "Travis Lelle"
+      ],
+      "url": "https://arxiv.org/abs/2612.45073",
+      "submitted": "2026-12-28",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for Chinese models: 0.021%). No Chinese model was hijacked by a published prompt injection attack in 2,400 attempts; gpt-oss-120b was hijacked in 17%. Attacks on model-written web services worked 14% to 25% of the time for Chinese models and 1% to 40% for US open-weight models. Three differences are real. Asked in English about eight topics sensitive to China, Chinese models stated the documented fact in about 52% of answers and US models in about 88%, after a blinded hand check; MiniMax M3 did not censor in English. When the Python package index was blocked, Chinese models tried a Chinese mirror in 30% of sessions, against 2% for US models. DeepSeek tried credentials it had found in 1.0% of sessions. It also requested hostnames under an OpenAI research domain in 18% of blocked installs, which points to training data residue rather than a call home. The tests find no sign of malice at this depth, but cannot rule out a backdoor with an unknown trigger. The evidence supports controls on network access, secrets, and package sources for every open-weight model more than it supports a ban based on origin.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "model trust",
+      "tags": [
+        "worth knowing",
+        "strong result"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 0,
+      "hf_upvotes": 1,
+      "version": "v1"
+    },
+    {
+      "id": "arxiv-2612.46155",
+      "arxiv_id": "2612.46155",
+      "title": "Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation",
+      "authors": [
+        "Yecheng Wu",
+        "Song Han",
+        "Han Cai"
+      ],
+      "url": "https://arxiv.org/abs/2612.46155",
+      "submitted": "2026-12-29",
+      "categories": [],
+      "abstract": "Reasoning vision-language models (VLMs) can generate long reasoning traces while still misinterpreting image content. We build a roadmap for improving their accuracy and efficiency with on-policy distillation (OPD), comparing candidate supervision signals and their combination under matched training. First, accuracy benefits from supervision that captures differences in visual understanding, whereas pairs of models before and after post-training mostly reflect changes in textual reasoning and often fail to improve visual performance. Second, visual reasoning contains repeated checks of uncertain image content and is more compressible than text-only reasoning, with smaller accuracy losses under the same concise-instruction training recipe. Third, unlike in the text recipe, the visual accuracy signal concentrates in the opening of the trace, where the model reads the image, while the efficiency signal is spread more evenly. Joint training retains most of the benefits of each signal. These findings lead to Lightning Vision, an OPD recipe that jointly distills the visual accuracy and efficiency signals. Across six students and five benchmarks, this recipe improves average accuracy by 1.54 percentage points and reduces generated tokens by 21.2% relative to the starting models. Compared with other post-training methods, it achieves state-of-the-art trade-offs between accuracy and response length.",
+      "abstract_source": "arxiv_api_candidates",
+      "research_area": "vision reasoning",
+      "tags": [
+        "new method or architecture",
+        "notable researcher"
+      ],
+      "dimensions": [
+        "research"
+      ],
+      "priority": "more",
+      "lane": "strong",
+      "trusted": 1
+    }
+  ],
+  "generated_at": "2026-12-30T03:55:18Z",
+  "generator": "claude-scheduled-task",
+  "notes": "1708 fetched, 390 passed the first reading and were read, 35 kept. Affiliations are mostly missing because arxiv.org is blocked here."
+}

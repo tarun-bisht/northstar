@@ -1,0 +1,806 @@
+{
+  "schema": "world",
+  "date": "2026-12-30",
+  "items": [
+    {
+      "id": "world-2026-12-30-tn-drought",
+      "title": "Tamil Nadu declares all 38 districts drought-hit",
+      "section": "india",
+      "topic": "environment",
+      "regions": [
+        "India",
+        "South Asia"
+      ],
+      "what_happened": "Tamil Nadu added 14 districts to the 24 already declared drought-hit, which covers the whole state. It announced Rs 6,000 crore for relief and rural work after the northeast monsoon failed.",
+      "why_it_matters": "Farm incomes, drinking water and fodder are all at risk across a large state.",
+      "what_to_watch": "Crop damage counts, drinking water supply in cities and any request for central aid.",
+      "confirmed_facts": [
+        "Rs 3,000 crore is for crop relief and drinking water.",
+        "Rs 3,000 crore is for wage work for farm labourers and others.",
+        "Eligible farmers' short term loans can become medium term loans."
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/india/tamil-nadu/tamil-nadu-battles-statewide-drought-cm-vijay-announces-rs-6000-crore-for-relief-jobs-4270909",
+          "type": "news",
+          "published": "2026-12-29"
+        }
+      ],
+      "published": "2026-12-29",
+      "lesson": {
+        "concept": "Why Tamil Nadu depends on the northeast monsoon",
+        "explanation": "Most of India gets its rain from the southwest monsoon between June and September. Tamil Nadu sits in the rain shadow of the Western Ghats then. It relies on winds that turn around from October to December and pick up moisture over the Bay of Bengal."
+      },
+      "context": "A drought declaration unlocks relief steps such as loan restructuring and extra rural work."
+    },
+    {
+      "id": "world-2026-12-30-manipur-violence",
+      "title": "Fresh ethnic violence in Manipur prompts a security review",
+      "section": "india",
+      "topic": "conflict",
+      "regions": [
+        "India",
+        "South Asia"
+      ],
+      "what_happened": "Seven people were killed as ethnic violence flared in Manipur, Al Jazeera reported. Home Minister Amit Shah then chaired a security review on violence involving Naga and Kuki communities.",
+      "why_it_matters": "Manipur has faced ethnic conflict since 2023. A Naga and Kuki front widens it beyond the earlier Meitei and Kuki divide.",
+      "what_to_watch": "Whether extra forces hold the calm and whether community talks resume.",
+      "confirmed_facts": [
+        "The review covered recent violence involving Naga and Kuki communities.",
+        "It also covered the deployment of security forces in affected areas."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTWdyZWlOaDRURGNhNzI3VTJyR1dhLVllVkxQNTRWOGJXLUI4YWNoWjFUUEkxaEFnSFdSZDFfcFJFeXBBcTExYzF2QzJqTElKbklzRkxTZDNRTWlxTC13X0dOQzFZRG1ibE9vLWRmaXplYVo5RktZM09PMmU5OWxaUnpJRVlINEdnTnVvWUhVbEhWNjBSSnRjNkVjN0pMaUXSAaQBQVVfeXFMTmdNNWlwZ1QxSDdYYVVFRURiQlo1dVlJZlJDS2s1TmJEZVE4RGJkazRqcE53V2NpVS1ISDdCa0UtVGxOVGZaeHBKZktYb3RCTVkyc0hVRldpeFRnVzFjZExCRmNvbG9tQ0hxemxGYTdvQXkxc3QyUjdOUll6dk9sU0gzNVBDaGR3eVRuWG5zOWtHbHlCYW9WSHJBclhyemQyS2tReWQ?oc=5",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/amit-shah-chairs-security-review-meeting-on-manipur/article71870069.ece",
+          "type": "news",
+          "published": "2026-12-29"
+        }
+      ],
+      "published": "2026-12-29",
+      "lesson": {
+        "concept": "Hill and valley politics in Manipur",
+        "explanation": "Meiteis mostly live in the central valley. Naga and Kuki-Zo groups mostly live in the surrounding hills. Land, forest rights and tribal status are tied to these lines, so a local dispute can quickly become an ethnic one."
+      }
+    },
+    {
+      "id": "world-2026-12-30-railways-bill",
+      "title": "Lok Sabha passes a bill to update railway law",
+      "section": "india",
+      "topic": "policy",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "The Lok Sabha passed a bill to amend railway law despite Opposition concerns. The Railway Minister said it strengthens safety, curbs sabotage and covers high speed rail.",
+      "why_it_matters": "Rail carries millions of people, and the law decides how new technology like high speed trains is governed.",
+      "what_to_watch": "The Rajya Sabha vote and the Opposition's specific objections.",
+      "confirmed_facts": [
+        "The government calls it a necessary overhaul.",
+        "It sets a legal frame for high speed rail and new transport technology."
+      ],
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/railways-amendment-bill-parliament-debate-december-29-2026/article71869988.ece",
+          "type": "news",
+          "published": "2026-12-29"
+        }
+      ],
+      "published": "2026-12-29",
+      "lesson": {
+        "concept": "How a bill becomes law",
+        "explanation": "A bill must pass both the Lok Sabha and the Rajya Sabha, then get the President's assent. Either house can send it to a committee for closer study. Until then the old law stays in force."
+      }
+    },
+    {
+      "id": "world-2026-12-30-markets-rupee",
+      "title": "Sensex falls 337 points and the rupee stays near 93.60",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "On Tuesday the Sensex closed 337 points down and the Nifty fell 0.46%. The rupee settled at 93.60 to the dollar, with Brent crude at $90.95 a barrel.",
+      "why_it_matters": "Costlier oil and a strong dollar raise India's import bill and can feed inflation.",
+      "what_to_watch": "Oil, the Fed minutes and foreign investor flows into the new year.",
+      "confirmed_facts": [
+        "ANI reported that rising crude and a weaker rupee dragged markets.",
+        "The rupee traded between 93.42 and 93.78 on Tuesday.",
+        "The dollar index was at 106.45."
+      ],
+      "sources": [
+        {
+          "name": "ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQk1rQUh5YjRsdUlHbmM4Q2lhckpjaDNPeXdDQl9LVzh4cDJRLXpCX185TUxvVDJWQjI3U3IxRGVtRTZYYUZTR2hWOUdWLU45WnlELWxGcElKbnJtb0JBSW9IaWtXMjJsUXE4RVlwcHhSVnV5U0tnM1h5TUtDZEF3bnhpbS1ybTVHdTNOY3YybFdfdFhNblk0WWdROEN5MEpMSEpfLUpCbmR3NEV3MFZhRXNlR3BQRDFLVE15WUp0YW9pUjBxTzc3QUJhS2tJWFdhZ0ZLNlJZbng1MFJMU3czYU5rdw?oc=5",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
+          "type": "news",
+          "published": "2026-12-29"
+        }
+      ],
+      "published": "2026-12-29",
+      "lesson": {
+        "concept": "Why oil moves the rupee",
+        "explanation": "India imports most of its crude and pays for it in dollars. When oil gets dearer, importers need more dollars. That extra demand pushes the rupee down."
+      },
+      "follows_up": "world-2026-12-29-markets-sensex-rupee-cuba",
+      "context": "Traders tied the pressure to Middle East tensions and the Cuba strike."
+    },
+    {
+      "id": "world-2026-12-30-rbi-fraud-cyber",
+      "title": "RBI data shows payment fraud and cyber incidents rising",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "Payment fraud rose nearly 30% to Rs 5,022 crore in 2026, according to an RBI report. A separate report says cyber incidents at RBI regulated firms doubled to 384, with losses of Rs 419 crore.",
+      "why_it_matters": "India runs heavily on digital payments, so weak security hits ordinary users and banks.",
+      "what_to_watch": "New RBI security rules and the bank cyberattacks still being probed.",
+      "confirmed_facts": [
+        "Payment frauds reached Rs 5,022 crore in 2026.",
+        "Cyber incidents at regulated entities doubled to 384."
+      ],
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbXNjNWtOczNRTlg1cVpJMkRBbWhVMkg2clVaTlI4anJmQ0hENktsZzhpbWVzY0dIb3h1QWtPQmQ0aFdoZ3poUmVUNlpDak55ckl4Vk9FV3ctMUozdm9GYThpT0djeVFoRnkwMFViSXhod0FkcUpGZjVaNjk1OGhnTUJiSk1LM2szMlBDVVRWNDVaek5QdTBVaFJPSzV6Vi1sS0swUnhyeUZBZkwzQl80REo4cTI2Nk9LOEtxVTVOUk0xSTDSAcoBQVVfeXFMTjJ4ZFJ2Y2p1QTgtNEgydUpiQ09TUnUyWGdUcUZSa3ZuM1ZYNWFfY01teEVqZEZPQVFEREt0TzFXUTZsLXFuZE8xVHJORDZBRkJFbE5JUTd1Ymc0cXlrRlM2V0dmWkVITEhzbFhCemVHVlgxNFNpUUhfUkNNYnJwQjNZSnl6S0M4VFFrd1l1dHdKbHBaaUxmQjRrMU51NUhMS1JNT0lXWml0TE5vZEZGUWdkN2tiUEYwbkEzSFhhcWF5Y3haNHNTQkx4Zw?oc=5",
+          "type": "news",
+          "published": "2026-12-30"
+        },
+        {
+          "name": "bfsi.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa0trUzBNNXpZRkFqSHZfUU5ESEJFRUFBQVNLMk0tUmozVjd5NEx5Z1BXVjNYY0VWSE5nZzY3R3JPVGlTcG04YU5vQWo5eDI5WEtibzNIUGRzNG9WOW9rV25rbGlxaGhpNkxKT25pWXJKQUZ0cF9PSEtCTWRrREdwck41bDM1QTZWN3dieEZSblFKX1JCTWFwWFNINHV5MjJ2elZKOXVmbEpoZFRqbmlmVWxfZmtEMElCMFpEaFEycnlDckdtb3hyeGszRWhDQ0hoV1l4M1ZYZUp5WDYzUVdISTQwSVhNcHfSAewBQVVfeXFMUHZtSHh2Y0xNWExrU0E2NkJoVEhLSmVUbW1FcmdfSFllUHNLQnk0RUJJOWpyOFhYdEN6SjJhMEdfYlUxVlA4WEt0enZHVVI3R0RKV0NrdERtTGdiNGdOUHlpb29wQTYxVE9vNEkwUDhMUHhzd3lqeVQxZXRTVWNqUlNPUzdoTHBKUGs1LVNwUk5NYUowcnNIdWFLc2VuRXhlMmVfQ0RJbzFmS0hEdjN4OHQ4V2pmc01SUGZyNE00cmdpQmZqZU1NSnZGOF9lY3EtZDVPN0ZFeU5hTnFHMzNWbF9aMFJ4RzFtUE1qYlU?oc=5",
+          "type": "news",
+          "published": "2026-12-29"
+        }
+      ],
+      "published": "2026-12-30",
+      "lesson": {
+        "concept": "Social engineering",
+        "explanation": "Many payment frauds do not break any code. They trick a person into sharing a one time password or approving a request. This is why banks add delays, limits and alerts as well as stronger software."
+      },
+      "follows_up": "world-2026-12-29-rbi-financial-stability-report"
+    },
+    {
+      "id": "world-2026-12-30-google-code-theft",
+      "title": "Google says advanced AI code was stolen in a Christmas hack",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "Global",
+        "Americas"
+      ],
+      "what_happened": "Google says cutting edge AI code was stolen in a hack over Christmas, the BBC reports.",
+      "why_it_matters": "Frontier AI code is a high value target. The BBC links the breach to a wave of attacks tied to powerful new AI systems.",
+      "what_to_watch": "Who was behind it, what exactly was taken and how Google responds.",
+      "confirmed_facts": [
+        "The BBC reported the theft on 30 December."
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-30"
+        }
+      ],
+      "published": "2026-12-30",
+      "lesson": {
+        "concept": "Why model code and weights are guarded",
+        "explanation": "An AI system is built from training code and from weights, the numbers learned during training. A thief who copies them can skip much of the cost of building them. That is why labs treat them like crown jewels."
+      },
+      "uncertainty": "The summary available does not say what code was taken or who did it."
+    },
+    {
+      "id": "world-2026-12-30-ai-ceos-congress",
+      "title": "Top AI company leaders are set to testify before Congress",
+      "section": "technology",
+      "topic": "policy",
+      "regions": [
+        "Americas"
+      ],
+      "what_happened": "Leaders of the top AI companies are set to testify before the US Congress in February as security fears grow.",
+      "why_it_matters": "It is a chance for lawmakers to shape rules on the fastest moving technology.",
+      "what_to_watch": "Who appears, and whether hearings turn into bills.",
+      "confirmed_facts": [
+        "The hearing is planned for February.",
+        "It comes amid concern over the pace of AI and competition with Chinese rivals."
+      ],
+      "sources": [
+        {
+          "name": "The Hindu Sci-Tech",
+          "url": "https://www.thehindu.com/sci-tech/technology/leaders-of-top-ai-companies-set-to-testify-before-us-congress-in-february-as-security-fears-grow/article71870155.ece",
+          "type": "news",
+          "published": "2026-12-30"
+        }
+      ],
+      "published": "2026-12-30",
+      "lesson": {
+        "concept": "What a congressional hearing does",
+        "explanation": "A hearing lets lawmakers question people on the record. It does not make law by itself. It builds evidence and public pressure that can lead to bills."
+      }
+    },
+    {
+      "id": "world-2026-12-30-taiwan-trump-remarks",
+      "title": "Taiwan rejects Trump's suggestion that it is part of China",
+      "section": "geopolitics",
+      "topic": "international_relations",
+      "regions": [
+        "East Asia",
+        "Americas"
+      ],
+      "what_happened": "Trump has suggested at least twice in recent days that Taiwan is part of China. Taiwan's foreign ministry called the remarks wrong, and President Lai said \"Taiwan is Taiwan\".",
+      "why_it_matters": "US ambiguity about Taiwan helps keep the peace. Loose words from a president can unsettle it.",
+      "what_to_watch": "Any State Department clarification and how Beijing uses the remarks.",
+      "confirmed_facts": [
+        "Trump's Sunday post called Taiwan part of China while discussing chips.",
+        "The State Department earlier said US Taiwan policy was unchanged."
+      ],
+      "sources": [
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
+          "type": "news",
+          "published": "2026-12-29"
+        }
+      ],
+      "published": "2026-12-29",
+      "lesson": {
+        "concept": "Strategic ambiguity",
+        "explanation": "The US acknowledges Beijing's position that Taiwan is part of China but does not endorse it. It has no formal ties with Taiwan, yet US law requires it to help the island defend itself. The vagueness is meant to deter both an attack and a formal declaration of independence."
+      }
+    },
+    {
+      "id": "world-2026-12-30-chip-curbs-truce",
+      "title": "New US chip curbs put the trade truce with China to the test",
+      "section": "geopolitics",
+      "topic": "trade",
+      "regions": [
+        "Americas",
+        "East Asia"
+      ],
+      "what_happened": "Tough US limits on chip exports to China are becoming law soon after both sides extended their trade truce by six months. China had warned it could hit back.",
+      "why_it_matters": "Chips and rare earths are the pressure points between the two largest economies.",
+      "what_to_watch": "Whether China limits rare earths or other supplies in reply.",
+      "confirmed_facts": [
+        "The truce was extended by six months before the bill moved.",
+        "US chip stocks fell on Monday on China concerns."
+      ],
+      "sources": [
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms",
+          "type": "news",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-29",
+      "lesson": {
+        "concept": "Export controls as leverage",
+        "explanation": "A country can block sales of key technology to slow a rival. The rival can answer by limiting materials it dominates. China is the main processor of rare earths, which many electronics need."
+      },
+      "follows_up": "world-2026-12-28-trump-chip-bill-law"
+    },
+    {
+      "id": "world-2026-12-30-cuba-unsc",
+      "title": "The US stands isolated at the UN over its strike on Cuba",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Americas"
+      ],
+      "what_happened": "At an emergency Security Council meeting, allies and other powers condemned the strike as a breach of international law. The US defended it.",
+      "why_it_matters": "Even close partners are asking for evidence to justify the bombing.",
+      "what_to_watch": "A war powers vote once the new Congress meets and whether there are further strikes.",
+      "confirmed_facts": [
+        "Secretary General Guterres accused the US of breaching international law.",
+        "China and Russia fiercely criticised the attack.",
+        "Protests spread in Europe and India."
+      ],
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "type": "news",
+          "published": "2026-12-30"
+        }
+      ],
+      "published": "2026-12-29",
+      "lesson": {
+        "concept": "Why the UN cannot stop a great power",
+        "explanation": "The Security Council can order action, but five permanent members hold a veto. The US is one of them, so no binding resolution against it can pass. Debate then works mainly through pressure and reputation."
+      },
+      "follows_up": "world-2026-12-29-us-strikes-cuba"
+    },
+    {
+      "id": "world-2026-12-30-houthi-saudi-oil",
+      "title": "Houthis claim attacks on Saudi energy sites",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Middle East"
+      ],
+      "what_happened": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia. Separately, a strike on a Yemeni port killed 28 people, according to the health ministry.",
+      "why_it_matters": "Saudi oil and Red Sea shipping affect fuel prices worldwide, including in India.",
+      "what_to_watch": "Confirmation of damage and shipping through the Red Sea.",
+      "confirmed_facts": [
+        "Oil still dipped, with Brent at $88.62, as US stocks of crude rose.",
+        "The Houthis took the port city of Mokha in September."
+      ],
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/article71871095.ece",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/28-people-killed-by-strike-in-yemeni-port-health-ministry/article71870148.ece",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+          "type": "news",
+          "published": "2026-12-30"
+        }
+      ],
+      "published": "2026-12-29",
+      "lesson": {
+        "concept": "Chokepoints",
+        "explanation": "A chokepoint is a narrow sea lane that much trade must pass through. The Bab el-Mandeb at the foot of the Red Sea is one, linking Asia to Europe through Suez. A force on its shore can raise costs without controlling the sea."
+      },
+      "uncertainty": "The attack claims come from the Houthis and damage is not confirmed here."
+    },
+    {
+      "id": "world-2026-12-30-us-bomb-cyclone",
+      "title": "A bomb cyclone batters the US East Coast",
+      "section": "conflict_disaster",
+      "topic": "disaster",
+      "regions": [
+        "Americas"
+      ],
+      "what_happened": "At least four people have died and more than 600,000 lost power, the Times of India reports.",
+      "why_it_matters": "A large, populated region faces outages in winter cold.",
+      "what_to_watch": "Power restoration and the final toll.",
+      "confirmed_facts": [
+        "The death toll climbed to four.",
+        "Over 600,000 were left without power."
+      ],
+      "sources": [
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYUN5dVhhVEcwcGt0TEVXN2tVRjkxd01FZ29BbTY4NnZrbExlYnROdHlOdnExOXY5bjgyUnRKOUZMQ2Vab3dDSFBocFRjUE5VQUR5dF9fdUszcEI0UW5uekNSaHZkUFVjNFQtX2FyUjdKSFJLZXFScS1ZSjFNX1oxc3RIWWlUbVV6VFFRalRZblZ3T3J6WGhZRkZuS004YW1wZklkZWhBSElnOXk0RGNac213OU1CeTRjQWdrUUxaOWszMnRsQmtHZWhsZmhKQ3pNaGgyekhSV1pVcEJOU1RhSDZsRXVNN2dCWDItMEkwaHnSAfYBQVVfeXFMUDNWVG93R1pwNnp5QlF0SUZHZl9VcS1vR3pxSTI3VzQxZlJRMkFzWTQxNkU1RmxsYVFlN1FYVGJMNzdKTTlnTk5USzA5cFhUeW5JU01FTDREVG5UT3k2Zno5T3pqZ0hlUWF3cUpRRFQ4Q0VWYnl1cVhvV1FLMm5xampUNnBSTWd6MVFIMVpnaVFyRlg2b3lkR2NrZnpoVDJsckJoRUpxMXFPbGpCaXE4dUoyNmxET1FEd0JPVy13SVlHNTk3N0dyWl9SZzRJMVBFenAzWWliYV9xaXlEdHNOWUI4alZWZlJsM0lCbjF3aDE5QzViUGtB?oc=5",
+          "type": "news",
+          "published": "2026-12-30"
+        }
+      ],
+      "published": "2026-12-30",
+      "lesson": {
+        "concept": "What makes a bomb cyclone",
+        "explanation": "A storm gets this name when its central pressure drops very fast, roughly 24 millibars in a day. It often happens where cold land air meets warm ocean water. The sharp contrast feeds violent wind and heavy snow."
+      },
+      "follows_up": "world-2026-12-28-us-nor-easter-bomb-cyclone"
+    },
+    {
+      "id": "world-2026-12-30-neutrino-observatory",
+      "title": "India's planned neutrino observatory is set to be dropped",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "The Indian Express reports that the India-based Neutrino Observatory, a flagship physics project, will not be built. China already has its own JUNO detector producing results.",
+      "why_it_matters": "India loses a chance to lead in a major area of particle physics.",
+      "what_to_watch": "Any official statement and what happens to the team and research plans.",
+      "confirmed_facts": [
+        "The Cabinet approved the project in 2015 at about Rs 1,583 crore.",
+        "Local opposition and concerns about a nearby tiger corridor stalled it."
+      ],
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS3VOQTNlNjBNVkJ0Rk5EeHg0bGZBRmZKYlh5VFViaml4bnZnLWhvVjRKdk1ieTk2YmxCWmpLdmtUb01nSzRZUVVOT3pCOEtLR0liRlgzc2ZObXQyU2FxTDN1d1laTGpXSWp5aTRFVnBsVEhidUFxT3lXWW50SF9GdFM4dndISjRnQURXaGV6cFAwMFhnbk9FRlA3M2tUcVRpM0VKeTZ4aF84ejI0VThRbnVXUnZCaXJsYnltaNIBwwFBVV95cUxPZEhJeTVoLUJHUW1XZjJZNS1TeVlmZnZXLVVYaHlpbDJsakdHaXIyd0stOS0zaWN6NnJHYTdIQXhXQy1SUFFfdnhZNlgtNjBCaGhscENta0U2TEhXNzhKREwxZUVGVk0zMWF5SVVuQU1sclo3d3dVVnFsWjFzSkNuNWE1cW95dUxES0VQQ1ZiQktUVUZ4bmRsZ3VIZ09Pc3pJLWdZb2U2RFFSU244VmZWdzR0LUtWYmQwMTJrQnRBa3hqdWs?oc=5",
+          "type": "news",
+          "published": "2026-12-30"
+        },
+        {
+          "name": "ThePrint (background)",
+          "url": "https://theprint.in/science/how-india-missed-the-neutrino-bus-china-took-the-lead/2799326",
+          "type": "news",
+          "published": "2025-12-05"
+        }
+      ],
+      "published": "2026-12-30",
+      "lesson": {
+        "concept": "Why neutrino detectors go underground",
+        "explanation": "Neutrinos are tiny particles that almost never touch matter. Cosmic rays create a lot of noise at the surface. About a kilometre of rock blocks most of it, so the rare neutrino signal can be seen.",
+        "learn_more": {
+          "title": "How India missed the neutrino bus",
+          "url": "https://theprint.in/science/how-india-missed-the-neutrino-bus-china-took-the-lead/2799326"
+        }
+      }
+    },
+    {
+      "id": "world-2026-12-30-climate-2026-attribution",
+      "title": "Human warming drove 2026's disasters more than El Niño",
+      "section": "climate_energy",
+      "topic": "climate",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "A year end review says climate change influenced 19 of 24 extreme weather events studied in 2026. Le Monde reports that human warming mattered more than the strong El Niño.",
+      "why_it_matters": "It suggests such extremes will not fade when El Niño ends.",
+      "what_to_watch": "Whether 2027 brings new heat records as El Niño's effect lags.",
+      "confirmed_facts": [
+        "19 of 24 events showed a climate change influence.",
+        "A separate report put the 10 costliest climate disasters above $133 billion."
+      ],
+      "sources": [
+        {
+          "name": "Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRmQ2ZTJjcUkwVThhSDdXdG5ST2FiRnpvcG5sM1liUHhrOGpxNlQwRENIQVVocWVjbFpSb2dWTDF0aFVmSUFIOUhmSnZZa0Jva0FfSFZHd1JHZWNUbnFZemh2RDdGb1VDYkNHSWtQbzY1YjJTdF9jdUpRZWVZVUYwaEsxMVQ4a3BRZWhRc0JBMnY1UEJYTTBGRlo3anlqYl9qbTNTcGVPeC1Xcnp6eHhRMmR6VENJcWxGN3dQUENmWWdjeTZGNERsZUliZ1hvQkdLS2R0RU5Na0dEWnV3bDNhbFRMQQ?oc=5",
+          "type": "news",
+          "published": "2026-12-29"
+        },
+        {
+          "name": "myRepublica",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2oyUERxUkM2clI5TngzdEpkY1hRUlphUVVLMDBJNDBWbGxubFA1VHAwV01OY255RmJCQmxfXzdYMml6amhSWXVtODg3ckxBa2VQSHAyeHY1SlViZTRMek1JdXN0VmJVT1lWdEJPZk9VX0hJYUE5Vm5RWjFHMHdLbzZVYkttOUZsTmVNNTJnNkJxay1TWWRfQTNWckh4VVUyd0lacTI0SVM0dlU1WFhFVGxReE12QVYtQTBVVg?oc=5",
+          "type": "news",
+          "published": "2026-12-30"
+        },
+        {
+          "name": "Türkiye Today",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSndraEhaaUZUdTF1RTlCYzJUWWFyazRUN0hEWW40c3pFVERsQ1doVGlPNHllbnZPUXVBN3lwdEdCalIyd002R2tKTUVvMWtfTFc2Z3BWNTJ3dzVjUUhpV2x5c0Q0ZWd6TUtaR1hRcTN6ZThhZFNpZFJVX2JvT3JHNDVmX3hTZ29jd3RtWGdUVTQ2R05fQjFXZEpxSFdvTHVkQTNERUlrd2VxbmlC?oc=5",
+          "type": "news",
+          "published": "2026-12-29"
+        }
+      ],
+      "published": "2026-12-29",
+      "lesson": {
+        "concept": "Extreme event attribution",
+        "explanation": "Scientists compare the world as it is with a modelled world without human emissions. They ask how much more likely or intense an event became. The answer is a probability, not a single cause."
+      }
+    },
+    {
+      "id": "world-2026-12-30-uk-ageing",
+      "title": "Britain could soon have more pensioners than children",
+      "section": "society",
+      "topic": "demographics",
+      "regions": [
+        "Europe"
+      ],
+      "what_happened": "PwC projects that in 2027 people over 65 will outnumber under 18s in the UK. It sees population growth of just 47,000 in the year to June 2027.",
+      "why_it_matters": "Fewer workers per pensioner strains pensions, health care and taxes.",
+      "what_to_watch": "Migration policy and how the government funds ageing.",
+      "confirmed_facts": [
+        "47,000 would be the smallest annual rise this century.",
+        "The projection covers the year to June 2027."
+      ],
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+          "type": "news",
+          "published": "2026-12-30"
+        }
+      ],
+      "published": "2026-12-30",
+      "lesson": {
+        "concept": "The dependency ratio",
+        "explanation": "It compares people who are usually not working with those of working age. When it rises, each worker supports more people. Higher productivity, later retirement or more migration can ease it."
+      },
+      "uncertainty": "This is a think tank style projection and depends on migration."
+    },
+    {
+      "id": "world-2026-12-30-reference-man",
+      "title": "Why medicine still builds around a 70kg man",
+      "section": "explainers",
+      "topic": "health",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "A Conversation explainer looks at the 70kg male reference body used across medicine and research.",
+      "why_it_matters": "Doses and risk estimates built on one body can fit women, children and larger or smaller people poorly.",
+      "what_to_watch": "Whether research guidance asks for wider body types and both sexes.",
+      "confirmed_facts": [
+        "The 70kg reference man began as a convenient scientific tool.",
+        "It became an unspoken standard in health research."
+      ],
+      "sources": [
+        {
+          "name": "The Conversation (Australia)",
+          "url": "https://theconversation.com/women-arent-small-men-and-people-come-in-all-sizes-so-why-does-medicine-use-a-70kg-male-reference-body-291368",
+          "type": "news",
+          "published": "2026-12-27"
+        }
+      ],
+      "published": "2026-12-27",
+      "lesson": {
+        "concept": "Defaults shape evidence",
+        "explanation": "Scientists need a simple model to calculate with. When the model becomes the default, people unlike it are studied less. Checking who the data came from is a good habit with any claim.",
+        "learn_more": {
+          "title": "Why does medicine use a 70kg male 'reference body'?",
+          "url": "https://theconversation.com/women-arent-small-men-and-people-come-in-all-sizes-so-why-does-medicine-use-a-70kg-male-reference-body-291368"
+        }
+      },
+      "analysis": "The author argues that a convenient tool should not be treated as the normal human."
+    },
+    {
+      "id": "world-2026-12-30-ai-mental-health",
+      "title": "Is AI good or bad for mental health?",
+      "section": "explainers",
+      "topic": "health",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "A Conversation explainer weighs the use of chatbots for loneliness and mental health support.",
+      "why_it_matters": "Many people already turn to AI for this, so knowing the limits matters.",
+      "what_to_watch": "Evidence from studies and safety rules for chatbots.",
+      "confirmed_facts": [
+        "The authors say there are risks as well as rewards."
+      ],
+      "sources": [
+        {
+          "name": "The Conversation (Australia)",
+          "url": "https://theconversation.com/is-ai-good-for-our-mental-health-or-making-it-worse-292233",
+          "type": "news",
+          "published": "2026-12-29"
+        }
+      ],
+      "published": "2026-12-29",
+      "lesson": {
+        "concept": "Why a chatbot is not a therapist",
+        "explanation": "A chatbot is always available and does not judge. It also tends to agree with the user. Good care sometimes means gently challenging a belief and spotting a crisis."
+      },
+      "analysis": "The argument is that AI can help some people but should not replace human care."
+    }
+  ],
+  "generated_at": "2026-12-30T03:37:22Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Indian Express India, Indian Express Explained and Reddit feeds failed, so India explainers are thin. The Economist headline on Brazil's election was left out as it could not be checked.",
+  "briefs": [
+    {
+      "title": "Russia and Ukraine to exchange 1,400 prisoners of war",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRzlVbnI2LVBoRG5xYk9CWHZNYVdrNElfUTBRd09CczVudGpPSVZIV2I1SHVEdkkxQlJYcFhralNkTm5IcG9QdUV4S3Y4cHNlOG1EU3lXejl3RDl5ZW5iS2d2eW5weVBUYWxrTnRYMFRtck9rd19iYlJyQlRPRFNEMEw5Rlc?oc=5",
+      "source": "News On AIR",
+      "section": "conflict_disaster",
+      "line": "Russia and Ukraine plan to swap 1,400 prisoners of war.",
+      "published": "2026-12-30"
+    },
+    {
+      "title": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW1aOGprV3JlVGlsdkpla0h5Y043SUFhTWt6Mk1jdzJBWEpTX2NMQnJHRnV1VWNjdjBDMmVSRXlNMlV2M1prN2h2ek5RQXRDRnZ2cE45dllFeURNQjhpcTlMVm1aVEc2RWEtOEFVMmljenFnc0l5UmNIRFRmbnFCTzVhdUM0aXJCVXBtMUhhMFNJdm0xRnVQWWE1dlFYczF5NG9IZjlOYk5WMHp3Q2NMa09UWGxNd0hDMUw0c01TUy0?oc=5",
+      "source": "The Guardian",
+      "section": "conflict_disaster",
+      "line": "Russian strikes hit Kyiv ahead of a New Year ceasefire.",
+      "published": "2026-12-30"
+    },
+    {
+      "title": "Gaza death toll passes 75,000, Health Ministry says",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdC1kdU5qcXFYMlluQWV1a29NTXhiaGZaTmRuZ214bDRnRENUQnhuTWdrUnFTX2dCcEhFTGplcVJiRXFpeXpVVnF0ckRyanFHaUUtc0hhV043cWZKRGh2Y3Z3MUhwSlluVGVETm1jdC14SGVaZW1TY1dqVjlQMHNMRzQteTYxc2hNNnRaM1VOd0xFck93b092c1k4N3N2OVk?oc=5",
+      "source": "The Washington Post",
+      "section": "conflict_disaster",
+      "line": "Gaza's Health Ministry says the death toll has passed 75,000.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "At least 34 killed in IS attack on church in northern Mozambique",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSS16Z3puamhEamQ2cFh3dmFDTG9uN09aRk1UVWY5TFpsQXFHZy1Sc0kxelJpQmQtTVJ2Z0U5TmdOSU90MlBJTC1qclBKaEd5bGZsSk9LM3VvUlJsenZaUHJCUkVaMWpvUnAzS1UtbzhzUmpsZHVwS29DOGhtOGgwTlFTR24zQk9LZ2g3Si03Q19aQng5bFJiRVpnY0JvRXQ1UzlUSURjWFhLTUtlS0dHcFN3N0lfM0pNQjA0R01hOEhJa0ZKMHZYWmp3Zk5pLUpwRG42Q1d3VlNwb1U1LVlR0gHkAUFVX3lxTE16Mkt4VmxIRENKU3daYld0cTk2MUIyVWQ5cU9hRlFVcjVSZHFSbXVkaWFFS1JfZGR2UXlTbXc0TmlLZXhNM081U0NWUVlYUE52QktMMXItbzVqSk9vaFVQdEloZzlVeW1sdVVNUDZMc1p1R2NKZ0ZNNi12NE1nRHhnMEIwaG4zNFhweWV6NDBiRWZCaGhzSExFd2tBcGktNUMxX25ROTVGelFGWlhvaXRaUnFVYkJ2RmhWZ1o3dkU2SjR0LXl2SHlFVGhtVWVSM3M2TnNUUnk4SjU3ZHFUQWc0QkxsQQ?oc=5",
+      "source": "The Times of India",
+      "section": "conflict_disaster",
+      "line": "Islamic State attacked a church in northern Mozambique.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Trump ‘seriously considering renewing Iran war’ — report",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmw2dWpkWU1RY2xrVy12d2gxT3VQUUpXQXNvejVuNDFTY0J4a25DdGFlVkgxVjhjMUZiN3gyYUthOGNNbUtDQ2kxNWdMcFFpc196UlF3MFFzblo2VEVxZVRKTlAxbDhzXzQ5QU9yZUVZR2VRUnFKck9ldEotbUN1SEFyYVFnMXkyaEVrb3ZQZGp3Zmd5U3RNV0dOQlBuTGM?oc=5",
+      "source": "The Times of Israel",
+      "section": "conflict_disaster",
+      "line": "A report says Trump is considering restarting the Iran war.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Indian seafarer killed in drone attack on vessel in Strait of Hormuz; 16 others safe",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM1A0blhneFRmaHNTLUNyOTlhV2pwUlE3cUpwSGF0Zm9wWm84YTZISlRKSVAwVTR5bm1MaDNXU0ZleERIdTFEM1dKUndKOEdLY3VQTHJFbUF1aFZ2OFRBdEJUeGxmZFpaVXQ1VV8yajdmMWZ3aDNDek1yOUlobkhCSV81aWZNMXR4ODJDNXBrMzhzRTRlY1RyWDk0UTg1WkgtR0U5TUJVZ1pyZ3JYTnVqbUN2UWVuaDV5Wm15LVhVQU9VcjRWWnlXQ0Z6M01zZkxtNFpKVnRzamR0UdIB4AFBVV95cUxNV3BoRkNOQVdjZy1MYlAwSUgxRHltSWlKTE9SVXhpdWMyNFhqRDFLZWppYnh4SjdCQWFTVHBjNENxeWlPSThSSHVHZ2VxUjZ1bFdkNWQ5ZS0yUjY1RmJwRzFoVUlpTjBGazFFWndWN2czcGlWVXc0b3c2S2pZel9mQnVnSGRZNXd6UEJhNlR6STFnRFA2OFY1a1FIQ0pWempRZ2NCcTQ0aVZQbFVpekJsckwxR0NES0xHX29tejNnUVpvQzdHTXIwOFFJUzVaUkM4SlV0SFVoRmE0bGJNY1JhYg?oc=5",
+      "source": "The Hindu",
+      "section": "conflict_disaster",
+      "line": "An Indian seafarer died in a drone attack in the Strait of Hormuz.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JN1JqdkZxalV5LV9DdDRPNkJ2cFhtSVZ6WWstbW1qVVM1SjZrM0xxT3J5T21IY0sxMl90WHJDeU0xSFE5a3NfMXFLLXpNVno3eXdvZ0swa244YVBXeW1PN2ItVDM2dDF4dlB0WURMdkpkLWc?oc=5",
+      "source": "NPR",
+      "section": "geopolitics",
+      "line": "Putin called the missile that entered Finland unintentional.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Iraq PM orders dismantling of Iran-backed brigade",
+      "url": "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece",
+      "source": "The Hindu International",
+      "section": "geopolitics",
+      "line": "Iraq moves against an Iran-backed armed brigade.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS3hNa1JpRmlpcWNKQy1aUTh4TXpGUVBHeFJlbTdJalRZTEVjeFZfR01ySE5PcnI3bmRZNnRLT1dNOWN6TFBTa2hLQVowcDBYc01CZWdRamZvbzdOdTV6N2NIZlZybzgtUEJHMkY1b08yTUZnYTAzX3o3NG1NUzU2QzVlVTlNbzJ0LXNvaFpWendaZ0pYVzNKRVRKNTctZXdpdGdEUldTS3k2TnhLMFZ5Rmx3TFBHODBBbktRbHJmUDZaZDVqNG5OUENR?oc=5",
+      "source": "PBS",
+      "section": "geopolitics",
+      "line": "Mongolia enthroned a young spiritual leader, which China criticised.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
+      "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
+      "source": "The Hindu International",
+      "section": "geopolitics",
+      "line": "Violence continues in Bangladesh after Hasina's failed return.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Govt appoints Sunil Kumar Singh as CBDT chief",
+      "url": "https://www.thehindu.com/news/national/govt-appoints-sunil-kumar-singh-as-cbdt-chief/article71870123.ece",
+      "source": "The Hindu National",
+      "section": "leadership",
+      "line": "Sunil Kumar Singh will head India's direct tax board.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "India’s growth resilience faces a tougher test in 2027 as risks mount",
+      "url": "https://www.livemint.com/economy/indias-growth-resilience-faces-a-tougher-test-in-2027-as-risks-mount-11797498966690.html",
+      "source": "Mint Economy",
+      "section": "economy_markets",
+      "line": "Economists see inflation and a weak monsoon testing growth in 2027.",
+      "published": "2026-12-30"
+    },
+    {
+      "title": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5",
+      "source": "CNBC",
+      "section": "economy_markets",
+      "line": "The US 10 year yield topped 5.06%.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Centre revisits GST plan for jet fuel, power to ease energy shock",
+      "url": "https://www.livemint.com/economy/centre-atf-electricity-gst-framework-states-inflation-global-energy-shock-11798536617879.html",
+      "source": "Mint Economy",
+      "section": "climate_energy",
+      "line": "The Centre is again looking at GST for jet fuel and power.",
+      "published": "2026-12-30"
+    },
+    {
+      "title": "Draft framework sets blending targets on alternative fuels for international flights",
+      "url": "https://www.thehindu.com/news/national/draft-framework-sets-blending-targets-on-alternative-fuels-for-international-flights/article71868738.ece",
+      "source": "The Hindu National",
+      "section": "climate_energy",
+      "line": "A draft sets blending targets for aviation fuel on international flights.",
+      "published": "2026-12-30"
+    },
+    {
+      "title": "Anthropic ends Claude fraud test after privacy backlash",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnUxaDR6MEF3ZUhEWVN4S1E1aHphZ3Rscm1BenZqcllHMzRhY0dSb1ZBLV9oTW02RUxqWUlvb3RtX1p6bDVNay1yalVrS2w2M0xsdlVNMEJKMFdSZlpHaGpGWkw1MmtiZkI1MV9md0gyLVBranBsRXFYY2hQZGxXbUpyMTZrWWhC?oc=5",
+      "source": "Tech in Asia",
+      "section": "technology",
+      "line": "Anthropic ended a Claude fraud test after a privacy backlash.",
+      "published": "2026-12-30"
+    },
+    {
+      "title": "Anthropic to Open Applied AI Research Lab in India in Early 2027",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOekRSeUlOZEptR2dZSTk1b2phdHByOVNOVGItaGVRekxzQ1pBcFNhQ0ZHbmVFNnEyOVhITW1KNnRiNjZOeHJuVHVtZEZVZ0R2Q2hZZVhYenY5Mkpaa3UzZUNTWTRwQktnTHlGbE1UQThobkFxdkxkTXJENHRWLXZLOXU2QUp4V04xRXBEaTd2enVjWFYxVVVGbw?oc=5",
+      "source": "INDIA New England News",
+      "section": "technology",
+      "line": "Anthropic plans an applied AI lab in India in 2027.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "India tops AI research output but trails China in impact and inventions",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3psYkozVzBsckxwUnRUcDZ5MmpJRk9oLUw1TE1zbDNvUEdHZHZKcTBPYUpWWmV1Q1ZFelRscEJfUmQySzRSS0pMZkxCc1U5cUJsYXp4LW1JRHc2cHFaMnVIZVpwY185TldmektyQktNNVBVc3phRmVzUnM0bFdsbGxBN2JqV0NjU2VfYjM4Y1FrelVGbWV2NlRRYTA5VWQ5b1NoSEgzeVdSUmd1ZnQ4cUdLZ9IBugFBVV95cUxOZDRXM0p5UFlWRFlDVndMQkZVTmE4NWl4b2pMUnVUbEtQaWI1dXBNcU1QUkk4bTY0RWlUcFdnaXhOeDhZSUVnMlB1TzA0Zk9JcW1xaUJ0N01VcDJpODEydVFETHFya1lGSWJqNzJjd3VQWHpxblA3cHZnZF95M3lnNHVzTGZnUXgzNmVfUnU4Z0pkYWZSaGI2UWpfeDB3SjlRdzhNZEtYcjBUR2k1ZXlZc0g1S056QmFsclE?oc=5",
+      "source": "The Indian Express",
+      "section": "technology",
+      "line": "India leads AI research volume but trails China in impact.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbl8tWDJibnJON09sRGtPck82ekI1YndXVGp4dWJQQmVXUkZyaHVnOVRZbnZQSVBfalppbU5TZENGQkVKZEs0bFFiOW1fTHV5dDRuQ1ExR3k4UUVodmR5U2FudDU0S1dOb3dXZGxXaDNDTUxaYTNlLVBPeEktdGRORVc0RG80ZWlWQ0xXZEVEa19YU2xYQlNvQ1hZRXlkN2hBNmdMZzRmbUp3aUZhUjNHMDhtaklMZWlNQ0M5c3hLUERvSVlOd3Uw?oc=5",
+      "source": "SiliconANGLE",
+      "section": "science_space",
+      "line": "An AI assisted proof claims part of the Langlands program.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "The first in-body CRISPR treatment is expected to be approved soon",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdXJjUTVyV3dSR3h1a0JtaE8tOTVBTHlQRkVheG1KZjc1ZFQyY0dPdl85M0tsNllETjZSd1pQYVJzNXM5anVtUDRjMnBtY1FuM1ZqUWprU0UzZUVINDJvTWFMakNEVXU5OEo3dGZQSFJqc05TRGxZc2ZzMEJUOF9kMEdMMk1xeEhaZlJCUkRCWUNEZjVSVUJBa1VsUkNtQzkyeHFYY2lfV1RQVlM3OHotTG5n?oc=5",
+      "source": "New Scientist",
+      "section": "science_space",
+      "line": "A first in-body CRISPR treatment is expected to win approval soon.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Using a video game, neuroscientists map every brain area we use to navigate the world",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX1N4VTJ4WDNPYnFndVdKWkI5QXZTMXJHbmVMWDUzSUkwREE5ejRPdVpwNl9TYUpIeVpDSHpxYkV2YUtYUXhWa3JldUVJYU5YVnZwMVRNRlFTbl9ocWtIWnd6aTVzVXZDZjJBeloxYUZIUk5zZDI2VG1BZFZYNnV1cGlXNmRiM19U?oc=5",
+      "source": "Medical Xpress",
+      "section": "science_space",
+      "line": "A video game study maps brain areas used for navigation.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Measles surges toward 10,000 US cases",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEc3LWNHa1kwcmFBUXpvaHdqaXU5SURRb0x6Sk1VOTBaSEw2Qm1mRDVCMTNHOWxuTUZsNndyY3pZX0dPVlNfd0dtako2OTUwRkdFVVh4NERSWUpfSzYza09mWkYwcnF5akctVFZGMEM2M3AyOHBNT3h0WHBXYlVGZ0ppZ1NfT0JMRDkwWDF2OWMtcUhFcmpBZ1RVZw?oc=5",
+      "source": "AP News",
+      "section": "health",
+      "line": "US measles cases are nearing 10,000.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Bird flu confirmed in Kozhikode; officials begin containment steps",
+      "url": "https://www.thehindu.com/news/national/kerala/bird-flu-keralam-kozhikode-containment-steps-on-december-30-2026/article71871170.ece",
+      "source": "The Hindu National",
+      "section": "health",
+      "line": "Bird flu is confirmed in Kozhikode and containment has begun.",
+      "published": "2026-12-30"
+    },
+    {
+      "title": "Tata Trusts given time till January 15 to resolve disputes ‘amicably’ by Charity Commissioner",
+      "url": "https://www.thehindu.com/business/Industry/tata-trusts-given-time-till-january-15-to-resolve-disputes-amicably-by-charity-commissioner/article71867375.ece",
+      "source": "The Hindu Business",
+      "section": "business",
+      "line": "Tata Trusts has until 15 January to settle disputes.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "source": "The Guardian World",
+      "section": "business",
+      "line": "New Polymarket accounts bet on the Cuba strike before it happened.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+      "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "society",
+      "line": "An aid group says over 5,700 died trying to reach Spain this year.",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Delhi High Court voids judgment written with AI that gave one precedent two opposite meanings",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEQxS0steTdHNHhETXRock5rSGMwQkVmM3dsV0lUQnAyeGUtaFJOMDNBeGhMdXdVM1c0S3p3aU93b29vaTZuMDJ0bHdHWS1xZG5NcVNQR01FWm5IV0pTRmIxQ3JJeG1MVmg0R3hLRVZ6N3lzd3JTZVZLYzMwWjlXdEtCLVlUQnZLZUVGWUQ1Wnc5UF9yc1FqRg?oc=5",
+      "source": "CASRAI",
+      "section": "india",
+      "line": "Delhi High Court voided a judgment written with AI.",
+      "published": "2026-12-29"
+    }
+  ]
+}

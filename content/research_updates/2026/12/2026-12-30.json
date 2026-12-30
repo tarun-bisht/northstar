@@ -1,0 +1,159 @@
+{
+  "schema": "research_updates",
+  "date": "2026-12-30",
+  "items": [
+    {
+      "id": "ru-2026-12-30-claude-desktop-module",
+      "title": "Anthropic removes a device scanner from Claude Desktop",
+      "kind": "other",
+      "priority": "top",
+      "what_happened": "Anthropic removed a module in Claude Desktop that collected details about users' computers, after a privacy backlash. Reports say it was a test against reselling.",
+      "why_it_matters": "Research tools and agents run with wide access to your machine. It is worth knowing what they collect.",
+      "what_to_watch": "A full account of what was collected, and whether the module is gone from installed copies.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzM1cld2VWptRjlTM29lZ3ZBdU12cEtIdGVIVTlFbTdxb0hKeW5zUmJwLU1BMThqcEZVcWszT3o5RW1fMFFMUVZNcWd0cGVoalhtVWhvQmZ4eVplSm04c3F2b1hTQmVadFhNbjBuMVNJdXNHbm0yMDd3c3dhXzNLWFJZcWJEUW85aE01LXkyVTNaRDVzazI2V05NTE9PR2Z4TF9FYkg0NkFNQQ?oc=5",
+        "type": "news",
+        "published": "2026-12-28"
+      },
+      "published": "2026-12-28",
+      "research_area": "AI privacy",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Based on headlines. The article was not read.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-30-china-draft-ai-law",
+      "title": "China publishes a first draft of a broad AI law",
+      "kind": "other",
+      "priority": "top",
+      "what_happened": "China has taken a first step toward a wide AI law, with new safety and liability rules. Reports describe oversight across the whole life of a system.",
+      "why_it_matters": "Liability and safety duties could shape how models are built, evaluated and released.",
+      "what_to_watch": "The official draft text and how it treats research and open weights.",
+      "source": {
+        "name": "Decrypt",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwazgwUFl2N0dPY0N5UTFDemhwRGp5N1RVbG5qY1dTLWhuQXNRdl9HM2o3RkxzQWxVcE9HR25VTld0Uk5RendieEZUUlpfU2pFUmYyQWRCOWFQMGpmRkNsc3d5RlpkT1B5b0JaTU5B?oc=5",
+        "type": "news",
+        "published": "2026-12-28"
+      },
+      "published": "2026-12-28",
+      "research_area": "AI policy",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Based on headlines. The draft was not read.",
+      "overview": true
+    },
+    {
+      "id": "ru-2026-12-30-mistral-sandbox-breach",
+      "title": "Mistral discloses a breach and asks some users to rotate keys",
+      "kind": "other",
+      "priority": "more",
+      "what_happened": "Mistral disclosed a breach and urged Vibe sandbox users to rotate their credentials.",
+      "why_it_matters": "Keys placed in agent sandboxes can leak. Short-lived and narrow keys limit the harm.",
+      "what_to_watch": "What was accessed and how the attacker got in.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "type": "news",
+        "published": "2026-12-28"
+      },
+      "published": "2026-12-28",
+      "research_area": "AI security",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Based on the headline. The article was not read."
+    },
+    {
+      "id": "ru-2026-12-30-ai-research-practice-study",
+      "title": "A large preprint study asks how AI is changing research",
+      "kind": "new_result",
+      "priority": "more",
+      "what_happened": "A post describes a new paper led by Manuel Tonneau that studies nearly 1.5 million preprints from arXiv, bioRxiv and medRxiv, starting in 2022.",
+      "why_it_matters": "It may give broad evidence on how AI use changes empirical methods.",
+      "what_to_watch": "The paper itself and how it detects AI use.",
+      "source": {
+        "name": "LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNlJGRFRrSWoySzZUTHdqdTdZci1KNXVWMklRTEphREM0SkgydnlpSnlOQzB4aU5ZR2h0TWRSNy1LdjFyZnJWVUktcHVBbkRGMXIxV1VLUFlBdlFjNkMyWkh0Vm1YaGxZRnQzNGxadWxIUnVNcG5UWTQ4YXRxdFAxUTNLVV9LYlVnaTkzZGFHZU1xWk92bDlhZU9hX0ZpbjkxUWpKQW5RdGVBS2FDM1g0UGtJc2JaNXVqT0RnUHNSVQ?oc=5",
+        "type": "linkedin_post",
+        "published": "2026-12-28"
+      },
+      "published": "2026-12-28",
+      "research_area": "research methodology",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Seen only as a short post excerpt. The paper was not checked."
+    },
+    {
+      "id": "ru-2026-12-30-hinton-open-weights-ban",
+      "title": "Geoffrey Hinton calls for a ban on open weights",
+      "kind": "debate",
+      "priority": "more",
+      "what_happened": "A news report says Geoffrey Hinton wants open-weight models banned. It drew wide discussion on Hacker News.",
+      "why_it_matters": "Open weights underpin much safety, interpretability and efficiency research.",
+      "what_to_watch": "Whether any lawmaker or draft bill takes up the idea.",
+      "source": {
+        "name": "The Next Web",
+        "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+        "type": "news",
+        "published": "2026-12-28"
+      },
+      "published": "2026-12-28",
+      "research_area": "AI policy",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "Based on the headline. The article was not read."
+    },
+    {
+      "id": "ru-2026-12-30-refineicl2-license",
+      "title": "RefineICL-2 tabular model ships with a no-Claude licence",
+      "kind": "tool",
+      "priority": "more",
+      "what_happened": "A post says Ant Group's inclusionAI released RefineICL-2, a tabular foundation model, under an MIT licence that bars Anthropic and its tools.",
+      "why_it_matters": "Licences that exclude named users are worth checking before you build on a model.",
+      "what_to_watch": "The licence text on the model page.",
+      "source": {
+        "name": "X",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oMjdPNDhYVGFQTUxBOG1tRl85OXZtU1FMQlBVcThsNHRlOXhCb3czSC1nV0VuZG04aTFiQlNtZWY1QlhNUkV6d0VNNDViM1FxOHFRdGFpRzhsb25NQ1lQNzZjZ3o?oc=5",
+        "type": "x_post",
+        "published": "2026-12-28"
+      },
+      "published": "2026-12-28",
+      "research_area": "machine learning",
+      "dimensions": [
+        "research"
+      ],
+      "uncertainty": "From one social post. The model page was not checked."
+    },
+    {
+      "id": "ru-2026-12-30-stem-fission",
+      "title": "Meta reportedly releases Stem Fission for music separation",
+      "kind": "new_method",
+      "priority": "more",
+      "what_happened": "A post says Meta released Stem Fission on Hugging Face. It splits songs into vocals, drums, bass and other parts.",
+      "why_it_matters": "If the listener ratings hold, it is a strong open baseline for audio source separation.",
+      "what_to_watch": "An official model card and independent listening tests.",
+      "source": {
+        "name": "X",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81U2w1SkloMmV6WXN1Tk5mQy1RTFAwWFlPd0tEWGdua2RxUFdndGFQYnBUV1hrMGRiYUhUNFF1LTVud0FnQy1ReExiUzV4NFYta2NqaHItaTJTa2xpT1cyc3JJajU?oc=5",
+        "type": "x_post",
+        "published": "2026-12-28"
+      },
+      "published": "2026-12-28",
+      "research_area": "audio and multimodal AI",
+      "dimensions": [
+        "research",
+        "culture"
+      ],
+      "uncertainty": "From one social post. Quality claims are not checked."
+    }
+  ],
+  "generated_at": "2026-12-30T03:14:16Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Quiet holiday day. The updates list ends on Dec 29. No Hugging Face or podcast file for today, so Dec 29 files were read and no podcast was recent enough. The Gradient Podcast feed failed with a 403. X and LinkedIn searches found no confirmable new posts. Unverified accusations against Anthropic were left out."
+}

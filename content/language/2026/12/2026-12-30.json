@@ -1,0 +1,122 @@
+{
+  "schema": "language",
+  "date": "2026-12-30",
+  "items": [
+    {
+      "id": "lang-2026-12-30",
+      "language": "japanese",
+      "title": "What are you doing at New Year?",
+      "theme": "New Year customs: asking what someone does at New Year, eating soba on New Year's Eve, the first shrine visit, and asking who someone is going with",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "お正月は何をしますか",
+          "romanization": "oshōgatsu wa nani o shimasu ka",
+          "meaning": "what are you doing at New Year?",
+          "note": "お正月 (oshōgatsu) is New Year, mainly the first days of January."
+        },
+        {
+          "text": "大晦日にそばを食べます",
+          "romanization": "ōmisoka ni soba o tabemasu",
+          "meaning": "I eat soba on New Year's Eve",
+          "note": "大晦日 (ōmisoka) is 31 December. Eating soba noodles that day is a popular custom."
+        },
+        {
+          "text": "初詣に行きます",
+          "romanization": "hatsumōde ni ikimasu",
+          "meaning": "I'm going on my first shrine visit of the year",
+          "note": "初詣 (hatsumōde) is the first visit of the year to a shrine or temple. Here に (ni) means to or for, not a time."
+        },
+        {
+          "text": "誰と行きますか",
+          "romanization": "dare to ikimasu ka",
+          "meaning": "who are you going with?",
+          "note": "誰 (dare) is who. と (to) means with."
+        },
+        {
+          "text": "友達と行きます",
+          "romanization": "tomodachi to ikimasu",
+          "meaning": "I'm going with a friend",
+          "note": "Swap in 家族 (kazoku), family. For alone, say 一人で行きます (hitori de ikimasu)."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "お正月は何をしますか。",
+          "romanization": "Oshōgatsu wa nani o shimasu ka.",
+          "meaning": "What are you doing at New Year?",
+          "note": "You"
+        },
+        {
+          "text": "初詣に行きます。",
+          "romanization": "Hatsumōde ni ikimasu.",
+          "meaning": "I'm going on my first shrine visit of the year.",
+          "note": "Friend"
+        },
+        {
+          "text": "いいですね。いつ行きますか。",
+          "romanization": "Ii desu ne. Itsu ikimasu ka.",
+          "meaning": "That's nice. When are you going?",
+          "note": "You"
+        },
+        {
+          "text": "一月一日に行きます。",
+          "romanization": "Ichigatsu tsuitachi ni ikimasu.",
+          "meaning": "I'm going on 1 January.",
+          "note": "Friend. The first of the month has a special reading, 一日 (tsuitachi)."
+        },
+        {
+          "text": "誰と行きますか。",
+          "romanization": "Dare to ikimasu ka.",
+          "meaning": "Who are you going with?",
+          "note": "You"
+        },
+        {
+          "text": "友達と行きます。",
+          "romanization": "Tomodachi to ikimasu.",
+          "meaning": "I'm going with a friend.",
+          "note": "Friend"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask someone what they are doing at New Year?",
+          "answer": "お正月は何をしますか。(Oshōgatsu wa nani o shimasu ka.)",
+          "hint": "New Year is oshōgatsu. What is nani."
+        },
+        {
+          "question": "How would you say you eat soba on New Year's Eve?",
+          "answer": "大晦日にそばを食べます。(Ōmisoka ni soba o tabemasu.)",
+          "hint": "New Year's Eve is ōmisoka. Add ni after it."
+        },
+        {
+          "question": "Respond to 誰と行きますか (dare to ikimasu ka). You are going with your family.",
+          "answer": "家族と行きます。(Kazoku to ikimasu.)",
+          "hint": "Family is kazoku. With comes after it."
+        },
+        {
+          "question": "A friend says 初詣に行きます (hatsumōde ni ikimasu). Say that's nice, then ask when.",
+          "answer": "いいですね。いつ行きますか。(Ii desu ne. Itsu ikimasu ka.)",
+          "hint": "When is itsu, with no ni."
+        }
+      ],
+      "say_aloud": "Ask お正月は何をしますか (oshōgatsu wa nani o shimasu ka). Then answer for yourself. Try 初詣に行きます (hatsumōde ni ikimasu) or 家でゆっくりします (ie de yukkuri shimasu), I'll take it easy at home.",
+      "resource": {
+        "title": "Learn How to Celebrate New Year's Day in Japan",
+        "creator": "JapanesePod101",
+        "type": "video",
+        "url": "https://www.japanesepod101.com/lesson/prototype-video-lessons-for-absolute-beginners-1-learn-how-to-celebrate-new-years-day-in-japan",
+        "url_verified": true,
+        "note": "A beginner lesson explained in English. It covers New Year food, gift money and the greeting for 1 January. The vocabulary list needs a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-30T03:14:20Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Thirty-fifth pack. A New Year customs theme. It practises itsu and the time particle ni from this week's lesson. New words are oshōgatsu, ōmisoka, hatsumōde, dare and tsuitachi. The lesson link was found by search and its page was opened in this run."
+}

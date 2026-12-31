@@ -1,0 +1,260 @@
+{
+  "schema": "discovery",
+  "date": "2026-12-31",
+  "items": [
+    {
+      "id": "disc-2026-12-31-misread-tsne",
+      "title": "How to Use t-SNE Effectively",
+      "type": "article",
+      "category": "representation learning",
+      "topic": "reading embedding plots",
+      "url": "https://distill.pub/2016/misread-tsne/",
+      "url_verified": true,
+      "description": "An interactive article showing how t-SNE plots can mislead.",
+      "why_recommended": "Embedding plots are everywhere and easy to over-read.",
+      "what_i_might_get_from_it": "Know when cluster size, distance and shape in a t-SNE plot mean nothing.",
+      "tier": "established",
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "action": "read",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-31-kradle-multi-agent-evals",
+      "title": "From Cage to Kradle: Multi-Agent Real-Time Evals, with Kemal El Moujahid",
+      "type": "podcast",
+      "category": "evaluation methodology",
+      "topic": "multi-agent evaluation",
+      "url": "https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/",
+      "url_verified": true,
+      "description": "A conversation on testing frontier models inside live, multi-agent Minecraft worlds.",
+      "why_recommended": "Agent evals are moving from fixed tasks to shared live worlds.",
+      "what_i_might_get_from_it": "What real-time multi-agent tests can show about planning that static benchmarks miss.",
+      "tier": "established",
+      "time_required": "2h",
+      "dimensions": [
+        "research"
+      ],
+      "action": "listen",
+      "audio_url": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP9935271375.mp3",
+      "creator": "The Cognitive Revolution",
+      "duration": "2h",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-31-yi-yi",
+      "title": "Yi Yi (2000)",
+      "type": "film",
+      "category": "world cinema",
+      "topic": "Taiwanese family drama",
+      "url": "https://criterion.com/films/781-yi-yi",
+      "url_verified": true,
+      "description": "Edward Yang follows one Taipei family, and a boy who photographs what people cannot see.",
+      "why_recommended": "A long, generous film for a quiet holiday evening.",
+      "what_i_might_get_from_it": "A tender look at how little we see of each other, and of ourselves.",
+      "tier": "exploration",
+      "time_required": "half_day",
+      "dimensions": [
+        "culture",
+        "people"
+      ],
+      "action": "watch",
+      "creator": "Edward Yang",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-31-hatsuhinode",
+      "title": "Watch the first sunrise of the year (hatsuhinode)",
+      "type": "experience",
+      "category": "Japanese culture",
+      "topic": "first sunrise tradition",
+      "url": "https://japan-experience.com/plan-your-trip/to-know/understanding-japan/hatsuhinode-a-new-year-day-tradition",
+      "url_verified": true,
+      "description": "The Japanese custom of greeting the first sunrise on 1 January.",
+      "why_recommended": "Tomorrow morning is the one chance this year, from any window or rooftop.",
+      "what_i_might_get_from_it": "A calm, unhurried start to the year and a small window into Japanese custom.",
+      "tier": "exploration",
+      "time_required": "30m",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "action": "explore",
+      "overview": true
+    },
+    {
+      "id": "yt-9vUHjA05iLs",
+      "title": "Neural Networks Are Already Clean? Interpretability Explained",
+      "type": "video",
+      "category": "interpretability",
+      "topic": "neuron-level interpretability",
+      "url": "https://www.youtube.com/watch?v=9vUHjA05iLs",
+      "url_verified": true,
+      "description": "Nick Cammarata argues that most neurons in large models can now be understood.",
+      "why_recommended": "A strong claim worth testing against what you know about superposition.",
+      "what_i_might_get_from_it": "One side of the neurons versus features debate, and questions to ask of its evidence.",
+      "tier": "established",
+      "time_required": "30m",
+      "dimensions": [
+        "research"
+      ],
+      "action": "watch",
+      "creator": "MTS",
+      "duration": "22 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2026-12-31-japan-words-of-year",
+      "title": "Japan's 10 Words of the Year 2026",
+      "type": "podcast",
+      "category": "Japanese language and culture",
+      "topic": "new Japanese words",
+      "url": "https://podcasts.apple.com/us/podcast/japans-10-words-of-the-year-2026-how-many-do-you-know/id1440454968?i=1000809607190&uo=4",
+      "url_verified": true,
+      "description": "An English look at the ten words one dictionary publisher picked for 2026.",
+      "why_recommended": "A year-end way into Japanese, explained in English.",
+      "what_i_might_get_from_it": "A feel for how new words appear and what they say about life in Japan this year.",
+      "tier": "exploration",
+      "time_required": "30m",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "action": "listen",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/japanstation/JS_248_-_2026_words_of_the_year_GR.mp3?dest-id=837902",
+      "creator": "Japan Station",
+      "duration": "33 min"
+    },
+    {
+      "id": "disc-2026-12-31-pel-solms-two",
+      "title": "More Solms on the Neuroscience of Consciousness (Part Two)",
+      "type": "podcast",
+      "category": "neuroscience of consciousness",
+      "topic": "consciousness and the hard problem",
+      "url": "https://podcasts.apple.com/us/podcast/ep-407-more-solms-on-the-neuroscience-of/id318345767?i=1000809625890&uo=4",
+      "url_verified": true,
+      "description": "Philosophers test Mark Solms' claim that consciousness comes from self-organising, feeling systems.",
+      "why_recommended": "It asks directly whether a brain theory can answer the hard problem.",
+      "what_i_might_get_from_it": "A clearer view of where a mechanistic account of feeling persuades and where it may not.",
+      "tier": "growth",
+      "time_required": "1h",
+      "dimensions": [
+        "knowledge"
+      ],
+      "action": "listen",
+      "audio_url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/mgln.ai/e/802/claritaspod.com/measure/traffic.libsyn.com/secure/partiallyexaminedlife/PEL_ep_407pt2_12-7-26.mp3?dest-id=16399",
+      "creator": "The Partially Examined Life",
+      "duration": "61 min"
+    },
+    {
+      "id": "yt-YFiQIZOM2fw",
+      "title": "Particle Physics in 17 Hours",
+      "type": "lecture",
+      "category": "particle physics",
+      "topic": "a full particle physics course",
+      "url": "https://www.youtube.com/watch?v=YFiQIZOM2fw",
+      "url_verified": true,
+      "description": "A long, chaptered course with lecture notes. Dip into the summary chapter first.",
+      "why_recommended": "Viewers rate it highly for a small channel. Good for slow holiday dipping.",
+      "what_i_might_get_from_it": "A map of the particles and forces, and how the pieces of the Standard Model fit.",
+      "tier": "growth",
+      "time_required": "multi-session",
+      "dimensions": [
+        "knowledge"
+      ],
+      "action": "watch",
+      "creator": "Kamil Laurent",
+      "duration": "17h 43m"
+    },
+    {
+      "id": "disc-2026-12-31-darkling-thrush",
+      "title": "The Darkling Thrush",
+      "type": "article",
+      "category": "poetry",
+      "topic": "a poem for the last day of the year",
+      "url": "https://www.poetryfoundation.org/poems/44325/the-darkling-thrush",
+      "url_verified": true,
+      "description": "Thomas Hardy's short poem of a bleak winter dusk and one unexpected bird song.",
+      "why_recommended": "The poem is dated 31 December 1900, the eve of a new century.",
+      "what_i_might_get_from_it": "A sense of how a poem can hold gloom and hope without settling the question.",
+      "tier": "growth",
+      "time_required": "5m",
+      "dimensions": [
+        "culture"
+      ],
+      "action": "read",
+      "creator": "Thomas Hardy"
+    },
+    {
+      "id": "disc-2026-12-31-public-domain-2027",
+      "title": "What Will Enter the Public Domain in 2027?",
+      "type": "website",
+      "category": "public domain",
+      "topic": "works becoming free to reuse",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "url_verified": true,
+      "description": "A countdown of creators and 1931 works whose copyright ends in some countries on 1 January.",
+      "why_recommended": "Tomorrow City Lights, M and The Waves become free to use in the US.",
+      "what_i_might_get_from_it": "See what you can soon remix freely, and how the rules differ by country.",
+      "tier": "exploration",
+      "time_required": "15m",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "action": "explore",
+      "creator": "The Public Domain Review"
+    },
+    {
+      "id": "disc-2026-12-31-japan-ninth",
+      "title": "From a POW camp to Japan's concert halls: Beethoven's Ninth",
+      "type": "article",
+      "category": "music history",
+      "topic": "why Japan sings the Ninth",
+      "url": "https://www.japantimes.co.jp/culture/2018/05/30/music/pow-camp-esteemed-music-halls-nationwide-beethovens-symphony-no-9-marks-100-years-japan",
+      "url_verified": true,
+      "description": "How German prisoners in Japan gave the Ninth an early performance there in 1918.",
+      "why_recommended": "The Ninth is a Japanese year-end custom. Play the last movement after reading.",
+      "what_i_might_get_from_it": "The unlikely history behind a shared ritual of amateur choirs.",
+      "tier": "growth",
+      "time_required": "30m",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "action": "read",
+      "creator": "The Japan Times",
+      "cross_domain": {
+        "fields": [
+          "music",
+          "history"
+        ],
+        "connection": "A wartime camp helped seed a lasting year-end musical custom."
+      }
+    },
+    {
+      "id": "disc-2026-12-31-best-possible-self",
+      "title": "Best Possible Self writing practice",
+      "type": "experience",
+      "category": "self-understanding",
+      "topic": "imagining a good future",
+      "url": "https://ggia.berkeley.edu/practice/best_possible_self",
+      "url_verified": true,
+      "description": "Write for a few minutes about your life in the future if things go well.",
+      "why_recommended": "A gentle alternative to resolutions. Skip it if the mood is wrong.",
+      "what_i_might_get_from_it": "A clearer sense of what you actually care about, without targets.",
+      "tier": "growth",
+      "time_required": "15m",
+      "dimensions": [
+        "people"
+      ],
+      "action": "write",
+      "creator": "Greater Good in Action"
+    }
+  ],
+  "generated_at": "2026-12-31T03:12:29Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcast and video candidates are from the 30 December fetch. Several video feeds and searches failed, so the video choice is small."
+}

@@ -1,0 +1,122 @@
+{
+  "schema": "language",
+  "date": "2026-12-31",
+  "items": [
+    {
+      "id": "lang-2026-12-31",
+      "language": "japanese",
+      "title": "Happy New Year at midnight",
+      "theme": "New Year's Eve into New Year's Day: asking how someone's year was, saying it was a good year, the last goodbye of the year, and the greeting after midnight",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "今年はどうでしたか",
+          "romanization": "kotoshi wa dō deshita ka",
+          "meaning": "how was this year for you?",
+          "note": "今年 (kotoshi) is this year. You met どうでしたか (dō deshita ka), how was it, in the weekend pack."
+        },
+        {
+          "text": "いい年でした",
+          "romanization": "ii toshi deshita",
+          "meaning": "it was a good year",
+          "note": "年 (toshi) is year. でした (deshita) is the past of です (desu)."
+        },
+        {
+          "text": "来年もよろしくお願いします",
+          "romanization": "rainen mo yoroshiku onegai shimasu",
+          "meaning": "I look forward to next year with you too",
+          "note": "来年 (rainen) is next year. Say this before midnight, often with 良いお年を (yoi otoshi o)."
+        },
+        {
+          "text": "あけましておめでとうございます",
+          "romanization": "akemashite omedetō gozaimasu",
+          "meaning": "Happy New Year",
+          "note": "Say this only once the New Year has started. With close friends, stop at おめでとう (omedetō)."
+        },
+        {
+          "text": "今年もよろしくお願いします",
+          "romanization": "kotoshi mo yoroshiku onegai shimasu",
+          "meaning": "I look forward to this year with you too",
+          "note": "This usually follows the New Year greeting. After midnight, 今年 (kotoshi) means the new year."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "今年はどうでしたか。",
+          "romanization": "Kotoshi wa dō deshita ka.",
+          "meaning": "How was this year for you?",
+          "note": "Friend, just before midnight"
+        },
+        {
+          "text": "いい年でした。とても楽しかったです。",
+          "romanization": "Ii toshi deshita. Totemo tanoshikatta desu.",
+          "meaning": "It was a good year. It was a lot of fun.",
+          "note": "You"
+        },
+        {
+          "text": "よかったですね。もうすぐ十二時ですよ。",
+          "romanization": "Yokatta desu ne. Mō sugu jūniji desu yo.",
+          "meaning": "I'm glad to hear that. It's almost twelve o'clock.",
+          "note": "Friend. よ (yo) at the end points out something useful to you."
+        },
+        {
+          "text": "三、二、一！",
+          "romanization": "San, ni, ichi!",
+          "meaning": "Three, two, one!",
+          "note": "You, counting down together"
+        },
+        {
+          "text": "あけましておめでとうございます。今年もよろしくお願いします。",
+          "romanization": "Akemashite omedetō gozaimasu. Kotoshi mo yoroshiku onegai shimasu.",
+          "meaning": "Happy New Year. I look forward to this year with you too.",
+          "note": "Friend, just after midnight"
+        },
+        {
+          "text": "あけましておめでとうございます。こちらこそ、よろしくお願いします。",
+          "romanization": "Akemashite omedetō gozaimasu. Kochira koso, yoroshiku onegai shimasu.",
+          "meaning": "Happy New Year. Likewise, I look forward to it too.",
+          "note": "You. Say the greeting back, then こちらこそ (kochira koso), likewise."
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask a friend how their year was?",
+          "answer": "今年はどうでしたか。(Kotoshi wa dō deshita ka.)",
+          "hint": "This year is kotoshi. How was it is dō deshita ka."
+        },
+        {
+          "question": "It is the afternoon of 31 December. You say goodbye to a neighbour. Which fits, 良いお年を (yoi otoshi o) or あけましておめでとうございます (akemashite omedetō gozaimasu)?",
+          "answer": "良いお年を。(Yoi otoshi o.) You can add 来年もよろしくお願いします (rainen mo yoroshiku onegai shimasu). The other greeting waits until the New Year starts.",
+          "hint": "The New Year has not started yet."
+        },
+        {
+          "question": "It is 1 January. Someone says あけましておめでとうございます (akemashite omedetō gozaimasu). What do you say back?",
+          "answer": "あけましておめでとうございます。今年もよろしくお願いします。(Akemashite omedetō gozaimasu. Kotoshi mo yoroshiku onegai shimasu.)",
+          "hint": "Say the greeting back, then add the line with kotoshi."
+        },
+        {
+          "question": "Fill the gap for 31 December: ＿＿もよろしくお願いします (___ mo yoroshiku onegai shimasu). Do you need next year or this year?",
+          "answer": "来年 (rainen), next year. From 1 January it changes to 今年 (kotoshi), this year.",
+          "hint": "You are talking about the year that starts tomorrow."
+        }
+      ],
+      "say_aloud": "Count down 三、二、一 (san, ni, ichi). Then say あけましておめでとうございます (akemashite omedetō gozaimasu) and 今年もよろしくお願いします (kotoshi mo yoroshiku onegai shimasu). Today is practice. Tomorrow you can say it for real.",
+      "resource": {
+        "title": "Counting Down to the New Year in Japan",
+        "creator": "JapanesePod101",
+        "type": "podcast",
+        "url": "https://www.japanesepod101.com/lesson/absolute-beginner-s2-1-counting-down-to-the-new-year-in-japan",
+        "url_verified": true,
+        "note": "An audio lesson for absolute beginners, explained in English. It covers the numbers one to ten and the New Year greeting. The lesson notes need a free account."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-31T03:12:22Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Thirty-sixth pack. A New Year's Eve theme that moves from the last goodbye of the year to the greeting after midnight. It practises kotoshi and rainen from this week's lesson, which take no ni. It reuses dō deshita ka, mō sugu and kochira koso. The lesson link was found by search and its page was opened in this run."
+}

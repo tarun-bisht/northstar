@@ -3020,6 +3020,111 @@
         "research"
       ]
     },
+    "discovery:disc-2026-12-31-best-possible-self": {
+      "date": "2026-12-31",
+      "title": "Best Possible Self writing practice",
+      "url": "https://ggia.berkeley.edu/practice/best_possible_self",
+      "category": "self-understanding",
+      "type": "experience",
+      "dimensions": [
+        "people"
+      ]
+    },
+    "discovery:disc-2026-12-31-darkling-thrush": {
+      "date": "2026-12-31",
+      "title": "The Darkling Thrush",
+      "url": "https://www.poetryfoundation.org/poems/44325/the-darkling-thrush",
+      "category": "poetry",
+      "type": "article",
+      "dimensions": [
+        "culture"
+      ]
+    },
+    "discovery:disc-2026-12-31-hatsuhinode": {
+      "date": "2026-12-31",
+      "title": "Watch the first sunrise of the year (hatsuhinode)",
+      "url": "https://japan-experience.com/plan-your-trip/to-know/understanding-japan/hatsuhinode-a-new-year-day-tradition",
+      "category": "Japanese culture",
+      "type": "experience",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ]
+    },
+    "discovery:disc-2026-12-31-japan-ninth": {
+      "date": "2026-12-31",
+      "title": "From a POW camp to Japan's concert halls: Beethoven's Ninth",
+      "url": "https://www.japantimes.co.jp/culture/2018/05/30/music/pow-camp-esteemed-music-halls-nationwide-beethovens-symphony-no-9-marks-100-years-japan",
+      "category": "music history",
+      "type": "article",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ]
+    },
+    "discovery:disc-2026-12-31-japan-words-of-year": {
+      "date": "2026-12-31",
+      "title": "Japan's 10 Words of the Year 2026",
+      "url": "https://podcasts.apple.com/us/podcast/japans-10-words-of-the-year-2026-how-many-do-you-know/id1440454968?i=1000809607190&uo=4",
+      "category": "Japanese language and culture",
+      "type": "podcast",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ]
+    },
+    "discovery:disc-2026-12-31-kradle-multi-agent-evals": {
+      "date": "2026-12-31",
+      "title": "From Cage to Kradle: Multi-Agent Real-Time Evals, with Kemal El Moujahid",
+      "url": "https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/",
+      "category": "evaluation methodology",
+      "type": "podcast",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-31-misread-tsne": {
+      "date": "2026-12-31",
+      "title": "How to Use t-SNE Effectively",
+      "url": "https://distill.pub/2016/misread-tsne/",
+      "category": "representation learning",
+      "type": "article",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:disc-2026-12-31-pel-solms-two": {
+      "date": "2026-12-31",
+      "title": "More Solms on the Neuroscience of Consciousness (Part Two)",
+      "url": "https://podcasts.apple.com/us/podcast/ep-407-more-solms-on-the-neuroscience-of/id318345767?i=1000809625890&uo=4",
+      "category": "neuroscience of consciousness",
+      "type": "podcast",
+      "dimensions": [
+        "knowledge"
+      ]
+    },
+    "discovery:disc-2026-12-31-public-domain-2027": {
+      "date": "2026-12-31",
+      "title": "What Will Enter the Public Domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "category": "public domain",
+      "type": "website",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ]
+    },
+    "discovery:disc-2026-12-31-yi-yi": {
+      "date": "2026-12-31",
+      "title": "Yi Yi (2000)",
+      "url": "https://criterion.com/films/781-yi-yi",
+      "category": "world cinema",
+      "type": "film",
+      "dimensions": [
+        "culture",
+        "people"
+      ]
+    },
     "discovery:yt--RXD4bTuFTo": {
       "date": "2026-12-16",
       "title": "Ryan Greenblatt – What happens once AI can automate AI research?",
@@ -3177,6 +3282,16 @@
       "url": "https://www.youtube.com/watch?v=9eJQQVrUUoI",
       "category": "generative models",
       "type": "lecture",
+      "dimensions": [
+        "research"
+      ]
+    },
+    "discovery:yt-9vUHjA05iLs": {
+      "date": "2026-12-31",
+      "title": "Neural Networks Are Already Clean? Interpretability Explained",
+      "url": "https://www.youtube.com/watch?v=9vUHjA05iLs",
+      "category": "interpretability",
+      "type": "video",
       "dimensions": [
         "research"
       ]
@@ -3510,6 +3625,16 @@
       "type": "video",
       "dimensions": [
         "curiosity",
+        "knowledge"
+      ]
+    },
+    "discovery:yt-YFiQIZOM2fw": {
+      "date": "2026-12-31",
+      "title": "Particle Physics in 17 Hours",
+      "url": "https://www.youtube.com/watch?v=YFiQIZOM2fw",
+      "category": "particle physics",
+      "type": "lecture",
+      "dimensions": [
         "knowledge"
       ]
     },

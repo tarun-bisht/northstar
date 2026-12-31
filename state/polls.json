@@ -211,6 +211,31 @@
       ],
       "status": "open",
       "choices": []
+    },
+    {
+      "kind": "weekly",
+      "period": "2027-W01",
+      "ts": "1798688657.476019",
+      "options": [
+        {
+          "key": "1",
+          "topic": "Long-term memory for agents"
+        },
+        {
+          "key": "2",
+          "topic": "Policy optimisation in LLM post-training and seed noise"
+        },
+        {
+          "key": "3",
+          "topic": "Agents that rewrite their own harness or weights"
+        },
+        {
+          "key": "4",
+          "topic": "Attention sinks in hybrid recurrent and attention models"
+        }
+      ],
+      "status": "open",
+      "choices": []
     }
   ]
 }

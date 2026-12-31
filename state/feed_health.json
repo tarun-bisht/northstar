@@ -36,13 +36,13 @@
  },
  "https://blog.langchain.com/rss/": {
   "checked": "2026-12-31",
-  "fails": 37,
+  "fails": 38,
   "name": "LangChain Blog",
   "status": "ParseError"
  },
  "https://blog.langchain.dev/rss/": {
   "checked": "2026-12-31",
-  "fails": 38,
+  "fails": 39,
   "name": "LangChain Blog",
   "status": "ParseError"
  },
@@ -69,13 +69,13 @@
  },
  "https://deepmind.google/blog/feed": {
   "checked": "2026-12-31",
-  "fails": 0,
+  "fails": 1,
   "items": 100,
   "name": "Google DeepMind Blog",
-  "status": "ok"
+  "status": "ParseError"
  },
  "https://deepmind.google/blog/rss.xml": {
-  "checked": "2026-12-29",
+  "checked": "2026-12-31",
   "fails": 0,
   "items": 100,
   "name": "Google DeepMind Blog",
@@ -174,7 +174,7 @@
  },
  "https://importai.substack.com/feed": {
   "checked": "2026-12-31",
-  "fails": 7,
+  "fails": 8,
   "items": 20,
   "name": "Import AI (Jack Clark)",
   "status": "403"
@@ -308,7 +308,7 @@
  "https://news.google.com/rss/search?q=%22Meta%20AI%22%20%28model%20OR%20research%20OR%20release%20OR%20Llama%29%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-12-31",
   "fails": 0,
-  "items": 59,
+  "items": 60,
   "name": "Google News: Meta AI",
   "status": "ok"
  },
@@ -448,7 +448,7 @@
  "https://news.google.com/rss/search?q=DeepSeek%20%28model%20OR%20release%20OR%20paper%29%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-12-31",
   "fails": 0,
-  "items": 41,
+  "items": 37,
   "name": "Google News: DeepSeek",
   "status": "ok"
  },
@@ -504,7 +504,7 @@
  "https://news.google.com/rss/search?q=Qwen%20%28model%20OR%20release%29%20Alibaba%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
   "checked": "2026-12-31",
   "fails": 0,
-  "items": 34,
+  "items": 36,
   "name": "Google News: Qwen",
   "status": "ok"
  },
@@ -685,7 +685,7 @@
  },
  "https://old.reddit.com/r/MachineLearning+LocalLLaMA+LocalLLM+computervision+LanguageTechnology+reinforcementlearning+deeplearning+StableDiffusion/top/.rss?t=day": {
   "checked": "2026-12-31",
-  "fails": 38,
+  "fails": 39,
   "name": "Reddit ML research",
   "status": "ParseError"
  },
@@ -697,7 +697,7 @@
  },
  "https://old.reddit.com/r/artificial+singularity+OpenAI+ClaudeAI+GoogleGeminiAI/top/.rss?t=day": {
   "checked": "2026-12-31",
-  "fails": 38,
+  "fails": 39,
   "name": "Reddit AI community",
   "status": "ParseError"
  },
@@ -941,7 +941,7 @@
  "https://www.reddit.com/r/MachineLearning+LocalLLaMA+LocalLLM+computervision+LanguageTechnology+reinforcementlearning+deeplearning+StableDiffusion/top/.rss?t=day": {
   "checked": "2026-12-31",
   "dead_since": "2026-11-26",
-  "fails": 6,
+  "fails": 7,
   "name": "Reddit ML research",
   "status": "404"
  },
@@ -955,7 +955,7 @@
  "https://www.reddit.com/r/artificial+singularity+OpenAI+ClaudeAI+GoogleGeminiAI/top/.rss?t=day": {
   "checked": "2026-12-31",
   "dead_since": "2026-11-26",
-  "fails": 6,
+  "fails": 7,
   "name": "Reddit AI community",
   "status": "404"
  },

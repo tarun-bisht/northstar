@@ -181,14 +181,14 @@
  },
  "https://indianexpress.com/section/explained/feed/": {
   "checked": "2027-01-01",
-  "fails": 32,
+  "fails": 34,
   "items": 200,
   "name": "Indian Express Explained",
   "status": "403"
  },
  "https://indianexpress.com/section/india/feed/": {
   "checked": "2027-01-01",
-  "fails": 32,
+  "fails": 34,
   "items": 200,
   "name": "Indian Express India",
   "status": "403"
@@ -691,7 +691,7 @@
  },
  "https://old.reddit.com/r/MachineLearning+LocalLLaMA+LocalLLM+computervision+LanguageTechnology+reinforcementlearning+deeplearning+StableDiffusion/top/.rss?t=week": {
   "checked": "2027-01-01",
-  "fails": 150,
+  "fails": 152,
   "name": "reddit papers",
   "status": "ParseError"
  },
@@ -703,7 +703,7 @@
  },
  "https://old.reddit.com/r/worldnews+geopolitics+science+economics/top/.rss?t=day": {
   "checked": "2027-01-01",
-  "fails": 164,
+  "fails": 166,
   "name": "Reddit world and science",
   "status": "ParseError"
  },
@@ -934,7 +934,7 @@
  "https://www.rbi.org.in/pressreleases_rss.xml": {
   "checked": "2027-01-01",
   "dead_since": "2027-01-01",
-  "fails": 2,
+  "fails": 4,
   "items": 10,
   "name": "RBI Press Releases",
   "status": "404"

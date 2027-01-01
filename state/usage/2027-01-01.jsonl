@@ -1,0 +1,22 @@
+{"t": "2027-01-01T00:45:57+00:00", "run": "monthly", "event": "start"}
+{"t": "2027-01-01T00:45:57+00:00", "run": "monthly", "read": "runbook and prompts", "chars": 112234}
+{"t": "2027-01-01T00:45:57+00:00", "run": "monthly", "read": "polls list --open", "chars": 1530}
+{"t": "2027-01-01T00:46:01+00:00", "run": "monthly", "read": "recap draft --month", "chars": 68147}
+{"t": "2027-01-01T00:46:07+00:00", "run": "monthly", "read": "polls close --kind", "chars": 881}
+{"t": "2027-01-01T00:46:07+00:00", "run": "monthly", "read": "context monthly --period", "chars": 74298}
+{"t": "2027-01-01T00:46:07+00:00", "run": "monthly", "read": "reputation suggest", "chars": 12853}
+{"t": "2027-01-01T00:47:48+00:00", "run": "monthly", "read": "recap add --month", "chars": 181}
+{"t": "2027-01-01T00:50:02+00:00", "run": "monthly", "read": "candidates arxiv --ids", "chars": 69}
+{"t": "2027-01-01T00:50:02+00:00", "run": "monthly", "read": "reputation show", "chars": 271}
+{"t": "2027-01-01T00:52:10+00:00", "run": "monthly", "read": "reputation add --kind", "chars": 78}
+{"t": "2027-01-01T00:52:10+00:00", "run": "monthly", "read": "reputation add --kind", "chars": 71}
+{"t": "2027-01-01T00:52:10+00:00", "run": "monthly", "read": "history rebuild", "chars": 98}
+{"t": "2027-01-01T00:52:50+00:00", "run": "monthly", "read": "-q", "chars": 361}
+{"t": "2027-01-01T00:52:51+00:00", "run": "monthly", "read": "-q", "chars": 86}
+{"t": "2027-01-01T00:52:51+00:00", "run": "monthly", "read": "-q", "chars": 119}
+{"t": "2027-01-01T00:52:51+00:00", "run": "monthly", "read": "-q", "chars": 9967}
+{"t": "2027-01-01T00:52:51+00:00", "run": "monthly", "read": "-q", "chars": 11108}
+{"t": "2027-01-01T00:52:51+00:00", "run": "monthly", "read": "-q", "chars": 906}
+{"t": "2027-01-01T00:52:51+00:00", "run": "monthly", "read": "-q", "chars": 87}
+{"t": "2027-01-01T00:52:52+00:00", "run": "monthly", "read": "-q", "chars": 87}
+{"t": "2027-01-01T00:53:14+00:00", "run": "monthly", "event": "end"}

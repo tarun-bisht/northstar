@@ -1,0 +1,206 @@
+{
+  "schema": "recap",
+  "month": "2026-12",
+  "from": "2026-12-01",
+  "to": "2026-12-31",
+  "generated_at": "2027-01-01T00:47:48Z",
+  "intro": "December was the month AI-written mathematics arrived faster than people could check it. Much of the best research asked a related question: how do we know a result is real?",
+  "papers": [
+    {
+      "ref": "arxiv-2612.47345",
+      "title": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
+      "url": "https://www.alphaxiv.org/abs/2612.47345",
+      "why": "Only about 1 in 10 sampled RL post-training papers reported repeated training for their main result. It gives you typical seed noise by model size and task to hold any gain against.",
+      "when": "2026-12-31",
+      "label": "RL evaluation"
+    },
+    {
+      "ref": "arxiv-2612.14811",
+      "title": "The Shelf Life of LLM Findings",
+      "url": "https://www.alphaxiv.org/abs/2612.14811",
+      "why": "It retested 50 published findings about language models on newer ones. Only 11 held or grew stronger. A good habit to take from it: ask how old a claim is before you build on it.",
+      "when": "2026-12-11",
+      "label": "LLM evaluation"
+    },
+    {
+      "ref": "arxiv-2612.24033",
+      "title": "Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry",
+      "url": "https://www.alphaxiv.org/abs/2612.24033",
+      "why": "A clear proof that counting a verifier's errors is not enough to predict reward hacking. The pattern of the errors matters, and the model's gradients carry part of the answer.",
+      "when": "2026-12-17",
+      "label": "reward hacking"
+    },
+    {
+      "ref": "arxiv-2612.26987",
+      "title": "Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning",
+      "url": "https://www.alphaxiv.org/abs/2612.26987",
+      "why": "Small counterexamples, checked in Lean, where the best possible predictive code loses what a task needs. It sharpens what a low self-supervised loss does and does not promise.",
+      "when": "2026-12-18",
+      "label": "JEPA theory"
+    },
+    {
+      "ref": "arxiv-2612.29954",
+      "title": "Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge",
+      "url": "https://www.alphaxiv.org/abs/2612.29954",
+      "why": "Most unlearning tests remove facts that were added late. This one trains from scratch and finds that early knowledge is harder to remove, so common benchmarks may look too kind.",
+      "when": "2026-12-21",
+      "label": "machine unlearning"
+    }
+  ],
+  "updates": [
+    {
+      "title": "AI maths moved faster than the checking",
+      "text": "Labs posted AI-written proofs of famous conjectures, and some Lean checks passed. Most claims still await expert review. Checking, and agreeing on what was actually proved, became the slow step.",
+      "refs": [
+        "ru-2026-12-12-math-ai-avalanche",
+        "ru-2026-12-14-openai-maths-manuscripts",
+        "ru-2026-12-21-bsd-rank-claim",
+        "ru-2026-12-25-golden-library-lean"
+      ],
+      "links": [
+        {
+          "title": "Quanta: AI keeps resolving open maths questions",
+          "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+        },
+        {
+          "title": "OpenAI posts 12 manuscripts claiming abc and related proofs",
+          "url": "https://math.mit.edu/~drew/erh/"
+        },
+        {
+          "title": "An OpenAI preprint claims the BSD rank conjecture over Q",
+          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+        },
+        {
+          "title": "Anthropic and a mathematician build a Lean library for quantum topology",
+          "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+        }
+      ]
+    },
+    {
+      "title": "Cryptography became a live test of AI research",
+      "text": "Anthropic and OpenAI said unreleased models found weaknesses in the maths behind some encryption. They call it no immediate threat. Cryptographers issued a statement on open research, and labs added limits.",
+      "refs": [
+        "ru-2026-12-06-crypto-joint-statement",
+        "ru-2026-12-24-iacr-ai-statement",
+        "ru-2026-12-29-gemini-cryptanalysis-safeguards"
+      ],
+      "links": [
+        {
+          "title": "Anthropic and OpenAI confirm their unreleased models found cryptography flaws",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "title": "IACR board issues a statement on AI and open cryptographic research",
+          "url": "https://iacr.org/policy/ai_statement.html"
+        },
+        {
+          "title": "DeepMind adds dedicated cryptanalysis safeguards to Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "title": "Outside eyes inside the labs",
+      "text": "The UK's AI Security Institute warned that AI systems are getting harder to monitor. METR researchers worked inside Anthropic to test its agent monitoring and assess misalignment, a rare check on real systems.",
+      "refs": [
+        "ru-2026-12-03-aisi-monitorability",
+        "ru-2026-12-24-metr-anthropic-control",
+        "ru-2026-12-25-metr-alignment-report"
+      ],
+      "links": [
+        {
+          "title": "AISI: AI systems are becoming harder to monitor",
+          "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+        },
+        {
+          "title": "METR reports on an embedded check of Anthropic's agent monitoring",
+          "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and"
+        },
+        {
+          "title": "METR publishes its embedded alignment assessment of Anthropic models",
+          "url": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "ref": "world-2026-12-13-delimitation-law",
+      "title": "The delimitation package becomes law",
+      "url": "https://tarunbisht.com/northstar/daily/2026-12-13/news.html",
+      "why": "India can now have up to 850 Lok Sabha seats instead of 550. How they are shared will shape the weight of each state, and the start of women's reservation, for decades.",
+      "when": "2026-12-13",
+      "label": "india"
+    },
+    {
+      "ref": "world-2026-12-17-eu-fta-signed",
+      "title": "India and the EU sign their trade pact",
+      "url": "https://tarunbisht.com/northstar/daily/2026-12-17/news.html",
+      "why": "A trade pact covering about two billion people, with a path for Indian researchers into Horizon Europe. It still needs the European Parliament's consent.",
+      "when": "2026-12-17",
+      "label": "india"
+    },
+    {
+      "ref": "world-2026-12-12-ganga-treaty-expires",
+      "title": "India and Bangladesh's Ganga water treaty expires without a new deal",
+      "url": "https://tarunbisht.com/northstar/daily/2026-12-12/news.html",
+      "why": "The 30-year deal on sharing the Ganga's dry season water ran out with nothing in its place. Farming and drinking water in southwestern Bangladesh depend on that flow.",
+      "when": "2026-12-12",
+      "label": "geopolitics"
+    }
+  ],
+  "worth_your_time": [
+    {
+      "ref": "disc-2026-12-09-thurston-proof",
+      "title": "On Proof and Progress in Mathematics",
+      "url": "https://arxiv.org/abs/math/9404236",
+      "why": "The best companion to this month's AI proofs. Thurston says the goal of mathematics is human understanding, and shows how many ways there are to understand one idea.",
+      "when": "2026-12-09",
+      "label": "paper"
+    },
+    {
+      "ref": "yt-BTqR8Bv-2-o",
+      "title": "Inside the Contentious World of Elite Piano Tuners | The Tuners | Op-Docs",
+      "url": "https://www.youtube.com/watch?v=BTqR8Bv-2-o",
+      "why": "Twenty-two minutes with the piano tuners behind the Chopin Competition. A lovely look at care and craft that the audience never sees.",
+      "when": "2026-12-05",
+      "label": "documentary"
+    },
+    {
+      "ref": "disc-2026-12-19-story-of-your-life",
+      "title": "Story of Your Life by Ted Chiang",
+      "url": "https://fyp.uoregon.edu/sites/default/files/story_of_your_life.pdf",
+      "why": "A linguist learns an alien language and starts to see time differently. Language, physics and grief in one short story that stays with you.",
+      "when": "2026-12-19",
+      "label": "article"
+    }
+  ],
+  "idea": [
+    {
+      "ref": "w-2026-W52-kepler-snowflake",
+      "title": "Kepler's New Year gift: a booklet about a snowflake that set a 400-year puzzle",
+      "url": "https://tarunbisht.com/northstar/weekly/2026-W52/exploration.html",
+      "why": "A joke gift about a snowflake held a question that took about 400 years to close. Keep this with you: if a computer checks a proof that no person can hold in their head, do we know it is true?",
+      "when": "2026-W52",
+      "label": "weekly curiosities"
+    }
+  ],
+  "returning": [
+    {
+      "ref": "w-2026-W53-condorcet-correlated-judges",
+      "title": "Nine judges, two votes: prove Condorcet's jury theorem, then watch correlation break it",
+      "url": "https://tarunbisht.com/northstar/weekly/2026-W53/research.html",
+      "why": "Nine judges can carry the weight of about two. Once you have derived why shared errors shrink a panel, you will see it in ensembles, reviews and committees.",
+      "when": "2026-W53",
+      "label": "weekly research practice"
+    },
+    {
+      "ref": "w-2026-W52-ashoka-edicts",
+      "title": "Ashoka's lost voice: an emperor's regret, carved in stone and unread for centuries",
+      "url": "https://tarunbisht.com/northstar/weekly/2026-W52/knowledge.html",
+      "why": "An emperor's regret carved in rock, then unread for centuries until one repeated word gave the script away. Two fine stories about evidence in one sitting.",
+      "when": "2026-W52",
+      "label": "weekly knowledge"
+    }
+  ]
+}

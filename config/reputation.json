@@ -16089,6 +16089,12 @@
     },
     {
       "name": "Mike Lewis"
+    },
+    {
+      "name": "Randall Balestriero"
+    },
+    {
+      "name": "Aviral Kumar"
     }
   ],
   "added": [
@@ -16100,6 +16106,28 @@
         "2609.37725",
         "2611.17334",
         "2611.35517"
+      ]
+    },
+    {
+      "name": "Randall Balestriero",
+      "kind": "researcher",
+      "date": "2027-01-01",
+      "evidence": [
+        "2610.06805",
+        "2611.24778",
+        "2611.41696",
+        "2610.15267"
+      ]
+    },
+    {
+      "name": "Aviral Kumar",
+      "kind": "researcher",
+      "date": "2027-01-01",
+      "evidence": [
+        "2609.07303",
+        "2612.13552",
+        "2612.15445",
+        "2612.46850"
       ]
     }
   ],

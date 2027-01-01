@@ -4284,6 +4284,44 @@
       ],
       "status": "suggested"
     },
+    "monthly:m-2027-01-convex-duality": {
+      "date": "2027-01-01",
+      "title": "Fundamentals: convex optimisation and duality, from pictures to proofs",
+      "category": "research_exploration",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "status": "suggested"
+    },
+    "monthly:m-2027-01-how-neurons-compute": {
+      "date": "2027-01-01",
+      "title": "How a neuron computes: from a leaky bucket to learning",
+      "category": "non_ai_deep_dive",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "status": "suggested"
+    },
+    "monthly:m-2027-01-read-a-building": {
+      "date": "2027-01-01",
+      "title": "Culture and Life: learn to read a building",
+      "category": "exploration_theme",
+      "dimensions": [
+        "culture"
+      ],
+      "status": "suggested"
+    },
+    "monthly:m-2027-01-trustworthy-evaluation": {
+      "date": "2027-01-01",
+      "title": "New in AI: can you trust that number? Seed noise, contamination and LLM judges",
+      "category": "ai_deep_dive",
+      "dimensions": [
+        "research"
+      ],
+      "status": "suggested"
+    },
     "weekly:w-2026-W49-banach-fixed-point": {
       "date": "2026-11-30",
       "title": "The Banach fixed-point theorem: why contractions always converge",

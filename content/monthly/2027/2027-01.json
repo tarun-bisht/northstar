@@ -1,0 +1,810 @@
+{
+ "schema": "monthly",
+ "month": "2027-01",
+ "generated_at": "2027-01-01T00:52:10Z",
+ "generator": "claude-monthly-run",
+ "load": "normal",
+ "intro": "Four deep dives for January: how to trust a number in AI research, convex optimisation and duality, how real neurons compute, and how to read a building. There are also ten hard problems and a plan for each language. One idea runs through several of them. Simple local rules, such as a price, a synapse or a hanging chain, can solve a global problem. It is a menu, not a plan. Pick what pulls you, and use the light versions freely.",
+ "items": [
+  {
+   "id": "m-2027-01-trustworthy-evaluation",
+   "title": "New in AI: can you trust that number? Seed noise, contamination and LLM judges",
+   "kind": "ai_deep_dive",
+   "section": "research",
+   "topic": "evaluation methodology for language models: error bars, run-to-run noise, contamination and judge bias",
+   "dimensions": [
+    "research"
+   ],
+   "tier": "established",
+   "why": "This was one of the January poll topics, and December's papers kept returning to it. One sampled 300 RL post-training papers and found that about 1 in 10 reported repeated training for the main result. Another ran unchanged agents twice and often saw a fake gain or loss. Learning to measure this well improves every other paper you read or write.",
+   "objective": "Put honest error bars on an evaluation, separate test-set noise from training noise, measure a contamination effect with a randomized design, and audit an LLM judge for bias.",
+   "prerequisites": [
+    "basic statistics: variance, standard error, confidence intervals",
+    "Python and PyTorch basics"
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Error bars: the noise from a finite test set",
+     "tasks": [
+      "Read Adding Error Bars to Evals, Sections 2, 4 and 5: clustered questions, paired comparisons and power",
+      "Derive why comparing two models question by question gives a smaller error than comparing two averages",
+      "Write a function that takes per-question scores for two models and returns the difference, its paired error and a 95% interval. Check it against a bootstrap",
+      "Skim The Hitchhiker's Guide to Testing Statistical Significance in NLP and note which test fits which metric"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "Run-to-run noise: the part most papers skip",
+     "tasks": [
+      "Read Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs? and copy its typical noise values for the settings you care about",
+      "Train one small classifier with 20 seeds, and a slightly changed version with 20 more. Plot both sets of scores",
+      "Draw one run from each set many times. How often does a single comparison pick the wrong winner?",
+      "Read Did My Change Break the Agent? and compare its false alarm rate with yours"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Contamination: seen, remembered or used?",
+     "tasks": [
+      "Read the GSM1k paper, Sections 3 and 5: a fresh test set built to match an old one",
+      "Read A Randomized Framework for Validating Benchmark Contamination Claims, the method and main results",
+      "Build a tiny version. Make two copies of a small model, assign each test item at random to one copy's training data, and compare the two copies on the same items",
+      "Write down the difference between proving that an item was seen and proving that it raised the score"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Judges: when the grader is a model",
+     "tasks": [
+      "Read Judging LLM-as-a-Judge, Sections 3.3, 3.4 and 4, on position, verbosity and self-enhancement bias",
+      "Take 50 answer pairs and ask a judge twice with the order swapped. Count how often the verdict flips",
+      "Read Agreement Is Not Alignment: why judges that agree with each other may still share the same mistake",
+      "Write a one-page evaluation checklist you would be happy to have applied to your own results"
+     ]
+    }
+   ],
+   "primary_resource": {
+    "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+    "type": "paper",
+    "url": "https://arxiv.org/html/2411.00640v1",
+    "url_verified": true,
+    "creator": "Evan Miller",
+    "year": 2024,
+    "chapters": "Sections 2, 4 and 5"
+   },
+   "resources": [
+    {
+     "title": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2612.47345",
+     "url_verified": false,
+     "year": 2026
+    },
+    {
+     "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2612.45641",
+     "url_verified": false,
+     "year": 2026
+    },
+    {
+     "title": "A Careful Examination of Large Language Model Performance on Grade School Arithmetic",
+     "type": "paper",
+     "url": "https://arxiv.org/html/2405.00332v1",
+     "url_verified": true,
+     "year": 2024,
+     "chapters": "Sections 3 and 5",
+     "note": "The GSM1k paper"
+    },
+    {
+     "title": "A Randomized Framework for Validating Benchmark Contamination Claims",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2612.13256",
+     "url_verified": false,
+     "year": 2026
+    },
+    {
+     "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+     "type": "paper",
+     "url": "https://arxiv.org/html/2306.05685v4",
+     "url_verified": true,
+     "creator": "Zheng et al.",
+     "year": 2023,
+     "chapters": "Sections 3.3, 3.4 and 4"
+    },
+    {
+     "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2612.36354",
+     "url_verified": false,
+     "year": 2026
+    },
+    {
+     "title": "The Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing",
+     "type": "paper",
+     "url": "https://aclanthology.org/P18-1128/",
+     "url_verified": true,
+     "creator": "Dror, Baumer, Shlomov, Reichart",
+     "year": 2018
+    }
+   ],
+   "exercises": [
+    "A model scores 80% on 500 independent questions. Show that the 95% interval is about 3.5 points on each side",
+    "A new method gains 1.9 points with one run each, and the seed standard deviation is 1.5 points. Show that the gain is only about 0.9 standard errors of the difference",
+    "In the same setting, show that you need about 10 runs per method to detect a true gain of 1.9 points with 80% power at the 5% level",
+    "Your test set has 100 documents with 5 questions each. When does treating it as 500 independent questions mislead you?"
+   ],
+   "deliverable": "A short notebook that audits one small comparison of your choice with paired error bars, repeated seeds and a judge order test, plus your one-page checklist.",
+   "definition_of_done": "Given a table with one number per method, you can say what evidence is missing and estimate how large a gain would need to be before you believed it.",
+   "final_synthesis": "Half a page: which of the four noise sources is most often ignored in the papers you read, and what would be the cheapest fix?",
+   "time_estimate": "3 h/week",
+   "light_version": "Week 1 and the seed plot from week 2. That alone changes how you read results tables.",
+   "continuation": "Possible later milestone: replicate one published ablation with proper error bars. Not scheduled.",
+   "modes": [
+    "learn",
+    "practise",
+    "create",
+    "reflect"
+   ],
+   "cross_domain": {
+    "fields": [
+     "AI",
+     "statistics",
+     "psychology"
+    ],
+    "connection": "Psychology met small samples, flexible choices and failed replications before machine learning did. Its repairs, such as power analysis and planned tests, transfer directly."
+   },
+   "origin": "system",
+   "status": "suggested"
+  },
+  {
+   "id": "m-2027-01-convex-duality",
+   "title": "Fundamentals: convex optimisation and duality, from pictures to proofs",
+   "kind": "research_exploration",
+   "section": "fundamentals",
+   "topic": "convex sets and functions, Lagrangian duality and KKT conditions",
+   "dimensions": [
+    "research",
+    "knowledge"
+   ],
+   "tier": "established",
+   "why": "Duality turns a constraint into a price, and that idea hides all over machine learning. It gives you softmax from maximum entropy, the SVM, and the KL-penalised objective in RL post-training. The timing is good too. In December the authors began posting the solutions manual, so you can now check your own work.",
+   "objective": "Recognise convex problems, form a dual by hand, read multipliers as prices, use the KKT conditions to solve problems, and derive softmax and the SVM dual yourself.",
+   "prerequisites": [
+    "linear algebra: eigenvalues and positive semidefinite matrices",
+    "multivariable calculus: gradients and Hessians"
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Seeing convexity",
+     "tasks": [
+      "Read Convex Optimization, Sections 2.1 to 2.3 and 3.1 to 3.2",
+      "Watch EE364A lectures 2 and 3",
+      "Prove that log-sum-exp is convex by showing that its Hessian is positive semidefinite",
+      "Find three losses you use and decide for each: convex in the outputs, convex in the weights, or neither"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "Convex problems and the conjugate",
+     "tasks": [
+      "Read Section 3.3 on the conjugate function and Sections 4.1 to 4.4 on standard problem types",
+      "Watch EE364A lectures 4 and 5",
+      "Show that the conjugate of log-sum-exp is negative entropy on the probability simplex",
+      "Write least squares with an L1 penalty as a quadratic program and solve a small case in CVXPY"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Duality: constraints become prices",
+     "tasks": [
+      "Read Sections 5.1, 5.2, 5.5 and 5.6",
+      "Watch EE364A lectures 8 and 9",
+      "Derive softmax: maximise expected reward plus temperature times entropy over the simplex, using one Lagrange multiplier",
+      "Solve a small problem in CVXPY, print its dual values, then loosen one constraint slightly. Check that the optimum moves by about the dual value times the change"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Duality at work in machine learning",
+     "tasks": [
+      "Read Section 8.6 on classification and Sections 9.2 to 9.3 on gradient descent",
+      "Derive the SVM dual with slack variables and explain why only some points become support vectors",
+      "Maximise expected reward with a bound on the KL from a reference policy. Show that the answer reweights the reference by the exponential of reward over the multiplier",
+      "Write one page: what exactly breaks when the problem is a neural network?"
+     ]
+    }
+   ],
+   "primary_resource": {
+    "title": "Convex Optimization",
+    "type": "book",
+    "url": "https://web.stanford.edu/~boyd/cvxbook/",
+    "url_verified": true,
+    "creator": "Stephen Boyd and Lieven Vandenberghe",
+    "year": 2004,
+    "chapters": "Ch. 2, 3, 4, 5, and Sections 8.6, 9.2 and 9.3",
+    "note": "Free PDF on the authors' page, with slides, extra exercises and the solutions manual"
+   },
+   "resources": [
+    {
+     "title": "Convex Optimization I (Stanford EE364A)",
+     "type": "lecture",
+     "url": "https://see.stanford.edu/Course/EE364A",
+     "url_verified": true,
+     "creator": "Stephen Boyd",
+     "chapters": "Lectures 2-5, 8 and 9"
+    },
+    {
+     "title": "CVXPY: advanced features, including dual variables",
+     "type": "tool",
+     "url": "https://cvxpy.readthedocs.io/en/latest/tutorial/advanced/index.html",
+     "url_verified": false
+    }
+   ],
+   "exercises": [
+    "Prove that every local minimum of a convex function is a global minimum",
+    "Prove weak duality in two lines: the dual value never exceeds the primal optimum when you minimise",
+    "Use KKT to derive water-filling: split power P across channels with noise levels n_i to maximise the sum of log(1 + p_i / n_i)",
+    "Give a small nonconvex problem with a duality gap, and draw why the gap appears"
+   ],
+   "deliverable": "A notebook with four derivations in your own words: log-sum-exp and entropy, softmax from a multiplier, the SVM dual, and the KL-constrained policy. Each has a small numerical check.",
+   "definition_of_done": "Given a constrained problem, you can write its Lagrangian, form the dual, state the KKT conditions and say in plain words what each multiplier means.",
+   "final_synthesis": "Half a page: the temperature in softmax and the KL penalty in RL are both multipliers. What constraint does each one quietly enforce?",
+   "time_estimate": "3 h/week",
+   "light_version": "Week 3 only: lecture 8, the softmax derivation and the CVXPY price experiment.",
+   "continuation": "Possible later milestone: convergence proofs for stochastic gradient methods, or minimax problems and game theory. Not scheduled.",
+   "modes": [
+    "learn",
+    "practise",
+    "create"
+   ],
+   "cross_domain": {
+    "fields": [
+     "optimisation",
+     "economics",
+     "machine learning"
+    ],
+    "connection": "A Lagrange multiplier is a price. It says how much you would pay for one more unit of a scarce resource, which is why economists and engineers use the same mathematics."
+   },
+   "origin": "system",
+   "status": "suggested"
+  },
+  {
+   "id": "m-2027-01-how-neurons-compute",
+   "title": "How a neuron computes: from a leaky bucket to learning",
+   "kind": "non_ai_deep_dive",
+   "section": "knowledge",
+   "subject": "neuroscience",
+   "topic": "computational neuroscience: spiking neurons, noise and synaptic learning",
+   "dimensions": [
+    "knowledge",
+    "research"
+   ],
+   "tier": "growth",
+   "why": "The unit in an artificial network is a cartoon of a cell. This month you meet the real one, in equations small enough to code in an evening. You see how a cell adds up its inputs, how a spike happens, why spike trains look random, and how a local rule can learn. The research link is direct: Hebbian learning with a small fix finds the top principal component, without any backpropagation.",
+   "objective": "Simulate a leaky integrate-and-fire neuron and the Hodgkin-Huxley model, measure the irregularity of spike trains, and show in theory and code that Oja's rule performs PCA.",
+   "prerequisites": [
+    "ordinary differential equations at a basic level",
+    "NumPy"
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "The leaky bucket: integrate and fire",
+     "tasks": [
+      "Read Neuronal Dynamics, Sections 1.1 to 1.4",
+      "Code a leaky integrate-and-fire neuron in about 30 lines with Euler steps. Inject a constant current and plot the voltage",
+      "Plot firing rate against input current, and compare it with the formula you derive in the exercises"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "Inside the spike: Hodgkin and Huxley",
+     "tasks": [
+      "Read Sections 2.1 and 2.2",
+      "Simulate the Hodgkin-Huxley equations with a short current pulse. Plot the sodium and potassium currents under the spike",
+      "Explain in five sentences why the sodium channel's fast opening and slow closing make a spike that always ends"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Why are spikes so irregular?",
+     "tasks": [
+      "Read Chapter 7 up to the section on interval distributions",
+      "Drive your week 1 neuron with noisy input. Measure the coefficient of variation of the gaps between spikes",
+      "Compare steady input well above threshold with balanced noisy input just below it. Which one looks like a Poisson process?",
+      "Think: is this noise, or a signal we cannot read yet?"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Learning with only local information",
+     "tasks": [
+      "Read Chapter 19 on Hebb's rule, spike-timing-dependent plasticity and unsupervised learning",
+      "Show that plain Hebbian learning makes the weights grow without limit",
+      "Add Oja's decay term, train on correlated 2D data, and plot the weight vector next to the first principal component",
+      "Write half a page: what does backpropagation know that a synapse does not?"
+     ]
+    }
+   ],
+   "primary_resource": {
+    "title": "Neuronal Dynamics: From Single Neurons to Networks and Models of Cognition",
+    "type": "book",
+    "url": "https://neuronaldynamics.epfl.ch/online",
+    "url_verified": true,
+    "creator": "Gerstner, Kistler, Naud and Paninski",
+    "year": 2014,
+    "chapters": "Ch. 1, 2, 7 and 19",
+    "note": "Free to read online"
+   },
+   "resources": [
+    {
+     "title": "Neuronal Dynamics: teaching material and slides",
+     "type": "lecture",
+     "url": "https://neuronaldynamics.epfl.ch/lectures.html",
+     "url_verified": true,
+     "creator": "Wulfram Gerstner",
+     "chapters": "Slides for Ch. 1, 2, 7 and 19"
+    },
+    {
+     "title": "Neuronal Dynamics: Python exercises",
+     "type": "course",
+     "url": "https://neuronaldynamics-exercises.readthedocs.io/en/stable/",
+     "url_verified": true,
+     "creator": "EPFL",
+     "chapters": "Leaky integrate-and-fire, Hodgkin-Huxley, and Oja's rule",
+     "note": "The setup is old and asks for early Python versions. Use the questions and write the code in plain NumPy"
+    }
+   ],
+   "exercises": [
+    "For constant current I above threshold, show that the time between spikes is T = tau ln(R I / (R I - theta)), where theta is the distance from rest to threshold",
+    "Check it with tau = 20 ms, R I = 20 mV and theta = 15 mV. You should get about 28 ms, or about 36 spikes per second",
+    "Show that a Poisson process has a coefficient of variation of 1, and a perfect clock has 0",
+    "For Oja's rule, show that at a fixed point the average update is zero only when the weight vector is an eigenvector of the input covariance matrix"
+   ],
+   "deliverable": "One notebook with four figures: a firing rate curve, a spike with its two currents, a histogram of spike gaps, and Oja's weight vector landing on the first principal component.",
+   "definition_of_done": "You can explain to a friend, with a sketch, how a neuron turns input into spikes, and you can say two things that artificial units leave out.",
+   "final_synthesis": "Half a page: pick one feature of real neurons that artificial networks drop. Is it a detail of biology, or a computational idea worth testing?",
+   "time_estimate": "2-3 h/week",
+   "light_version": "Week 1 and the Oja's rule experiment from week 4. Two small simulations.",
+   "continuation": "Possible later milestone: Hopfield networks and memory, or how populations of neurons make decisions. Not scheduled.",
+   "modes": [
+    "learn",
+    "practise",
+    "create",
+    "reflect"
+   ],
+   "cross_domain": {
+    "fields": [
+     "neuroscience",
+     "machine learning",
+     "linear algebra"
+    ],
+    "connection": "Oja's rule uses only signals available at one synapse, yet it finds the same direction as PCA. It is a clean example of a global computation done by a local rule."
+   },
+   "origin": "system",
+   "status": "suggested"
+  },
+  {
+   "id": "m-2027-01-read-a-building",
+   "title": "Culture and Life: learn to read a building",
+   "kind": "exploration_theme",
+   "section": "exploration",
+   "topic": "architecture: space, structure, light and how buildings feel",
+   "dimensions": [
+    "culture"
+   ],
+   "tier": "exploration",
+   "why": "Architecture is the one art you walk through every day, often without noticing it. A few simple questions change that. What is solid and what is empty? What holds the roof up? Where does the light come from? This month is mostly looking, sketching and walking, with a little reading. The last two months were about making and about people, so this one turns to culture.",
+   "objective": "Look at any building and describe its space, structure, rhythm and light in plain words, then give one building near you a slow, careful reading.",
+   "prerequisites": [
+    "none",
+    "No drawing skill needed. Rough sketches are the point"
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Solids and hollows",
+     "tasks": [
+      "Read Rasmussen, Experiencing Architecture, the opening chapters on basic observations and on solids and cavities",
+      "Sit in one room you know well for ten minutes. Sketch it as an empty shape, not as walls",
+      "Pick two buildings on a usual walk. One should feel carved out of mass, the other assembled from thin planes"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "What holds it up?",
+     "tasks": [
+      "Audit The Architectural Imagination, Module 2, on column and wall",
+      "Hang a chain or necklace from two points, photograph it and turn the picture upside down. That shape is an arch that stands in pure compression",
+      "Look through the MIT handouts on Rome and on early Hindu architecture. Compare a roof that spans with an arch and one that steps inward with stacked stone"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Light, shadow and sound",
+     "tasks": [
+      "Read the Marginalian essay on Tanizaki's In Praise of Shadows, and the book itself if it pulls you in",
+      "Read Rasmussen's chapters on daylight and on hearing architecture",
+      "Visit the same room in the morning and at dusk. Write three sentences on what the light does",
+      "Clap once in a stairwell, a bedroom and a large hall. What does each room tell you with your eyes closed?"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "One building, read slowly",
+     "tasks": [
+      "Choose one building you can enter: a temple, library, station, museum or old house",
+      "Spend 45 minutes there. Draw a rough plan from memory afterwards, then mark the path people take and where they slow down",
+      "Write a one-page reading of it: space, structure, rhythm, light, and one thing you would change"
+     ]
+    }
+   ],
+   "primary_resource": {
+    "title": "Experiencing Architecture, second edition",
+    "type": "book",
+    "url": "https://mitpressbookstore.mit.edu/book/9780262680028",
+    "url_verified": true,
+    "creator": "Steen Eiler Rasmussen",
+    "year": 1964,
+    "chapters": "The chapters on solids and cavities, rhythm, daylight and hearing"
+   },
+   "resources": [
+    {
+     "title": "The Architectural Imagination (HarvardX)",
+     "type": "course",
+     "url": "https://www.harvardonline.harvard.edu/course/architectural-imagination",
+     "url_verified": true,
+     "creator": "K. Michael Hays",
+     "chapters": "Modules 1, 2 and 5",
+     "note": "Free to audit without a certificate. Check the dates of the current run before you start"
+    },
+    {
+     "title": "In Praise of Shadows: Ancient Japanese Aesthetics and Why Every Technology Is a Technology of Thought",
+     "type": "article",
+     "url": "https://www.themarginalian.org/2015/05/28/in-praise-of-shadows-tanizaki/",
+     "url_verified": true,
+     "creator": "Maria Popova",
+     "year": 2015,
+     "note": "An essay on Tanizaki's 1933 book"
+    },
+    {
+     "title": "Introduction to the History and Theory of Architecture (MIT 4.605): lecture handouts",
+     "type": "course",
+     "url": "https://ocw.mit.edu/courses/4-605-introduction-to-the-history-and-theory-of-architecture-spring-2012/pages/lecture-handouts/",
+     "url_verified": true,
+     "creator": "Mark Jarzombek",
+     "year": 2012,
+     "chapters": "Handouts 13, 14 and 19",
+     "note": "Handouts only, no videos"
+    }
+   ],
+   "exercises": [
+    "Count your steps along a facade and note where columns or windows repeat. Tap the rhythm with your hand. Is it even, or does it have a beat?",
+    "Find one building that looks heavy but is light, or the other way round. What creates the illusion?",
+    "Describe a room to someone who has never seen it without naming its size, colour or furniture"
+   ],
+   "deliverable": "A small sketchbook of five rough drawings and a one-page reading of one building.",
+   "definition_of_done": "You can stand in front of an unfamiliar building and find five true things to say about it that are not its age or its style.",
+   "final_synthesis": "Half a page: which building in your life has shaped how you feel or work, and how does it do it?",
+   "time_estimate": "1-2 h/week",
+   "light_version": "The hanging chain, the Tanizaki essay and one slow visit to one building.",
+   "continuation": "Possible later milestone: one tradition in depth, such as Indian stepwells or Japanese wooden joinery. Not scheduled.",
+   "modes": [
+    "learn",
+    "experience",
+    "create",
+    "reflect"
+   ],
+   "cross_domain": {
+    "fields": [
+     "architecture",
+     "physics",
+     "art"
+    ],
+    "connection": "A hanging chain carries only tension. Turned upside down, the same curve carries only compression. A line of mathematics becomes a stable arch."
+   },
+   "origin": "system",
+   "status": "suggested"
+  }
+ ],
+ "reflection_prompts": [
+  "Which result did you believe last month that you would now ask for error bars on?",
+  "Where did you notice a building, a room or a shadow that you had walked past before?"
+ ],
+ "language": {
+  "plans": [
+   {
+    "language": "japanese",
+    "goal": "Hold a 3-minute chat about what you want to do, what you did, and what you plan to do, and ask the same back.",
+    "weeks": [
+     {
+      "week": 1,
+      "focus": "Wants: 〜たいです",
+      "tasks": [
+       "Daily packs",
+       "Learn 京都に行きたいです (Kyōto ni ikitai desu, I want to go to Kyoto) and 何がしたいですか (nani ga shitai desu ka, what do you want to do?)",
+       "Listen to NHK lessons 13 and 14 and shadow each dialogue twice",
+       "Say five true things you want to do, out loud"
+      ]
+     },
+     {
+      "week": 2,
+      "focus": "What you did, and how it was",
+      "tasks": [
+       "Learn 昨日何をしましたか (kinō nani o shimashita ka, what did you do yesterday?) and 映画を見ました (eiga o mimashita, I watched a film)",
+       "Learn どうでしたか (dō deshita ka, how was it?) with the replies 楽しかったです (tanoshikatta desu, it was fun) and おいしかったです (oishikatta desu, it was delicious)",
+       "Listen to NHK lessons 18 and 29",
+       "Role-play a Monday chat with Claude three times"
+      ]
+     },
+     {
+      "week": 3,
+      "focus": "Have you ever...?",
+      "tasks": [
+       "Learn 日本に行ったことがありますか (Nihon ni itta koto ga arimasu ka, have you ever been to Japan?)",
+       "Learn the replies はい、あります (hai, arimasu, yes, I have) and いいえ、ありません (iie, arimasen, no, I haven't)",
+       "Listen to NHK lesson 34 and make three questions of your own with 食べたことがありますか (tabeta koto ga arimasu ka, have you ever eaten...?)"
+      ]
+     },
+     {
+      "week": 4,
+      "focus": "Plans, and the whole chat",
+      "tasks": [
+       "Learn 週末に何をするつもりですか (shūmatsu ni nani o suru tsumori desu ka, what do you plan to do at the weekend?) and 本を読むつもりです (hon o yomu tsumori desu, I plan to read a book)",
+       "Listen to NHK lesson 42",
+       "Hold a 3-minute chat with Claude that moves from yesterday, to an experience, to the weekend",
+       "Record it once and listen back for one thing to smooth out"
+      ]
+     }
+    ],
+    "resources": [
+     {
+      "title": "Easy Japanese: Conversation Lessons (NHK World-Japan)",
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/podcast/id1482221142",
+      "url_verified": false,
+      "chapters": "Lessons 13, 14, 18, 29, 34 and 42",
+      "note": "Short lessons explained in English"
+     },
+     {
+      "title": "Genki I: An Integrated Course in Elementary Japanese",
+      "type": "book",
+      "chapters": "Lesson 4 for the past tense, Lessons 10 and 11 for plans, wishes and experiences"
+     }
+    ]
+   },
+   {
+    "language": "telugu",
+    "goal": "Make a simple plan with someone: say what you will do tomorrow, ask if they will come, and say what you did yesterday.",
+    "weeks": [
+     {
+      "week": 1,
+      "focus": "Tomorrow: what will you do?",
+      "tasks": [
+       "Learn రేపు ఏం చేస్తారు? (rēpu ēṁ chēstāru?, what will you do tomorrow?)",
+       "Learn నేను రేపు ఆఫీసుకు వెళ్తాను (nēnu rēpu āphīsuku veḷtānu, I will go to the office tomorrow) and నేను రేపు సినిమా చూస్తాను (nēnu rēpu sinimā chūstānu, I will watch a film tomorrow)",
+       "Read Section 5.1 of Basic Telugu and listen for the ending -tānu, which marks I will",
+       "Say one true sentence about tomorrow each evening"
+      ]
+     },
+     {
+      "week": 2,
+      "focus": "Will you come?",
+      "tasks": [
+       "Learn మీరు రేపు వస్తారా? (mīru rēpu vastārā?, will you come tomorrow?) and the reply నేను తప్పకుండా వస్తాను (nēnu tappakuṇḍā vastānu, I will definitely come)",
+       "Learn సరే (sarē, okay) and వెళ్దాం (veḷdāṁ, let's go)",
+       "Notice how the ending -ā turns a statement into a question: వస్తారు (vastāru, you will come) becomes వస్తారా? (vastārā?, will you come?)",
+       "Role-play inviting a friend to a film with Claude"
+      ]
+     },
+     {
+      "week": 3,
+      "focus": "Yesterday: what did you do?",
+      "tasks": [
+       "Learn నిన్న ఏం చేశారు? (ninna ēṁ chēśāru?, what did you do yesterday?)",
+       "Learn నేను అన్నం తిన్నాను (nēnu annaṁ tinnānu, I ate rice) and నేను సినిమా చూశాను (nēnu sinimā chūśānu, I watched a film)",
+       "Read Section 3.1 of Basic Telugu",
+       "Say the same sentence two ways, for yesterday and for tomorrow. Use three different verbs"
+      ]
+     },
+     {
+      "week": 4,
+      "focus": "Put it together",
+      "tasks": [
+       "Hold a 2-minute conversation with Claude: greet, ask about yesterday, invite them somewhere tomorrow, agree, and say goodbye",
+       "Record it once and listen back"
+      ]
+     }
+    ],
+    "resources": [
+     {
+      "title": "Basic Telugu: An Introductory Language Course",
+      "type": "book",
+      "url": "https://openbooks.lib.msu.edu/basictelugu/part/chapter-5/",
+      "url_verified": true,
+      "creator": "Michigan State University open books",
+      "chapters": "Sections 2.1, 3.1 and 5.1",
+      "note": "Free online, explained in English"
+     },
+     {
+      "title": "Telugu Future Tense",
+      "type": "article",
+      "url": "https://preply.com/en/blog/telugu-future-tense/",
+      "url_verified": true,
+      "creator": "Preply"
+     },
+     {
+      "title": "Spoken Telugu Through English (YouTube series)",
+      "type": "course",
+      "url": "https://classcentral.com/course/youtube-spoken-telugu-through-english-53731",
+      "url_verified": false
+     }
+    ]
+   }
+  ]
+ },
+ "challenges": [
+  {
+   "id": "c-2027-01-imo-1972-p1",
+   "subject": "maths",
+   "title": "Ten numbers that cannot avoid a tie",
+   "question": "Take any ten distinct two-digit numbers. Prove that you can always choose two disjoint, non-empty groups of them with the same sum.",
+   "source": "IMO 1972, Problem 1",
+   "level": "olympiad",
+   "tests": "pigeonhole principle, careful counting",
+   "hints": [
+    "Count the groups you can form. Then count the sums they can possibly have.",
+    "Ten numbers have 1,023 non-empty subsets. How large can a sum be?",
+    "Two different groups with equal sums may share members. What happens if you remove the shared ones from both?"
+   ],
+   "solution": "There are 2^10 - 1 = 1,023 non-empty subsets. Every sum is at least 10 and at most 90 + 91 + ... + 99 = 945, so there are at most 936 possible sums. By the pigeonhole principle, two different subsets A and B have the same sum. Remove the numbers they share from both. The sums stay equal and the groups are now disjoint. Neither can be empty. If one were, its sum would be 0, so the other would also sum to 0 and be empty, and A would equal B.",
+   "source_url": "https://wiki.artofproblemsolving.com/wiki/index.php/1972_IMO_Problems/Problem_1"
+  },
+  {
+   "id": "c-2027-01-putnam-2002-b1",
+   "subject": "probability",
+   "title": "The free throw shooter with a memory",
+   "question": "A basketball player hits her first free throw and misses her second. After that, the chance that she hits the next shot equals the proportion of shots she has hit so far. What is the probability that she hits exactly 50 of her first 100 shots?",
+   "source": "Putnam 2002, B1",
+   "level": "olympiad",
+   "tests": "conditional probability, induction, reinforcement processes",
+   "hints": [
+    "Work out the distribution after 3 shots, then after 4. Look for a pattern.",
+    "Guess: after n shots, every hit count from 1 to n - 1 is equally likely.",
+    "Prove it by induction. To have k hits after n + 1 shots, you had k - 1 and hit, or k and missed."
+   ],
+   "solution": "Claim: after n shots, each count k = 1, ..., n - 1 has probability 1/(n - 1). It holds for n = 2. Suppose it holds for n. The chance of k hits after n + 1 shots is [1/(n - 1)] x [(k - 1)/n + (n - k)/n] = [1/(n - 1)] x [(n - 1)/n] = 1/n. The end cases k = 1 and k = n also fit, because the missing term is zero. So for n = 100 the answer is 1/99. This is a Polya urn. Early luck is reinforced, so every final proportion is equally likely.",
+   "source_url": "https://kskedlaya.org/putnam-archive/2002.pdf",
+   "solution_url": "https://prase.cz/kalva/putnam/psoln/psol027.html"
+  },
+  {
+   "id": "c-2027-01-brachistochrone",
+   "subject": "physics",
+   "title": "The fastest slide is not the shortest",
+   "question": "A bead slides without friction from rest at point A to a lower point B that is not directly below. Which curve gets it there in the least time? Solve it Bernoulli's way: treat the bead as a ray of light passing through layers where its speed grows with depth.",
+   "source": "Johann Bernoulli, challenge problem in Acta Eruditorum (June 1696)",
+   "level": "classic",
+   "tests": "energy conservation, Fermat's principle, Snell's law, differential equations",
+   "hints": [
+    "Energy gives the speed at depth y: v = sqrt(2 g y).",
+    "Light takes the path of least time, and Snell's law says sin(alpha)/v stays constant. Here alpha is the angle between the path and the vertical.",
+    "Write sin(alpha) as 1/sqrt(1 + y'^2), where y' = dy/dx. You get y (1 + y'^2) = constant. Try x = a(t - sin t), y = a(1 - cos t)."
+   ],
+   "solution": "The speed at depth y is sqrt(2 g y). Snell's law through thin layers gives sin(alpha)/sqrt(2 g y) = constant. Since sin(alpha) = dx/ds = 1/sqrt(1 + y'^2), squaring gives y (1 + y'^2) = 2a for some constant a. Try the cycloid x = a(t - sin t), y = a(1 - cos t). Then y' = sin t/(1 - cos t), so 1 + y'^2 = 2/(1 - cos t), and the product is 2a as needed. So the answer is a cycloid, the curve traced by a point on a rolling wheel. It drops steeply first, because speed gained early helps for the whole trip.",
+   "source_url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Brachistochrone"
+  },
+  {
+   "id": "c-2027-01-sun-temperature",
+   "subject": "physics",
+   "title": "Take the Sun's temperature without knowing its distance",
+   "question": "Sunlight reaches the top of the atmosphere with about 1,361 W/m^2. The Sun looks about 0.53 degrees wide from Earth. Treat it as a black body. Find its surface temperature using only these two numbers and the Stefan-Boltzmann constant, 5.67 x 10^-8 W/(m^2 K^4). Why is the distance not needed?",
+   "source": "Northstar original",
+   "level": "university",
+   "tests": "black-body radiation, inverse-square law, small angles",
+   "hints": [
+    "The Sun emits sigma T^4 per square metre of its surface.",
+    "Spread over a sphere of radius d, this falls by the factor (R/d)^2.",
+    "R/d is half the angular width in radians."
+   ],
+   "solution": "The flux at Earth is S = sigma T^4 (R/d)^2. The angular width is theta = 2R/d, so R/d = theta/2 and T = (S/sigma)^(1/4) x sqrt(2/theta). With theta = 0.00925 rad, (S/sigma)^(1/4) is about 394 K and sqrt(2/theta) is about 14.7, so T is about 5,800 K. The accepted effective temperature is about 5,772 K. Distance drops out because a source twice as far away would need to be twice as wide to look the same size, and the two effects cancel exactly."
+  },
+  {
+   "id": "c-2027-01-hundred-prisoners",
+   "subject": "computer_science",
+   "title": "One hundred prisoners and one clever loop",
+   "question": "One hundred prisoners are numbered 1 to 100. A room has 100 closed drawers, and each holds one of the numbers in random order. Each prisoner enters alone and may open 50 drawers. All go free only if every prisoner finds their own number. They can plan ahead but cannot communicate once they start. Random guessing works with probability 1/2^100. Find a plan that succeeds more than 30% of the time.",
+   "source": "Based on Anna Gál and Peter Bro Miltersen, The Cell Probe Complexity of Succinct Data Structures (ICALP 2003)",
+   "level": "classic",
+   "tests": "permutations, cycles, correlated events",
+   "hints": [
+    "The prisoners cannot raise anyone's own chance above 1/2. They can make their successes happen together.",
+    "The drawers define a permutation. What happens if you open the drawer with your own number, then the drawer named by what you find?",
+    "The plan fails only if some cycle is longer than 50. At most one such cycle can exist."
+   ],
+   "solution": "Each prisoner opens the drawer with their own number, then follows the numbers they find. This walks around the cycle that contains their number. Everyone succeeds exactly when no cycle is longer than 50. For k > 50, the chance that a random permutation of 100 has a cycle of length k is exactly 1/k, since there can be only one such cycle. So the chance of success is 1 - (1/51 + 1/52 + ... + 1/100), about 0.312. Each prisoner alone still has a 50% chance. The plan links their luck, so they win together or fail together.",
+   "source_url": "https://en.wikipedia.org/wiki/100_prisoners_problem"
+  },
+  {
+   "id": "c-2027-01-ions-per-spike",
+   "subject": "neuroscience",
+   "title": "How many ions does one spike need?",
+   "question": "Model a neuron's cell body as a sphere of radius 10 micrometres. Its membrane stores 1 microfarad per square centimetre, and the inside contains 140 mM of potassium. (a) Use the Nernst equation to find the potassium equilibrium potential at 37 C if the outside contains 5 mM. (b) How many positive ions must cross the membrane to change its voltage by 100 mV? (c) What fraction of the potassium inside is that?",
+   "source": "Northstar original",
+   "level": "university",
+   "tests": "Nernst potential, capacitance, orders of magnitude",
+   "hints": [
+    "At 37 C, RT/F is about 26.7 mV.",
+    "The charge moved is Q = C x V, where C is the area times the capacitance per area.",
+    "One litre is 10^15 cubic micrometres."
+   ],
+   "solution": "(a) E = 26.7 mV x ln(5/140), about -89 mV. (b) The area is 4 pi (10^-3 cm)^2 = 1.26 x 10^-5 cm^2, so C is about 1.26 x 10^-11 F. For 0.1 V, Q is about 1.26 x 10^-12 C. Dividing by 1.6 x 10^-19 C gives about 8 million ions. (c) The volume is about 4.19 x 10^-12 litres, which holds about 3.5 x 10^11 potassium ions. So only about 1 in 45,000 needs to move. Voltage changes are cheap, and concentrations barely shift in one spike. Over many spikes the pumps must still restore them, and that costs the brain real energy."
+  },
+  {
+   "id": "c-2027-01-hospital-problem",
+   "subject": "psychology",
+   "title": "Two hospitals, and a mistake most people make",
+   "question": "About 45 babies are born each day in a large hospital and about 15 in a small one. Half of all babies are boys, but the exact share varies by day. Over a year, each hospital counts the days when more than 60% of babies were boys. (a) Which one counts more such days? Answer before you calculate. (b) Estimate both counts. (c) What does this say about a leaderboard that mixes small and large test sets?",
+   "source": "Tversky and Kahneman, Judgment under Uncertainty: Heuristics and Biases (Science, 1974)",
+   "level": "classic",
+   "tests": "sampling variation, the binomial distribution, intuition about small samples",
+   "hints": [
+    "More than 60% means at least 10 of 15, or at least 28 of 45.",
+    "The spread of a proportion shrinks like 1 over the square root of n.",
+    "For a quick estimate, use a normal curve with standard deviation sqrt(0.25/n) and a continuity correction."
+   ],
+   "solution": "(a) The small one. In the original study, 53 of 95 students said about the same, and only 21 chose the small hospital. (b) The chance of at least 10 boys in 15 is about 0.151, or about 55 days a year. The chance of at least 28 in 45 is about 0.068, or about 25 days. (c) Extreme scores, good or bad, turn up most often on the smallest test sets. So a surprising result on a small benchmark is weak evidence. The best and worst rows of a table are often just the noisiest ones.",
+   "source_url": "https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf"
+  },
+  {
+   "id": "c-2027-01-coast-of-britain",
+   "subject": "geography",
+   "title": "How long is the coast of Britain?",
+   "question": "Measure a coast with a ruler of length G. Shorter rulers catch more bays, so the measured length grows. Data collected by Lewis Fry Richardson fit L(G) = M x G^(1 - D), with D about 1.25 for the west coast of Britain. (a) By what factor does the length grow if the ruler shrinks from 100 km to 1 km? (b) Find D for the Koch curve, where each step replaces every segment with 4 segments one third as long. (c) The length has no limit in this model. Does the area of the island have one?",
+   "source": "Benoit Mandelbrot, How Long Is the Coast of Britain? Statistical Self-Similarity and Fractional Dimension (Science, 1967)",
+   "level": "classic",
+   "tests": "power laws, scaling, fractal dimension",
+   "hints": [
+    "Take the ratio of the two lengths, so M cancels.",
+    "For the Koch curve, L is multiplied by 4/3 each time G is divided by 3.",
+    "Can you draw a circle that contains the whole island?"
+   ],
+   "solution": "(a) The factor is (1/100)^(1 - 1.25) = 100^0.25, about 3.2. (b) When G becomes G/3, L grows by 3^(D - 1) = 4/3, so 3^D = 4 and D = ln 4 / ln 3, about 1.26. That is very close to the real coast. (c) Yes. The island fits inside a finite circle, so its area is bounded, and finer rulers change it less and less. A coast has no single true length. Any quoted figure needs its ruler.",
+   "source_url": "https://ui.adsabs.harvard.edu/abs/1967Sci...156..636M/abstract"
+  },
+  {
+   "id": "c-2027-01-vickrey-auction",
+   "subject": "economics",
+   "title": "The auction where honesty is the best bid",
+   "question": "Several bidders each submit one sealed bid for an item. Each knows only what it is worth to them. The highest bidder wins but pays the second-highest bid. (a) Prove that bidding your true value is never worse than any other bid, whatever the others do. (b) Two bidders have values drawn independently and uniformly from [0, 1]. In an ordinary first-price auction, each bids half their value in equilibrium. Show that the seller earns the same on average in both auctions.",
+   "source": "William Vickrey, Counterspeculation, Auctions, and Competitive Sealed Tenders (Journal of Finance, 1961)",
+   "level": "university",
+   "tests": "dominant strategies, expected order statistics",
+   "hints": [
+    "Fix the highest bid among the others, and call it m. Your bid decides only whether you win, not what you pay.",
+    "Compare bidding too high and too low with bidding your value, in the cases m above v and m below v.",
+    "For two uniform values, the expected maximum is 2/3 and the expected minimum is 1/3."
+   ],
+   "solution": "(a) Let v be your value and m the highest other bid. If m < v, bidding v wins and earns v - m > 0. A lower bid can only lose that gain. If m > v, bidding v loses and earns 0. A higher bid could win, but you would pay m > v and lose money. So bidding v is at least as good in every case. (b) In the second-price auction the seller receives the smaller value, 1/3 on average. In the first-price auction the winner pays half of the larger value, which averages (1/2)(2/3) = 1/3. The two are equal. This is the simplest case of revenue equivalence."
+  },
+  {
+   "id": "c-2027-01-sleeping-beauty",
+   "subject": "philosophy",
+   "title": "Sleeping Beauty and the fair coin",
+   "question": "Beauty is put to sleep on Sunday and a fair coin is tossed. If it lands heads, she is woken on Monday only. If tails, she is woken on Monday and again on Tuesday, with her memory of Monday erased. Each time she wakes, she does not know the day. She is asked how strongly she believes the coin landed heads. Should she say 1/2 or 1/3? Make the best case for each answer, then say what would change your mind.",
+   "source": "Adam Elga, Self-locating Belief and the Sleeping Beauty Problem (Analysis, 2000)",
+   "level": "university",
+   "tests": "probability and belief, evidence about where you are, arguing both sides",
+   "hints": [
+    "The case for 1/2: what has she learned on waking that she did not know on Sunday?",
+    "The case for 1/3: repeat the experiment 1,000 times. In what share of the awakenings is the coin heads?",
+    "Suppose she is told that today is Monday. What should she believe then? Work backwards from there."
+   ],
+   "solution": "There is no agreed answer. Halfers say the coin is fair and that she knew she would wake, so she has no new evidence and should stay at 1/2. David Lewis defended this view in 2001. Elga argues for 1/3. If she learned it was Monday, heads and tails should be equally likely, since the coin could just as well be tossed after the Monday awakening. If she learned it was tails, Monday and Tuesday should be equally likely. So the three possible awakenings have equal credence, 1/3 each. Part of the dispute is about what is being counted: coin tosses or awakenings. The same question matters in data analysis, where the unit you average over can change the answer.",
+   "source_url": "https://www.princeton.edu/~adame/papers/sleeping/sleeping.html"
+  }
+ ],
+ "notes": "The January poll had no votes, so Northstar picked two topics from its options. Links marked as not verified come from search results or from Northstar's own paper feeds and were not opened in this run."
+}

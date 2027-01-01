@@ -3,125 +3,134 @@
   "quarter": "2026-Q4",
   "from": "2026-10-01",
   "to": "2026-12-31",
-  "generated_at": "2026-11-26T07:54:12Z",
+  "generated_at": "2027-01-01T01:12:07Z",
   "generator": "dsys quarterly draft",
   "stats": {
-    "days_with_content": 1,
+    "days_with_content": 36,
     "counts": {
-      "arxiv": 124,
-      "discovery": 14,
-      "language": 1,
-      "monthly_items": 4,
-      "monthly_packages": 1,
-      "reading_list_papers": 13,
-      "research_updates": 15,
-      "weekly_items": 22,
-      "weekly_packages": 1,
-      "world": 19,
-      "youtube_shorts": 34
+      "arxiv": 1245,
+      "discovery": 397,
+      "language": 36,
+      "monthly_items": 9,
+      "monthly_packages": 2,
+      "reading_list_papers": 93,
+      "research_updates": 361,
+      "weekly_items": 111,
+      "weekly_packages": 5,
+      "world": 620,
+      "youtube_shorts": 1216
     },
     "discovery_by_tier": {
-      "established": 4,
-      "growth": 4,
-      "exploration": 6
+      "established": 123,
+      "growth": 117,
+      "exploration": 157
     },
     "news_by_category": {
-      "india": 3,
-      "geopolitics": 2,
-      "leadership": 2,
-      "economy_markets": 2,
-      "technology": 2,
-      "science_space": 2,
-      "explainers": 2,
-      "conflict_disaster": 1,
-      "health": 1,
-      "climate_energy": 1,
-      "society": 1
+      "technology": 86,
+      "economy_markets": 84,
+      "india": 83,
+      "explainers": 78,
+      "conflict_disaster": 70,
+      "geopolitics": 55,
+      "science_space": 52,
+      "health": 34,
+      "climate_energy": 32,
+      "leadership": 26,
+      "society": 12,
+      "business": 8
     },
     "top_paper_tags": [
       [
-        "useful for your work",
-        111
-      ],
-      [
         "new method or architecture",
-        81
+        526
       ],
       [
         "strong result",
-        73
+        518
       ],
       [
         "worth knowing",
-        57
+        420
+      ],
+      [
+        "useful for your work",
+        363
       ],
       [
         "theory",
-        26
+        209
       ],
       [
         "notable researcher",
-        23
+        207
       ],
       [
         "benchmark or dataset",
-        23
+        184
+      ],
+      [
+        "close to your work",
+        177
+      ],
+      [
+        "survey or tutorial",
+        21
       ]
     ],
     "top_research_areas": [
       [
-        "fine-tuning forgetting",
-        2
+        "world models",
+        61
       ],
       [
-        "reward hacking",
-        2
+        "interpretability",
+        17
       ],
       [
-        "open moe models",
-        2
+        "agent memory",
+        16
       ],
       [
-        "reinforcement learning agents",
-        1
+        "continual learning",
+        15
       ],
       [
-        "hallucination post-training",
-        1
+        "looped transformers",
+        15
       ],
       [
-        "machine unlearning auditing",
-        1
+        "agent evaluation",
+        14
       ],
       [
-        "rl post-training",
-        1
+        "diffusion language models",
+        13
       ],
       [
-        "privacy authorship attribution",
-        1
+        "machine unlearning",
+        13
       ],
       [
-        "coding agent evaluation",
-        1
+        "jepa world models",
+        13
       ],
       [
-        "foundation model adaptation",
-        1
+        "reinforcement learning",
+        12
       ],
       [
-        "differential privacy",
-        1
+        "evaluation methodology",
+        12
       ],
       [
-        "subliminal learning",
-        1
+        "agent security",
+        11
       ]
     ]
   },
   "parts": {
     "research": {
-      "summary": "So far the themes are world models, information flow between transformer layers and low-precision LLMs, with exercises on the maths underneath. The reading lists also cover reinforcement learning after pretraining, agents and checking whether models really forget. There is little data so far. A good next step is to take one theme from reading to a small proof or experiment.",
+      "summary": "The quarter's content begins in late November. World models led the reading, followed by looped transformers, agent memory and evaluation. Exercises returned to one question: how do you know a result is real? They covered confounds, probes, noisy gains and proofs. Foundations included probability bounds and information theory. Next, take one of these themes into a small experiment with seeds and controls.",
       "topics": [
         {
           "period": "2026-11",
@@ -138,11 +147,32 @@
           "about": "How language models are shrunk to run, and even train, with very few bits per number."
         },
         {
+          "period": "2026-12",
+          "kind": "monthly",
+          "title": "Fundamentals: information theory, derived from scratch",
+          "url": "https://tarunbisht.com/northstar/monthly/2026-12/research.html",
+          "about": "Building entropy, KL divergence and mutual information from the ground up, and seeing where machine learning uses them."
+        },
+        {
+          "period": "2026-12",
+          "kind": "monthly",
+          "title": "New in AI: world models for agents and robots, from Dreamer to JEPA and Genie",
+          "url": "https://tarunbisht.com/northstar/monthly/2026-12/research.html",
+          "about": "How agents and robots learn to predict their surroundings so they can plan before they act."
+        },
+        {
+          "period": "2026-12",
+          "kind": "monthly",
+          "title": "Your idea: diffusion and flow models in depth",
+          "url": "https://tarunbisht.com/northstar/monthly/2026-12/research.html",
+          "about": "Deriving diffusion and flow matching, the methods behind much image and video generation, and building small versions."
+        },
+        {
           "period": "2026-W49",
           "kind": "weekly",
-          "title": "New in AI: rethinking the residual connection with hyper-connections",
+          "title": "New in AI: AI and formal proof with Lean, and what a checked proof really shows",
           "url": "https://tarunbisht.com/northstar/weekly/2026-W49/research.html",
-          "about": "A newer design that replaces the single residual stream in a transformer with several mixed streams."
+          "about": "How AI systems help write machine-checked proofs, and what a passing check does and does not establish."
         },
         {
           "period": "2026-W49",
@@ -157,11 +187,81 @@
           "title": "World models: a one-week map of the field",
           "url": "https://tarunbisht.com/northstar/weekly/2026-W49/research.html",
           "about": "A map of the main kinds of models that learn to predict how an environment behaves."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "Find the confound: what does a looped model's gain really come from?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/research.html",
+          "about": "An experiment design exercise on separating the real cause of a reported gain from other changes."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "New in AI: the delta rule in linear attention, and why its memory can blow up",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/research.html",
+          "about": "How linear attention edits a fixed-size memory, and when those edits can become unstable."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Design a self-improvement loop that cannot fool itself",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/research.html",
+          "about": "Planning an automated improvement loop that does not mistake lucky runs on a validation score for progress."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Measure it yourself: CKA and mutual nearest neighbours on two small networks",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/research.html",
+          "about": "Deriving and coding two ways to compare what different neural networks have learned."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "New in AI: do all models converge on one picture of the world? The Platonic Representation Hypothesis and Platonic Reasoning",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/research.html",
+          "about": "The idea that stronger models come to represent the world in similar ways, and how far the evidence goes."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Break a probe: when does a high score say nothing about the model?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/research.html",
+          "about": "A critique exercise on why a linear probe can score well without showing what a model really uses."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "New in AI: looped language models, or what a model gains by running the same layers twice",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/research.html",
+          "about": "Models that reuse the same layers to gain depth without adding weights."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Prove that speculative decoding changes nothing, then build it in 50 lines",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/research.html",
+          "about": "A proof and small program showing how a draft model speeds up text generation without changing its output distribution."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "New in AI: self-managing agent teams, or when many agents really beat one",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/research.html",
+          "about": "When groups of AI agents that organise themselves do better than a single agent."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "Nine judges, two votes: prove Condorcet's jury theorem, then watch correlation break it",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/research.html",
+          "about": "Why majority votes help when errors are independent, and why shared errors shrink the benefit."
         }
       ]
     },
     "knowledge": {
-      "summary": "So far the topics reach into maths, physics, minds, history, language, philosophy of science and the chip supply chain. Several connect back to AI, such as contraction maps, prediction in the brain and the cost of erasing information. These come from the first weekly and monthly sets, so there is little to go on yet.",
+      "summary": "Topics ranged widely: physics and astronomy, probability puzzles and proofs, biology, world history, economics, philosophy of time, minds and science, and how calendars work. Two deep dives covered consciousness and the Mongol Empire. Several topics link back to AI, such as magnets and neural networks, error correcting codes and rotating one set of points onto another.",
       "topics": [
         {
           "period": "2026-11",
@@ -169,6 +269,13 @@
           "title": "The problem of consciousness: Nagel, Chalmers and the global workspace",
           "url": "https://tarunbisht.com/northstar/monthly/2026-11/knowledge.html",
           "about": "Classic arguments on why subjective experience is hard to explain, and one leading theory of it."
+        },
+        {
+          "period": "2026-12",
+          "kind": "monthly",
+          "title": "The Mongol Empire: how a steppe people connected the world",
+          "url": "https://tarunbisht.com/northstar/monthly/2026-12/knowledge.html",
+          "about": "How the largest land empire was built, and how it linked trade and ideas across Asia and beyond."
         },
         {
           "period": "2026-W49",
@@ -246,11 +353,326 @@
           "title": "Word order: why Japanese and Telugu put the verb last",
           "url": "https://tarunbisht.com/northstar/weekly/2026-W49/knowledge.html",
           "about": "Why two unrelated languages both put the verb at the end of a sentence."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "Cognitive dissonance: what happened when the prophecy failed",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/knowledge.html",
+          "about": "A classic study of how people can hold a belief more firmly after events prove it wrong."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "Comparative advantage: Ricardo's difficult idea",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/knowledge.html",
+          "about": "Why two countries can both gain from trade even if one is better at making everything."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "Householder reflections: the matrix inside every delta-rule update",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/knowledge.html",
+          "about": "A mirror-like matrix from linear algebra and how it appears in memory updates."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "How fast must you throw a ball to leave the Earth for good?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/knowledge.html",
+          "about": "A mechanics puzzle that derives escape velocity from energy."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "How your immune system learns: clonal selection in a few days",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/knowledge.html",
+          "about": "How the body picks and copies the immune cells that match a new germ."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "Noether's theorem: every symmetry hides a conservation law",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/knowledge.html",
+          "about": "The link between symmetries in physics and quantities that stay constant, such as energy."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "Penney's game: you pick HHT, I pick THH. Who wins?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/knowledge.html",
+          "about": "A coin-toss game where the order of patterns gives one player a hidden edge."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "The Indian monsoon: how one weather system shapes a subcontinent",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/knowledge.html",
+          "about": "Why the seasonal winds arrive and how much life in South Asia depends on them."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "The cosmic distance ladder: how we measure the universe with a ruler of reasoning",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/knowledge.html",
+          "about": "The chain of methods that measures distances from the Earth to far galaxies."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "When does an erase step shrink memory, and when can it grow it?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/knowledge.html",
+          "about": "A linear algebra problem on when a memory update keeps vectors from growing."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "Why does a planet sweep out equal areas in equal times?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/knowledge.html",
+          "about": "A short derivation of Kepler's second law from angular momentum."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "At any party, the number of people who shook an odd number of hands is even. Why?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/knowledge.html",
+          "about": "A first proof in graph theory about counting handshakes."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Chirality: why your left hand and right hand can be different medicines",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/knowledge.html",
+          "about": "Why mirror-image molecules can act very differently in living things."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Hokusai's Great Wave: a cheap print, an imported blue, and a world-famous image",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/knowledge.html",
+          "about": "The story of a Japanese woodblock print, its pigment and its spread around the world."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "How many people before someone shares your birthday?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/knowledge.html",
+          "about": "A probability puzzle about matching your own birthday, compared with any shared birthday."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "How much of an iceberg is under water?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/knowledge.html",
+          "about": "A buoyancy estimate using the densities of ice and sea water."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "The Antarctic Treaty: how a continent was set aside for science",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/knowledge.html",
+          "about": "The Cold War agreement that keeps Antarctica peaceful and open to research."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "The Gift: why no present is ever free, from the Kula ring to holiday season",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/knowledge.html",
+          "about": "Marcel Mauss on how giving creates duties to receive and give back."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "The Ising model: how a magnet decides, and why it led to a Nobel Prize for neural networks",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/knowledge.html",
+          "about": "A simple model of magnetism and its link to early neural networks."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "The Procrustes problem: the best rotation between two clouds of points",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/knowledge.html",
+          "about": "Using the singular value decomposition to line up two sets of matched points."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Wegener and the moving continents: right about the answer, wrong about the cause",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/knowledge.html",
+          "about": "How the idea of drifting continents was doubted and later accepted with a better mechanism."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Why can no one pull a heavy rope perfectly straight?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/knowledge.html",
+          "about": "A force puzzle showing that a loaded rope can never be exactly level."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "A fair game with 3 coins in your pocket: what is the chance you reach 10?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/knowledge.html",
+          "about": "The gambler's ruin puzzle about reaching a goal before losing everything."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Ashoka's lost voice: an emperor's regret, carved in stone and unread for centuries",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/knowledge.html",
+          "about": "An ancient Indian emperor's edicts and how their script was read again."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Brownian motion: how jittering dust proved that atoms are real",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/knowledge.html",
+          "about": "How the random movement of tiny particles gave evidence that atoms exist."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Cut two opposite corners off a chessboard. Can 31 dominoes cover the rest?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/knowledge.html",
+          "about": "A tiling puzzle solved by thinking about the colours of the squares."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Every flat map must lie: Mercator, Gauss and the size of Greenland",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/knowledge.html",
+          "about": "Why no flat map can keep every size and shape of a round world."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Fourier series: how a sum of smooth waves can draw a sharp corner",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/knowledge.html",
+          "about": "How adding sines and cosines can build almost any repeating shape."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Hamming codes: how a message can repair itself",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/knowledge.html",
+          "about": "A way of adding check bits so that a single error can be found and fixed."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "How tall must a mirror be for you to see your whole body? Does stepping back help?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/knowledge.html",
+          "about": "An optics puzzle about reflection and viewing distance."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Hume's problem: why should the future look like the past?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/knowledge.html",
+          "about": "The classic doubt about whether learning from past cases can be justified."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "The box that rebuilt world trade: how the shipping container won",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/knowledge.html",
+          "about": "How a standard metal box made moving goods far cheaper."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Why the piano has twelve notes, and why every one of them is slightly wrong",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/knowledge.html",
+          "about": "The maths of musical tuning and the compromise behind equal temperament."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "You throw a heavy stone from your boat into a small pond. Does the water level rise or fall?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/knowledge.html",
+          "about": "A buoyancy puzzle about displaced water."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "1 January 2027 is a Friday. What day of the week will 1 January 2100 be?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/knowledge.html",
+          "about": "A calendar calculation and why the Gregorian calendar repeats every 400 years."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "A sparkler spark is over 1,000 degrees. Why does it barely sting when it lands on your hand?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/knowledge.html",
+          "about": "An estimate that shows the difference between temperature and heat."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "Closest to the Sun in January: why distance does not make the seasons",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/knowledge.html",
+          "about": "Why the tilt of the Earth, not its distance from the Sun, drives the seasons."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "Earth is about 3% closer to the Sun in January than in July. How much more sunlight does it get?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/knowledge.html",
+          "about": "An inverse square law estimate of how sunlight changes with distance."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "McTaggart's strange proof that time is not real",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/knowledge.html",
+          "about": "A philosophical argument about two ways of ordering events and whether time exists."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "Shuffle a deck well. On average, how many cards end up exactly where they started?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/knowledge.html",
+          "about": "A probability puzzle solved neatly with linearity of expectation."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "The clock inside every cell: how a gene switches itself off once a day",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/knowledge.html",
+          "about": "How a feedback loop of genes and proteins keeps daily time."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "The ten days that never happened: how Pope Gregory fixed the calendar in 1582",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/knowledge.html",
+          "about": "Why the old calendar drifted and how the reform corrected it."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "Who sees the New Year first? The date line that countries move when they like",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/knowledge.html",
+          "about": "How the date line works and why countries can choose which side they are on."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "Why fireworks have colours, and why blue is the hardest one",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/knowledge.html",
+          "about": "How hot metal salts give off light and why some colours are harder to make."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "Why seven riffle shuffles mix a deck, and why sloppy shufflers need about fourteen",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/knowledge.html",
+          "about": "The probability of card shuffling and how long it takes to become random."
         }
       ]
     },
     "exploration": {
-      "summary": "So far the culture picks are an anime film, a short story and a composer, plus a maths story and a kitchen physics puzzle. Making includes a small interactive explainer and a camera obscura. The people side is about follow-up questions and explaining ideas clearly. These are options to pick from, and there is little to go on yet.",
+      "summary": "Culture picks crossed anime and other film, short fiction, classical music and singers, painting, and stories from science. Making included a camera obscura, a magnet simulation, slime moulds, cloth wrapping and eraser stamps. The people side moved from listening and naming feelings to thanking, asking for advice, reconnecting and telling a story out loud.",
       "topics": [
         {
           "period": "2026-11",
@@ -258,6 +680,13 @@
           "title": "Make something: build a tiny interactive explainer",
           "url": "https://tarunbisht.com/northstar/monthly/2026-11/exploration.html",
           "about": "A small creative project: an interactive page that explains one idea."
+        },
+        {
+          "period": "2026-12",
+          "kind": "monthly",
+          "title": "People and Self: tell a good story out loud",
+          "url": "https://tarunbisht.com/northstar/monthly/2026-12/exploration.html",
+          "about": "Learning to shape and tell a short story in conversation."
         },
         {
           "period": "2026-W49",
@@ -314,6 +743,244 @@
           "title": "Turn a room into a camera obscura",
           "url": "https://tarunbisht.com/northstar/weekly/2026-W49/exploration.html",
           "about": "A hands-on project that projects the street outside onto a wall through a small hole."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "Borges' Library of Babel: every possible book, and why that is useless",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/exploration.html",
+          "about": "A short story about a library of all possible books and what it says about meaning."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "Disagree well: Rapoport's rules before your reply",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/exploration.html",
+          "about": "A practice of restating the other view fairly before criticising it."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "Grow a slime mould and watch it design a railway",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/exploration.html",
+          "about": "A home experiment with a single-celled organism that finds efficient networks."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "Name the feeling: one emotion label in a real conversation",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/exploration.html",
+          "about": "A listening practice of gently naming what someone seems to feel."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "The Antikythera mechanism: a 2,000-year-old computer from a shipwreck",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/exploration.html",
+          "about": "An ancient geared device that modelled the movements of the sky."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "The Goldberg Variations, played twice by Glenn Gould 26 years apart",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/exploration.html",
+          "about": "Listening to two recordings of the same Bach work by one pianist."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "The deepest hole ever dug, and why it stopped at 12 km",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/exploration.html",
+          "about": "The Soviet drilling project on the Kola Peninsula and the limits it met."
+        },
+        {
+          "period": "2026-W50",
+          "kind": "weekly",
+          "title": "Tokyo Story (1953): Ozu and the quiet passing of time",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W50/exploration.html",
+          "about": "A Japanese film about ageing parents and their busy grown children."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Arvo Pärt: eight years of near silence, then three pieces made of almost nothing",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/exploration.html",
+          "about": "A composer's creative crisis and the spare style that came after it."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Ask for advice, not feedback: one question, one person",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/exploration.html",
+          "about": "A small practice of asking for one thing to do differently."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Code a tiny magnet: watch 10,000 spins decide in 40 lines",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/exploration.html",
+          "about": "A short simulation of the Ising model."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Italo Calvino, Invisible Cities: 55 cities that may all be one",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/exploration.html",
+          "about": "A novel of imagined cities told by Marco Polo to Kublai Khan."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Oklo: a nuclear reactor that switched itself on two billion years ago",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/exploration.html",
+          "about": "The natural chain reactions found in a uranium deposit in Gabon."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Perfect Days (2023): a Tokyo toilet cleaner, cassette tapes and the light through leaves",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/exploration.html",
+          "about": "A quiet Wim Wenders film about attention and daily routine."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "The Christmas truce of 1914: when soldiers stopped the war for a day",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/exploration.html",
+          "about": "The informal pause in fighting on parts of the Western Front."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "The Wow! signal: 72 seconds in 1977, and a new explanation",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/exploration.html",
+          "about": "A famous radio signal from space and a recent idea about what caused it."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Wrap a gift with furoshiki, the Japanese cloth that replaces paper",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/exploration.html",
+          "about": "Learning to wrap and carry things with a square of cloth."
+        },
+        {
+          "period": "2026-W51",
+          "kind": "weekly",
+          "title": "Write a specific thank-you, then say it out loud",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W51/exploration.html",
+          "about": "A practice of thanking someone for exactly what they did."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "1859: the night the telegraph ran on the northern lights",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/exploration.html",
+          "about": "The great solar storm that disrupted telegraph lines and lit up the sky."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Ask someone older for one story you have never heard",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/exploration.html",
+          "about": "A conversation practice built on open questions and listening."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Carve an eraser stamp and make a Japanese New Year card",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/exploration.html",
+          "about": "A small craft project based on the New Year card custom."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Cesária Évora: ten years of silence, then fame at fifty, barefoot",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/exploration.html",
+          "about": "The life and music of a singer from Cape Verde."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Cicadas that wait 13 or 17 years underground, and the puzzle of the prime numbers",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/exploration.html",
+          "about": "Why some cicadas emerge on prime-numbered cycles."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Kepler's New Year gift: a booklet about a snowflake that set a 400-year puzzle",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/exploration.html",
+          "about": "How a playful essay on snowflakes raised a hard question about packing spheres."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Tokyo Godfathers (2003): three homeless people find a baby on Christmas Eve",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/exploration.html",
+          "about": "An animated film by Satoshi Kon about chance and family."
+        },
+        {
+          "period": "2026-W52",
+          "kind": "weekly",
+          "title": "Vilhelm Hammershøi: look at an almost empty room for five minutes",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W52/exploration.html",
+          "about": "Slow looking at a Danish painter's quiet interiors."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "Daiku: why Japan sings Beethoven's Ninth every December",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/exploration.html",
+          "about": "How a symphony became a year-end tradition in Japan."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "Einstein's Dreams: three short worlds where time works differently",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/exploration.html",
+          "about": "Short fiction that imagines different kinds of time."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "Measure the Sun with a pinhole on the day Earth is closest to it",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/exploration.html",
+          "about": "A hands-on way to estimate the size of the Sun from its projected image."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "Send one message to someone you have lost touch with",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/exploration.html",
+          "about": "A small act of reconnecting, which people often value more than we expect."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "The Girl Who Leapt Through Time (2006): what would you redo, and who pays for it?",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/exploration.html",
+          "about": "An animated film about using time travel for small choices and their costs."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "The leap second is retired: from May 2027, clocks stop waiting for the Earth",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/exploration.html",
+          "about": "How timekeeping is changing its link to the Earth's rotation."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "This week has a number most years don't: why 2026 gets a week 53",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/exploration.html",
+          "about": "How the international week numbering standard works."
+        },
+        {
+          "period": "2026-W53",
+          "kind": "weekly",
+          "title": "Voyager 1 is now one light-day away: a hello takes a full day to arrive",
+          "url": "https://tarunbisht.com/northstar/weekly/2026-W53/exploration.html",
+          "about": "The distance reached by the spacecraft and what it means for sending signals."
         }
       ]
     }

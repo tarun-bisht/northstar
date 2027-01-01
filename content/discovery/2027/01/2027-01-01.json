@@ -1,0 +1,259 @@
+{
+  "schema": "discovery",
+  "date": "2027-01-01",
+  "items": [
+    {
+      "id": "disc-2027-01-01-kontorovich-math-year",
+      "title": "Alex Kontorovich on the Wildest Year in Math History",
+      "type": "podcast",
+      "category": "AI and mathematics",
+      "topic": "machine proofs and formal verification",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/alex-kontorovich-on-the-wildest-year-in-math-history/id1576951213?i=1000808312521&uo=4",
+      "url_verified": true,
+      "description": "A number theorist and Grant Sanderson discuss the year AI reshaped mathematics.",
+      "why_recommended": "A good way to close the year: what was proved, and how people check it.",
+      "what_i_might_get_from_it": "How mathematicians read AI proofs through Lean, and what a verified result does and does not explain.",
+      "action": "listen",
+      "time_required": "2h",
+      "creator": "The 3b1b Podcast",
+      "audio_url": "https://anchor.fm/s/636b4820/podcast/play/131714426/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439843683-44100-2-3d134b5fc2d89.mp3",
+      "cross_domain": {
+        "fields": [
+          "AI",
+          "mathematics"
+        ],
+        "connection": "AI-written proofs become trustworthy through formal checking, which raises the question of what understanding means."
+      },
+      "overview": true
+    },
+    {
+      "id": "yt-4XqexiQSx_Y",
+      "title": "Reinforcement Learning with GRPO, Clearly Explained",
+      "type": "video",
+      "category": "reinforcement learning",
+      "topic": "GRPO for reasoning models",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://www.youtube.com/watch?v=4XqexiQSx_Y",
+      "url_verified": true,
+      "description": "The GRPO loss used to train reasoning models, built up one step at a time.",
+      "why_recommended": "A short foundations refresher on a method that shows up in many current papers.",
+      "what_i_might_get_from_it": "You will be able to explain each term of the GRPO loss and why it needs no separate value model.",
+      "action": "watch",
+      "time_required": "30m",
+      "creator": "StatQuest with Josh Starmer",
+      "overview": true
+    },
+    {
+      "id": "disc-2027-01-01-nielsen-effective-research",
+      "title": "Principles of Effective Research",
+      "type": "article",
+      "category": "research skills",
+      "topic": "research habits and problem choice",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "people"
+      ],
+      "url": "https://michaelnielsen.org/blog/principles-of-effective-research/",
+      "url_verified": true,
+      "description": "Michael Nielsen's essay on motivation, self-development and choosing problems.",
+      "why_recommended": "A calm read for the first day of the year, with no resolutions needed.",
+      "what_i_might_get_from_it": "The difference between solving problems and creating them, and how to set your own bar for what matters.",
+      "action": "read",
+      "time_required": "30m",
+      "creator": "Michael Nielsen",
+      "overview": true
+    },
+    {
+      "id": "disc-2027-01-01-city-lights",
+      "title": "City Lights (1931)",
+      "type": "film",
+      "category": "classic cinema",
+      "topic": "silent comedy",
+      "tier": "growth",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://criterion.com/films/27558-city-lights",
+      "url_verified": true,
+      "description": "Chaplin's tramp tries to help a blind flower seller. A mostly silent film with music.",
+      "why_recommended": "It is Public Domain Day, and this 1931 film is among this year's arrivals in the US.",
+      "what_i_might_get_from_it": "How far a story can go on gesture and timing alone, and why its ending is so often praised.",
+      "action": "watch",
+      "time_required": "2h",
+      "creator": "Charlie Chaplin",
+      "overview": true
+    },
+    {
+      "id": "disc-2027-01-01-kakizome",
+      "title": "Try kakizome, the first writing of the year",
+      "type": "experience",
+      "category": "Japanese culture",
+      "topic": "New Year calligraphy",
+      "tier": "exploration",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Kakizome",
+      "url_verified": true,
+      "description": "Write one auspicious word by hand. A brush pen or any marker is enough.",
+      "why_recommended": "The custom falls on 2 January, so you can try it tomorrow.",
+      "what_i_might_get_from_it": "A slow, hands-on feel for one kanji and the custom around it.",
+      "action": "try",
+      "time_required": "15m",
+      "overview": true
+    },
+    {
+      "id": "disc-2027-01-01-schneier-security",
+      "title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+      "type": "podcast",
+      "category": "AI security and privacy",
+      "topic": "security and cryptography",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "world"
+      ],
+      "url": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier",
+      "url_verified": true,
+      "description": "Bruce Schneier on how AI changes cryptography, hacking, spying and privacy. Long, so pick chapters.",
+      "why_recommended": "New yesterday, from someone who has studied how systems break for over 30 years.",
+      "what_i_might_get_from_it": "A security mindset for AI systems: how attackers think, and where privacy and defences are weakest.",
+      "action": "listen",
+      "time_required": "2h",
+      "creator": "Lex Fridman Podcast",
+      "audio_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3"
+    },
+    {
+      "id": "disc-2027-01-01-pollan-consciousness",
+      "title": "Why Can’t We Define Consciousness?",
+      "type": "podcast",
+      "category": "consciousness",
+      "topic": "definitions of consciousness",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/why-cant-we-define-consciousness/id1594471023?i=1000809943152&uo=4",
+      "url_verified": true,
+      "description": "Michael Pollan on why consciousness is so hard to define and which creatures might have it.",
+      "why_recommended": "An accessible, wider view after the recent Solms episodes.",
+      "what_i_might_get_from_it": "The main ways people try to define consciousness, and why animals and machines make each one hard.",
+      "action": "listen",
+      "time_required": "1h",
+      "creator": "Plain English with Derek Thompson",
+      "audio_url": "https://traffic.megaphone.fm/GLT3132276003.mp3"
+    },
+    {
+      "id": "disc-2027-01-01-iot-dracula",
+      "title": "Dracula",
+      "type": "podcast",
+      "category": "literature and history",
+      "topic": "Gothic fiction",
+      "tier": "growth",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "url": "http://www.bbc.co.uk/programmes/m0034z6m",
+      "url_verified": true,
+      "description": "In Our Time on Bram Stoker's novel, told through diaries, letters and news reports.",
+      "why_recommended": "The 1931 film of Dracula enters the US public domain today, so revisit the source.",
+      "what_i_might_get_from_it": "Why a story of a vampire in Victorian England still works, and what fears it was built from.",
+      "action": "listen",
+      "time_required": "1h",
+      "creator": "In Our Time",
+      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pr20s6.mp3"
+    },
+    {
+      "id": "yt-_lvztttSpS8",
+      "title": "Radon is a bigger problem than we thought",
+      "type": "documentary",
+      "category": "physics and health",
+      "topic": "radon gas",
+      "tier": "exploration",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "url": "https://www.youtube.com/watch?v=_lvztttSpS8",
+      "url_verified": true,
+      "description": "How a radioactive gas builds up inside homes, and why so few people know.",
+      "why_recommended": "Physics that touches daily life, and one of the week's strongest new science videos.",
+      "what_i_might_get_from_it": "Where radon comes from, why it collects indoors, and how its risk is measured.",
+      "action": "watch",
+      "time_required": "1h",
+      "creator": "Veritasium"
+    },
+    {
+      "id": "yt-JOl295WFC-s",
+      "title": "Ancient Women Warriors: From Siberia to Armenia",
+      "type": "documentary",
+      "category": "archaeology and anthropology",
+      "topic": "women warriors in ancient burials",
+      "tier": "exploration",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "url": "https://www.youtube.com/watch?v=JOl295WFC-s",
+      "url_verified": true,
+      "description": "Graves with weapons in Tuva and Armenia, and what DNA and bones say about who was buried.",
+      "why_recommended": "A surprising corner of history where new evidence overturned an old assumption.",
+      "what_i_might_get_from_it": "How archaeologists tested whether Amazon legends had real roots, and how assumptions shape a reading.",
+      "action": "watch",
+      "time_required": "1h",
+      "creator": "SLICE Full Doc"
+    },
+    {
+      "id": "disc-2027-01-01-vienna-new-year",
+      "title": "Vienna New Year's Concert 2027",
+      "type": "music",
+      "category": "music",
+      "topic": "orchestral waltzes",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://www.pbs.org/wnet/gperf/from-vienna-the-new-years-celebration-2027-about/18218/",
+      "url_verified": true,
+      "description": "Tugan Sokhiev leads the Vienna Philharmonic. PBS airs it tonight and streams it from 2 January.",
+      "why_recommended": "Played today, with a focus on Josef Strauss ahead of his 200th birthday.",
+      "what_i_might_get_from_it": "An ear for the Viennese waltz, including pieces new to this concert. Outside the US, check local listings.",
+      "action": "watch",
+      "time_required": "2h",
+      "creator": "Vienna Philharmonic"
+    },
+    {
+      "id": "disc-2027-01-01-silver-linings",
+      "title": "Finding Silver Linings practice",
+      "type": "experience",
+      "category": "self-understanding",
+      "topic": "reframing",
+      "tier": "growth",
+      "dimensions": [
+        "people"
+      ],
+      "url": "https://ggia.berkeley.edu/practice/finding_silver_linings",
+      "url_verified": true,
+      "description": "Note five good things, then one recent frustration and three brighter angles on it.",
+      "why_recommended": "A gentle, optional way to look back without scoring the year.",
+      "what_i_might_get_from_it": "A way to hold a frustration and its upsides together, without pretending it did not happen.",
+      "action": "try",
+      "time_required": "15m"
+    }
+  ],
+  "generated_at": "2027-01-01T03:12:20Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Quanta Podcast and The Gradient Podcast feeds were unavailable."
+}

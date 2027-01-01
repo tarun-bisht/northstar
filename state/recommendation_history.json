@@ -3125,6 +3125,102 @@
         "people"
       ]
     },
+    "discovery:disc-2027-01-01-city-lights": {
+      "date": "2027-01-01",
+      "title": "City Lights (1931)",
+      "url": "https://criterion.com/films/27558-city-lights",
+      "category": "classic cinema",
+      "type": "film",
+      "dimensions": [
+        "culture"
+      ]
+    },
+    "discovery:disc-2027-01-01-iot-dracula": {
+      "date": "2027-01-01",
+      "title": "Dracula",
+      "url": "http://www.bbc.co.uk/programmes/m0034z6m",
+      "category": "literature and history",
+      "type": "podcast",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ]
+    },
+    "discovery:disc-2027-01-01-kakizome": {
+      "date": "2027-01-01",
+      "title": "Try kakizome, the first writing of the year",
+      "url": "https://en.wikipedia.org/wiki/Kakizome",
+      "category": "Japanese culture",
+      "type": "experience",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ]
+    },
+    "discovery:disc-2027-01-01-kontorovich-math-year": {
+      "date": "2027-01-01",
+      "title": "Alex Kontorovich on the Wildest Year in Math History",
+      "url": "https://podcasts.apple.com/us/podcast/alex-kontorovich-on-the-wildest-year-in-math-history/id1576951213?i=1000808312521&uo=4",
+      "category": "AI and mathematics",
+      "type": "podcast",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ]
+    },
+    "discovery:disc-2027-01-01-nielsen-effective-research": {
+      "date": "2027-01-01",
+      "title": "Principles of Effective Research",
+      "url": "https://michaelnielsen.org/blog/principles-of-effective-research/",
+      "category": "research skills",
+      "type": "article",
+      "dimensions": [
+        "research",
+        "people"
+      ]
+    },
+    "discovery:disc-2027-01-01-pollan-consciousness": {
+      "date": "2027-01-01",
+      "title": "Why Can’t We Define Consciousness?",
+      "url": "https://podcasts.apple.com/us/podcast/why-cant-we-define-consciousness/id1594471023?i=1000809943152&uo=4",
+      "category": "consciousness",
+      "type": "podcast",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ]
+    },
+    "discovery:disc-2027-01-01-schneier-security": {
+      "date": "2027-01-01",
+      "title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+      "url": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier",
+      "category": "AI security and privacy",
+      "type": "podcast",
+      "dimensions": [
+        "research",
+        "world"
+      ]
+    },
+    "discovery:disc-2027-01-01-silver-linings": {
+      "date": "2027-01-01",
+      "title": "Finding Silver Linings practice",
+      "url": "https://ggia.berkeley.edu/practice/finding_silver_linings",
+      "category": "self-understanding",
+      "type": "experience",
+      "dimensions": [
+        "people"
+      ]
+    },
+    "discovery:disc-2027-01-01-vienna-new-year": {
+      "date": "2027-01-01",
+      "title": "Vienna New Year's Concert 2027",
+      "url": "https://www.pbs.org/wnet/gperf/from-vienna-the-new-years-celebration-2027-about/18218/",
+      "category": "music",
+      "type": "music",
+      "dimensions": [
+        "culture"
+      ]
+    },
     "discovery:yt--RXD4bTuFTo": {
       "date": "2026-12-16",
       "title": "Ryan Greenblatt – What happens once AI can automate AI research?",
@@ -3210,6 +3306,16 @@
       "dimensions": [
         "curiosity",
         "knowledge"
+      ]
+    },
+    "discovery:yt-4XqexiQSx_Y": {
+      "date": "2027-01-01",
+      "title": "Reinforcement Learning with GRPO, Clearly Explained",
+      "url": "https://www.youtube.com/watch?v=4XqexiQSx_Y",
+      "category": "reinforcement learning",
+      "type": "video",
+      "dimensions": [
+        "research"
       ]
     },
     "discovery:yt-5BZ6iylW5Ok": {
@@ -3457,6 +3563,17 @@
         "knowledge"
       ]
     },
+    "discovery:yt-JOl295WFC-s": {
+      "date": "2027-01-01",
+      "title": "Ancient Women Warriors: From Siberia to Armenia",
+      "url": "https://www.youtube.com/watch?v=JOl295WFC-s",
+      "category": "archaeology and anthropology",
+      "type": "documentary",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ]
+    },
     "discovery:yt-KGX3NoVxPEM": {
       "date": "2026-12-17",
       "title": "45 tonnes, 2000rpm, no brakes.",
@@ -3636,6 +3753,17 @@
       "type": "lecture",
       "dimensions": [
         "knowledge"
+      ]
+    },
+    "discovery:yt-_lvztttSpS8": {
+      "date": "2027-01-01",
+      "title": "Radon is a bigger problem than we thought",
+      "url": "https://www.youtube.com/watch?v=_lvztttSpS8",
+      "category": "physics and health",
+      "type": "documentary",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
       ]
     },
     "discovery:yt-_wpj-7r_Exs": {

@@ -1,0 +1,849 @@
+{
+  "schema": "world",
+  "date": "2027-01-01",
+  "items": [
+    {
+      "id": "world-2027-01-01-kashmir-avalanche",
+      "title": "Avalanche buries a Kashmir village and at least 60 people die",
+      "section": "conflict_disaster",
+      "topic": "disaster",
+      "regions": [
+        "India",
+        "South Asia"
+      ],
+      "what_happened": "An avalanche buried a remote village in Kashmir. An Indian minister put the dead at no fewer than 65, and other reports say at least 60.",
+      "confirmed_facts": [
+        "Recovery of bodies is proving difficult in extreme weather.",
+        "Avalanches on 26 and 27 December had already killed at least 11 people in Kashmir."
+      ],
+      "why_it_matters": "This is a very large toll for one avalanche, after a week of extreme snow in the region.",
+      "what_to_watch": "Rescue progress and the next heavy snow spell, forecast for 3 and 4 January.",
+      "lesson": {
+        "concept": "Why heavy snow sets off avalanches",
+        "explanation": "A western disturbance is a storm system from the west that brings winter snow to the Himalayas. When deep fresh snow piles up on steep slopes faster than it can bond, the top layers can break loose and slide.",
+        "learn_more": {
+          "title": "Down To Earth on Kashmir's avalanches",
+          "url": "https://www.downtoearth.org.in/climate-change/multiple-avalanches-hit-kashmir-as-heavy-snowfall-leaves-several-dead"
+        }
+      },
+      "sources": [
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "published": "2026-12-31"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "Down To Earth",
+          "url": "https://www.downtoearth.org.in/climate-change/multiple-avalanches-hit-kashmir-as-heavy-snowfall-leaves-several-dead",
+          "published": "2026-12-29"
+        }
+      ],
+      "published": "2026-12-31",
+      "uncertainty": "The death toll differs slightly between reports and may change.",
+      "follows_up": "world-2026-12-29-kashmir-record-snow"
+    },
+    {
+      "id": "world-2027-01-01-gdp-back-series",
+      "title": "New GDP data show slow average growth in Modi's first term",
+      "section": "india",
+      "topic": "economics",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "New back-series GDP figures show Modi's first term had the lowest average growth since 1999.",
+      "confirmed_facts": [
+        "The second term had the second slowest growth.",
+        "That is despite a smaller Covid hit and a better recovery than earlier estimates showed."
+      ],
+      "why_it_matters": "Revised numbers change the story of how fast the economy grew under different governments.",
+      "what_to_watch": "How the government and economists explain the revision.",
+      "lesson": {
+        "concept": "What a GDP back series is",
+        "explanation": "Statisticians sometimes change the base year and methods used to measure GDP. A back series recalculates older years the new way, so that past and present can be compared fairly."
+      },
+      "sources": [
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/Economy/modis-first-term-saw-lowest-average-growth-since-1999-new-government-data-shows/article71876584.ece",
+          "published": "2026-12-31"
+        }
+      ],
+      "published": "2026-12-31",
+      "uncertainty": "Based on the report's summary. India's GDP methods have been disputed before."
+    },
+    {
+      "id": "world-2027-01-01-reporter-tv-licence",
+      "title": "Centre revokes the broadcast licence of Kerala's Reporter TV",
+      "section": "india",
+      "topic": "policy",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "The Information and Broadcasting Ministry revoked the broadcasting licence of the Malayalam news channel Reporter TV.",
+      "confirmed_facts": [
+        "It followed a complaint and legal petition from Kitex group head and Twenty20 leader Sabu M. Jacob.",
+        "The complaint alleged unauthorised licence transfers."
+      ],
+      "why_it_matters": "Taking a news channel off air is a serious step that touches press freedom and ownership rules.",
+      "what_to_watch": "Whether the channel challenges the order in court.",
+      "lesson": {
+        "concept": "How TV licences work in India",
+        "explanation": "A private TV channel needs central government permission to broadcast. Changes in ownership or control usually need approval too, so a licence can be at risk if the rules are broken."
+      },
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/kerala/ministry-of-information-and-broadcasting-revokes-broadcasting-licence-of-reporter-tv/article71877651.ece",
+          "published": "2026-12-31"
+        }
+      ],
+      "published": "2026-12-31"
+    },
+    {
+      "id": "world-2027-01-01-fiscal-deficit-november",
+      "title": "India has used 63% of its full-year fiscal deficit target by November",
+      "section": "economy_markets",
+      "topic": "economics",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "The April to November fiscal deficit reached 63.2% of the full-year target, as subsidy spending rose.",
+      "confirmed_facts": [
+        "Spending is running ahead of revenue collection."
+      ],
+      "why_it_matters": "A fast-growing deficit leaves the government less room in the next Budget.",
+      "what_to_watch": "Whether the 2027 Budget revises the target.",
+      "lesson": {
+        "concept": "Fiscal deficit",
+        "explanation": "The fiscal deficit is the gap between what a government spends and what it earns, apart from borrowing. It is filled by borrowing, so higher subsidies can push up debt and interest costs."
+      },
+      "sources": [
+        {
+          "name": "Mint Economy",
+          "url": "https://www.livemint.com/economy/india-fiscal-deficit-november-revenue-receipts-subsidy-spending-government-finances-11798698634916.html",
+          "published": "2026-12-31"
+        }
+      ],
+      "published": "2026-12-31"
+    },
+    {
+      "id": "world-2027-01-01-markets-year-end",
+      "title": "Indian shares end their first losing year in 11 as oil climbs",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India",
+        "Global"
+      ],
+      "what_happened": "The Sensex and Nifty ended 2026 down more than 3%, and the rupee closed at 93.45 a dollar. On Friday, early signals pointed to a weak start with Brent above 90 dollars.",
+      "confirmed_facts": [
+        "The rupee lost about 4% in 2026, its ninth yearly fall in a row.",
+        "GIFT Nifty fell about 100 points early on 1 January."
+      ],
+      "why_it_matters": "The West Asia war, costly oil, foreign selling and rate rises weighed on Indian assets all year.",
+      "what_to_watch": "Oil prices if the US considers new strikes on Iran.",
+      "lesson": {
+        "concept": "Why costly oil weakens the rupee",
+        "explanation": "India buys most of its oil abroad and pays in dollars. When oil gets dearer, importers need more dollars, which pushes the rupee down and can raise inflation."
+      },
+      "sources": [
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/markets/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop/article71876355.ece",
+          "published": "2026-12-31"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOazVfM0tIaHkyTEh4cHVnNkxSMVgxZzRTOXdwRlREWXloakYwUXYtMzctNnFRSlh2aVp5VURyQWFsSnRJdkh4dHU4Q05lUHVaUGhpMEpNTW1IY3JrVWhpRkpzbGk1UUN3WTJIQm5BU0JZY0xMbEZEUGU4NW9pYjR2OVFQUW5jMjBmTWk4Z0phZmdTTFhNMld2QVlB?oc=5",
+          "published": "2026-12-31"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPUlI0dXR5RDZGdl9SdC1TZ1FwanNoeE9UOFM0alR2UHFaSEJZM3dZcTVpdVdDVHZ1c0pIZWFkMmE2UkxEQzNKVWJKQjl4NjNPbDVRbC11Qm4wYTE2amU5Z3Y4VEQtUHhiS1RIZlVYeU1pMTV4SU1Lb0luWWVEZlJ2UF91LTZ5aE12ZDgzZHZtYXVjbGduV2o0V2JHRHZEb1RVRlYyOVAzVHpEalczakpEUGNDRER2ekJiUXUyenppSTdKT3BZdmc2MGZkQzQ0T00wbFRteDFiQUxFTkJPTnpILWpaeWtRcm9RV2JjSTlKVWc2cUNiM1ZWMTNnS2RETThRdm5oeGZn0gGLAkFVX3lxTFB2OVNGb1Z0VlRKRldiZmZ2ek9qQmZUbFFIWnd2ZE1zRWFONDNGNG9KeHNhbUFyYTZqVElsSkw4YUZSRHpLZjcwa1hyd1FzdEhodDVSNTlRVGMzc3BvSElRU3dDN1J0U01xOVNWZnBaLWc5TldSMzlKS3RSNEdRWmNUMC1JUlVDQVFvRG5TaTdDVWNaaE1pME4ySjVKU0lKN1ZubVZnT3k2bGR4TjhoTl9fd2w2M2RiUjNndEVrb21kODNXUXotMWlIQnZ3c0dUWHpFd2wxaTVLQ2xoVDFMSTBqNGQyUkRJeGFIUnJ3TGRlMWVxN2t2SjVWaTZFNkw3d3V5eFJBMVVCTGpxTQ?oc=5",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "Devdiscourse",
+          "url": "https://www.devdiscourse.com/article/business/4026783-sensex-nifty-set-to-end-2026-in-red-after-decade-long-winning-streak-though-pharma-outperforms",
+          "published": "2026-12-29"
+        }
+      ],
+      "published": "2026-12-31",
+      "follows_up": "world-2026-12-31-markets-sensex-635"
+    },
+    {
+      "id": "world-2027-01-01-us-copper-tariff",
+      "title": "Trump puts a 15% tariff on copper imports",
+      "section": "economy_markets",
+      "topic": "trade",
+      "regions": [
+        "United States",
+        "Global"
+      ],
+      "what_happened": "The US announced a 15% tariff on copper imports from 1 January. It will double to 30% in January 2028.",
+      "confirmed_facts": [
+        "The signing came with a law banning Chinese car sales in the US until at least 2042."
+      ],
+      "why_it_matters": "Copper is used in power grids, electronics and cars, so a tariff can raise costs widely.",
+      "what_to_watch": "Copper prices and responses from exporting countries.",
+      "lesson": {
+        "concept": "How a tariff works",
+        "explanation": "A tariff is a tax on imported goods. It helps local producers compete, but buyers of the material usually pay more. A delayed step up gives firms time to build supply at home."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "published": "2026-12-31"
+        }
+      ],
+      "published": "2027-01-01"
+    },
+    {
+      "id": "world-2027-01-01-iran-strikes-weighed",
+      "title": "Trump says nothing is imminent as the US weighs new strikes on Iran",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Middle East",
+        "United States"
+      ],
+      "what_happened": "Trump met his national security team to weigh fresh strikes on Iran. He later said nothing was imminent, while Iran said it is ready for renewed war.",
+      "confirmed_facts": [
+        "Oil prices rose on reports that major new strikes were under consideration."
+      ],
+      "why_it_matters": "A new round of fighting could hit oil supply and push up prices, which matters a lot for India.",
+      "what_to_watch": "A US decision and shipping incidents near Hormuz.",
+      "lesson": {
+        "concept": "Why Hormuz moves oil prices",
+        "explanation": "Much Gulf oil and gas leaves through the narrow Strait of Hormuz. Traders add a risk premium when fighting threatens it, so prices can jump before any supply is lost."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+          "published": "2026-12-31"
+        },
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+          "published": "2026-12-31"
+        }
+      ],
+      "published": "2027-01-01",
+      "uncertainty": "Plans are based on news reports. No decision has been announced.",
+      "follows_up": "world-2026-12-29-oil-jumps-uae-port-hormuz"
+    },
+    {
+      "id": "world-2027-01-01-cuba-dialogue-signal",
+      "title": "Cuba hints at talks as Trump invokes a Cold War law",
+      "section": "geopolitics",
+      "topic": "international_relations",
+      "regions": [
+        "Americas",
+        "United States"
+      ],
+      "what_happened": "Cuba signalled it may be open to dialogue after the US strikes. Trump issued a memo invoking the 1954 Communist Control Act to target ties with Cuba.",
+      "confirmed_facts": [
+        "The attorney general will decide how to apply the law.",
+        "Next steps for evacuating US embassy staff are unclear."
+      ],
+      "why_it_matters": "The strikes could lead to talks or to wider pressure on people and groups linked to Cuba.",
+      "what_to_watch": "Whether talks start and how the memo is used.",
+      "lesson": {
+        "concept": "Why old laws matter",
+        "explanation": "A law stays in force until it is repealed or struck down, even if it is rarely used. A government can revive it to gain new powers, and courts then decide how far it reaches."
+      },
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01",
+      "follows_up": "world-2026-12-31-cuba-war-powers-notice"
+    },
+    {
+      "id": "world-2027-01-01-drc-humanitarian-pause",
+      "title": "Congo and rebels agree a one-month pause to let aid through",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Africa"
+      ],
+      "what_happened": "DR Congo and a rebel alliance announced a one-month humanitarian pause in fighting.",
+      "confirmed_facts": [
+        "The pause could open access to areas devastated by Ebola.",
+        "Earlier in December Kinshasa had made acceptance depend on a commitment from Rwanda."
+      ],
+      "why_it_matters": "Health teams cannot trace Ebola contacts or treat patients where fighting blocks the way.",
+      "what_to_watch": "Whether the pause holds and aid actually gets in.",
+      "lesson": {
+        "concept": "Humanitarian pause versus ceasefire",
+        "explanation": "A humanitarian pause is a short, limited halt so that aid and civilians can move. It does not settle the war, so it often depends on both sides trusting the limits."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+          "published": "2026-12-31"
+        },
+        {
+          "name": "Democrata",
+          "url": "https://www.democrata.es/en/international/rdc-accepts-a-one-month-humanitarian-pause-in-the-east-if-rwanda-commits-to-respecting-it/",
+          "published": "2026-12-14"
+        }
+      ],
+      "published": "2026-12-31",
+      "follows_up": "world-2026-12-28-ebola-14000-cases"
+    },
+    {
+      "id": "world-2027-01-01-ai-auditor-deadline",
+      "title": "AI labs reach the first deadline to hire outside safety auditors",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "United States",
+        "Global"
+      ],
+      "what_happened": "Big AI firms faced a 31 December deadline to hire outside safety auditors under a White House accord. The White House says eight of them met it.",
+      "confirmed_facts": [
+        "Firms also had to form internal safety teams and publish a roadmap.",
+        "Minimum internal standards are due by 31 January 2027."
+      ],
+      "why_it_matters": "It is a first step to outside checks on frontier AI, but the accord is voluntary.",
+      "what_to_watch": "The 31 January standards and who the auditors are.",
+      "lesson": {
+        "concept": "Voluntary accord versus law",
+        "explanation": "A voluntary accord relies on public pressure and company promises. A law has legal duties and penalties. Audits also need agreed standards, or there is nothing firm to check against.",
+        "learn_more": {
+          "title": "The Next Web on the auditor accord",
+          "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
+        }
+      },
+      "sources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVyM3EycFZvaGlfakVYa3hmczMzdlJ2ZU5BRjc3M1FjQkZwcnRmdVlkZkFCTnAwanYzNFJROWdKWkppSWh0aDRKRnFrVnZ2ekpHbWNORkk2ZEZRRWIwYmxWQmZKZnZHbUx4elJsZnJIZjU4Tl92SFZnRTBEdWxMajBweGNFNGF6UWMxYjg4bXpIMlRoWkVJNzBNcjgtUQ?oc=5",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "Semafor",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTlJpaU5rTVAxc1ZPcFZzclp5Tk5lRUdNcURWTUFKclYtVGo2NWllZEJ6YUlhWE1ueWJxVUJkRlAyYWNkQ1FfS2RBTUJEakRhWHZRbGdaMFZQSm13SHQzM0p3R0NJSXFzUUVvOHNrdmtMTjlBcTVCODkzak5CMVYzNlRESEhsb1BPVEE5REJVeHIxZU1Nc19nb19ia3FRY0lNQ2JzdFk5aw?oc=5",
+          "published": "2026-12-31"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord",
+          "published": "2026-12-06"
+        }
+      ],
+      "published": "2027-01-01",
+      "uncertainty": "The White House claim has not been checked independently here."
+    },
+    {
+      "id": "world-2027-01-01-new-york-raise-act",
+      "title": "New York's frontier AI safety law takes effect",
+      "section": "technology",
+      "topic": "policy",
+      "regions": [
+        "United States"
+      ],
+      "what_happened": "New York's RAISE Act took effect on 1 January for large frontier AI developers, those with over 500 million dollars in yearly revenue.",
+      "confirmed_facts": [
+        "Developers must publish safety frameworks and report critical incidents within 72 hours.",
+        "Fines are up to 1 million dollars, and up to 3 million for repeat violations."
+      ],
+      "why_it_matters": "US states are setting enforceable AI safety duties while federal rules stay mostly voluntary.",
+      "what_to_watch": "First filings and any federal move to override state laws.",
+      "lesson": {
+        "concept": "State law and federal preemption",
+        "explanation": "US states can make their own rules unless Congress passes a law that overrides them. That override is called preemption, and it is a central fight in AI policy.",
+        "learn_more": {
+          "title": "TechCrunch on New York's AI law",
+          "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
+        }
+      },
+      "sources": [
+        {
+          "name": "ZDNET",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONEZrckRfZjRMZ0RHYy1XTS04WkVUS185OUFrMUtwcy1PVzd4dnRIQUV2RDNqREttSkg4V3UyUXIycG4yQkJOVU1YRmZ3eGlBYmUyWEhlTjlfQU5BUjVBdEZzSXhqeWNmZmxoRFF4cG53SVVHeWNhOEx2blhnZGdNZnp5MHJINEU5Yl9rWkVZNThYbnc?oc=5",
+          "published": "2026-12-31"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
+          "published": "2026-11-10"
+        }
+      ],
+      "published": "2026-12-31"
+    },
+    {
+      "id": "world-2027-01-01-china-chip-gear-reliance",
+      "title": "China still depends on foreign chipmaking gear as US curbs loom",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "China",
+        "United States"
+      ],
+      "what_happened": "Reuters reports that records show China relies on foreign chipmaking equipment just as new US curbs loom.",
+      "confirmed_facts": [
+        "The report is an exclusive based on records."
+      ],
+      "why_it_matters": "Equipment is the choke point in the chip race, so curbs on it can slow China's AI push.",
+      "what_to_watch": "How China responds, including on rare earths.",
+      "lesson": {
+        "concept": "Choke points in the chip supply chain",
+        "explanation": "Making advanced chips needs very specialised machines built by only a few firms. Controlling who can buy them can limit a country's chips more than banning the chips alone."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
+          "published": "2026-12-31"
+        }
+      ],
+      "published": "2026-12-31",
+      "uncertainty": "Only the headline was read. The details are not confirmed here.",
+      "follows_up": "world-2026-12-30-chip-curbs-truce"
+    },
+    {
+      "id": "world-2027-01-01-isro-gaganyaan-plan",
+      "title": "ISRO targets a crewed flight by end-2028 and 14 launches in 2027",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "ISRO's chief said the crewed Gaganyaan mission is set for the end of 2028, with the first uncrewed flight targeted for early 2027.",
+      "confirmed_facts": [
+        "ISRO plans 14 launches in 2027 after four in 2026."
+      ],
+      "why_it_matters": "India's own crewed spaceflight would put it among very few nations able to do this.",
+      "what_to_watch": "The uncrewed test flight in the first quarter of 2027.",
+      "lesson": {
+        "concept": "Why crewed flight needs uncrewed tests",
+        "explanation": "Before people fly, engineers test the rocket, capsule, life support and escape systems without a crew. Each test shows failures while no lives are at risk."
+      },
+      "sources": [
+        {
+          "name": "The New Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSVR3b1NaTm9jNGNYRmdUcVFYVXJnNjBtLXRLWTNDc3FZamxHMUdOaUxfbWpoUUxySGVUSlJyR3hqR3NJYno2YTlLTVVlMWFuckZSaTFjdTRnbk9BclhZRXRzemlLQUtKblVFMl81WXlOWVNiY0VvSWJDOTBHSXExbU5obHhncmd5MkhHUU9yNHdtbS1sOTNVc0Y2Ry1NeVhsdFpQY1pKVXVDclRQbE84a0FkUG5JRUNVdHNseTJWb0g4T0p1NDhCdFZxYXBhV1BSQWlyVWZ6REZOOC12ZnRWUW4teG4wYTMyUlgzYV9n0gH7AUFVX3lxTFBZQTBRb1pVTFpJMTJkUFVTd2lvMS15bFk4bEFYR2NQRGlOb2R4bFpSSlVfTTZJTm9YZ0FSVW13eU96bHQwWF9jX2VXSzB2RElMTndEQnc2b0N6amEtWkwtcjlQTmxYQjhocmlLb3lidjlrM3RLaTVuc3BDOERuVHZuZzQwcWM4UDk4a0ZaaWlCaFBSeGVfTHUwWWI2d2E4YXYwSDJsQ0VfSmV6X1lLY000T1EtVFZDT25oc2ZhWmo0aFczNVExaTJPa3dfeXQ2MVdJZ24yVmhHUEJqZkJFa0M2dm1QRUFNVHdMOERjNFRSRF9ZeDQwbzdtQVhV?oc=5",
+          "published": "2026-12-31"
+        },
+        {
+          "name": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcENTLW14MWg1dEhER0JhLXpJcFRleGNjcTRCOFotYzg4bmNkdmFxbUdiSXJYYWdFZ3lRaHdqcWpYYnUzdVV6dE5nUlp3NUtBdWZPVUoxazE3U195Zkg4SDVuakJSdjZ1c3gxRzREVjJ4Ml91SVpBX2M0X3l6empSbWNNNnlhWHBKcVZzanBR?oc=5",
+          "published": "2026-12-31"
+        }
+      ],
+      "published": "2026-12-31",
+      "follows_up": "world-2026-12-31-gaganyaan-g1-tests"
+    },
+    {
+      "id": "world-2027-01-01-roman-telescope-survey",
+      "title": "NASA's Roman telescope is ready to start its wide survey",
+      "section": "science_space",
+      "topic": "science",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "NASA's new Roman Space Telescope has shown its first images, and its science mission is due to begin in January.",
+      "confirmed_facts": [
+        "Its view is at least 100 times Hubble's, NASA's chief said.",
+        "It may find more than 100,000 new exoplanets."
+      ],
+      "why_it_matters": "Wide surveys can catch changes across the sky and help study dark energy and dark matter.",
+      "what_to_watch": "First science results and targets passed to Webb and Hubble.",
+      "lesson": {
+        "concept": "Survey telescopes versus zoom telescopes",
+        "explanation": "A survey telescope looks at huge areas to find many objects and rare events. A narrow telescope like Webb then studies the most interesting ones in detail.",
+        "learn_more": {
+          "title": "Space.com on Roman's first images",
+          "url": "https://space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+        }
+      },
+      "sources": [
+        {
+          "name": "AFP.com",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQdzhvcEhMMGtkOVg1VVFpLUJ4M21xVExkOWFXT1ZEYk5pRmsxMTR6Tk81TGM4SlBmdW9nMFduM1YwNWFhcTRHa2M4SQ?oc=5",
+          "published": "2026-12-31"
+        },
+        {
+          "name": "Space.com",
+          "url": "https://space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+          "published": "2026-12-07"
+        }
+      ],
+      "published": "2026-12-31"
+    },
+    {
+      "id": "world-2027-01-01-california-rose-parade-storm",
+      "title": "A storm postpones California's Rose Parade for the first time",
+      "section": "climate_energy",
+      "topic": "environment",
+      "regions": [
+        "United States"
+      ],
+      "what_happened": "Relentless storms forced the first ever postponement of the Rose Parade, and more than 35,000 customers were without power.",
+      "confirmed_facts": [
+        "Dozens of flights were delayed on Thursday morning.",
+        "News reports link the floods to El Niño storms."
+      ],
+      "why_it_matters": "It shows how El Niño-fed storms can disrupt daily life and infrastructure.",
+      "what_to_watch": "Flood and mudslide risk as the rain goes on.",
+      "lesson": {
+        "concept": "How El Niño shifts storms",
+        "explanation": "El Niño is a warming of the central and eastern Pacific. It shifts the jet stream, which often sends more winter rain to California."
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "NewsBytes",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNG50RnltUk1iWHhRNkJVREt6UWpIWVBoT1p4TlRBcVkySFlrYUNUXzRURHJaOGxqVFUzM3NVaHlhdkpWS3JZbWdVdkk5RVdtVW1EUUYzTjRfUU5nNU8xN19oakV1VWdoTFB1REVrUkdhSm40NXNEcG1CVDV1X3gtVWNuNFNaaHo3V0RmZzFCUTZhWmtJQVNrTFVuMXFlVjBOY2w1bVdGbw?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01",
+      "follows_up": "world-2026-12-31-el-nino-heat-india-air"
+    },
+    {
+      "id": "world-2027-01-01-uk-energy-price-cap",
+      "title": "Britain's energy price cap jumps 26% today",
+      "section": "climate_energy",
+      "topic": "energy",
+      "regions": [
+        "Europe"
+      ],
+      "what_happened": "The cap for a typical household rose from 1,723 to 2,166 pounds a year, for January to March.",
+      "confirmed_facts": [
+        "Ofgem blames the Middle East conflict, which pushed up gas prices.",
+        "About 20 million households get a one-off 100 pounds."
+      ],
+      "why_it_matters": "It shows how a distant war reaches household bills through gas markets.",
+      "what_to_watch": "The next cap level for April and any further help.",
+      "lesson": {
+        "concept": "What a price cap does",
+        "explanation": "The cap limits the price per unit and the daily standing charge, not the total bill. Use more energy and you still pay more. It is reset every three months to follow wholesale costs.",
+        "learn_more": {
+          "title": "Ofgem on the January cap",
+          "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027"
+        }
+      },
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "Ofgem",
+          "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+          "published": "2026-11-25"
+        }
+      ],
+      "published": "2027-01-01"
+    },
+    {
+      "id": "world-2027-01-01-conversation-space-2027",
+      "title": "Explainer: in 2027 spaceflight turns towards how people live in orbit",
+      "section": "explainers",
+      "topic": "science",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "A Conversation author argues that space exploration is shifting from just getting crews there and back to helping them live and work well in space.",
+      "confirmed_facts": [
+        "Artemis III plans an Earth orbit test in mid-2027 without a Moon landing.",
+        "Vast's private Haven-1 station is planned for early 2027."
+      ],
+      "why_it_matters": "Longer missions only work if spacecraft suit the body and mind.",
+      "what_to_watch": "Artemis III and Haven-1 schedules.",
+      "lesson": {
+        "concept": "Human-centred design",
+        "explanation": "It means designing around what people physically and mentally need, such as private sleep space and a window, instead of fitting people in after the hardware is done.",
+        "learn_more": {
+          "title": "The Conversation: space in 2027",
+          "url": "https://theconversation.com/in-2027-space-agencies-are-preparing-for-space-exploration-that-prioritizes-people-299178"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Conversation (US)",
+          "url": "https://theconversation.com/in-2027-space-agencies-are-preparing-for-space-exploration-that-prioritizes-people-299178",
+          "published": "2026-12-28"
+        }
+      ],
+      "published": "2026-12-28",
+      "analysis": "The author's main point is that comfort and wellbeing are now engineering requirements."
+    },
+    {
+      "id": "world-2027-01-01-conversation-guterres-climate",
+      "title": "Explainer: what Guterres leaves behind on climate",
+      "section": "explainers",
+      "topic": "climate",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "A Conversation piece weighs the climate legacy of António Guterres, who has left the post of UN secretary-general.",
+      "confirmed_facts": [
+        "The author says he kept the integrity of the office and kept the climate crisis front and centre."
+      ],
+      "why_it_matters": "The next chief will shape how hard the UN pushes on climate.",
+      "what_to_watch": "Whether the Security Council agrees on a successor.",
+      "lesson": {
+        "concept": "What a secretary-general can do",
+        "explanation": "The UN chief cannot order countries to cut emissions. The main tools are convening leaders, setting the agenda and speaking out, which can shift what governments feel they must answer for."
+      },
+      "sources": [
+        {
+          "name": "The Conversation (UK)",
+          "url": "https://theconversation.com/the-brutal-truth-the-climate-legacy-of-antonio-guterres-the-uns-outgoing-secretary-general-296726",
+          "published": "2026-12-30"
+        }
+      ],
+      "published": "2026-12-30",
+      "follows_up": "world-2026-12-28-guterres-exit"
+    }
+  ],
+  "generated_at": "2027-01-01T03:25:22Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Every category had news. Failed sources: Indian Express Explained, Indian Express India, RBI Press Releases, Reddit world and science. Some items rest on headlines and feed summaries.",
+  "briefs": [
+    {
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "conflict_disaster",
+      "published": "2026-12-31",
+      "line": "Russia and Ukraine swap more prisoners while the New Year truce largely holds."
+    },
+    {
+      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFR6Y2VCOE9Zci0wUklKMjBpLUJpZkZ0ZmRPT0JFcmprWUtEMkZhM2JPa2VoUkkzdWR3akVQbTNsWlVFZUVWTnNyWXdKQ2ZzWGlWbkpYend3ZTNwYTVWTHdnYzBSTWlSTWR3ZXZ5QjVSb0hKTXhfbENjdG9fTzNJQlRHUGxaeTFHcFN0b2dNQ0Q1dmRTSmx1ajZkLVlxNlFsVVV5Znp6RTkySmw4UG44NlB30gG3AUFVX3lxTE9wcVNnMEMyczN1TExZYjRQRVFIaXQ1THc1LTZyRHpOR01ySjdFY3pIaVpWYzRSaEhCc0VRNGtsLU1nRzlfYTMzam12dmJtcGpHcUxsWFBWOFNtOFNlM1BoWFdXdTBTTml5T0lGZkEwLVVtTUNVdGJxLTVhWkdOb09nMlBrUVp6SlplOWR5LVdwZFhqNnd1TVU0TUpWUkg2dk1pRXV1bzlWZWprTjY4TWxkVmlWWTBkbw?oc=5",
+      "source": "Al Jazeera",
+      "section": "geopolitics",
+      "published": "2026-12-31",
+      "line": "Xi urged Taiwanese to back reunification."
+    },
+    {
+      "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+      "source": "The New York Times",
+      "section": "geopolitics",
+      "published": "2027-01-01",
+      "line": "The US plans higher tariffs on Canadian cars."
+    },
+    {
+      "title": "U.S.-Led Consortium Agrees to Acquire Lukoil’s $10 Billion Overseas Assets, With No Cash Paid to Russian Government",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcEs4WG5MbHFaR2JKNDhoVGZpT1RxSDJPeFdXaFV5UUdDNmRKZlVrUmN6UDJoVnJONzJDbUw3V1JNTVJWMHVPTW1kdmZXUGdfazRwb05yRjBTbjFtTWJuYUxDV2U5RnZUd3F5dF9xdl9ELVZ5ZGF0XzhMTWZIaGkyc095VzRmQXpReVhJTzdmbURKZjVkTzhhVXViaW1vbXRrc040emxjaFdFMFVIb1VMTHlBWmNadVJxSllfdkkzU0ZFYjI4TzVrSWFaTzZKS25yX0pDMlFyRDFNLVc0WWM2RDhfWHdmMEpxWXNjWm15OUozWkkxb0cxMFJ6Rzk2NnJzNS1sN2VR?oc=5",
+      "source": "TradingView",
+      "section": "geopolitics",
+      "published": "2026-12-31",
+      "line": "A US-led group agreed to buy Lukoil's overseas assets."
+    },
+    {
+      "title": "'Our ties don't depend on Hasina': Dhaka signals fresh start in ties with India",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN05MUnM5bUh1UDZFMkgtUUJCd2phTTFLR3A2ejQ3TXFrYVp2VnhQOG9lbkY0M19yMldoR25iV1FHZF9odUhqZXlFUDNWdDN1d0NaUHR3dlJUUk04dll3U1RYcWE0dUprNjhEMU5Eal9sQzRmRUtpWnJRVlhGZTNNdTRUNVFHRjZpRm03alVYUF90enRCMUxrWGl0QTNJOFNPTk9GNGYySVVqOE5vVWMzVkJ6NmNCdnFLTVRRSUZjM1jSAcMBQVVfeXFMT0EyS3RsMENrM2FFeDBoQXYwWC1tNGlxRDFFb0xDNEt6SUVHTXdPMk5NdzdPbjNRX0xYQ3drb2VxbHQzeWduOGdXNkROUkhqazJvNnI4eVNkU1R5VE51YVhBakNEZjJBNHR1YjVyT250c3kxU0tVMGRxaWpvYjBZUDFfTFE3bGRsdnVoYlVhV0FCZVBlNVlTV1ZrNzEyWXIzeDNsY1dyS2szU0dBQXVNeXVhbVdNaUMxejZEOFI5OUk2WXRJ?oc=5",
+      "source": "Rediff.com",
+      "section": "geopolitics",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Jaishankar to visit Israel, Palestine, Jordan in January as India balances West Asia diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdG50c0xBWHJacnNKcU44MUVaZ2xZem5JbXQ0ZGllMmx5UEJsTkVncVUyYlU1RTYyeVNwZy1uRW9rRnJPMnBBdnEtX1c1eXVWeG1EQ2dvMGtjVElCbEtueWg2WU1OX1B6YlhDXzlfTkUzYUd2VUMtVHN0Z0duOG15LVBlSkcwVHBoaDdGWUh3ak94OUZpM2hheHdwQTNEdDlBT3I4bWJhTGJ2WWtPMDB2MEduSVhvVXVieEZrOGd4QW5CSTgxYTVVajJQUdIB0AFBVV95cUxPbUNuQ01ZVVIwbU8tVmIySGEzT3pxNUFRRmZ5OUFZT1hJNkZDTWlDa1REUE1lX0xSRVROWEQ4Ujd6WjdrVGJOekVPclY1Yl8tU3lmbEhCT1Q5eFRILWt1dlJVYnBsSWxqZ2R5QlpZOXNYakxFbHZMaTdiQ2RhVTJZZFd1d1VxbFVYQjJNbHlha3hHOV9fMlVIZ2EzSThBVERZdVJSQmhoRS1RSDExWkJHQ0lLaW56YUpGTG54QmNLS3NwZGRRT2U2YnZVcFRZai0w?oc=5",
+      "source": "ThePrint",
+      "section": "geopolitics",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
+      "url": "https://www.thehindu.com/news/national/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz/article71877866.ece",
+      "source": "The Hindu National",
+      "section": "conflict_disaster",
+      "published": "2026-12-31",
+      "line": "Two Indian seafarers are missing after an attack in Hormuz."
+    },
+    {
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRlpVMlU1LWh0NDF5MVRUQXU1Yy1UWWlJZVdFRWtlT0dSQmNHSnZ1WHV3Z3pOeC10aHV3YVE1MTB5dHp5d1RZZmItZjR6aXlhbUpqVmpWTEZrSE1JczJIVHZsQVNRWTBmUEJFN0tKQmJXRUpZb01kaFozUFhLR1BFb1B4QnFfNE9nTjRXWkhzZTVjQ2tkYUs0TXZ0V054Vlk0UjdZbjdR0gGrAUFVX3lxTE5XTktrejl5ZHo2LXlPUDFHZThzYTdBR2tkT3VicUkzMTdObWNnSHpkY3Y5U2l3VkVlQnBHdkNqYldMdkVORW0xRnctR2VnZDhsRkVyUzFxemExR1h2QnFsTGNXRmF3Q1JLNG1fWjltWGJUQ2NDOTR3eWFFaEtsTkthdDlZUGVmbDBuVXhfWk5DOFpqenhxLXk2TjNXajZ3clBNWWR4amQxMGVuWQ?oc=5",
+      "source": "Al Jazeera",
+      "section": "conflict_disaster",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "source": "Al Jazeera",
+      "section": "conflict_disaster",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Magnitude 6.8 earthquake strikes off Indonesia’s East Java province",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1NTbFF3a1JjX09qeGlKQ19XLV94VWw3bEVTUHJaODkyZ1NiMFVwQ0QyYTFtSy1YTG84SGNtVUJybHdNOERBbXlZekRLU0xUcE1GU3dNRkNScjQ2dEJYcW5heTJVQXNIdkdYMHRSXzRLWndqMURVS21nVm4xUXVsS0NrbDBybThDanBNNzJtSjdraVNFVi1OMmM0V0RXNVlaV2tNbU9RT3Y4QTN4UExudmVn?oc=5",
+      "source": "Anadolu Ajansı",
+      "section": "conflict_disaster",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
+      "source": "Reuters",
+      "section": "leadership",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "President Murmu Appoints Five High Court Chief Justices; New Heads Named for Gujarat, Delhi, Telangana, Uttarakhand and Tripura",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUkVTamhGd1ZWRWNQbE9pSHhDUmZQZEtFbWlzb2xISmRsNlA3Rzg2QzE1RXM2bmlibDFKVWctR0V5SE5paEN1cXg0ZHc0TmV1am13UmFMNXRFYzktbk1zTmVFbS1vUmNhOGVvUGRlLXVvT2N3aGVhMWpBekR1ZlV2MGc5V01WdmMwbEE5aw?oc=5",
+      "source": "Hindusthan Samachar English",
+      "section": "leadership",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "source": "CNBC World Markets",
+      "section": "economy_markets",
+      "published": "2026-12-31",
+      "line": "US borrowing costs ended the year above 5%."
+    },
+    {
+      "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
+      "url": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html",
+      "source": "Mint Markets",
+      "section": "economy_markets",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Select cars, whisky, wine to get cheaper as India cuts duties under three FTAs",
+      "url": "https://www.livemint.com/economy/scheduled-tariff-concessions-under-uk-australia-and-nz-trade-pacts-take-effect-from-january-1-alcohol-cars-in-focus-11798728180475.html",
+      "source": "Mint Economy",
+      "section": "economy_markets",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUS1LU1NEejVfVHlxb3F4cVJLU25fSFNtUjc5Z0VkQkRMM195RnQ0dG0ya3A0bUQyUk43TS1nRnFXODVNQXVRLUlOU1VtVUtpRF9XclMyeTZtTzA1WU53T2dJTEpWMHYxcjZ1Y2RGaEtxbDRPbHlVUEtJeTBrZzVyMW5RZllVRXNDMVctaEs4cURoRUtGTGY2TC1TZUtYVHV2cGk0MHVqdDMtQXl4dVI5aHBNSG5TY2c?oc=5",
+      "source": "BleepingComputer",
+      "section": "business",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "FAA strikes deal for ownership stake in air traffic AI company",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JLXFhb2stQTZhcVlQZW0xOXBMNFdFbUZUbUtNMjlEc0xiaURKV0lSTnpiUlg3WG5jNk93aXd3eU5Ta01qZUlQbEtCaEFrdUFMNURtbkpxQUVzTnVYREMyeVZoMlRoUUJ4b3lMVGV0dC1hVW04bGxpV1BNSFZtQQ?oc=5",
+      "source": "Politico",
+      "section": "business",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Railways (Amendment) Act gets presidential assent",
+      "url": "https://www.thehindu.com/news/national/railways-amendment-act-gets-presidential-assent/article71877824.ece",
+      "source": "The Hindu National",
+      "section": "india",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Setback For AAP In Punjab As 11 MLAs Switch Sides Ahead Of 2027 Polls",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWEhSbHpxMllPckFhZEJMZ1ZVY05fQnpkUWFadVZ4UUc4YmdMRE5XTHo2TVllRDFzT3llSTh1RHp3Qm52VmE0NHdsNjJtVVhZTGoyZTIxQzVldllGS3Bid0JYY2szR19WYzllWmxVcjdvUGl5bjRWdG1IdTVWVzl3aFJURDJVYzBmQldFUG5Ha2tqakVPLS1JeUVQOGxCZXllS1hBLXppRGFuM1EyaXBuak0xcEJHVzdPUGYzcnV0T1hORVJmUV80dnViRlBVSmJEVEs0R0RtRC05SjNhc2RteWxsN2hTM1FHMF85b2JJMHBOUdIB-gFBVV95cUxPUk5uTmloLUw4Ung2RzlmeW9nbmI5M1ZoaXZCdE9haEhlNnQxVFFhVzVVSHJBVmx0S3NhcGh6b1dUd09YcDQtRjRHRzQyOFBRakFzT0N3UUdXVXRmdmZ4VEQ5TXdhZkxfN3gtNHMtaS16QU05Tmt5cERLUEVyVXZHZ3FjS3NYTmN2TnY3ejN5eTlHU0RWQXFMbkFzOXBBNjdSMmFabDVMTjFVSTR6NEpNNmhDVW1NTFFEOXpZRFhENzhBY0dFQ3REU0I2OFVvbFd5UGFTYllXQ3hmQW8yZE9ZOEwzMDJaZGpLd0RrNF92a2I1djI4X3pfUmp3?oc=5",
+      "source": "NDTV",
+      "section": "india",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Maharashtra Census 2027: self-registration from January 10, enumerator visits from January 25",
+      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-census-2027-self-registration-from-january-10-enumerator-visits-from-january-25/article71875943.ece",
+      "source": "The Hindu National",
+      "section": "society",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "UK study finds Black and Asian women much less likely to have successful IVF",
+      "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+      "source": "The Guardian Science",
+      "section": "society",
+      "published": "2026-12-30"
+    },
+    {
+      "title": "OpenAI adds 55 AI-written math papers to GitHub, including updated Navier-Stokes proof",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnU2VWTXF1ZVFHR1ZoQ0htSFhUeVI5WmZYUkNYOUxTYlpLTFhFMEZQTXpiWUo2SDNmekZXWWZnNHdnSTdTdU85MWN0VTFzcmxoODlYVThlZHlIaHZ1RHlHZHFRVk42bkljNG9fR0dZMzJXaE84?oc=5",
+      "source": "Crypto Briefing",
+      "section": "technology",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "EU pushes back start date for high-risk AI rules in surprise deal",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hZE9qUHNJclVmUDJIaUV2OVNiUVRjdkFxOFpZV09yRlAtTndramtSTFhNeVMyallVbjFyRm9aa21PQ09ZNjhQbHMwVHlSM1BEemFRcW5CZGQzbmJv?oc=5",
+      "source": "The Brussels Times",
+      "section": "technology",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "AI-Designed Phages Beat Bacteria That Resisted The Original Virus",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWM5TFlMR3JTb19RTGdldi0waEpmUlhCdU5tZ2Zydm5jOTJ6eGhPZUVsLTlSMXhjWXE1OTBVNmtwSlJVQVh2bHhPRTlXaEJrZ2h3ZDgyN3BWUTlrWHc3VUxsLVZwOEQ4NkNRc1B4Q2tHTVhRVi1kYjUyaTFVNk4zSEE2V1FKcjdVZUo3Y1dWQjJtNzJmWFVPUFRxVy1paWtIak9hSQ?oc=5",
+      "source": "Forbes",
+      "section": "science_space",
+      "published": "2026-12-30"
+    },
+    {
+      "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtLUg4ak10dmxoakUtQXgtdnJvN3YwZVZXb0dnanJobExUMlRVSkNSZlhpSFpGeG9fb0JETUNhNTVvRWFYS0RLZldGNWIycW92TmEtRE1HNWhZLUY0azY3Rnoyb0tfY0M2X0lxX0hNWQ?oc=5",
+      "source": "Science Daily",
+      "section": "science_space",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Harvard's 30-Year Study Challenges What We Know About Ultra-Processed Foods; Whole-Grain Bread, Cereals May",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQOF9xT2F3WHBhcmxTWmFPS0Nrb29yTjREcXpFTllaTkJYMmRJNk1FOU1YcGhYYkJtakt5T3lSTnVFREgyZ0F6eHA3d3g3QWVfOFF4MzZFT2I0YzdfU1pNQXBmU0V0YXRxLVU5OHoyaU9kZ0JjQm1KUTk1cndSa0ZLVmF6bFBuQ3hCYkwwSGs5LVIyNTdfaXdNSExvUFFOd28tUG5XYnlReGppUlI3NHVoWnpPbWJvdlJHenUzQmFZMjctX1FLT3Z1UXdHRS04NXROdHVmWXVKZjd3VFFtYkJ6MWs2YUhhM0RXd1hrX3hqRURqVnJLaWVKOElPUE9OMVNxZzVmMnlUZGhtaFRrN3gzaElFbFo1dktqMjU3Sklvck5PZ9IBpwJBVV95cUxONVdRWDRmeElnVWItUHhUYU90Sk8wNDRjT1ZydlVrVjh3dVd6Uks2WkZLWV8xZ0dsdEZVYnIyNHh4aU5vazl4c0phWkJ2Rm15WmRqSjRPUnMwcGZxVFRlSUM3cEFLS01mdWpqRDdSSGZIRURKR3o1bzEyWU5pSzkySnJxTVBhQTFMRURGclpYX2xJejRrVTNUS2kwVFJYUVNMN0lndFF1endOSzRGVmNySHBLNWpQYVAtUDRBY2hPanU1UW1NdmJtSTdwNkRpcnM4SWpuaVlQdVZKUHBaZkJWcTFsRGZPUWVMQzlFNXJKTFZiR1ZBdWpaNVVseFF3QUVsbjlPY3RCTzE0b193bXJMbEFFZFJOSE5SRU5pN2wtd3JjeUxhdDc4?oc=5",
+      "source": "News18",
+      "section": "health",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Commentary: As measles cases continue to surge, federal public health officials are sitting on their hands",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdERGUWRCczhJN1Nvc1pBYThSYll1NTZnVzBGYklpVk5kZGpDLWJqdU9SYWs1a3dlT2JUTDBTdV80eE1yU1J4OEw0YXNnWWtZSG1Gc1hPTXBzYVVDRHVqN3FCaWFZemxEOWttY3FVQjhNQjcwUG9sWXluMTZLMDhCMWIxdURMSzI3MW13WDJpMjc1WFlHVGJQZkhWX3FtaFlZbUV3QzFzMmFEdkRJblVUZkVHZURIZVhTc1RMeW5GTEdXc1ZVUnJMTmxRRVNZTVktbnd0WQ?oc=5",
+      "source": "Los Angeles Times",
+      "section": "health",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Europe Scales Back Climate Goals to Ease Iran War Energy Shock: Bousso",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2RVWUZlUl9QTG1hc2hibHBHeklIb0lJUWRHQ3JCem9HdGNVME9mcDJIYUN2YTRpQkowVmFzRVQ5Y0NfTG5OVTJJQlJDcVFfczNRcGNabGZMU0FLbl90Z25qeHo3LWZtS2YtbkFNWHhuY29iWFNLTExzbkZmT1VxYlJUNzVpUDNqdU5uTjY0Y2VWWkI0b25iamhEbDBuc0Qw?oc=5",
+      "source": "EnergyNow",
+      "section": "climate_energy",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "How Andrew Tate turbocharged the manosphere – and unleashed a torrent of ‘manfluencers’",
+      "url": "https://theconversation.com/how-andrew-tate-turbocharged-the-manosphere-and-unleashed-a-torrent-of-manfluencers-298243",
+      "source": "The Conversation (Australia)",
+      "section": "explainers",
+      "published": "2026-12-29"
+    }
+  ]
+}

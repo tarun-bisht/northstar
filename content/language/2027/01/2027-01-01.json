@@ -1,0 +1,122 @@
+{
+  "schema": "language",
+  "date": "2027-01-01",
+  "items": [
+    {
+      "id": "lang-2027-01-01",
+      "language": "japanese",
+      "title": "What do you want to do this year?",
+      "theme": "New Year wishes: asking what someone wants to do this year, saying where you want to go and what you want to do, and agreeing to go together",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "今年は何がしたいですか",
+          "romanization": "kotoshi wa nani ga shitai desu ka",
+          "meaning": "what do you want to do this year?",
+          "note": "したい (shitai) is want to do. It comes from します (shimasu), to do. Ask this with friends. It can sound too direct with a boss or a customer."
+        },
+        {
+          "text": "京都に行きたいです",
+          "romanization": "Kyōto ni ikitai desu",
+          "meaning": "I want to go to Kyoto",
+          "note": "Take 行きます (ikimasu), drop ます (masu) and add たいです (tai desu). Swap in any place you like."
+        },
+        {
+          "text": "日本語でもっと話したいです",
+          "romanization": "Nihongo de motto hanashitai desu",
+          "meaning": "I want to speak more in Japanese",
+          "note": "話します (hanashimasu), to speak, becomes 話したい (hanashitai). もっと (motto) is more."
+        },
+        {
+          "text": "私も行きたいです",
+          "romanization": "watashi mo ikitai desu",
+          "meaning": "I want to go too",
+          "note": "You met も (mo), too, in 私もです (watashi mo desu), me too."
+        },
+        {
+          "text": "一緒に行きましょう",
+          "romanization": "issho ni ikimashō",
+          "meaning": "let's go together",
+          "note": "一緒に (issho ni) is together. 行きましょう (ikimashō) is let's go."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "あけましておめでとうございます。",
+          "romanization": "Akemashite omedetō gozaimasu.",
+          "meaning": "Happy New Year.",
+          "note": "Friend"
+        },
+        {
+          "text": "あけましておめでとうございます。今年は何がしたいですか。",
+          "romanization": "Akemashite omedetō gozaimasu. Kotoshi wa nani ga shitai desu ka.",
+          "meaning": "Happy New Year. What do you want to do this year?",
+          "note": "You"
+        },
+        {
+          "text": "京都に行きたいです。",
+          "romanization": "Kyōto ni ikitai desu.",
+          "meaning": "I want to go to Kyoto.",
+          "note": "Friend"
+        },
+        {
+          "text": "いいですね。私も行きたいです。",
+          "romanization": "Ii desu ne. Watashi mo ikitai desu.",
+          "meaning": "That's nice. I want to go too.",
+          "note": "You"
+        },
+        {
+          "text": "じゃあ、一緒に行きましょう。",
+          "romanization": "Jā, issho ni ikimashō.",
+          "meaning": "Then let's go together.",
+          "note": "Friend"
+        },
+        {
+          "text": "はい、ぜひ。",
+          "romanization": "Hai, zehi.",
+          "meaning": "Yes, I'd love to.",
+          "note": "You. ぜひ (zehi) is a warm way to accept an invitation."
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask a friend what they want to do this year?",
+          "answer": "今年は何がしたいですか。(Kotoshi wa nani ga shitai desu ka.)",
+          "hint": "This year is kotoshi. Want to do is shitai."
+        },
+        {
+          "question": "Change 食べます (tabemasu), to eat, into I want to eat.",
+          "answer": "食べたいです。(Tabetai desu.)",
+          "hint": "Drop masu, then add tai desu."
+        },
+        {
+          "question": "How would you say you want to go to Japan?",
+          "answer": "日本に行きたいです。(Nihon ni ikitai desu.)",
+          "hint": "Keep the Kyoto sentence and change the place."
+        },
+        {
+          "question": "A friend says 京都に行きたいです (Kyōto ni ikitai desu). Say that's nice, and that you want to go too.",
+          "answer": "いいですね。私も行きたいです。(Ii desu ne. Watashi mo ikitai desu.)",
+          "hint": "I, too is watashi mo."
+        }
+      ],
+      "say_aloud": "Ask 今年は何がしたいですか (kotoshi wa nani ga shitai desu ka). Then answer with one true wish. Try 日本語でもっと話したいです (Nihongo de motto hanashitai desu), or name a place with に行きたいです (ni ikitai desu).",
+      "resource": {
+        "title": "How to Express Desire in Japanese: \"Want To\"",
+        "creator": "JapanesePod101",
+        "type": "course",
+        "url": "https://www.japanesepod101.com/lesson/japanese-grammar-made-easy-2-how-to-express-desire-in-japanese-want-to",
+        "url_verified": true,
+        "note": "A short grammar lesson explained in English, with a transcript. It builds want to sentences such as I want to eat sushi and I want to go to Japan."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2027-01-01T03:12:07Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Thirty-seventh pack. A New Year's Day theme about wishes for the year. It starts week 1 of the January plan, which is the tai desu form. It reuses kotoshi, watashi mo and ikimashō. The lesson link was found by search and its page was opened in this run."
+}

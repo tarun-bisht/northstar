@@ -1,0 +1,122 @@
+{
+  "schema": "language",
+  "date": "2027-01-02",
+  "items": [
+    {
+      "id": "lang-2027-01-02",
+      "language": "japanese",
+      "title": "What do you want to eat?",
+      "theme": "deciding what to eat together: saying you are hungry, asking what someone wants to eat, saying what you want to eat or drink, saying anything is fine, and agreeing",
+      "minutes": 5,
+      "phrases": [
+        {
+          "text": "お腹が空きました",
+          "romanization": "onaka ga sukimashita",
+          "meaning": "I'm hungry",
+          "note": "お腹 (onaka) is stomach. The whole phrase means my stomach has become empty."
+        },
+        {
+          "text": "何が食べたいですか",
+          "romanization": "nani ga tabetai desu ka",
+          "meaning": "what do you want to eat?",
+          "note": "This is yesterday's 何がしたいですか (nani ga shitai desu ka) with a new verb. Ask it with friends. It can sound too direct with a boss or a customer."
+        },
+        {
+          "text": "ラーメンが食べたいです",
+          "romanization": "rāmen ga tabetai desu",
+          "meaning": "I want to eat ramen",
+          "note": "Swap in any food. You will also hear を (o) in place of が (ga). Both are fine."
+        },
+        {
+          "text": "温かいものが飲みたいです",
+          "romanization": "atatakai mono ga nomitai desu",
+          "meaning": "I want to drink something warm",
+          "note": "飲みます (nomimasu), to drink, becomes 飲みたい (nomitai). 温かいもの (atatakai mono) is a warm thing."
+        },
+        {
+          "text": "何でもいいです",
+          "romanization": "nan demo ii desu",
+          "meaning": "anything is fine",
+          "note": "Say it with a smile. In a flat voice it can sound as if you don't care."
+        },
+        {
+          "text": "そうしましょう",
+          "romanization": "sō shimashō",
+          "meaning": "let's do that",
+          "note": "An easy way to agree with someone's idea."
+        }
+      ],
+      "dialogue": [
+        {
+          "text": "お腹が空きましたね。",
+          "romanization": "Onaka ga sukimashita ne.",
+          "meaning": "I'm hungry, aren't you?",
+          "note": "Friend. ね (ne) invites you to agree."
+        },
+        {
+          "text": "そうですね。何が食べたいですか。",
+          "romanization": "Sō desu ne. Nani ga tabetai desu ka.",
+          "meaning": "Yes, I am. What do you want to eat?",
+          "note": "You"
+        },
+        {
+          "text": "何でもいいですよ。",
+          "romanization": "Nan demo ii desu yo.",
+          "meaning": "Anything is fine.",
+          "note": "Friend. よ (yo) makes it sound friendly and relaxed here."
+        },
+        {
+          "text": "じゃあ、ラーメンはどうですか。",
+          "romanization": "Jā, rāmen wa dō desu ka.",
+          "meaning": "Then how about ramen?",
+          "note": "You. You met はどうですか (wa dō desu ka), how about, when making plans."
+        },
+        {
+          "text": "いいですね。そうしましょう。",
+          "romanization": "Ii desu ne. Sō shimashō.",
+          "meaning": "Sounds good. Let's do that.",
+          "note": "Friend"
+        }
+      ],
+      "practice": [
+        {
+          "question": "How would you ask a friend what they want to eat?",
+          "answer": "何が食べたいですか。(Nani ga tabetai desu ka.)",
+          "hint": "Start with nani ga."
+        },
+        {
+          "question": "How would you say you want to drink coffee?",
+          "answer": "コーヒーが飲みたいです。(Kōhī ga nomitai desu.)",
+          "hint": "Keep the warm drink sentence and change the first part."
+        },
+        {
+          "question": "A friend asks 何が食べたいですか (nani ga tabetai desu ka). You are happy with anything. What do you say?",
+          "answer": "何でもいいですよ。(Nan demo ii desu yo.)",
+          "hint": "It starts with nan demo."
+        },
+        {
+          "question": "A friend says ラーメンはどうですか (rāmen wa dō desu ka). Say it sounds good and agree.",
+          "answer": "いいですね。そうしましょう。(Ii desu ne. Sō shimashō.)",
+          "hint": "Let's do that is sō shimashō."
+        }
+      ],
+      "say_aloud": "Before your next meal, say お腹が空きました (onaka ga sukimashita). Then say what you really want with が食べたいです (ga tabetai desu).",
+      "resource": {
+        "title": "Top 25 Japanese Questions You Need to Know #21: Are you hungry?",
+        "creator": "JapanesePod101",
+        "type": "course",
+        "url": "https://www.japanesepod101.com/lesson/top-25-japanese-questions-you-need-to-know-21-are-you-hungry-in-japanese?lp=694",
+        "url_verified": true,
+        "note": "An audio lesson explained in English, with a transcript. It teaches how to ask if someone is hungry, and how to answer yes, a little or not at all."
+      },
+      "tier": "growth",
+      "dimensions": [
+        "people",
+        "culture"
+      ]
+    }
+  ],
+  "generated_at": "2027-01-02T03:16:09Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Thirty-eighth pack. It continues week 1 of the January plan, the tai desu form, with eating and drinking. It reuses nani ga, wa dō desu ka and ii desu ne. The lesson link was found by search and its page was opened in this run."
+}

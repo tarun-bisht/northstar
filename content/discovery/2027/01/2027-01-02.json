@@ -1,0 +1,210 @@
+{
+  "schema": "discovery",
+  "date": "2027-01-02",
+  "items": [
+    {
+      "id": "yt-4WIcjTNSbVw",
+      "title": "Why Vision and Language Models Converge on One Reality: Phillip Isola",
+      "type": "video",
+      "tier": "established",
+      "category": "AI research",
+      "topic": "representation learning",
+      "description": "Isola explains the Platonic Representation Hypothesis: image models and text models may measure the world in similar ways as they grow.",
+      "why_recommended": "A new long interview with one of the hypothesis authors, on a question that cuts across representation learning.",
+      "what_i_might_get_from_it": "What the convergence claim says, what evidence supports it and where you might doubt it.",
+      "action": "watch",
+      "time_required": "2h",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "url": "https://www.youtube.com/watch?v=4WIcjTNSbVw",
+      "url_verified": true,
+      "creator": "Machine Learning Street Talk",
+      "duration": "1h 31m",
+      "cross_domain": {
+        "fields": [
+          "machine learning",
+          "philosophy"
+        ],
+        "connection": "Asks whether different learners end up with the same picture of reality, an old question from Plato."
+      },
+      "overview": true
+    },
+    {
+      "id": "disc-2027-01-02-certain-blindness",
+      "title": "On a Certain Blindness in Human Beings",
+      "type": "article",
+      "tier": "growth",
+      "category": "people and philosophy",
+      "topic": "empathy",
+      "description": "William James on how easily we miss what makes another person's life meaningful to them.",
+      "why_recommended": "A short classic for the start of a year, and a gentle lesson in reading other people.",
+      "what_i_might_get_from_it": "A habit of asking what something means to the person doing it before you judge it.",
+      "action": "read",
+      "time_required": "30m",
+      "dimensions": [
+        "people",
+        "knowledge"
+      ],
+      "url": "https://monadnock.net/james/blindness.html",
+      "url_verified": true,
+      "creator": "William James",
+      "overview": true
+    },
+    {
+      "id": "disc-2027-01-02-quadrantids",
+      "title": "Watch the Quadrantid meteors on Sunday night",
+      "type": "experience",
+      "tier": "exploration",
+      "category": "nature observation",
+      "topic": "astronomy",
+      "description": "The Quadrantids peak on 3 to 4 January 2027 with little moonlight. Look after midnight from somewhere dark.",
+      "why_recommended": "The peak lasts only a few hours and this year the Moon stays mostly out of the way.",
+      "what_i_might_get_from_it": "The sight of a short, sharp meteor shower and practice at letting your eyes adapt to the dark.",
+      "action": "try",
+      "time_required": "1h",
+      "dimensions": [
+        "curiosity",
+        "world"
+      ],
+      "url": "https://www.rmg.co.uk/discover/explore/quadrantid-meteor-shower-when-and-where-see-it-uk",
+      "url_verified": true,
+      "creator": "Royal Museums Greenwich",
+      "overview": true
+    },
+    {
+      "id": "disc-2027-01-02-no-cot-horizons",
+      "title": "Dewi Gould on No-CoT Time Horizons",
+      "type": "podcast",
+      "tier": "established",
+      "category": "AI safety",
+      "topic": "evaluation methodology",
+      "description": "How long a task, in expert human minutes, can a model finish without writing out its reasoning, and how fast that is growing.",
+      "why_recommended": "It puts a number on something that matters for whether reading a model's reasoning can keep it in check.",
+      "what_i_might_get_from_it": "How the no-reasoning time horizon is measured and why it matters for chain of thought monitoring.",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "research"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/dewi-gould-on-no-cot-time-horizons/id6844858744?i=1000807066096&uo=4",
+      "url_verified": true,
+      "creator": "CorrigibleFM",
+      "duration": "39 min",
+      "audio_url": "https://media.transistor.fm/355e86c3/0bf3d5c5.mp3",
+      "overview": true
+    },
+    {
+      "id": "disc-2027-01-02-cranes-are-flying",
+      "title": "The Cranes Are Flying (1957)",
+      "type": "film",
+      "tier": "exploration",
+      "category": "world cinema",
+      "topic": "Soviet cinema",
+      "description": "Mikhail Kalatozov follows a young woman whose life is broken apart by war. It won the Palme d'Or.",
+      "why_recommended": "A famous Soviet war film that stays with the person waiting at home rather than the battle.",
+      "what_i_might_get_from_it": "A feel for how a moving camera can carry grief and hope without many words.",
+      "action": "watch",
+      "time_required": "2h",
+      "dimensions": [
+        "culture"
+      ],
+      "url": "https://www.criterion.com/films/547-the-cranes-are-flying",
+      "url_verified": true,
+      "creator": "Mikhail Kalatozov",
+      "duration": "96 min",
+      "overview": true
+    },
+    {
+      "id": "disc-2027-01-02-pacing-verification",
+      "title": "Don't Trust, Verify: tech for a US-China AI pacing treaty, with Kristian Rönn",
+      "type": "podcast",
+      "tier": "established",
+      "category": "AI safety and policy",
+      "topic": "trustworthy AI",
+      "description": "What it would take to check that parties to an international AI agreement keep it, including limits on compute.",
+      "why_recommended": "Most talk about AI agreements skips how to verify them. This one is about the mechanisms.",
+      "what_i_might_get_from_it": "What verification of compute use could look like and where it is still weak.",
+      "action": "listen",
+      "time_required": "2h",
+      "dimensions": [
+        "research",
+        "world"
+      ],
+      "url": "https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/",
+      "url_verified": true,
+      "creator": "The Cognitive Revolution",
+      "duration": "2h 13m",
+      "audio_url": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP8508629310.mp3"
+    },
+    {
+      "id": "disc-2027-01-02-twelve-sublime",
+      "title": "12 is Sublime: The Greatest Numbers of All Time",
+      "type": "podcast",
+      "tier": "growth",
+      "category": "mathematics and culture",
+      "topic": "history of mathematics",
+      "description": "Why twelve is one of only two known sublime numbers, and why it keeps appearing in religion and daily life.",
+      "why_recommended": "A light, well made hour that joins number theory with cultural history.",
+      "what_i_might_get_from_it": "What makes a number sublime and why twelve became so useful to people.",
+      "action": "listen",
+      "time_required": "1h",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/12-is-sublime-the-greatest-numbers-of-all-time/id151485663?i=1000810020519&uo=4",
+      "url_verified": true,
+      "creator": "CBC Ideas",
+      "duration": "54 min",
+      "audio_url": "https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_IDEAS_P/media/ideas/ideas-Fwrsmc7a-20261229.mp3"
+    },
+    {
+      "id": "disc-2027-01-02-ogori",
+      "title": "The Clever Tricks Japanese People Use to Pay the Bill (The Art of Ogori)",
+      "type": "podcast",
+      "tier": "exploration",
+      "category": "Japanese culture",
+      "topic": "everyday etiquette",
+      "description": "How paying for someone else's meal works in Japan, and the manners around who gets to pay.",
+      "why_recommended": "A fresh, short episode on everyday etiquette you would not find in a phrasebook.",
+      "what_i_might_get_from_it": "What ogori means and how to offer or accept a treat gracefully.",
+      "action": "listen",
+      "time_required": "30m",
+      "dimensions": [
+        "culture",
+        "people"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/the-clever-tricks-japanese-people-use-to-pay-the-bill/id1440454968?i=1000810391609&uo=4",
+      "url_verified": true,
+      "creator": "Japan Station",
+      "duration": "29 min",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/japanstation/JS_249_-_The_Art_of_OGORI_PR.mp3?dest-id=837902"
+    },
+    {
+      "id": "yt-nnqQBSYnu50",
+      "title": "How Cuba Keeps Its Music Alive",
+      "type": "documentary",
+      "tier": "exploration",
+      "category": "music and culture",
+      "topic": "Cuban music",
+      "description": "A filmmaker travels to Havana and Matanzas to see how musicians keep playing through hard times.",
+      "why_recommended": "A recent, well received independent film that shows music as daily practice, not performance alone.",
+      "what_i_might_get_from_it": "How rhythm traditions are passed on and sustained when resources are scarce.",
+      "action": "watch",
+      "time_required": "1h",
+      "dimensions": [
+        "culture",
+        "world"
+      ],
+      "url": "https://www.youtube.com/watch?v=nnqQBSYnu50",
+      "url_verified": true,
+      "creator": "Ruairi Glasheen",
+      "duration": "41 min"
+    }
+  ],
+  "generated_at": "2027-01-02T03:16:17Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Podcasts and videos from fetched candidates. Some video channel feeds were unavailable, so the video pool was narrower. Meteor viewing is best in the Northern Hemisphere."
+}

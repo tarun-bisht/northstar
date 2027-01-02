@@ -1,0 +1,947 @@
+{
+  "schema": "youtube_shorts",
+  "date": "2027-01-02",
+  "items": [
+    {
+      "id": "yt-q7vMEK1vucY",
+      "video_id": "q7vMEK1vucY",
+      "title": "C++ vs Python vs JavaScript vs Rust: The Winner Is Not Who You Think",
+      "channel": {
+        "name": "The Coding Gopher",
+        "id": "UC-mTIBh__DzAqW495JHXy5A"
+      },
+      "url": "https://www.youtube.com/shorts/q7vMEK1vucY",
+      "embed_url": "https://www.youtube.com/embed/q7vMEK1vucY",
+      "thumbnail": "https://i.ytimg.com/vi/q7vMEK1vucY/hqdefault.jpg",
+      "duration_seconds": 29,
+      "published": "2026-11-13",
+      "topic": "programming languages",
+      "category": "programming",
+      "tier": "established",
+      "dimensions": [
+        "research"
+      ],
+      "language": "en",
+      "why_it_matches": "Compares C++, Python, JavaScript and Rust speed and notes what the joke in it does not prove.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-w8Ezyl4iMhI",
+      "video_id": "w8Ezyl4iMhI",
+      "title": "AI Game Dev is just TOO FAST to ignore",
+      "channel": {
+        "name": "Code Monkey",
+        "id": "UCFK6NCbuCIVzA6Yj1G_ZqCg"
+      },
+      "url": "https://www.youtube.com/shorts/w8Ezyl4iMhI",
+      "embed_url": "https://www.youtube.com/embed/w8Ezyl4iMhI",
+      "thumbnail": "https://i.ytimg.com/vi/w8Ezyl4iMhI/hqdefault.jpg",
+      "duration_seconds": 96,
+      "published": "2026-12-26",
+      "topic": "AI game development",
+      "category": "AI",
+      "tier": "established",
+      "dimensions": [
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "A game developer's take on how fast AI tools are changing game making.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-yX46otdY6KE",
+      "video_id": "yX46otdY6KE",
+      "title": "Claude coded this flying game, six prompts apart #claude #gamedev",
+      "channel": {
+        "name": "Hamza Shabbir",
+        "id": "UCvt8M3WCIo8dG5Eze2VTLFA"
+      },
+      "url": "https://www.youtube.com/shorts/yX46otdY6KE",
+      "embed_url": "https://www.youtube.com/embed/yX46otdY6KE",
+      "thumbnail": "https://i.ytimg.com/vi/yX46otdY6KE/hqdefault.jpg",
+      "duration_seconds": 34,
+      "published": "2026-12-26",
+      "topic": "coding with AI agents",
+      "category": "AI",
+      "tier": "established",
+      "dimensions": [
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "Shows how specific prompts change what Claude builds in a small flying game.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-g6QUi56zsgg",
+      "video_id": "g6QUi56zsgg",
+      "title": "what is quantum entanglement?? #physics #science #einstein #spookyscience",
+      "channel": {
+        "name": "jen foxbot",
+        "id": "UCAItAdrc3kulOg2P9KfnUsQ"
+      },
+      "url": "https://www.youtube.com/shorts/g6QUi56zsgg",
+      "embed_url": "https://www.youtube.com/embed/g6QUi56zsgg",
+      "thumbnail": "https://i.ytimg.com/vi/g6QUi56zsgg/hqdefault.jpg",
+      "duration_seconds": 179,
+      "published": "2026-12-10",
+      "topic": "quantum entanglement",
+      "category": "physics",
+      "tier": "established",
+      "dimensions": [
+        "knowledge"
+      ],
+      "language": "en",
+      "why_it_matches": "Explains entanglement and whether it can beat the speed of light.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-E7ziOLLdSCw",
+      "video_id": "E7ziOLLdSCw",
+      "title": "Forget (Pogo), but every sound is a math function #shorts",
+      "channel": {
+        "name": "Fourier_DJ",
+        "id": "UC0uwO7WWV3IEWgz5UkWotIg"
+      },
+      "url": "https://www.youtube.com/shorts/E7ziOLLdSCw",
+      "embed_url": "https://www.youtube.com/embed/E7ziOLLdSCw",
+      "thumbnail": "https://i.ytimg.com/vi/E7ziOLLdSCw/hqdefault.jpg",
+      "duration_seconds": 59,
+      "published": "2026-12-31",
+      "topic": "Fourier synthesis",
+      "category": "mathematics",
+      "tier": "established",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "A song rebuilt from sine functions, so you can hear the maths.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-a_OP365Tba4",
+      "video_id": "a_OP365Tba4",
+      "title": "\"Quantum Mechanics: Concepts and Applications\" by Nouredine Zettili",
+      "channel": {
+        "name": "The Eden of Imagination",
+        "id": "UCZbdDyFTGYA2wVMmcd-IjzA"
+      },
+      "url": "https://www.youtube.com/shorts/a_OP365Tba4",
+      "embed_url": "https://www.youtube.com/embed/a_OP365Tba4",
+      "thumbnail": "https://i.ytimg.com/vi/a_OP365Tba4/hqdefault.jpg",
+      "duration_seconds": 77,
+      "published": "2026-12-24",
+      "topic": "quantum mechanics textbooks",
+      "category": "physics",
+      "tier": "established",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "language": "en",
+      "why_it_matches": "A short look at how Zettili's quantum mechanics textbook teaches the subject.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-ygcFVNlfSZM",
+      "video_id": "ygcFVNlfSZM",
+      "title": "What Is Consciousness?",
+      "channel": {
+        "name": "Amphora Thought",
+        "id": "UCqdEYNK1h4iepHfLJd9y6BA"
+      },
+      "url": "https://www.youtube.com/shorts/ygcFVNlfSZM",
+      "embed_url": "https://www.youtube.com/embed/ygcFVNlfSZM",
+      "thumbnail": "https://i.ytimg.com/vi/ygcFVNlfSZM/hqdefault.jpg",
+      "duration_seconds": 47,
+      "published": "2026-12-25",
+      "topic": "consciousness",
+      "category": "philosophy of mind",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge"
+      ],
+      "language": "en",
+      "why_it_matches": "A short animation on why no single neuron knows you. It has a sudden red flash.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-bug0BPOtW8A",
+      "video_id": "bug0BPOtW8A",
+      "title": "How Early Humans Trapped a GIANT Elephant (They Used THIS) 🐘",
+      "channel": {
+        "name": "Tessa",
+        "id": "UCESBZE61lVH_NFFWzKFxqxQ"
+      },
+      "url": "https://www.youtube.com/shorts/bug0BPOtW8A",
+      "embed_url": "https://www.youtube.com/embed/bug0BPOtW8A",
+      "thumbnail": "https://i.ytimg.com/vi/bug0BPOtW8A/hqdefault.jpg",
+      "duration_seconds": 52,
+      "published": "2026-12-31",
+      "topic": "early human hunting",
+      "category": "history",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge"
+      ],
+      "language": "en",
+      "why_it_matches": "A 125,000 year old spear found among elephant ribs and what cut marks suggest.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-45kLr9PgIZg",
+      "video_id": "45kLr9PgIZg",
+      "title": "Trade as a Weapon: From Napoleon to Rare Earth Elements #shorts #geopolitics #history",
+      "channel": {
+        "name": "AM&5 NETWORKS",
+        "id": "UChw7XMjFNLs6lkEYayQU4vQ"
+      },
+      "url": "https://www.youtube.com/shorts/45kLr9PgIZg",
+      "embed_url": "https://www.youtube.com/embed/45kLr9PgIZg",
+      "thumbnail": "https://i.ytimg.com/vi/45kLr9PgIZg/hqdefault.jpg",
+      "duration_seconds": 154,
+      "published": "2027-01-01",
+      "topic": "trade and economic pressure",
+      "category": "history",
+      "tier": "growth",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "language": "en",
+      "why_it_matches": "Five historical cases of trade used as a weapon and how it backfired.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-bB-JmNCVsBA",
+      "video_id": "bB-JmNCVsBA",
+      "title": "How medieval India depicted women compared to Europe #history #art #painting",
+      "channel": {
+        "name": "artloris",
+        "id": "UCZVohmoW-NRAwK02xJYA__A"
+      },
+      "url": "https://www.youtube.com/shorts/bB-JmNCVsBA",
+      "embed_url": "https://www.youtube.com/embed/bB-JmNCVsBA",
+      "thumbnail": "https://i.ytimg.com/vi/bB-JmNCVsBA/hqdefault.jpg",
+      "duration_seconds": 21,
+      "published": "2026-11-06",
+      "topic": "medieval art",
+      "category": "art history",
+      "tier": "growth",
+      "dimensions": [
+        "culture"
+      ],
+      "language": "en",
+      "why_it_matches": "Compares how medieval India and Europe painted women.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-Ua97JYo5Qaw",
+      "video_id": "Ua97JYo5Qaw",
+      "title": "Why there's no 5-beat note in 5/4",
+      "channel": {
+        "name": "Bandroom | Learn to Read Music",
+        "id": "UCgzRI503g8uxO2GRYquyyxA"
+      },
+      "url": "https://www.youtube.com/shorts/Ua97JYo5Qaw",
+      "embed_url": "https://www.youtube.com/embed/Ua97JYo5Qaw",
+      "thumbnail": "https://i.ytimg.com/vi/Ua97JYo5Qaw/hqdefault.jpg",
+      "duration_seconds": 17,
+      "published": "2026-12-25",
+      "topic": "time signatures",
+      "category": "music",
+      "tier": "growth",
+      "dimensions": [
+        "culture"
+      ],
+      "language": "en",
+      "why_it_matches": "Why 5/4 time has no single five beat note, with Holst's Mars.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-yY7lfssQNbY",
+      "video_id": "yY7lfssQNbY",
+      "title": "Vivaldi Summer Piano Tutorial: The Thumb Stays on One Key #Shorts",
+      "channel": {
+        "name": "Cleanstave",
+        "id": "UCy-7zSkeo4teB-KtfAb91aQ"
+      },
+      "url": "https://www.youtube.com/shorts/yY7lfssQNbY",
+      "embed_url": "https://www.youtube.com/embed/yY7lfssQNbY",
+      "thumbnail": "https://i.ytimg.com/vi/yY7lfssQNbY/hqdefault.jpg",
+      "duration_seconds": 13,
+      "published": "2026-12-30",
+      "topic": "Vivaldi on piano",
+      "category": "music",
+      "tier": "growth",
+      "dimensions": [
+        "culture"
+      ],
+      "language": "en",
+      "why_it_matches": "One clear fingering idea from the storm in Vivaldi's Summer.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-Rxq8xwpX5uY",
+      "video_id": "Rxq8xwpX5uY",
+      "title": "Listen First",
+      "channel": {
+        "name": "Kind Compound",
+        "id": "UC-2ugSVDueCaZvhtZso3kDw"
+      },
+      "url": "https://www.youtube.com/shorts/Rxq8xwpX5uY",
+      "embed_url": "https://www.youtube.com/embed/Rxq8xwpX5uY",
+      "thumbnail": "https://i.ytimg.com/vi/Rxq8xwpX5uY/hqdefault.jpg",
+      "duration_seconds": 35,
+      "published": "2026-12-30",
+      "topic": "listening",
+      "category": "people skills",
+      "tier": "growth",
+      "dimensions": [
+        "people"
+      ],
+      "language": "en",
+      "why_it_matches": "Five small scenes showing what changes when you listen first.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-m0qsv1ohpSI",
+      "video_id": "m0qsv1ohpSI",
+      "title": "Presentation Skills: 4 Body Language Mistakes to Avoid | ISIM",
+      "channel": {
+        "name": "Indian School of Image Management",
+        "id": "UCj-ihDGXT7b18s0zgicsI8g"
+      },
+      "url": "https://www.youtube.com/shorts/m0qsv1ohpSI",
+      "embed_url": "https://www.youtube.com/embed/m0qsv1ohpSI",
+      "thumbnail": "https://i.ytimg.com/vi/m0qsv1ohpSI/hqdefault.jpg",
+      "duration_seconds": 45,
+      "published": "2026-12-11",
+      "topic": "presentation body language",
+      "category": "public speaking",
+      "tier": "growth",
+      "dimensions": [
+        "people"
+      ],
+      "language": "en",
+      "why_it_matches": "Shows four body language mistakes to avoid when presenting.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-WowrdnGUVno",
+      "video_id": "WowrdnGUVno",
+      "title": "Short book recs to complete your reading goals! #booktube #booktubetbr #booktuber",
+      "channel": {
+        "name": "Sneha by the Book",
+        "id": "UCklEgZRSoKf_Mta6agzBW4Q"
+      },
+      "url": "https://www.youtube.com/shorts/WowrdnGUVno",
+      "embed_url": "https://www.youtube.com/embed/WowrdnGUVno",
+      "thumbnail": "https://i.ytimg.com/vi/WowrdnGUVno/hqdefault.jpg",
+      "duration_seconds": 71,
+      "published": "2026-12-24",
+      "topic": "short books",
+      "category": "books",
+      "tier": "growth",
+      "dimensions": [
+        "culture"
+      ],
+      "language": "en",
+      "why_it_matches": "Short book ideas for an easy start to a new reading year.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-_g6XokrhM2U",
+      "video_id": "_g6XokrhM2U",
+      "title": "How to Read Japanese: 1 Character = 1 Beat #japanese #learnjapanese",
+      "channel": {
+        "name": "Let's Nihongo",
+        "id": "UCsfNNSv2_TPwy4DoWsS2YiA"
+      },
+      "url": "https://www.youtube.com/shorts/_g6XokrhM2U",
+      "embed_url": "https://www.youtube.com/embed/_g6XokrhM2U",
+      "thumbnail": "https://i.ytimg.com/vi/_g6XokrhM2U/hqdefault.jpg",
+      "duration_seconds": 69,
+      "published": "2026-12-17",
+      "topic": "Japanese: sounds and rhythm",
+      "category": "language learning",
+      "tier": "growth",
+      "dimensions": [
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "Beginner lesson in English on the five Japanese vowels and one beat per character.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-T7if4OGseNM",
+      "video_id": "T7if4OGseNM",
+      "title": "The Shrug Emoji's Face Is a Japanese Letter ツ",
+      "channel": {
+        "name": "Shizen: Learn Japanese",
+        "id": "UCgWEwu7MD0ok97GUKsdzwug"
+      },
+      "url": "https://www.youtube.com/shorts/T7if4OGseNM",
+      "embed_url": "https://www.youtube.com/embed/T7if4OGseNM",
+      "thumbnail": "https://i.ytimg.com/vi/T7if4OGseNM/hqdefault.jpg",
+      "duration_seconds": 25,
+      "published": "2026-12-28",
+      "topic": "Japanese: katakana",
+      "category": "language learning",
+      "tier": "growth",
+      "dimensions": [
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "Beginner tip in English for telling the katakana tsu from shi.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-yV9qA-wh8hg",
+      "video_id": "yV9qA-wh8hg",
+      "title": "4 Japanese Restaurant Phrases You Actually Need!",
+      "channel": {
+        "name": "mei ☺︎ your language-learning friend",
+        "id": "UC5VJBlN0Wu6A-ZPhxGQWTng"
+      },
+      "url": "https://www.youtube.com/shorts/yV9qA-wh8hg",
+      "embed_url": "https://www.youtube.com/embed/yV9qA-wh8hg",
+      "thumbnail": "https://i.ytimg.com/vi/yV9qA-wh8hg/hqdefault.jpg",
+      "duration_seconds": 36,
+      "published": "2026-12-26",
+      "topic": "Japanese: restaurant phrases",
+      "category": "language learning",
+      "tier": "growth",
+      "dimensions": [
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "Four practical restaurant phrases for a beginner.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-NuAut8AaA9M",
+      "video_id": "NuAut8AaA9M",
+      "title": "How to Say \"I Miss You\" in Telugu? ❤️🇮🇳",
+      "channel": {
+        "name": "Create somestuff",
+        "id": "UCiqC1IQlo1hA8XN6QXkgLuw"
+      },
+      "url": "https://www.youtube.com/shorts/NuAut8AaA9M",
+      "embed_url": "https://www.youtube.com/embed/NuAut8AaA9M",
+      "thumbnail": "https://i.ytimg.com/vi/NuAut8AaA9M/hqdefault.jpg",
+      "duration_seconds": 47,
+      "published": "2026-12-31",
+      "topic": "Telugu: saying I miss you",
+      "category": "language learning",
+      "tier": "growth",
+      "dimensions": [
+        "curiosity",
+        "people"
+      ],
+      "language": "en",
+      "why_it_matches": "A light beginner Telugu phrase taught to English speakers.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-RevHg_Fpcr4",
+      "video_id": "RevHg_Fpcr4",
+      "title": "Even Japanese people are not always sure what to do at a Shinto shrine",
+      "channel": {
+        "name": "Kyota Ko",
+        "id": "UCccNFAkYqVkmS9fyT1KvHQg"
+      },
+      "url": "https://www.youtube.com/shorts/RevHg_Fpcr4",
+      "embed_url": "https://www.youtube.com/embed/RevHg_Fpcr4",
+      "thumbnail": "https://i.ytimg.com/vi/RevHg_Fpcr4/hqdefault.jpg",
+      "duration_seconds": 180,
+      "published": "2026-12-04",
+      "topic": "Shinto shrine etiquette",
+      "category": "Japanese culture",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "language": "en",
+      "why_it_matches": "Clear steps for what to do at a Shinto shrine.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-iP5lToo6SLA",
+      "video_id": "iP5lToo6SLA",
+      "title": "Never tie a bow on a wedding gift in Japan (the meaning of gift knots)",
+      "channel": {
+        "name": "Japonaise | One sun every day",
+        "id": "UCmhYhZNvplw_woTWHxR3QmA"
+      },
+      "url": "https://www.youtube.com/watch?v=iP5lToo6SLA",
+      "embed_url": "https://www.youtube.com/embed/iP5lToo6SLA",
+      "thumbnail": "https://i.ytimg.com/vi/iP5lToo6SLA/hqdefault.jpg",
+      "duration_seconds": 63,
+      "published": "2026-12-28",
+      "topic": "Japanese gift knots",
+      "category": "Japanese culture",
+      "tier": "exploration",
+      "dimensions": [
+        "culture"
+      ],
+      "language": "en",
+      "why_it_matches": "Why a bow is the wrong knot for a wedding gift in Japan.",
+      "discovery_source": "youtube_data_api",
+      "format": "short_form",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-ziBYKrRZoic",
+      "video_id": "ziBYKrRZoic",
+      "title": "An eagle brought a baby hawk home for dinner. Why did it end up feeding it?",
+      "channel": {
+        "name": "Unserious Nature",
+        "id": "UCe4oMVoIWR7rzv4_fOI6yUQ"
+      },
+      "url": "https://www.youtube.com/shorts/ziBYKrRZoic",
+      "embed_url": "https://www.youtube.com/embed/ziBYKrRZoic",
+      "thumbnail": "https://i.ytimg.com/vi/ziBYKrRZoic/hqdefault.jpg",
+      "duration_seconds": 49,
+      "published": "2026-12-28",
+      "topic": "bald eagle behaviour",
+      "category": "nature",
+      "tier": "exploration",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "A nest camera story about eagles feeding a baby hawk, with an expert's view.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-qCw9dG7dnfE",
+      "video_id": "qCw9dG7dnfE",
+      "title": "Elephants Talk Through Their Feet?! 🐘😱 #shorts",
+      "channel": {
+        "name": "FACTORA.2",
+        "id": "UCM6kdwm39I7-tQhxnce6uHg"
+      },
+      "url": "https://www.youtube.com/shorts/qCw9dG7dnfE",
+      "embed_url": "https://www.youtube.com/embed/qCw9dG7dnfE",
+      "thumbnail": "https://i.ytimg.com/vi/qCw9dG7dnfE/hqdefault.jpg",
+      "duration_seconds": 57,
+      "published": "2027-01-01",
+      "topic": "elephant communication",
+      "category": "biology",
+      "tier": "exploration",
+      "dimensions": [
+        "knowledge",
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "How elephants pick up low rumbles through the ground.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-gzPoCZnZ2-M",
+      "video_id": "gzPoCZnZ2-M",
+      "title": "Same height, same share of body fat. Why is the Indian man about 17 kilos lighter than the European?",
+      "channel": {
+        "name": "Atlas of Faces",
+        "id": "UC2BplhDU843hY6RluXbu9hw"
+      },
+      "url": "https://www.youtube.com/shorts/gzPoCZnZ2-M",
+      "embed_url": "https://www.youtube.com/embed/gzPoCZnZ2-M",
+      "thumbnail": "https://i.ytimg.com/vi/gzPoCZnZ2-M/hqdefault.jpg",
+      "duration_seconds": 134,
+      "published": "2027-01-02",
+      "topic": "human body differences",
+      "category": "anthropology",
+      "tier": "exploration",
+      "dimensions": [
+        "knowledge"
+      ],
+      "language": "en",
+      "why_it_matches": "Body scan data on why two people of one height can differ in weight.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-VdhROUfs9kk",
+      "video_id": "VdhROUfs9kk",
+      "title": "What Happened to the Vanderbilt Mansion? #NYCHistory #Architecture #Shorts",
+      "channel": {
+        "name": "True Stories of NY",
+        "id": "UCUZaOxA5tE2BaeYuGz0-_Cw"
+      },
+      "url": "https://www.youtube.com/shorts/VdhROUfs9kk",
+      "embed_url": "https://www.youtube.com/embed/VdhROUfs9kk",
+      "thumbnail": "https://i.ytimg.com/vi/VdhROUfs9kk/hqdefault.jpg",
+      "duration_seconds": 178,
+      "published": "2026-12-31",
+      "topic": "Gilded Age New York",
+      "category": "architecture",
+      "tier": "exploration",
+      "dimensions": [
+        "culture",
+        "knowledge"
+      ],
+      "language": "en",
+      "why_it_matches": "The rise and fall of the Vanderbilt mansion on Fifth Avenue.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-igBB5WFreSo",
+      "video_id": "igBB5WFreSo",
+      "title": "His Wife Fried Dinner. He Invented Instant Noodles",
+      "channel": {
+        "name": "One Number",
+        "id": "UCpMrKHhnVwjiaX5YuXMmQYg"
+      },
+      "url": "https://www.youtube.com/shorts/igBB5WFreSo",
+      "embed_url": "https://www.youtube.com/embed/igBB5WFreSo",
+      "thumbnail": "https://i.ytimg.com/vi/igBB5WFreSo/hqdefault.jpg",
+      "duration_seconds": 40,
+      "published": "2027-01-01",
+      "topic": "instant noodles",
+      "category": "invention history",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "How frying solved the problem behind instant noodles.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-bKtY3OvkLSA",
+      "video_id": "bKtY3OvkLSA",
+      "title": "This Bus Throws Its Own Snow Chains ❄️",
+      "channel": {
+        "name": "Variex Stories",
+        "id": "UCgGPSZ-8ZnnK8O8OdPsLbUw"
+      },
+      "url": "https://www.youtube.com/shorts/bKtY3OvkLSA",
+      "embed_url": "https://www.youtube.com/embed/bKtY3OvkLSA",
+      "thumbnail": "https://i.ytimg.com/vi/bKtY3OvkLSA/hqdefault.jpg",
+      "duration_seconds": 36,
+      "published": "2027-01-01",
+      "topic": "automatic snow chains",
+      "category": "engineering",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "An animation of how some buses fit snow chains while moving.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-Bi7vd3UZ-4E",
+      "video_id": "Bi7vd3UZ-4E",
+      "title": "The Genius Mechanism Behind a 1917 Oscillating Fan | Vintage Engineering Explained",
+      "channel": {
+        "name": "Fixed iT",
+        "id": "UCw46yI2lG4YmIPJrXyv3A8Q"
+      },
+      "url": "https://www.youtube.com/shorts/Bi7vd3UZ-4E",
+      "embed_url": "https://www.youtube.com/embed/Bi7vd3UZ-4E",
+      "thumbnail": "https://i.ytimg.com/vi/Bi7vd3UZ-4E/hqdefault.jpg",
+      "duration_seconds": 15,
+      "published": "2026-12-27",
+      "topic": "oscillating fan gears",
+      "category": "engineering",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "An animation of the gears that made a 1917 fan swing.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-jJQN8ZYmBy4",
+      "video_id": "jJQN8ZYmBy4",
+      "title": "ESP32 New Year Countdown: 2026 Turns Into 2027 🎆 #diyelectronics #nikolatech #esp32",
+      "channel": {
+        "name": "Nikola Tech",
+        "id": "UCr0-choNUCCgXLtihKbdDwg"
+      },
+      "url": "https://www.youtube.com/shorts/jJQN8ZYmBy4",
+      "embed_url": "https://www.youtube.com/embed/jJQN8ZYmBy4",
+      "thumbnail": "https://i.ytimg.com/vi/jJQN8ZYmBy4/hqdefault.jpg",
+      "duration_seconds": 15,
+      "published": "2026-12-31",
+      "topic": "ESP32 display project",
+      "category": "electronics",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "A tiny New Year countdown you could build with an ESP32.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-CylG4QR3eR4",
+      "video_id": "CylG4QR3eR4",
+      "title": "How I Took This INSANE Photo of the Empire State Building",
+      "channel": {
+        "name": "Casey Herzog",
+        "id": "UCj9BrxfCSZxrFYrU0rjetKA"
+      },
+      "url": "https://www.youtube.com/shorts/CylG4QR3eR4",
+      "embed_url": "https://www.youtube.com/embed/CylG4QR3eR4",
+      "thumbnail": "https://i.ytimg.com/vi/CylG4QR3eR4/hqdefault.jpg",
+      "duration_seconds": 15,
+      "published": "2026-12-28",
+      "topic": "reflection photography",
+      "category": "photography",
+      "tier": "exploration",
+      "dimensions": [
+        "culture",
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "A reflection trick to try on your next photo walk.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-bhpOpUpmzg0",
+      "video_id": "bhpOpUpmzg0",
+      "title": "**WHY IS THE UNITED NATIONS SO POWERLESS? 🌍 | The Veto Problem Explained**",
+      "channel": {
+        "name": "WORLD IN FRAME",
+        "id": "UCiYPpeVZtR0eDcnRC7RlNrQ"
+      },
+      "url": "https://www.youtube.com/shorts/bhpOpUpmzg0",
+      "embed_url": "https://www.youtube.com/embed/bhpOpUpmzg0",
+      "thumbnail": "https://i.ytimg.com/vi/bhpOpUpmzg0/hqdefault.jpg",
+      "duration_seconds": 70,
+      "published": "2026-12-31",
+      "topic": "UN Security Council veto",
+      "category": "world affairs",
+      "tier": "exploration",
+      "dimensions": [
+        "world",
+        "knowledge"
+      ],
+      "language": "en",
+      "why_it_matches": "A short explainer on how the veto limits the United Nations.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    },
+    {
+      "id": "yt-v0p-CO_y1MM",
+      "video_id": "v0p-CO_y1MM",
+      "title": "Smartest Anti-Piracy Method Ever 😅",
+      "channel": {
+        "name": "Andy Jiang",
+        "id": "UCVrEHNmwOcTM85daIG6PSVg"
+      },
+      "url": "https://www.youtube.com/shorts/v0p-CO_y1MM",
+      "embed_url": "https://www.youtube.com/embed/v0p-CO_y1MM",
+      "thumbnail": "https://i.ytimg.com/vi/v0p-CO_y1MM/hqdefault.jpg",
+      "duration_seconds": 66,
+      "published": "2026-12-28",
+      "topic": "anti-piracy in games",
+      "category": "game design",
+      "tier": "exploration",
+      "dimensions": [
+        "curiosity"
+      ],
+      "language": "en",
+      "why_it_matches": "A playful look at a clever anti-piracy idea in games.",
+      "discovery_source": "youtube_data_api",
+      "format": "short",
+      "format_evidence": "shorts_url_check",
+      "verification": {
+        "method": "youtube_data_api",
+        "verified_at": "2027-01-02T03:16:13Z"
+      }
+    }
+  ],
+  "generated_at": "2027-01-02T03:16:13Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Established picks are few because today's candidates had little strong AI or research video.",
+  "candidates_considered": 250
+}

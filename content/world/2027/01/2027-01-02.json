@@ -1,0 +1,815 @@
+{
+  "schema": "world",
+  "date": "2027-01-02",
+  "items": [
+    {
+      "id": "world-2027-01-02-iran-strikes-resume",
+      "title": "The US and Israel resume strikes on Iran and Tehran fires back",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Middle East"
+      ],
+      "what_happened": "The US and Israel began a new wave of air strikes on Iran early on Saturday. Explosions were reported in Tehran and Mashhad, and Iran fired missiles at Israel.",
+      "confirmed_facts": [
+        "President Trump confirmed a missile, air and drone attack.",
+        "The strikes restart major fighting in a war now in its tenth month.",
+        "Britain says its bases were not used."
+      ],
+      "why_it_matters": "A standoff has turned back into open war. Oil supply, Gulf shipping and India's import bill are all exposed.",
+      "what_to_watch": "Iran's next move against energy sites and shipping, oil prices when markets reopen, and the new US Congress.",
+      "lesson": {
+        "concept": "War powers and a new Congress",
+        "explanation": "The US Constitution gives Congress the power to declare war, but presidents often order strikes on their own. Congress can push back by passing war powers resolutions or by refusing money. A president can veto a resolution, so funding is often the stronger lever."
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+          "published": "2027-01-02"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress/article71882538.ece",
+          "published": "2027-01-02"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-02",
+      "context": "Before the strikes, Iran had planned talks with regional powers and diplomats were trying to head off an attack.",
+      "uncertainty": "Reports that Iran's supreme leader was targeted are unconfirmed, and the damage is not yet clear.",
+      "follows_up": "world-2027-01-01-iran-strikes-weighed"
+    },
+    {
+      "id": "world-2027-01-02-gurez-avalanche-toll",
+      "title": "Gurez avalanche toll reaches 72 and an inquiry is ordered",
+      "section": "conflict_disaster",
+      "topic": "disaster",
+      "regions": [
+        "India",
+        "South Asia"
+      ],
+      "what_happened": "The death toll from the avalanche in Gurez, Kashmir, has risen to 72. The chief minister ordered an inquiry into delays in protective works.",
+      "confirmed_facts": [
+        "The alert reached officials after a villager hiked out to find a mobile signal.",
+        "The air force set up helipads and 120 civilians were evacuated."
+      ],
+      "why_it_matters": "The disaster shows how remote mountain villages can be cut off just when warnings and rescue matter most.",
+      "what_to_watch": "The inquiry's findings and the weather during the remaining search.",
+      "lesson": {
+        "concept": "Why disaster warnings need a last mile",
+        "explanation": "A forecast only saves lives if it reaches people who can act on it. In mountain valleys, snow can cut roads, power and phone lines together. That is why satellite phones, local volunteers and protective walls matter."
+      },
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-in-gurez-rescue-operations-gund-gul-sheikh-village-january-1-2027/article71879022.ece",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01",
+      "follows_up": "world-2027-01-01-kashmir-avalanche"
+    },
+    {
+      "id": "world-2027-01-02-gaza-strikes-eisenkot",
+      "title": "Israeli strikes kill at least 18 in Gaza, the worst day under Eisenkot",
+      "section": "conflict_disaster",
+      "topic": "conflict",
+      "regions": [
+        "Middle East"
+      ],
+      "what_happened": "Israeli strikes killed at least 18 people in Gaza. It was the highest daily toll since Gadi Eisenkot became prime minister.",
+      "confirmed_facts": [
+        "The Hindu reported earlier that two children were among the dead."
+      ],
+      "why_it_matters": "It shows that a change of government has not ended the fighting in Gaza.",
+      "what_to_watch": "Whether strikes continue at this level while Israel is also fighting Iran.",
+      "lesson": {
+        "concept": "Why a new leader may not change a war quickly",
+        "explanation": "A new government inherits the army, the alliances and the security fears of the last one. Coalition partners and public opinion limit how fast policy can shift. That is why wars often outlast the leaders who started them."
+      },
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbnlLZll0SlBmRGloQzdiX2J1bGNHX1hwR2pTcDFRSktfYTlyYl9BTXVyeFdOdWRZQ3NHMUVxSjdGMGxiMktDZmVrcUM1c25aVlRDR004X2ZZbnBiWUwwUV9qeVNuRlVzSEhQWTJHRkxlMUtGQVpUNl9tTzhOenlVMHRjcGZvR0hlWkZlOTRUNVlwcEIyQk11QmNVMnBqSG13LUJfeVVLNGh4c2ZwUHJ6NEtpU0pfSXpqV20xVTZHVi1mQ3VhdmgtOHV2SThHV01TMlJyRlVyczFTTzAtOU9remI3N2pBSWh2S3ZkTEFKM1rSAfcBQVVfeXFMT1BvS29tNl9BaW1ER0RCWlZwYk5tRVQtNGpDUHcxVDVHbUtJajh1X0tlaWNPWVlqaDBxMTdZNEljeXBMMXVmZ25vTGdyQTlZaHZ5T0x3bmtNOEl0Y1h4bllVQ3E3SG95elRSdDg1OGdfR2RKSXVTR2NqOExUczVSRmRiWlRpOVhLT1psOE1XV1ZhVU5LaHVnZXVhQXhFYVdKdk55SVJVM3VKa25zZ2ZRS2xwRkFhUWhZc1dCMUlsQlpIZ2VhdFNxS3NFa1JBdGRQVWZFazZHaU9Pb1lCZExzdWItdFdsUHRNUTlsTUtEYjNLQmRpdHBobw?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01",
+      "uncertainty": "Reports gave different tolls as the day went on."
+    },
+    {
+      "id": "world-2027-01-02-india-bangladesh-reset",
+      "title": "Bangladesh and India signal a reset after the Hasina row",
+      "section": "india",
+      "topic": "international_relations",
+      "regions": [
+        "India",
+        "South Asia"
+      ],
+      "what_happened": "In a New Year message to Narendra Modi, Bangladesh Prime Minister Tarique Rahman said ties would be reset this year. The message came days after the row over Sheikh Hasina's attempted return.",
+      "confirmed_facts": [
+        "India rejected Pakistan's claims about the Hasina episode as baseless.",
+        "The dispute over Hasina's extradition is still open."
+      ],
+      "why_it_matters": "Bangladesh is one of India's most important neighbours for borders, trade, water and security.",
+      "what_to_watch": "How both sides handle the extradition request and whether visits are scheduled.",
+      "lesson": {
+        "concept": "How extradition works between countries",
+        "explanation": "Extradition is the handover of a person to another country to face trial or punishment. It usually rests on a treaty. Treaties often let a country refuse if the charge looks political, so courts and diplomacy both matter."
+      },
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVmFyNVNXbUowRkU1QllCelNhUGhFcGJZckZXaWkwdEtkV2pQZnRRanRkLUZIaG5tX3Q3RkxQZXpKZHZ0dVFRdGczbmo4TVk1d2xmVDc3UGFIdTNmbDRuMjhPa3N6NHItSl9hRnZEUHJHS1QzTmdxTkpzeXl2Q0wyaXlJQlR3Z2lZN2NxLWJCVjlBaVJGN0NFd1o2c3VvMjV0U1JqWGstS2VnNG9zVklZMUk2Zi1BaFhVZ19WTQ?oc=5",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "The Tribune",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTUlmMlFydDFaUE5BZVdCam5pdXF2NlRxYUFmeGFqTkdqR0UyWS03NFFzWm1sQ3VET1YxdHdJcEdnOW9CX1lfaGgweFNEb2czMVdfQUFOUk96b1BqRm04WEdWUEhwQmZYSEdEWG5NbWhuOUs3MDdUU2pqMVhreS1MbnhlbkdBckJMSjBHM01nU2Nna3hnVEZhV0FnR2ltTU5LendIaEIwWGF0dEJZNXcwbExLOVpYa01Eek1qbmdsZlcyNGpyV05ZVXZRVzdWMUY2Q1B4RNIB2AFBVV95cUxOajZmRVpLUFF0MThnWEtDTzk1RkoxZnUzZ3lFY3ZHSzB2MUtBRXhVSG1aMy13SGJEY1VzQnN1cU9DQnBUSHhRalNHdFh1bnJnR2VuMG1qajEtWFUxWU5ZSUdzM1BhTFNRaGdFdkdWNVMyZnZZYmVENXBvTWI1VlBoNVFCNGNrX1lnZ2FLYlh6UVNORTJ6N1NzSUcxaDMzdHZ5Zi1ZSGpzMm40LV9nb1VUbXU4UXo2ZUl0R051RU9wS3lpaEJkSEpaYVNpdkpRdTlDd1RKUGpnNTA?oc=5",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQYm1IQzlzd3VOcm9mQXkzZzM0TFFRVnVTb1U3VkFDWE1LaTNaU2pSUkRTeXU4VmhHcmYzakJqYzlmNEphUjlvc0xkcEpOdklvZk9QZXlobUYwaXZYUXY4UGtqakc5bThYWWFOZS1tUHJPQnVxcDFsdkhMTzVxQXVqX1Q2T1R2bXkwNmJqTnBBVnN2cFlacUZfbVRWT0FuNmdWSXhJQmVTTGR6cTV0cHdaRTEzRjRFenJMQmZ2WHJ0WFNsVGZlMTItMEhMMUM1UGVaZG9wTVpQWVRKUWZDcWNKV1psSmNEbTkzMzRNNTBhNHlTNWtYTXRzSFJQY0hUSGY4bXlzeERDZlFVYTVaeFRCRUp3Rm50SlVndTZiOHJwT1FiVG5SVGZOc2JUQ0NBRWVRVW1FdzZnQmdkX2dxbGNQeFE3WFB1YkxZVGRJWkdaTnlTMmJFdVF2ZXhiLVRteU4yY1otSGVCOWtvYTDSAfICQVVfeXFMTUdyalVBUWtJbnFLcDdWOFBBdzlmREJFQl9mbGJyQl8zMGNFeTR5VzRoalZZXzFHYnd3ZjN3SGh3ekppY2FFZFY5M2ZCaElvV1hjWV9KOGdPM3dhN0pfVUlGNGRjV1BPYnotWTVTRHVoeDFLVXZ3S05ZNVByMmE1cVNmRnpMOTQ1SEk2NlU5dTlQR19NYnhFY3MtZk0ydVZldXYySFpSN2lsMGk4OFRvU3pYanlJNTljV19KbThKTnE4ZWd1aFhmeElFUE9WQ05wQnowdWFIT0x1aTNfcHAybG5jSGRHMGVQdDhnUzJDQmZlTXRhcWJQM2FkN0lPZFY3SG12cFdRbE50S3FuREhHaTZPQ1hIb0twQWNpdDQtMXk3Mjd3QW1fLVJ5X0RJM3BUOUgxekQ1ODhaXzRMREtWei1VWnZ3b0ctZExJZGtFZlZSTExTTzUyOHZZQ2FjSmRTRmU1QnN3Rnd4a2F2OUdfV0tNZw?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01",
+      "follows_up": "world-2026-12-29-hasina-foiled-return"
+    },
+    {
+      "id": "world-2027-01-02-assam-ucc-assent",
+      "title": "Assam says its uniform civil code has the President's assent",
+      "section": "india",
+      "topic": "policy",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "Assam's chief minister said the President has approved the state's Uniform Civil Code. He said it will be put into force in 2027.",
+      "confirmed_facts": [
+        "The announcement came from the Assam chief minister on 1 January."
+      ],
+      "why_it_matters": "It would change how marriage, divorce and inheritance are governed for many people in the state.",
+      "what_to_watch": "The rules, the start date and any court challenge.",
+      "lesson": {
+        "concept": "What a uniform civil code is",
+        "explanation": "India lets many family matters follow the personal law of each religion. A uniform civil code would apply one set of rules to all. The Constitution lists it as a goal for the state, and because family law is shared between Centre and states, a state law that clashes with central law needs the President's assent."
+      },
+      "sources": [
+        {
+          "name": "ET Government",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWE9nc3ZobkIwcm04OE9SenZIVW9yS282Tnh6VnNSUW1VMnVwWkQybGE0VVFfd0tZSV9wLVpBSEtUVUlMVWdQeXFLanNkWFV3REw4d1B4cFBQcUNnT1lxMm5ackI3SFd0ejE5bG5Fa212Ylh4Qmh1UFlsVm9kS1RnZzlRbG44ZzZtRTlMSlJ5X1RLU0xsNlpxSXE1M29JcHZBa3hJWGcySGFLRzdrQi1lQm5NdmdOeVd0Z2RCcEJFaWZxQXo3bFRVb1Rn0gHPAUFVX3lxTE5zQkQ5VDduOUhxbHBXeTRQN1UzUmlHdnhMakw5SVRpUC1VNjJMb0NJN0IzWXdkSGRiUU9LamptUW1PYk5MZXhrX2ZIQ3h4b1RIQTdXQl81T1ctaVlFemRmR3ZXdmhRQ0w4ZFJId2xDMXZaSzd0ZEFqRjNqRWk3SzFtdUJYMDJscnkwbWxTR2t1X1Ata1FGLWQ5ZnNpMHUxVHlyOGVackxRR1l5SUxrR3VjbDR4MXZuSXZNSFRRREVJRkRrWmhCNGotOHEzbnVTZw?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01",
+      "uncertainty": "The details of the law and who it covers are not set out in the headline report."
+    },
+    {
+      "id": "world-2027-01-02-india-pakistan-nuclear-lists",
+      "title": "India and Pakistan swap lists of nuclear sites and prisoners",
+      "section": "india",
+      "topic": "international_relations",
+      "regions": [
+        "India",
+        "South Asia"
+      ],
+      "what_happened": "India and Pakistan exchanged lists of nuclear installations and of prisoners in each other's custody. India pressed for early repatriation.",
+      "confirmed_facts": [
+        "The exchange took place on 1 January."
+      ],
+      "why_it_matters": "It is one of the few routines that keeps working even when ties are badly strained.",
+      "what_to_watch": "Whether prisoners named on the lists are sent home soon.",
+      "lesson": {
+        "concept": "Confidence building measures",
+        "explanation": "Rivals often agree small, checkable steps that lower the risk of disaster. India and Pakistan agreed in 1988 not to attack each other's nuclear facilities, and they swap lists of those sites every New Year. The habit keeps a channel open."
+      },
+      "sources": [
+        {
+          "name": "ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdXpKdm1IX0dkSmM2YUR0MnYzOHdTQnlkUjY0aVhlVnhsVDhaQTVvMnRORGRxX1V0MzdsaGlDX1g4NnBfT1c3QWRZMkxRN08tUk13Wm81UlNxclE1NGxhU1V1TmxSSHhnVHZxZGIyV3ZuUnlmODczTkhkbWF3SGw1d2ZkUllBMU5ZZWx5YzB3VXBWNmp2RElzVzQzUmRoM1ZzNXU0M2QzS25QcEFoaEpnYTc3Z2dXdW85WHRjSWZ2S1FldTJ3dk5FNjV2NENYX1BwMk1iRVRKRFA3QUZ6MXZ6S0NuaDV5eUp2M3k4?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01"
+    },
+    {
+      "id": "world-2027-01-02-unifil-withdrawal",
+      "title": "UN peacekeepers start leaving Lebanon after nearly 50 years",
+      "section": "geopolitics",
+      "topic": "international_relations",
+      "regions": [
+        "Middle East"
+      ],
+      "what_happened": "UN peacekeepers have begun a phased withdrawal from Lebanon after their mandate ended.",
+      "confirmed_facts": [
+        "The force has acted as a buffer between Israel and Lebanon since 1978."
+      ],
+      "why_it_matters": "A long standing buffer is going away while the region is at war. Indian troops have served in this force for years.",
+      "what_to_watch": "Who takes over in the south and whether clashes along the border rise.",
+      "lesson": {
+        "concept": "What a peacekeeping mandate is",
+        "explanation": "UN peacekeepers can only deploy under a mandate from the Security Council, usually with the host country's consent. The mandate has an end date and must be renewed. If members do not renew it, the mission has to pack up even if the conflict is unresolved."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01"
+    },
+    {
+      "id": "world-2027-01-02-china-ai-law-draft",
+      "title": "China publishes a draft national AI law",
+      "section": "technology",
+      "topic": "policy",
+      "regions": [
+        "East Asia"
+      ],
+      "what_happened": "China has released a draft AI law aimed at what it calls extreme risks. Reports say it also allows retaliation against foreign restrictions.",
+      "confirmed_facts": [
+        "The draft would tighten controls on large language models and reach offshore providers, Tom's Hardware reports."
+      ],
+      "why_it_matters": "A major AI power is moving from sector rules to a single law, which could shape how others regulate.",
+      "what_to_watch": "Changes between this draft and the final text.",
+      "lesson": {
+        "concept": "How a draft becomes law in China",
+        "explanation": "A draft goes to the Standing Committee of the National People's Congress and is usually reviewed more than once. Public comments are often invited between rounds. The final text can differ a lot from the first draft.",
+        "learn_more": {
+          "title": "Draft AI law translation, CSET Georgetown",
+          "url": "https://cset.georgetown.edu/wp-content/uploads/t0592_china_ai_law_draft_EN.pdf"
+        }
+      },
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPLUtiMjZUSDdRREd0cjdyamdQVXZ4T2dlbDNxY1VxZGNQdUFVeGhJQ0FTMkRlWU5WREw1cHBSOFc3U2V5cmw0d1BPRkZXZGNMZjdrUVNHYXBMWFVPM0VSbDh3a2NXN0VURWFIMkM5WG5waEU2N2VQcFNYak5vMlB3T2d6cEsxaFBZcnNCN0R4MVIyaXI2UkVZeVl0ck9MdXdmWFluU09iZC1oWFlaMzlHM08xSjhucWVYYjZKVElOTUw4TU4tbEtiRy16TGFEQmJlcDBnaTFtSjJGNkQtTDVGSk9iOTNsOWxtQmlpNWc2NkJIWkU1UW9yU29wZWJkenFnU290bzh2NEFfNFZQaVRiWHIzeGZjM1l4ODB6YlhOdTRRWnFhcDJtNWgzcl9mYmZCSDV0Ml91N1l5M3oyRGFQX1JjVzhLcWU4SE5YZWNTbmZ1RFRRQm1V?oc=5",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRmFHODl4dWFGS1RySEE5RGhMYXpGM2pzOEJzbWg3WTRpM002T0FGeXJ4NVFHbDRjb0tQRElxa1oyVkZMWjcwNkFMX3pxUnlYZzNMUDIwYXpGZGFBdGNjM3hKRE82bXVPR2ZnWXkyeG9yXzAtdWVraENVbEczMktUSkJZWWZwcTU3ZWo0?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01"
+    },
+    {
+      "id": "world-2027-01-02-india-quantum-safe-p256",
+      "title": "India moves off an older encryption standard as quantum risk grows",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "The Hindu reports that India is dropping the P-256 standard from 1 January as it shifts faster toward quantum safe encryption.",
+      "confirmed_facts": [
+        "Reports link the faster shift to advances in AI."
+      ],
+      "why_it_matters": "Digital signatures protect banking, identity and government services, so a change here reaches almost everyone online.",
+      "what_to_watch": "How quickly banks, UIDAI and certificate issuers finish the switch.",
+      "lesson": {
+        "concept": "Why quantum computers threaten today's keys",
+        "explanation": "Much online security relies on maths problems that ordinary computers cannot solve in any useful time. A large quantum computer could solve some of them quickly. Data stolen today could also be stored and opened later, so the move has to start early.",
+        "learn_more": {
+          "title": "India's quantum safe ecosystem report, DST",
+          "url": "https://dst.gov.in/sites/default/files/Quantum-Safe-Ecosystem-in-India.pdf"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWY5cW1BZUF0TFJab3J2SUd3QjdlcXdFSW03bkxCc0Mwd2tYZlhpSWFPaFpKWmtsbmhtNTVBWGRMQXhGTm1wR09EbnBRbThaTnVrd3BQRzdNT3pCSVluaHgtZGdldzg0QU45TWQybU1qMHJCUEY2STdtWGZlTWZSZTluRHJVZ3dHbWdFUUxpc21BRnNFOWJ4MEJZWG8zbkktVHFtUkRJTlVLcW5BVTJmemk1ZkhOalByWXdVLVpVUGMzN3BDZ08xWmk0c3l6M0lNZnhVQ1R3WTU5YWYyVGZWbHVtU3LSAesBQVVfeXFMT1BoOTczNy1uS2Ezd1Y3bm51OVpXSXV6eE82bkh2cGw1RnNLYXBRT05DdWJWUGd1QUE1djhpUVJ2WXpYajY5N1gxZXV5OGIyRGZKdlFSN29KZUdGSWVGTXhHcnd4djdOUHpJZkQ4S1VZdlFjQm0wMFg1d1pNWE1vN002dXItZUJHdDVpME1scUQ0RjRwaERlMEpjSDgxS251b24yR2hDZFQ4S1NHcjBfWEtER3RuSXRGV3ZOenFIQkp0TUptWkRSaHk2bFlKeGJnVHVnbVhVSWhlOUlOM3ctYms5UnJkVkpzdHJsSQ?oc=5",
+          "published": "2027-01-02"
+        }
+      ],
+      "published": "2027-01-02",
+      "uncertainty": "The P-256 change appears to concern digital signature certificates. It does not mean quantum safe methods are already in place."
+    },
+    {
+      "id": "world-2027-01-02-anthropic-audit-privacy",
+      "title": "Anthropic to audit data practices after privacy incidents",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "North America",
+        "Global"
+      ],
+      "what_happened": "Anthropic apologised over the sharing of Claude chat and location data. It says it will audit its data practices and vendor ties.",
+      "confirmed_facts": [
+        "Reuters reports the audit follows a series of privacy incidents.",
+        "A class action in San Francisco alleges hidden device checks."
+      ],
+      "why_it_matters": "People share sensitive things with AI assistants, so how that data moves is a basic trust question.",
+      "what_to_watch": "What the audit finds and how the court case goes.",
+      "lesson": {
+        "concept": "Why vendors are a privacy weak point",
+        "explanation": "A company often passes data to outside firms for hosting, analytics or fraud checks. Each one is another place where data can be used or leaked. Audits map these flows and check that contracts and actual behaviour match."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMm41VFBFSmJzQkN6Q182N242VS1HNk9TUDh4bUlxbTBrMVpzT282R01iaWNfeG5TUzhMNlpzd01XdDdUaHB1dVFKUEhia0Q2dHg4X2VIOVdfMlZGNC1tS2FYRXVUYnVwZm14M185UDV2alFnQjRUeEo0bVNrdW1SamFiTVdCSW5oZ012MnF3NGtiNk85bEpZdkMzNGtxYUlBU2hSNWMtNVM3TTR6bWt5bEgwV0RUVDlWZWg1M2VzRmJ0TUxIN0xHXzBidEdkWDBKTzVuRU5abjDSAdgBQVVfeXFMTTJuNVRQRUpic0JDekNfNjduNlUtRzZPU1A4eG1JcW0wazFac09vNkdNYmljX3huU1M4TDZac3dNV3Q3VGhwdXVRSlBIYmtENnR4OF9lSDlXXzJWRjQtbUthWEV1VGJ1cGZteDNfOVA1dmpRZ0I0VHhKNG1Ta3VtUmphYk1XQkluaGdNdjJxdzRrYjZPOWxKWXZDMzRrcWFJQVNoUjVjLTVTN000em1reWxIMFdEVFQ5VmVoNTNlc0ZidE1MSDdMR18wYnRHZFgwSk81bkVOWm4w?oc=5",
+          "published": "2027-01-02"
+        },
+        {
+          "name": "The Pioneer",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSDlGRTVJVE1GNlNRMWpHbm03VkY1U3NyMUNYMHE0TW5xVmhUNDZ6WGozMmg3TF8zLVQ2MUtGOGh0Y0tRbmZqVXd6Wld1QlNwNHkyM3Y4RkY1U0pyaWU0SFBnSFNGQXNXUzU2eUk4RHFZMXdObUhZWTNPSjV6eEtzLS1JZVhlbXpOTk5RTllFcE4xT0tHVi1oRTdXZVJVSUEtYkx1MXp2QmFGMknSAbgBQVVfeXFMTl9Vb2JlY0lPSnVCSm9yRjd1MmljeTdyXzZqS2w5RkVVdE1wMWtjWm9MZXczaXJyQkhkLWlzcG9uMzU1VURWQTh0aWVDQkNFMVQySTJOeURfR2t1VTdZaW1mRjMxUThCUU9hOWdpbVZXUWJIcmc4cEVxZ0pGT0hWU1d3V2tUU3RyQmxYZzlYWG1zc1BQNTV4Y0xtSllZVGdpd2MyNW9fU0dkQW1ncmJsTWxHTkNFWnBWRg?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01",
+      "follows_up": "world-2026-12-29-anthropic-desktop-detection-test"
+    },
+    {
+      "id": "world-2027-01-02-tata-assam-chip-packaging",
+      "title": "Assam chip packaging plant is due in the first half of 2027",
+      "section": "technology",
+      "topic": "technology",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "IT Minister Ashwini Vaishnaw said a chip assembly and testing plant in Assam, described as Asia's largest, will start in the first half of 2027. Reports name Tata as the builder.",
+      "confirmed_facts": [
+        "The minister also said India will get its own mobile brand in 2027."
+      ],
+      "why_it_matters": "It would put India into a real part of the chip supply chain, with jobs in the Northeast.",
+      "what_to_watch": "The actual start date and who the first customers are.",
+      "lesson": {
+        "concept": "What chip packaging and testing do",
+        "explanation": "A chip is made on a silicon wafer in a fab. It is then cut out, sealed in a protective package with electrical connections and tested. This stage needs less money than a fab, so countries often start here."
+      },
+      "sources": [
+        {
+          "name": "ET Government",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVDVOS0Q1U1lmVVZIX0dNTEtERHlLbXIzSWhxRlhuUE1XZFFpekh3MzkxUjRMVmQyRm80amdSMnI4WWotMjhZSFlBWldLdjE4QjA2SzI1Y2ZVS2NUcWhnSkdDYW0wa1pwY3QxT0p2WVFQbUpMQmpKOUd3QTItT2tOTWRXSlFCbUVPbU5yVUU3TkZVbmFROVdsbXVncU4zMzlXekpROXZWdU01UXUyZGxlclczU1JGMEEySVFoVjF1RHlnOUEwVG1FaktJbDhxXzNuN3IyWkxOaS14MVlQOWw3MVlSeDBkWlVPSXlmXzZEQmVIODBfWTNVZdIB_gFBVV95cUxOZm9BZnpobkNCV1BVQmlTT1NDZEpzQVZLS0dqR29BVTZ6N29Rd2JlX2YwTDFnMGhSaEsxVDFBX1VYMHl4TElGamVyM3gxYTRUdHo2X3NjNmJiekJfQlc4cjE3YnJ5V2VoSUlrWXg3bVZnVE00dzNTUzhBdk5FLVIzSXhUYjdES1BtV21vdjFpRl9lLXNCaGJJWFQ5WHR5WHBpNFlKWWtuN1pZbVNfZEdaVmtNclpWVGVzUzJEYVVFZ3A0cklCUXA0dmpsYmNwRXFNTUx1aDEtd2hDcGNxOEN0QXlOT3I4Q1FTYzBYWU1qVEhwMDdFajRsLV9yTHZSZw?oc=5",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "NewsBytes",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORkI3WlBTdDd5aXBOYXNpNV9tRWxGVnNxSkl4NFR2REd5R19kRzN3TFptUEpscllwSC1WUFRGcEZpaUJkTGQyTVdYSVZ0dDhWRkpIY0NrWjB4ZW9GNDJ1Z1JxNUlvdzNDOWJwS20xZEIzUTVQcDdTNVZURTBkUVlMdjluenh5eVdwTmZnS1NUQkRwNVdNUmhzM0VjOW5tMDRkSF9rZjZoT2JvbF9Bb1ZnRDRKcHg?oc=5",
+          "published": "2027-01-02"
+        }
+      ],
+      "published": "2027-01-01"
+    },
+    {
+      "id": "world-2027-01-02-markets-first-session-2027",
+      "title": "Indian shares and the rupee start 2027 under oil pressure",
+      "section": "economy_markets",
+      "topic": "finance",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "On 1 January the Sensex fell 95 points and the rupee closed at 93.55 a dollar. Oil and a strong dollar weighed on trade, and this was before the new strikes on Iran.",
+      "confirmed_facts": [
+        "Mint says shares fell for a third week as oil held above 90 dollars.",
+        "The 10 year bond yield ended 2026 at 7.304%, up about 71 basis points on the year."
+      ],
+      "why_it_matters": "India imports most of its oil, so costlier crude weakens the rupee and feeds inflation.",
+      "what_to_watch": "Monday's open, after the strikes, and whether the RBI defends the rupee near 94.",
+      "lesson": {
+        "concept": "How an oil shock reaches the rupee",
+        "explanation": "India pays for oil in dollars. When oil gets dearer, importers must buy more dollars, which pushes the rupee down. The RBI can sell dollars from its reserves to slow the fall, but it cannot remove the cause."
+      },
+      "sources": [
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-benchmarks-end-week-flat-as-west-asia-tensions-push-oil-above-90-11798805836611.html",
+          "published": "2027-01-01"
+        },
+        {
+          "name": "Economic Times Markets",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01",
+      "follows_up": "world-2027-01-01-markets-year-end"
+    },
+    {
+      "id": "world-2027-01-02-gst-december-24-percent",
+      "title": "GST collections jump 24% in December",
+      "section": "economy_markets",
+      "topic": "economics",
+      "regions": [
+        "India"
+      ],
+      "what_happened": "Gross GST collections rose 24% to ₹2.16 lakh crore in December.",
+      "confirmed_facts": [
+        "Some tax experts flagged that revenue from imports is growing faster than domestic revenue."
+      ],
+      "why_it_matters": "GST is a quick monthly read on spending and an important source of money for the Centre and states.",
+      "what_to_watch": "Whether domestic collections keep pace and how this shapes the February Budget.",
+      "lesson": {
+        "concept": "Why import GST can flatter the total",
+        "explanation": "GST is charged on imports as well as on sales at home. If imports get dearer, for example through costlier energy or a weaker rupee, the tax collected rises even without more buying. That is why analysts look at domestic revenue separately."
+      },
+      "sources": [
+        {
+          "name": "The Hindu Business",
+          "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01"
+    },
+    {
+      "id": "world-2027-01-02-us-canada-car-tariffs",
+      "title": "US raises tariffs on Canadian cars and parts to 35%",
+      "section": "economy_markets",
+      "topic": "trade",
+      "regions": [
+        "North America"
+      ],
+      "what_happened": "Donald Trump raised tariffs on Canadian passenger vehicles and auto parts to 35% from 25%.",
+      "confirmed_facts": [
+        "The rise is smaller than the doubling he had threatened.",
+        "For goods that qualify under the regional trade pact, the tariff applies only to non US content."
+      ],
+      "why_it_matters": "Car supply chains cross the border many times, so the cost reaches both countries.",
+      "what_to_watch": "How Canada responds and whether carmakers shift production.",
+      "lesson": {
+        "concept": "How content rules change a tariff",
+        "explanation": "A finished car contains parts from several countries. Under a content rule, the tax can apply only to the share made outside the importing country. This softens the blow to its own parts makers who supply the other side."
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "published": "2026-12-31"
+        }
+      ],
+      "published": "2026-12-31"
+    },
+    {
+      "id": "world-2027-01-02-britain-smoke-free-generation",
+      "title": "Britain starts its smoke free generation law",
+      "section": "health",
+      "topic": "health",
+      "regions": [
+        "Europe"
+      ],
+      "what_happened": "A British law to create a smoke free generation has taken effect. People born in 2009 or later can never legally be sold tobacco.",
+      "confirmed_facts": [
+        "The rule raises the legal age over time instead of banning smoking outright."
+      ],
+      "why_it_matters": "It is a major public health experiment that other countries will study.",
+      "what_to_watch": "Smoking rates among teenagers and any illegal trade.",
+      "lesson": {
+        "concept": "How a generational ban works",
+        "explanation": "The law fixes a birth date rather than a minimum age. Each year the banned group gets one year older, so sales fade out over decades. Adults who can already buy tobacco keep that right, which makes it easier to pass.",
+        "learn_more": {
+          "title": "The Tobacco and Vapes Act, ASH",
+          "url": "https://ash.org.uk/campaigns/the-tobacco-and-vapes-bill"
+        }
+      },
+      "sources": [
+        {
+          "name": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZk50M2ZnMmtoeDBhRWF4SGhYanRSV0NUS2xLdUtJWHgzMGU5eERfUlQ3UGlNTmR2Rk1tQ3J4Rk80SDhYRnhtc0M1TmhUaWFUeXhna3RwUHpZdXladWtQclBORTZCRVdrT3MtMWZQemQwR2FibnpLeUMtOXZoMTBzTC15REVRUW1HTmNFMm9XRlI2Snh5UkxyWmZ5bi12Q01kWGIxNQ?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01"
+    },
+    {
+      "id": "world-2027-01-02-el-nino-shipping-food",
+      "title": "Strong El Niño could raise shipping and food costs in 2027",
+      "section": "climate_energy",
+      "topic": "climate",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "CNBC reports that the strongest El Niño since 1950 could push up shipping costs and food prices this year.",
+      "confirmed_facts": [
+        "Disrupted weather can hurt crop output and complicate freight routes."
+      ],
+      "why_it_matters": "Dearer food matters a lot for India, where it weighs heavily in household budgets and inflation.",
+      "what_to_watch": "Harvest estimates, water levels on key shipping routes and India's monsoon outlook.",
+      "lesson": {
+        "concept": "How ocean warming reaches grocery bills",
+        "explanation": "El Niño is a warming of the central and eastern Pacific that shifts rainfall around the world. Droughts and floods cut harvests in some places. Low water in canals and rivers also limits how much ships can carry."
+      },
+      "sources": [
+        {
+          "name": "CNBC World Markets",
+          "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+          "published": "2027-01-01"
+        }
+      ],
+      "published": "2027-01-01",
+      "follows_up": "world-2026-12-31-el-nino-heat-india-air"
+    },
+    {
+      "id": "world-2027-01-02-conversation-kelvin-waves",
+      "title": "Explainer: the thousand kilometre Kelvin wave behind El Niño headlines",
+      "section": "explainers",
+      "topic": "climate",
+      "regions": [
+        "Oceania",
+        "Global"
+      ],
+      "what_happened": "The Conversation explains Kelvin waves, which are in the news as one of the strongest El Niños on record builds.",
+      "confirmed_facts": [
+        "Kelvin waves are very long waves linked to how El Niño develops."
+      ],
+      "why_it_matters": "Knowing the mechanism makes El Niño forecasts much easier to follow.",
+      "what_to_watch": "Ocean temperature updates over the coming months.",
+      "lesson": {
+        "concept": "Kelvin waves",
+        "explanation": "When Pacific trade winds weaken, warm water piled up in the west can surge east as a very wide, low wave. It takes weeks to months to cross the ocean. It pushes the cold layer deeper off South America, which warms the surface there.",
+        "learn_more": {
+          "title": "What are Kelvin waves? NOAA",
+          "url": "https://oceanservice.noaa.gov/facts/kelvin-waves.html"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Conversation (Australia)",
+          "url": "https://theconversation.com/meet-kelvin-the-thousand-kilometre-wave-youve-never-heard-of-298362",
+          "published": "2026-12-31"
+        }
+      ],
+      "published": "2026-12-31"
+    },
+    {
+      "id": "world-2027-01-02-conversation-animal-antifreeze",
+      "title": "Explainer: the natural antifreeze that helps animals survive cold",
+      "section": "explainers",
+      "topic": "science",
+      "regions": [
+        "Global"
+      ],
+      "what_happened": "The Conversation explains how some species carry proteins that protect them against freezing damage.",
+      "confirmed_facts": [
+        "The proteins guard against biological damage caused by temperatures below zero."
+      ],
+      "why_it_matters": "It is a neat case of evolution solving a physics problem, with possible uses in storing food and tissue.",
+      "what_to_watch": "Research that borrows these proteins for medicine and food.",
+      "lesson": {
+        "concept": "How antifreeze proteins work",
+        "explanation": "Freezing harms cells mainly because ice crystals grow and tear them. Antifreeze proteins stick to tiny new crystals and stop them growing. This lowers the freezing point of body fluids without needing huge amounts of salt or sugar."
+      },
+      "sources": [
+        {
+          "name": "The Conversation (UK)",
+          "url": "https://theconversation.com/how-some-animals-use-a-natural-antifreeze-to-survive-the-bitter-cold-298883",
+          "published": "2026-12-31"
+        }
+      ],
+      "published": "2026-12-31"
+    }
+  ],
+  "generated_at": "2027-01-02T03:18:29Z",
+  "generator": "claude-scheduled-task",
+  "notes": "Indian Express India, Indian Express Explained, RBI press releases and Reddit did not load today. The market figures are from 1 January, before the new strikes on Iran.",
+  "briefs": [
+    {
+      "title": "New Year truce between Russia and Ukraine ends in mutual accusations",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
+      "source": "The Guardian",
+      "section": "conflict_disaster",
+      "published": "2027-01-02",
+      "line": "Both sides report violations."
+    },
+    {
+      "title": "Deadly flash flood wipes away villages in Nepal and Tibet",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wcWFVNy1DU1gzOVRxSnJsS09GVk40MjlKSEcwS3J2eDZfbVEtT0g4Y2FHR1hrTGZzdVE5V0lqcnhOSU1TUkxndWNIMGpubk51Wm01UE9wTVpFZmZiSi14MTlqb29tTnpZeWRDNkpOTnBERDVZWDJoX1BLONIBe0FVX3lxTE1FNE5QV3J1MWE2OXltMXpJRjZvX2thVmEtRHdMTC1kWENkaUhsZXlaWGs5aWlGV1RuSkw3SkNsZjRHVmlNNTdiLUZWZTRBT0VuNHhWWVJVSTNOWlo2M3pSV0FjeFlxNkNLZmstMWhzWVBKeXM4c3UwRFg5WQ?oc=5",
+      "source": "DW.com",
+      "section": "conflict_disaster",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Four dead and 14 missing in a flash flood in Central Sulawesi",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2M2Njc3NHJpMXcxLWJDMkQ4a3JrR3BSeERhYjNmbHI1TVgtRDNoMl9tYUxQWUZZQXJWSVNvVUE0NFZfTmdPdGFuQnhKTHJRTlVGcTVQTHlMUGxEY3BPYlpaQ2ZvakJ0ekxUT1JWcDBVdlpMZUJMWEotc0swUlJHZzUwX01IcnFVZ3ZCQXMwNnVLZ1g3a3NhLWRJamNRYjJiR3RRLVRWN1lkSkdRVkJtZVBPd3RFdnllWEpJeWRBSnY?oc=5",
+      "source": "Reuters",
+      "section": "conflict_disaster",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Fears grow of a wider war as Sudan's fighting shifts to the Ethiopian border",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWjR6TlloRE5HWVdNRi1JckFLRlB2bzQ1OXBIcUJpRTMxenRjNXExWGlaNXZ1NGpBblU3M1ZKd1RhQk9JRFpWOGlFWmFndlpYU1VOU0tyUmF2Z1c3NFhnUHV4XzMyQ1NQbFNFTkpheU1tVUlVaURvUzlyZ19INGpPMEw5NWFLRjVia0JuaHAtZFI3OUtvVXZJQkRwUzJtTHZLS2VzVGRBb2RROG82QnlSQdIBtgFBVV95cUxOSFY5RVY0eElIbDhBRDV4NlhqLVFuT2I2V0pIcVNjUWcycDlNWVBqT3h2OVFwbGU3NFBVTm1GQWNYeEVlaDBVQV9Ib3RhV2dCZXdPWW9NVUl6YUxDLUl2TGtwY2lfcDhlV0ZQdEkxNjNrUlhYMkVWQnhNSUU5UTl3bXlpQzUzRDZEeVZFZmxqX0xjcnB4ZUg1TFZ3R1VMWjU2TXFMeGdRVXRuQ0pWQzROOVpOeHd0dw?oc=5",
+      "source": "Al Jazeera",
+      "section": "conflict_disaster",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Two Indian seafarers missing after a tanker is hit near Hormuz",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdUhCUkI3RmI0eTlGc3JaU0dIalgwbzZna2tsaU9ibW9HNDQtTVdnQjhNZmNGR192bTI3UXV4VEdFX183ZEZSUEdVRDBmMHlvQ2V4WjZWM2tyc1g3c2hpUEtCTEFEVTVLTnNQZkpORWxDMkJ5QjNZRkhzOXVFUVJEYUxZMDk0UDNNcllYY2JHdnhCMEViMDhLenU0Z2x3WFN6cWxWZ2V4Vm9KYXRwSE96VklVMzRURndlRC1iLVJJbFRoN0xTdWE2TXgwUERZS19NLVFVWjljSHNXR3dEenJyblRHRnhtOHpvYmc?oc=5",
+      "source": "The Times of India",
+      "section": "conflict_disaster",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Iran planned talks with regional powers as the US weighed strikes",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnRnYTB0TnlyNTRTand4ZjlZSGhxU3RrbUhNeUNmTkdoeHhDRnktdUg3MzRKM2VGdU1LMGVYWjh3VjBfTl9lOEVBc1hvUFdJSzNmdi1GWDIyX1ROVW9uMnpzblNTY0FOYnYyc1ViWFNhZDdBaElkTWtXeEQ2NXpMSTI3N3plQ0d6LXBiMGdsTTVGRUJOX3kxZkhKdlZkNDQ?oc=5",
+      "source": "The New York Times",
+      "section": "geopolitics",
+      "published": "2027-01-01",
+      "line": "The plan was reported before the attack."
+    },
+    {
+      "title": "US prepares for a possible second round of strikes on Cuba",
+      "url": "https://www.thehindu.com/news/international/us-prepares-for-possible-second-round-of-strikes-in-cuba-wsj-reports/article71881530.ece",
+      "source": "The Hindu International",
+      "section": "geopolitics",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Japan and India agree to deepen defence industry cooperation",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TY2F0eF93TWR0Rm9QUUxIZmtOUk5BUHpjTDNUUktQYk1YMUdoUU01SkFveThnb0pPNTZPaWFtVGh3amNXN3NRTlY4S3dING1reFBpQ19hUS1qVWJ4V3c?oc=5",
+      "source": "朝日新聞",
+      "section": "geopolitics",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "China vows countermeasures over a US law banning Chinese cars",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
+      "source": "Reuters",
+      "section": "geopolitics",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Trump names EPA chief Lee Zeldin as acting UN ambassador",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+      "source": "The Guardian Environment",
+      "section": "leadership",
+      "published": "2026-12-31",
+      "line": "Mike Waltz moves to be White House press secretary."
+    },
+    {
+      "title": "Arthur Dowers is sworn in as Aruba's prime minister",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sdFRaSFhhTkJWNWtoSFhtZ2N5TG9CMDdZUHdZZGdUZEMtUnVhNkZpSlllXzB0cFFHUDRUbEg3emNxQVlpRGV1Y01XVVNzQQ?oc=5",
+      "source": "NoticiaCla",
+      "section": "leadership",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Petronet LNG declares force majeure as Qatar supply stays uncertain",
+      "url": "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html",
+      "source": "Mint Markets",
+      "section": "economy_markets",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "New RBI rules on cyber fraud and loan recovery take effect",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BlMW5RdkxOYS1WRmJiMHp6Y1NQVVhxZ2tUSTI3anZSUlU1ZFNWNjJTZDNXeHJrZW5mQ1F3cDNvUlE3VWVKMVZ3RElzUlNjQ00tWmM3V1FsbUcwRlJSTDZrMHl1U1V6bms4TjhCYmhiV2VPc3RoRkc0Y0xjVGJ2ZjlwMXlId0Y4elliTDJ2Q3psZk9GYkdDemI2UjR1M3A1d2loaUROOA?oc=5",
+      "source": "News On AIR",
+      "section": "economy_markets",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "UPI hits a record ₹32.4 lakh crore in December",
+      "url": "https://www.thehindu.com/business/upi-transactions-hit-record-high-of-324-lakh-crore-in-december/article71879279.ece",
+      "source": "The Hindu Business",
+      "section": "economy_markets",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "RBI reports 166.88 billion dollars of inflows through its special swap facility",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0cxNjl0UTBtLU1EeC0tWXpGUHNzLUpzX09sWWFuOWJkYlJVc2p1NU5VX0JJcU96ejg1VllFSmFnUzFFRkd5UlNKd0daNlRBUkFMLUs2MzZWQzk1ZHJjRU5YcEZqbVBPclNROGhGcE9LS1FoR0stLVlfWWRlQ3NzN1hvUUhTYkRIRXZ0emIxVTktQ2YyT0g5bVV3?oc=5",
+      "source": "News On AIR",
+      "section": "economy_markets",
+      "published": "2027-01-02"
+    },
+    {
+      "title": "US copper tariff puts Indian cable makers' margins in focus",
+      "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html",
+      "source": "Mint Markets",
+      "section": "economy_markets",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Adani Group plans 100 billion dollars across AI data centres, energy and manufacturing",
+      "url": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+      "source": "The Hindu Business",
+      "section": "business",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "PE and VC investment in India rose 23.8% to 48.5 billion dollars in 2026",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUFpsNXNWOE1VLWhrTEZ2N1h3TWdVWnJEdXQyWWxrcktrQnpOWGhfcndMX2ZmRG5RU0dfTjZta3RwZmozVXd0cEo4Q0ZoUWo1bWVFc3RaVUYtSGtRclZoMGNHT2JwVzV6VHB3S29IMTVaOGRqcEJNWExKQm5RMDBySVVPbE9SWG5oYjFkOWtqTlZUYWcxUXdZREtDQi1PZ3l2NF9VZ1dFaEp4dlA3Ylh4dXM1bXFfTm1URXBwSE5RaUlJOWlfalBRSXpsNzNBTEs0LVQ3b0EtRnd5alHSAeABQVVfeXFMTkF4UF9hNDNRdHFadE95eXoyaEpJU0pGV2xzN2xYZVkzWXZ5LTA1RElwZWdQUEliWnl2S3h2QWpRb0U2d1Z5ZTQ3TEdKT2dManpqaUg5Q1EtSVVuVDltc01zU0VwVjUyUnd2cE9ZeXMxVE1kTDVKT1IzVVZkaDRpWER0c3ltUVFxb1lwbkR3Y2R0MFFQODJoR2NIeUxBeGJweEg3M0dWOXFlTFk0V05KNmtURlJXbE5xWkZRQjRMWHdjTHFSMGs4b1dWbURmSnVtdE51OUVOT3JJNDNEei1rai0?oc=5",
+      "source": "Business Standard",
+      "section": "business",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "NDTV reports Indian bank customer data being sold online",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXZLcWxoaDlydksyekVzdS1JZ21wUTNnbV9tbVNyc24xakZ0LTlTQkM5R0hkOVh4UG5MNmpEcWVMZE9hZmN3WDNhcm9aWEZQVkdFVzhYUnhJdDN3bkVHNmJkNngtQzlWcUtvOWgyR0gzcXltX28xRjV4a2IxaFRROXZGTFFXTm5RNDVpT1BnaFVObkc2djU0bmYtNzc?oc=5",
+      "source": "NDTV",
+      "section": "technology",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "110 chip design startups get support under a ₹1,000 crore scheme",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQkJHaHBTdEthNkhDX2tJMEMwbElmSDRGdnlTRWVjXzVwanZjaklrSGd5cU5MOGVMQ1F0dU9KOVlHSEhwOHBkeW5fbkRRVkwtTk9RMDZHRWFvZ2g0end1R3RoY21Cci1WbExNeUlXNHRVRGdjQ2ViSEU4T0NzbWprRllmWkZsR1dUcWRnbzlRQTU2UWFONjNFWDNUemY4WW5Qdi1sczJ4X1dLNkRsSGJLVTVua2xIdzQ?oc=5",
+      "source": "Manufacturing Today India",
+      "section": "technology",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "India joins 24 countries in a global 6G initiative",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
+      "source": "News On AIR",
+      "section": "technology",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "River AI says a small team trained River-1 on under 8 million dollars of hardware",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMGk3UEVLUFZyQUNhLXlwWl85VnZQNVNuaTU0VC05UzFDQ3hNN01oc01YNjJkWnVIbXRHc3FROTBLbFF5QmZWbzk5YXV0Z01kRzJqRkUyVEF2cXZfMWozZlJNZ2hFNGw4NFJ0ZlNXTll5Rm1YQzBZTmI5Y213a3pnMDA5OC1XeERSd1VRMHRmQ1RaamxTZWx3cW5sZWk4VDBVOXhKaTlSbm5uaWg4RzNONmpnT0V0N3g4ZWxLZUZQNFRYdFM5Q08zQVVtdGs0SzliUkM0dVl1ODJKMnh0TmhJ?oc=5",
+      "source": "The Decoder",
+      "section": "technology",
+      "published": "2027-01-01",
+      "line": "The claim comes from the company's first release."
+    },
+    {
+      "title": "OpenAI's New Year's Eve maths papers: what is claimed and what is checked",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83VEZ3T0RoTmFjYzJQLXUtenFKYkdZVktGSFAyWGRiVGFpN2tZTHBzZEtxYkc3SjRTeUljMHUxaGhpUzVfaUNYa2VGdXZiandmNm9ybVliNEQ3bmFOZmc3bzZVUjVUQQ?oc=5",
+      "source": "Kingy AI",
+      "section": "science_space",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "NASA's Curiosity rover passes Opportunity's Mars longevity record",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjd4S01ndmQ4M3plQjJFMW14TlIwRXdaeFE5LXMyZUMzRnN6VmVSaE9CQ2NINnlWN19taXhMTENzZ2lWdWFGQ1VVLTYzVkxaX25yX1VRb09oR2lwdmpTWlQzbElkUXVuenNza1U3YnVzemhnNWZYY081bkZlUGdrV3RudXhnbUFveEJF?oc=5",
+      "source": "Interesting Engineering",
+      "section": "science_space",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Quadrantid meteor shower peaks this weekend",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHJHclRsVkNyRFlRaThCTkFBQ3Z5bDA1UkljWWhLSnZJOF9qZFFVZ2UwdVFZdEhiV25NU0pIR3lHWEJzMXJoRHkzT3pOWTNweUoxRERyeVd1WWJudUVYQnhtNUV1XzZKaGhncS02emExUjF6TVlQLVJLRUxGSWczYTZxTVVoZmhTZUVPa3lkRTLSAZYBQVVfeXFMTjhqRjdGd2xpb0llZFlWTkIzQ2dsZ0VaQWplektlRmQ4UVFYM2xKTG9FQXpQUG9MNXVCQndtZFlmS1VPS18xRmxqM2p1YTM3WUU0QWlyNmQ0MTlWTnBGQURzTVFyTkoyUkUwVnVIVTI0c094TGJiY2E5ellUWENBN2RUUTFUb1cySHN3WTdobDczWEE3WUdn?oc=5",
+      "source": "FOX Weather",
+      "section": "science_space",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Trump signs a NASA law backing a Moon base and a longer ISS life",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTWhXRTBpRnZ3MWd4RnBlQmt4U3RtVXVvdjAyZWs0MGdWZ2RqS1JzQWs3dWN4MFdQYmZWMC1RU2ZfWlBxcXhzNngteXN0REdhRjBITFlYUjlkTnZ3TXpCT2t4UlVDNXVmWS1UM1BHSHNQa19qYm12ZDhIcm5mRjE4dTBKcEdjaVUxM0M3YjVRSGg3SEZaOVhqeTlYNkZ3LWJuamtWMVZyWk1IbTAtdlFrN05XbGJpdlRmYlE?oc=5",
+      "source": "NDTV Profit",
+      "section": "science_space",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Study points to two types of brain cells linked to depression",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ROG5Pd2UyODlrWWRPZ2hNWVRkV0Nrd1VQWUVObDlfeFZicllIZE9TNTFzYV9sTnZFMUpTeUVqdEhvMmU3TDVkY05IMmV2c1RlaS1vU2I5TzZoX1dJYUh3WTlIWmdKVl9fR3JfaE1XTQ?oc=5",
+      "source": "Science Daily",
+      "section": "science_space",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Congo's Ebola outbreak could become the deadliest ever in 2027",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHE3eHpBSFFjd3Rlc1Jrb05EVUo4dGltUHllV1VuUFVOamxpc0dPZGZUZlBBTEJrZWM1YzhSd0hETkZVdVIweGZwS1k0QlRWY3gxcV9SOWhBUGpkNzRNWlNFYWRtSDlleGE3c3QxMWpNYjhlTktLbnNBQ3VWZUd6NkdPckZfQ0xTMzhnTFROREhvaXBtUGRB?oc=5",
+      "source": "The Independent",
+      "section": "health",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Parliamentary panel asks for a new law on women's online safety",
+      "url": "https://www.thehindu.com/news/national/parliamentary-committee-asks-govt-to-consider-new-law-for-womens-online-safety/article71880369.ece",
+      "source": "The Hindu Sci-Tech",
+      "section": "society",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Karnataka caps cab surge pricing at 20%",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-caps-cab-surge-pricing-at-20-revises-minimum-fares-across-vehicle-categories/article71880640.ece",
+      "source": "The Hindu National",
+      "section": "society",
+      "published": "2027-01-01"
+    }
+  ]
+}

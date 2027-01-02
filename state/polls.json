@@ -234,8 +234,11 @@
           "topic": "Attention sinks in hybrid recurrent and attention models"
         }
       ],
-      "status": "open",
-      "choices": []
+      "status": "closed",
+      "choices": [
+        "Long-term memory for agents",
+        "Agents that rewrite their own harness or weights"
+      ]
     }
   ]
 }

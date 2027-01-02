@@ -1,0 +1,14 @@
+{"t": "2027-01-02T01:16:40+00:00", "run": "weekly", "event": "start"}
+{"t": "2027-01-02T01:16:40+00:00", "run": "weekly", "read": "runbook and prompts", "chars": 114612}
+{"t": "2027-01-02T01:16:44+00:00", "run": "weekly", "read": "polls list --open", "chars": 568}
+{"t": "2027-01-02T01:16:45+00:00", "run": "weekly", "read": "context weekly --period", "chars": 75822}
+{"t": "2027-01-02T01:16:46+00:00", "run": "weekly", "read": "reading show --week", "chars": 122}
+{"t": "2027-01-02T01:16:51+00:00", "run": "weekly", "read": "reading updates --week", "chars": 11798}
+{"t": "2027-01-02T01:16:59+00:00", "run": "weekly", "read": "polls close --kind", "chars": 609}
+{"t": "2027-01-02T01:17:00+00:00", "run": "weekly", "read": "candidates arxiv --trending-week", "chars": 9141}
+{"t": "2027-01-02T01:17:30+00:00", "run": "weekly", "read": "slack send --channel", "chars": 153}
+{"t": "2027-01-02T01:17:30+00:00", "run": "weekly", "read": "candidates arxiv --ranked", "chars": 154}
+{"t": "2027-01-02T01:17:31+00:00", "run": "weekly", "read": "candidates arxiv --trending-week", "chars": 9141}
+{"t": "2027-01-02T01:17:31+00:00", "run": "weekly", "read": "candidates arxiv --search", "chars": 52793}
+{"t": "2027-01-02T01:29:17+00:00", "run": "weekly", "read": "history rebuild", "chars": 98}
+{"t": "2027-01-02T01:29:45+00:00", "run": "weekly", "event": "end"}

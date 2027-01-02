@@ -5647,6 +5647,239 @@
       ],
       "status": "suggested",
       "url": null
+    },
+    "weekly:w-2027-W01-agent-memory": {
+      "date": "2027-01-04",
+      "title": "New in AI: long-term memory for agents, or who decides what to write down",
+      "category": "ai_study",
+      "dimensions": [
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-bring-back-a-detail": {
+      "date": "2027-01-04",
+      "title": "Bring back one small thing someone told you",
+      "category": "people",
+      "dimensions": [
+        "people"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-headless-memory": {
+      "date": "2027-01-04",
+      "title": "The flatworm that lost its head and seemed to keep its memory",
+      "category": "talking_point",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-ice-core-memory": {
+      "date": "2027-01-04",
+      "title": "The Earth's diary: 1.2 million years of air, sealed in ice",
+      "category": "new_knowledge",
+      "dimensions": [
+        "knowledge",
+        "world"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-la-jetee": {
+      "date": "2027-01-04",
+      "title": "La Jetée (1962): a film about one memory, made almost entirely of still photographs",
+      "category": "culture",
+      "dimensions": [
+        "culture"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-linear-b": {
+      "date": "2027-01-04",
+      "title": "Linear B: how a card index and an architect read a 3,000-year-old script",
+      "category": "new_knowledge",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-lru-paging-proof": {
+      "date": "2027-01-04",
+      "title": "What should a full memory throw away? Prove that LRU is k-competitive, then race it against a perfect oracle",
+      "category": "research_fundamentals",
+      "dimensions": [
+        "research",
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-memory-palace": {
+      "date": "2027-01-04",
+      "title": "Build a memory palace in your own home and store ten things in it",
+      "category": "making",
+      "dimensions": [
+        "curiosity",
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-memory-police": {
+      "date": "2027-01-04",
+      "title": "The Memory Police: Yoko Ogawa's island where things disappear, and then the memory of them",
+      "category": "culture",
+      "dimensions": [
+        "culture",
+        "people"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-onkalo": {
+      "date": "2027-01-04",
+      "title": "Onkalo: how do you keep a promise for 100,000 years?",
+      "category": "world_understanding",
+      "dimensions": [
+        "world",
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-oral-homer": {
+      "date": "2027-01-04",
+      "title": "How do you sing thousands of lines without a book? Milman Parry and the oral poets",
+      "category": "new_knowledge",
+      "dimensions": [
+        "knowledge",
+        "culture"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-patient-hm": {
+      "date": "2027-01-04",
+      "title": "Patient H.M.: the man who could learn a skill and not know he had learned it",
+      "category": "new_knowledge",
+      "dimensions": [
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-q-hourglass": {
+      "date": "2027-01-04",
+      "title": "An hourglass stands on a very precise scale. Does it weigh less while the sand is falling?",
+      "category": "question",
+      "dimensions": [
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-q-missing-numbers": {
+      "date": "2027-01-04",
+      "title": "Someone reads out the numbers 1 to 100 in random order but skips two. Can you find both by remembering only two totals?",
+      "category": "question",
+      "dimensions": [
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-q-plutonium": {
+      "date": "2027-01-04",
+      "title": "Plutonium-239 has a half-life of about 24,000 years. How long until only a thousandth is left?",
+      "category": "question",
+      "dimensions": [
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-q-reservoir": {
+      "date": "2027-01-04",
+      "title": "Names go past one at a time and you can remember only one. How do you pick a fair winner?",
+      "category": "question",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-recursion-theorem": {
+      "date": "2027-01-04",
+      "title": "Programs that print themselves: quines and the recursion theorem",
+      "category": "new_knowledge",
+      "dimensions": [
+        "knowledge",
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-self-rewriting-agents": {
+      "date": "2027-01-04",
+      "title": "New in AI: agents that rewrite their own harness or weights, and how to tell if they got better",
+      "category": "ai_study",
+      "dimensions": [
+        "research"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-spin-echo": {
+      "date": "2027-01-04",
+      "title": "The spin echo: a signal that dies, then comes back on command",
+      "category": "new_knowledge",
+      "dimensions": [
+        "knowledge"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-tsunami-stones": {
+      "date": "2027-01-04",
+      "title": "The stone that says: do not build any homes below this point",
+      "category": "talking_point",
+      "dimensions": [
+        "curiosity",
+        "world",
+        "culture"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-umm-kulthum": {
+      "date": "2027-01-04",
+      "title": "Umm Kulthum: the voice that emptied the streets of Cairo, in three songs",
+      "category": "culture",
+      "dimensions": [
+        "culture"
+      ],
+      "status": "suggested",
+      "url": null
+    },
+    "weekly:w-2027-W01-war-of-the-ghosts": {
+      "date": "2027-01-04",
+      "title": "The War of the Ghosts: why remembering is closer to rebuilding than replaying",
+      "category": "new_knowledge",
+      "dimensions": [
+        "knowledge",
+        "people"
+      ],
+      "status": "suggested",
+      "url": null
     }
   }
 }

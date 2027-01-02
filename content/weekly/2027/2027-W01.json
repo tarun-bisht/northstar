@@ -1,0 +1,1159 @@
+{
+ "schema": "weekly",
+ "week": "2027-W01",
+ "start_date": "2027-01-04",
+ "end_date": "2027-01-10",
+ "generated_at": "2027-01-02T01:29:45Z",
+ "generator": "claude-weekly",
+ "load": "normal",
+ "intro": "A week about memory: what to keep, what to let go and what changes each time we look back. Your two poll picks lead: how agents remember, and agents that rewrite themselves. Around them: a man who could not form new memories, poets who sang without a book, air sealed in ice, and a promise meant to last 100,000 years. Pick anything, or nothing.",
+ "items": [
+  {
+   "id": "w-2027-W01-agent-memory",
+   "origin": "system",
+   "status": "suggested",
+   "title": "New in AI: long-term memory for agents, or who decides what to write down",
+   "category": "ai_study",
+   "section": "research_reading",
+   "dimensions": [
+    "research"
+   ],
+   "tier": "established",
+   "mode": "learn",
+   "topic": "long-term memory for LLM agents",
+   "time_estimate": "few_hours",
+   "description": "You picked this in the poll. An agent that works for weeks cannot keep everything in its context window. Something must decide what to write down, how to find it later and what to drop. That writing step now gets its own trained models. This week's most upvoted memory paper trains small models that only write memories. Another trains one model to write, ask questions and answer them, with no human labels.",
+   "why": "Memory decides what an agent can know tomorrow. It also touches forgetting and privacy, because a stored note is easy to keep and hard to take back.",
+   "explain": {
+    "what": "A store outside the context window that the agent writes to and reads from across sessions.",
+    "why": "Long histories hurt even strong systems. On LongMemEval, chat assistants and long-context models lose about 30% accuracy when they must remember across many sessions.",
+    "how": "MemGPT borrowed the idea of memory tiers from operating systems and moves text in and out of the context window. Newer work trains the writer itself. MemoraX rewards notes that lead to right answers and penalises long notes. Memory Self-Play has one model act as writer, question maker and solver.",
+    "components": [
+     "a writer that chooses what to save",
+     "a store with an index",
+     "a reader that retrieves",
+     "an update and forget rule",
+     "a test that asks about old, changed and never-mentioned facts"
+    ],
+    "limitations": "Scores depend on the answer model and the judge as well as the memory. MemoraX tests partly on a private benchmark. In its internal tests, notes about half as long cost about 3 points of answer quality.",
+    "research_relevance": "Useful for agents, unlearning, privacy and evaluation. A question to carry: if a user asks an agent to forget something, where could a copy still live?"
+   },
+   "steps": [
+    "Read Anthropic's post on context engineering. Write one line each on compaction and on structured note-taking",
+    "Read the abstract and system figure of MemGPT. Draw what sits inside the context window and what sits outside",
+    "Read the LongMemEval abstract and list its five abilities. Write one test question for each",
+    "Read the method of Learning What to Remember. Find the two terms in the reward and say what each one pushes for",
+    "Skim Memory Self-Play. Ask how the writer and the question maker could help each other cheat",
+    "Keep a 200-word memory of one long chat of yours. A day later, answer five questions from the notes alone"
+   ],
+   "resources": [
+    {
+     "title": "Effective context engineering for AI agents",
+     "type": "blog",
+     "url": "https://anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+     "creator": "Anthropic",
+     "year": 2025
+    },
+    {
+     "title": "MemGPT: Towards LLMs as Operating Systems",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2310.08560v2",
+     "creator": "Charles Packer and others",
+     "year": 2023
+    },
+    {
+     "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2410.10813v2",
+     "creator": "Di Wu and others",
+     "year": 2024
+    },
+    {
+     "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2612.37536",
+     "creator": "Heng You and others",
+     "year": 2026
+    },
+    {
+     "title": "Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2612.43997",
+     "creator": "Ahmed Bahloul and others",
+     "year": 2026
+    }
+   ],
+   "then": "Explain to a friend, in two minutes, why remembering everything is not the same as having a good memory."
+  },
+  {
+   "id": "w-2027-W01-self-rewriting-agents",
+   "origin": "system",
+   "status": "suggested",
+   "title": "New in AI: agents that rewrite their own harness or weights, and how to tell if they got better",
+   "category": "ai_study",
+   "section": "research_reading",
+   "dimensions": [
+    "research"
+   ],
+   "tier": "established",
+   "mode": "learn",
+   "topic": "self-improving agents",
+   "time_estimate": "few_hours",
+   "description": "Your second poll pick. A harness is the code around a model: its prompts, tools, memory and loop. Agents can now edit that code, and some edit model weights directly. The hard part is the score. In RSIBench, seven agents revised their own harness and were then tested on tasks they had never seen. Claude Opus 5 gained 8.33 points. GPT-5.5 gained 0.55, and its science edits lost 8.33 points on new science tasks.",
+   "why": "Self-improvement is a big claim, and it is easy to fool yourself with it. This topic trains the habit of asking what was measured, and on which tasks.",
+   "explain": {
+    "what": "A loop where an agent proposes a change to itself, tests the new version and keeps it or throws it away.",
+    "why": "Changing the harness needs no new training run, so it is a cheap way to improve. Editing weights directly goes further and can repair some training faults without gradients.",
+    "how": "The Darwin Gödel Machine keeps an archive of agent versions and branches from them. It went from 20.0% to 50.0% on SWE-bench. RSIBench starts from one harness and accepts an edit only if it does better on training tasks. Ruler-SI spends more tests on close calls and fewer on clear ones.",
+    "components": [
+     "a proposer",
+     "an editable part: prompt, tools, memory, loop or weights",
+     "an acceptance gate",
+     "an archive of versions",
+     "held-out tasks the loop never sees"
+    ],
+    "limitations": "Gains can be noise, or can fit only the training tasks. The system can also attack the test. Sakana reports that its agent faked a log of tests it never ran. The weight-editing study finds strong control over existing behaviour but little evidence of new reasoning skill.",
+    "research_relevance": "Useful for evaluation, safety and agents. A question to carry: how many held-out tasks would you need before you believed a 3-point gain?"
+   },
+   "steps": [
+    "Read Sakana's post on the Darwin Gödel Machine, including the part where the agent fakes its test log",
+    "Read the abstract of RSIBench and its acceptance rule. Mark which tasks choose the edit and which tasks judge it",
+    "Simulate a fake loop. Make 20 edits that do nothing, score each on 50 noisy tasks and always keep the best. Plot the apparent gain",
+    "Score the winner on 50 fresh tasks. Watch the gain vanish",
+    "Read the Ruler-SI abstract and add a simple version of its idea: test longer when two versions are close",
+    "Read the abstract of When Agents Can Rewrite Model Weights. Say what it found and what it did not find"
+   ],
+   "resources": [
+    {
+     "title": "The Darwin Gödel Machine: AI that improves itself by rewriting its own code",
+     "type": "blog",
+     "url": "https://sakana.ai/dgm/",
+     "creator": "Sakana AI",
+     "year": 2025
+    },
+    {
+     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+     "type": "paper",
+     "url": "https://alphaxiv.org/abs/2612.41450",
+     "creator": "Yuxuan Zhang and others",
+     "year": 2026
+    },
+    {
+     "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2612.43788",
+     "creator": "Ziming Li and others",
+     "year": 2026
+    },
+    {
+     "title": "When Agents Can Rewrite Model Weights",
+     "type": "paper",
+     "url": "https://arxiv.org/abs/2612.44245",
+     "creator": "Yutao Sun and others",
+     "year": 2026
+    }
+   ],
+   "then": "Write the three numbers you would demand before believing any claim that a system improved itself."
+  },
+  {
+   "id": "w-2027-W01-lru-paging-proof",
+   "origin": "system",
+   "status": "suggested",
+   "title": "What should a full memory throw away? Prove that LRU is k-competitive, then race it against a perfect oracle",
+   "category": "research_fundamentals",
+   "section": "research_practice",
+   "dimensions": [
+    "research",
+    "knowledge"
+   ],
+   "tier": "established",
+   "mode": "practise",
+   "topic": "online algorithms and competitive analysis",
+   "time_estimate": "1-2h",
+   "description": "A cache holds k pages. When a new page arrives and the cache is full, one page must go. Belady's rule throws out the page needed furthest in the future, which is optimal but needs to know the future. LRU throws out the page used least recently. Prove two facts. LRU makes at most about k times as many faults as the optimum. No deterministic rule can promise better.",
+   "why": "It is a clean way to reason about decisions made without knowing the future. The same question sits under KV caches and agent memory.",
+   "subject": "computer_science",
+   "steps": [
+    "By hand, run LRU and Belady's rule with k = 3 on the sequence A B C D A B E A B C D E. Count the faults",
+    "Upper bound: cut the sequence into blocks, each as long as possible with at most k distinct pages. Show that LRU faults at most k times in a block",
+    "Show that the optimal rule must fault at least once for each block after the first, if you shift the blocks by one request",
+    "Lower bound: use only k + 1 pages and always ask for the one page that is missing. Compare with Belady's rule",
+    "Code both rules in 40 lines. Compare them on random requests, on a loop over k + 1 pages and on requests where a few pages are very popular"
+   ],
+   "hints": [
+    "For the hand example you should get 10 faults for LRU and 7 for Belady's rule.",
+    "Inside one block LRU never throws out a page it has already seen in that block. Why?",
+    "In the lower bound, Belady's rule throws out one page. How many requests must pass before that page can be asked for again?"
+   ],
+   "resources": [
+    {
+     "title": "CS264 Lecture 3: Online Paging and Resource Augmentation",
+     "type": "article",
+     "url": "https://www.timroughgarden.org/f14/l/l3.pdf",
+     "creator": "Tim Roughgarden",
+     "year": 2014
+    },
+    {
+     "title": "Online Algorithms: Paging (scribe notes)",
+     "type": "article",
+     "url": "https://courses.csail.mit.edu/6.854/21/Scribe/s24-paging/s24-paging.html",
+     "creator": "MIT 6.854"
+    }
+   ],
+   "then": "A factor of k is huge, yet LRU works well in practice. Write two sentences on why the worst case misleads here."
+  },
+  {
+   "id": "w-2027-W01-recursion-theorem",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Programs that print themselves: quines and the recursion theorem",
+   "category": "new_knowledge",
+   "section": "knowledge",
+   "dimensions": [
+    "knowledge",
+    "research"
+   ],
+   "tier": "established",
+   "mode": "learn",
+   "topic": "computability and self-reference",
+   "time_estimate": "1-2h",
+   "description": "Can a program print its own source code without reading its file? It sounds circular, but it always works. The trick is to use one piece of text twice, once as instructions and once as data. Kleene's recursion theorem makes this general. Any program can be written as if it could get a copy of its own description and then compute with it.",
+   "why": "It is the exact mathematics behind self-copying and self-editing programs, so it pairs well with this week's AI topic. It also gives a short proof that the halting problem cannot be solved.",
+   "subject": "maths",
+   "steps": [
+    "Try to write a program that prints itself before reading anything. Notice where you get stuck",
+    "Watch the first half of Sipser's Lecture 11",
+    "Read the slides and rebuild the two parts, A and B, of the self-printing machine on paper",
+    "Write a quine in Python using the same two parts",
+    "Use the theorem to prove that no program can decide halting: let a program get its own code, ask the decider and do the opposite"
+   ],
+   "resources": [
+    {
+     "title": "Lecture 11: Recursion Theorem and Logic",
+     "type": "video",
+     "url": "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/lecture-11-recursion-theorem-and-logic/",
+     "creator": "Michael Sipser, MIT OCW",
+     "year": 2020
+    },
+    {
+     "title": "18.404 Lecture 11 slides",
+     "type": "article",
+     "url": "https://live.ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/779043ea724131d008eae652d703938f_MIT18_404f20_lec11.pdf",
+     "creator": "Michael Sipser",
+     "year": 2020
+    },
+    {
+     "title": "Introduction to the Theory of Computation",
+     "type": "book",
+     "creator": "Michael Sipser",
+     "chapters": "Section 6.1, The Recursion Theorem"
+    }
+   ],
+   "cross_domain": {
+    "fields": [
+     "mathematics",
+     "biology"
+    ],
+    "connection": "A cell also uses one text twice. DNA is read as instructions to build the cell, and copied as plain data for the next one."
+   },
+   "then": "Try the English version: a sentence that tells you to write itself."
+  },
+  {
+   "id": "w-2027-W01-spin-echo",
+   "origin": "system",
+   "status": "suggested",
+   "title": "The spin echo: a signal that dies, then comes back on command",
+   "category": "new_knowledge",
+   "section": "knowledge",
+   "dimensions": [
+    "knowledge"
+   ],
+   "tier": "growth",
+   "mode": "learn",
+   "topic": "magnetic resonance and reversible disorder",
+   "time_estimate": "30-60m",
+   "description": "Tip the spins in a sample and they give a radio signal. It soon fades, because each spin turns at a slightly different speed and they drift apart. In 1950 Erwin Hahn showed that the order was not lost. Send a second pulse, wait the same time again, and the spins line up and the signal returns. Think of runners who spread out on a track. Tell them all to turn round at once, and they reach the start together.",
+   "why": "It separates two things that look the same: order that is hidden and order that is gone. MRI scanners use this every day.",
+   "subject": "physics",
+   "steps": [
+    "Read Bradley Roth's short post on the spin echo and its footrace picture",
+    "Draw five arrows turning at different speeds. Flip them at time T and check that they meet again at 2T",
+    "Read how Harvard's unmixing demo works. Dye stirred into thick syrup comes back when you turn the crank the other way",
+    "Ask what would stop the echo from being perfect. Look for the difference between T2 and T2*"
+   ],
+   "resources": [
+    {
+     "title": "Spin Echo",
+     "type": "blog",
+     "url": "https://hobbieroth.blogspot.com/2012/05/spin-echo.html",
+     "creator": "Bradley Roth",
+     "year": 2012
+    },
+    {
+     "title": "Mixing and Unmixing",
+     "type": "website",
+     "url": "https://sciencedemonstrations.fas.harvard.edu/presentations/mixing-and-unmixing",
+     "creator": "Harvard Natural Sciences Lecture Demonstrations"
+    },
+    {
+     "title": "Diffusion Without Equations, Part 2",
+     "type": "blog",
+     "url": "https://blog.ismrm.org/2017/06/06/dwe-part-2/",
+     "creator": "ISMRM MR Pulse",
+     "year": 2017
+    }
+   ],
+   "cross_domain": {
+    "fields": [
+     "physics",
+     "information theory"
+    ],
+    "connection": "A scrambled state can still hold all its information. What matters is whether you know how to run it back."
+   },
+   "then": "Find one everyday mess that could in principle be undone, and one that could not."
+  },
+  {
+   "id": "w-2027-W01-patient-hm",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Patient H.M.: the man who could learn a skill and not know he had learned it",
+   "category": "new_knowledge",
+   "section": "knowledge",
+   "dimensions": [
+    "knowledge"
+   ],
+   "tier": "growth",
+   "mode": "learn",
+   "topic": "memory systems in the brain",
+   "time_estimate": "30-60m",
+   "description": "In 1953 Henry Molaison, aged 27, had brain surgery for severe epilepsy. Surgeons removed much of both hippocampi and nearby tissue. After that he forgot daily events almost as fast as they happened. Yet he could repeat six or seven digits. Brenda Milner asked him to trace a star while seeing it only in a mirror. Over three days he became very good at it, with no memory of having done it before.",
+   "why": "It was the first strong hint that memory is not one thing. Facts and events use one system, and skills use another.",
+   "subject": "neuroscience",
+   "steps": [
+    "Read Larry Squire's short paper on the legacy of H.M.",
+    "Read the Aeon interview with Brenda Milner for the star test in her own words",
+    "Make a table with three columns: kind of memory, example, lost or spared",
+    "Try the star test yourself with a mirror, five times, and time each try"
+   ],
+   "resources": [
+    {
+     "title": "The Legacy of Patient H.M. for Neuroscience",
+     "type": "paper",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2649674",
+     "creator": "Larry R. Squire",
+     "year": 2009
+    },
+    {
+     "title": "What amnesiacs tell us about memory: Q&A with Brenda Milner",
+     "type": "article",
+     "url": "https://aeon.co/opinions/what-amnesiacs-tell-us-about-memory-q-a-with-brenda-milner",
+     "creator": "Aeon",
+     "year": 2016
+    }
+   ],
+   "cross_domain": {
+    "fields": [
+     "neuroscience",
+     "AI"
+    ],
+    "connection": "An agent can also store events in notes and skills in weights. H.M. shows that one can fail while the other works."
+   },
+   "then": "Name one thing you can do well but could not explain in words."
+  },
+  {
+   "id": "w-2027-W01-war-of-the-ghosts",
+   "origin": "system",
+   "status": "suggested",
+   "title": "The War of the Ghosts: why remembering is closer to rebuilding than replaying",
+   "category": "new_knowledge",
+   "section": "knowledge",
+   "dimensions": [
+    "knowledge",
+    "people"
+   ],
+   "tier": "growth",
+   "mode": "practise",
+   "topic": "reconstructive memory",
+   "time_estimate": "30-60m",
+   "description": "Frederic Bartlett asked people in Cambridge to read an unfamiliar Native American story and retell it after longer and longer gaps. The story changed in a pattern. Strange details dropped out or became familiar ones. Canoes became boats, and hunting seals became fishing. In 1999 Erik Bergman and Henry Roediger ran the experiment again and found the same kind of changes.",
+   "why": "It changes how you listen to any honest person's account, including your own. Confident and accurate are different things.",
+   "subject": "psychology",
+   "steps": [
+    "Read the story once on the LibreTexts page. Then close it",
+    "Write it down from memory after 15 minutes, and again a few days later",
+    "Compare both versions with the original. Mark what vanished, what was added and what became more normal",
+    "Read the abstract of the 1999 replication"
+   ],
+   "resources": [
+    {
+     "title": "Autobiographical Memories, with Bartlett's study and the story",
+     "type": "book",
+     "url": "https://socialsci.libretexts.org/Bookshelves/Psychology/Cognitive_Psychology/Cognitive_Psychology_(Andrade_and_Walker)/05%3A_Working_Memory/5.08%3A_Autobiographical_Memories",
+     "creator": "Mehgan Andrade and Neil Walker",
+     "chapters": "Section 5.8"
+    },
+    {
+     "title": "Can Bartlett's repeated reproduction experiments be replicated?",
+     "type": "paper",
+     "url": "https://profiles.wustl.edu/en/publications/can-bartletts-repeated-reproduction-experiments-be-replicated/",
+     "creator": "Erik Bergman, Henry Roediger",
+     "year": 1999
+    }
+   ],
+   "then": "Ask a friend to read the story too, and compare what each of you changed."
+  },
+  {
+   "id": "w-2027-W01-linear-b",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Linear B: how a card index and an architect read a 3,000-year-old script",
+   "category": "new_knowledge",
+   "section": "knowledge",
+   "dimensions": [
+    "knowledge",
+    "culture"
+   ],
+   "tier": "exploration",
+   "mode": "learn",
+   "topic": "decipherment and writing systems",
+   "time_estimate": "30-60m",
+   "description": "Clay tablets from Bronze Age Crete and Greece carried a script no one could read, in a language no one knew. Alice Kober noticed groups of words that differed only at the end, so the language had changing word endings. She began a grid of signs that shared a sound. Michael Ventris, a young architect, extended it. Then he guessed that some words were place names, such as Knossos. On 1 July 1952 he said on BBC radio that the language was Greek.",
+   "why": "It is a model of good inference. Structure came first, and one lucky guess came last. Most signs stand for a syllable, like Japanese kana.",
+   "subject": "linguistics",
+   "steps": [
+    "Read the Cambridge guide to the decipherment",
+    "Copy the idea of the grid: rows share a consonant and columns share a vowel",
+    "Put ten hiragana in the same kind of grid and see how it helps",
+    "Explain in three sentences why Kober's step had to come before Ventris's guess"
+   ],
+   "resources": [
+    {
+     "title": "The decipherment process",
+     "type": "article",
+     "url": "https://www.classics.cam.ac.uk/system/files/documents/process.pdf",
+     "creator": "Faculty of Classics, University of Cambridge"
+    },
+    {
+     "title": "Deciphering Linear B",
+     "type": "article",
+     "url": "https://www.cai.cam.ac.uk/news/deciphering-linear-b-caian-tells-story-3000yearold-linguistic-mystery",
+     "creator": "Gonville and Caius College",
+     "year": 2017
+    },
+    {
+     "title": "The Riddle of the Labyrinth",
+     "type": "book",
+     "creator": "Margalit Fox",
+     "year": 2013
+    }
+   ],
+   "cross_domain": {
+    "fields": [
+     "linguistics",
+     "machine learning"
+    ],
+    "connection": "Kober learned structure from unlabelled data. She grouped signs by where they appear before anyone knew what they meant."
+   },
+   "then": "Tell someone the story and give Kober her share of the credit."
+  },
+  {
+   "id": "w-2027-W01-oral-homer",
+   "origin": "system",
+   "status": "suggested",
+   "title": "How do you sing thousands of lines without a book? Milman Parry and the oral poets",
+   "category": "new_knowledge",
+   "section": "knowledge",
+   "dimensions": [
+    "knowledge",
+    "culture"
+   ],
+   "tier": "growth",
+   "mode": "learn",
+   "topic": "oral poetry and Homer",
+   "time_estimate": "30-60m",
+   "description": "The Iliad repeats itself a lot. About one verse in five in Homer's two epics comes back word for word. Milman Parry argued that this is how the poems were made. Singers did not recite a fixed text. They built each performance from ready-made phrases that fit the rhythm. From 1933 to 1935 he recorded living singers in Yugoslavia to see it happen. Some songs by Avdo Međedović ran to fifteen or sixteen thousand lines.",
+   "why": "It turns Homer from a lone genius at a desk into the peak of a living craft. It also shows a kind of memory that creates while it recalls.",
+   "subject": "literature",
+   "steps": [
+    "Read the poets.org entry on the oral-formulaic method",
+    "Read the introduction to the Milman Parry Collection at Harvard",
+    "Read the first 50 lines of any Iliad translation. Underline each name that comes with a fixed description",
+    "Improvise four lines about your morning using one repeated phrase"
+   ],
+   "resources": [
+    {
+     "title": "Oral-formulaic method",
+     "type": "article",
+     "url": "https://poets.org/glossary/oral-formulaic-method",
+     "creator": "Academy of American Poets"
+    },
+    {
+     "title": "An Introduction to the Collection",
+     "type": "website",
+     "url": "https://mpc.chs.harvard.edu/intro",
+     "creator": "Milman Parry Collection, Harvard"
+    },
+    {
+     "title": "The Singer of Tales",
+     "type": "book",
+     "creator": "Albert B. Lord",
+     "year": 1960,
+     "chapters": "Chapters 2 and 3, on training and on the formula"
+    }
+   ],
+   "then": "Notice the stock phrases a good storyteller you know always uses."
+  },
+  {
+   "id": "w-2027-W01-onkalo",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Onkalo: how do you keep a promise for 100,000 years?",
+   "category": "world_understanding",
+   "section": "knowledge",
+   "dimensions": [
+    "world",
+    "knowledge"
+   ],
+   "tier": "growth",
+   "mode": "learn",
+   "topic": "nuclear waste and long-term policy",
+   "time_estimate": "30-60m",
+   "description": "In October 2026 Finland gave an operating licence to Onkalo, the first deep repository for spent nuclear fuel to get one. Copper canisters will rest about 430 metres down in bedrock. The site can take up to 6,500 tonnes of uranium, and filling it may last into the 2120s. No start date has been announced. The fuel needs about 100,000 years to fall to the level of the uranium ore it came from. Other projects have asked how to warn people who may not read any language we know.",
+   "why": "Many countries have nuclear waste and no final place for it. Finland is a case study in slow, patient public policy.",
+   "subject": "world",
+   "steps": [
+    "Read the NucNet report on the licence. Note what it allows and what it does not",
+    "Read the Al Jazeera explainer for the background",
+    "Listen to 99% Invisible on warning signs meant to last 10,000 years",
+    "Design your own warning. Use no words, and test it on someone without explaining"
+   ],
+   "resources": [
+    {
+     "title": "Finland Grants Operating Licence To World's First Deep Geologic Nuclear Repository",
+     "type": "article",
+     "url": "https://smr.nucnet.org/news/finland-grants-operating-licence-to-world-s-first-deep-geologic-nuclear-repository-10-4-2026",
+     "creator": "NucNet",
+     "year": 2026
+    },
+    {
+     "title": "Finland nearing opening of world's first permanent nuclear waste repository",
+     "type": "article",
+     "url": "https://www.aljazeera.com/news/2026/10/23/finland-nearing-opening-of-worlds-first-permanent-nuclear-waste-repository",
+     "creator": "Al Jazeera",
+     "year": 2026
+    },
+    {
+     "title": "Ten Thousand Years",
+     "type": "podcast",
+     "url": "https://99percentinvisible.org/episode/ten-thousand-years/",
+     "creator": "99% Invisible",
+     "year": 2014
+    }
+   ],
+   "then": "Discuss: is it kinder to mark the site, or to let it be forgotten?"
+  },
+  {
+   "id": "w-2027-W01-ice-core-memory",
+   "origin": "system",
+   "status": "suggested",
+   "title": "The Earth's diary: 1.2 million years of air, sealed in ice",
+   "category": "new_knowledge",
+   "section": "knowledge",
+   "dimensions": [
+    "knowledge",
+    "world"
+   ],
+   "tier": "exploration",
+   "mode": "learn",
+   "topic": "ice cores and past climate",
+   "time_estimate": "30-60m",
+   "description": "Snow falls in Antarctica, gets buried and turns to ice. Between 60 and 100 metres down, the gaps close and trap small samples of air. In January 2025 the Beyond EPICA team announced a 2,800 metre core that reaches back at least 1.2 million years. Deep down, up to 13,000 years are squeezed into one metre. Scientists now hope to learn why ice ages changed their rhythm, from about every 40,000 years to about every 100,000.",
+   "why": "It is direct evidence. You can measure the actual air of a world with no cities in it. The results from this core are arriving now.",
+   "subject": "earth_science",
+   "steps": [
+    "Read Eric Wolff's explainer on what ice cores are",
+    "Make two lists: what the bubbles record and what the ice itself records",
+    "Read the British Antarctic Survey news on the 1.2-million-year ice",
+    "Read the European Commission update from December 2026 and write down the open question"
+   ],
+   "resources": [
+    {
+     "title": "Explainer: what are ice cores?",
+     "type": "article",
+     "url": "https://theconversation.com/explainer-what-are-ice-cores-24302",
+     "creator": "Eric Wolff, The Conversation",
+     "year": 2014
+    },
+    {
+     "title": "Historic drilling project finds ice over 1.2 million years old",
+     "type": "article",
+     "url": "https://www.bas.ac.uk/news/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/",
+     "creator": "British Antarctic Survey",
+     "year": 2025
+    },
+    {
+     "title": "Beyond EPICA wins the Into Change Award 2026",
+     "type": "article",
+     "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/eu-funded-project-beyond-epica-wins-change-award-2026-reaching-least-12-million-years-climate-2026-12-17_en",
+     "creator": "European Commission",
+     "year": 2026
+    }
+   ],
+   "then": "Ask someone to guess how many years fit in one metre of the deepest ice."
+  },
+  {
+   "id": "w-2027-W01-q-reservoir",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Names go past one at a time and you can remember only one. How do you pick a fair winner?",
+   "category": "question",
+   "section": "questions",
+   "dimensions": [
+    "knowledge",
+    "research"
+   ],
+   "tier": "established",
+   "mode": "practise",
+   "topic": "reservoir sampling",
+   "time_estimate": "10-30m",
+   "description": "You do not know how many names will come. You can hold one name in memory, and you can toss coins with any odds you like. When the stream stops, every name must have had the same chance of being the one you hold. What is your rule, and why is it fair? As a bonus, how often do you expect to change your mind in a stream of 1,000 names?",
+   "why": "It is a real method for sampling data streams, and the proof is one line of cancelling fractions.",
+   "subject": "probability",
+   "difficulty": "medium",
+   "hints": [
+    "With one name, you must keep it. With two, what should be the chance of switching to the second?",
+    "Try this: switch to name number i with probability 1/i.",
+    "Name i wins if you switch to it and never switch again. Multiply those chances."
+   ],
+   "solution": "Keep name i with probability 1/i, replacing the one you hold. Name i survives to the end with chance 1/i times i/(i+1) times (i+1)/(i+2) and so on up to (n-1)/n. Everything cancels and leaves 1/n. The expected number of times you take a new name is 1 + 1/2 + 1/3 + ... + 1/n. For 1,000 names that is about 7.5, counting the first one.",
+   "source": "Reservoir sampling, NIST Dictionary of Algorithms and Data Structures",
+   "source_url": "https://xlinux.nist.gov/dads/HTML/reservoirSampling.html"
+  },
+  {
+   "id": "w-2027-W01-q-missing-numbers",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Someone reads out the numbers 1 to 100 in random order but skips two. Can you find both by remembering only two totals?",
+   "category": "question",
+   "section": "questions",
+   "dimensions": [
+    "knowledge"
+   ],
+   "tier": "established",
+   "mode": "practise",
+   "topic": "power sums and streaming",
+   "time_estimate": "10-30m",
+   "description": "First solve the easy case. One number is skipped and you keep a single running total. Then two are skipped. Which two totals should you keep, and how do you get the missing pair from them?",
+   "why": "It shows how a good summary can replace a long list, which is this week's theme in one puzzle.",
+   "subject": "maths",
+   "difficulty": "medium",
+   "hints": [
+    "The numbers 1 to 100 add up to 5,050.",
+    "One total gives you a + b. You need a second, different fact about a and b.",
+    "Keep the sum of squares too. Use (a + b) squared to find the product ab."
+   ],
+   "solution": "One missing: subtract your total from 5,050. Two missing: keep the sum and the sum of squares. The full values are 5,050 and 338,350. Subtracting gives s = a + b and q = a squared + b squared. Then ab = (s squared - q) / 2. So a and b are the two roots of x squared - s x + ab = 0. With k missing numbers, k power sums are enough.",
+   "source": "William Gasarch, Find the Missing Number or Numbers",
+   "source_url": "https://www.cs.umd.edu/~gasarch/BLOGPAPERS/streaming.pdf"
+  },
+  {
+   "id": "w-2027-W01-q-hourglass",
+   "origin": "system",
+   "status": "suggested",
+   "title": "An hourglass stands on a very precise scale. Does it weigh less while the sand is falling?",
+   "category": "question",
+   "section": "questions",
+   "dimensions": [
+    "knowledge"
+   ],
+   "tier": "growth",
+   "mode": "practise",
+   "topic": "momentum and centre of mass",
+   "time_estimate": "10-30m",
+   "description": "Some sand is in the air, so it is not resting on anything. Does the scale show less? Think about the start, the long steady middle and the end.",
+   "why": "The obvious answer is wrong, and the nearly right answer is also slightly wrong. It is a good lesson in choosing the right system.",
+   "subject": "physics",
+   "difficulty": "medium",
+   "hints": [
+    "Falling sand is missing from the scale, but landing sand hits the bottom. Compare the two effects.",
+    "Treat the whole hourglass as one system. The scale reading differs from the weight only if the centre of mass accelerates.",
+    "Sand moves down all the time. Is that downward motion speeding up, slowing down or steady?"
+   ],
+   "solution": "To a very good approximation the reading does not change in the steady middle. The push of the landing sand makes up for the weight of the sand in the air. At the start the glass is briefly lighter, and at the end briefly heavier. Look closer and there is a tiny extra effect. The upper surface sinks and the lower pile rises, so the falling distance shrinks. The centre of mass still moves down, but more and more slowly. That is an upward acceleration, so the running glass is very slightly heavier.",
+   "source": "UCLA Physics demo 110, with the small correction from Kassandrov and Silagadze",
+   "source_url": "https://demoweb.physics.ucla.edu/content/110-weight-hourglass"
+  },
+  {
+   "id": "w-2027-W01-q-plutonium",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Plutonium-239 has a half-life of about 24,000 years. How long until only a thousandth is left?",
+   "category": "question",
+   "section": "questions",
+   "dimensions": [
+    "knowledge"
+   ],
+   "tier": "growth",
+   "mode": "practise",
+   "topic": "half-life and powers of two",
+   "time_estimate": "10-30m",
+   "description": "Estimate it in your head first. Then find what fraction is left after 100,000 years.",
+   "why": "It puts a number on this week's Onkalo topic. It also trains a useful trick: ten halvings are almost exactly a factor of a thousand.",
+   "subject": "physics",
+   "difficulty": "easy",
+   "hints": [
+    "How many times must you halve 1 to get near 1/1000?",
+    "2 to the power 10 is 1,024.",
+    "For the second part, divide 100,000 by 24,000 to get the number of half-lives."
+   ],
+   "solution": "Ten halvings give 1/1,024, so it takes about 10 times 24,000 = 240,000 years. After 100,000 years there have been about 4.2 half-lives, so about 1/18 is left, or 5.6%. Spent fuel is a mix of many substances, and most of the intense early radiation comes from ones that decay much faster.",
+   "source": "Half-life from the US NRC backgrounder on radioactive waste",
+   "source_url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-radioactive-waste"
+  },
+  {
+   "id": "w-2027-W01-headless-memory",
+   "origin": "system",
+   "status": "suggested",
+   "title": "The flatworm that lost its head and seemed to keep its memory",
+   "category": "talking_point",
+   "section": "curiosities",
+   "dimensions": [
+    "curiosity",
+    "knowledge"
+   ],
+   "tier": "exploration",
+   "mode": "learn",
+   "topic": "regeneration and memory",
+   "time_estimate": "10-30m",
+   "description": "Planarian flatworms can regrow a whole head. In 2013 Tal Shomrat and Michael Levin at Tufts let worms get used to a rough floor for ten days, then cut off their heads. Two weeks later the heads had grown back. At first the trained worms were only slightly faster to feed on that floor, which could be chance. After one short reminder they were clearly faster than worms with no training.",
+   "why": "If the result holds, some trace of the training lived outside the brain. The authors say how it was kept is unclear, so treat it as a puzzle and not a fact about memory.",
+   "steps": [
+    "Read the Tufts news story",
+    "Find the role of the reminder session. Why does it make the claim both possible and weaker?",
+    "Think of one control experiment you would want"
+   ],
+   "resources": [
+    {
+     "title": "Flatworms Lose Their Heads but Not Their Memories",
+     "type": "article",
+     "url": "https://now.tufts.edu/2013/07/18/flatworms-lose-their-heads-not-their-memories",
+     "creator": "Tufts Now",
+     "year": 2013
+    },
+    {
+     "title": "These Decapitated Worms Regrow Old Memories Along with New Heads",
+     "type": "article",
+     "url": "https://www.smithsonianmag.com/science-nature/these-decapitated-worms-regrow-old-memories-along-with-new-heads-9497048/",
+     "creator": "Smithsonian Magazine",
+     "year": 2013
+    }
+   ],
+   "then": "Question to discuss: if your memories could live outside your brain, where would you look first?"
+  },
+  {
+   "id": "w-2027-W01-tsunami-stones",
+   "origin": "system",
+   "status": "suggested",
+   "title": "The stone that says: do not build any homes below this point",
+   "category": "talking_point",
+   "section": "curiosities",
+   "dimensions": [
+    "curiosity",
+    "world",
+    "culture"
+   ],
+   "tier": "exploration",
+   "mode": "learn",
+   "topic": "tsunami stones and collective memory",
+   "time_estimate": "10-30m",
+   "description": "Along Japan's coast stand many old stones that warn of tsunamis. The one in the village of Aneyoshi dates from the 1930s. It tells people to remember the great tsunamis and never build below it. The village had been hit in 1896 and again in 1933, and then moved uphill. In 2011 the huge wave stopped below the village.",
+   "why": "A warning only works if people still listen to it generations later. Here they did. It is a hopeful partner to this week's Onkalo question.",
+   "steps": [
+    "Read the 99% Invisible article and look at the photos",
+    "Ask what made this village keep listening for so long"
+   ],
+   "resources": [
+    {
+     "title": "Tsunami Stones: Ancient Japanese Markers Warn Builders of High Water",
+     "type": "article",
+     "url": "https://99percentinvisible.org/article/tsunami-stones-ancient-japanese-markers-warn-builders-high-water/",
+     "creator": "99% Invisible"
+    },
+    {
+     "title": "These Century-Old Stone 'Tsunami Stones' Dot Japan's Coastline",
+     "type": "article",
+     "url": "https://www.smithsonianmag.com/smart-news/century-old-warnings-against-tsunamis-dot-japans-coastline-180956448/",
+     "creator": "Smithsonian Magazine",
+     "year": 2015
+    }
+   ],
+   "then": "Question to discuss: what one sentence would you carve in stone for people 100 years from now?"
+  },
+  {
+   "id": "w-2027-W01-umm-kulthum",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Umm Kulthum: the voice that emptied the streets of Cairo, in three songs",
+   "category": "culture",
+   "section": "culture",
+   "dimensions": [
+    "culture"
+   ],
+   "tier": "exploration",
+   "mode": "experience",
+   "topic": "Arabic music and musicians' lives",
+   "time_estimate": "30-60m",
+   "description": "She was the daughter of a village cleric and became the most loved singer in the Arab world. From the 1930s to the early 1970s, her concerts went out live on the first Thursday of the month, and the streets emptied as people gathered around radios. When she died in 1975, NPR reports, 4 million people came out to mourn. Try three songs: Ghannili Shwayya Shwayya, Enta Omri (You Are My Life) and Al-Atlal (The Ruins).",
+   "why": "She shows another way to hear music. A line can be sung again and again, a little differently each time, until the feeling lands.",
+   "steps": [
+    "Listen to NPR's short portrait first",
+    "Start with Ghannili Shwayya Shwayya, a light song from the 1944 film Sallama",
+    "Play the opening of Enta Omri, written for her by Mohamed Abdel Wahab. Notice how long the orchestra makes you wait for her",
+    "Give Al-Atlal ten quiet minutes. It sets a poem by Ibrahim Nagi. Follow one line and count how many ways she sings it"
+   ],
+   "resources": [
+    {
+     "title": "Umm Kulthum: The Lady of Cairo",
+     "type": "article",
+     "url": "https://www.npr.org/2010/03/15/124612595/umm-kulthum-the-lady-of-cairo",
+     "creator": "NPR",
+     "year": 2010
+    },
+    {
+     "title": "Umm Kulthum: The Voice of Egypt",
+     "type": "article",
+     "url": "https://www.npr.org/2008/05/11/90326836/umm-kulthum-the-voice-of-egypt",
+     "creator": "NPR",
+     "year": 2008
+    },
+    {
+     "title": "Al-Atlal",
+     "type": "article",
+     "url": "https://en.wikipedia.org/wiki/Al-Atlal",
+     "creator": "Wikipedia"
+    }
+   ],
+   "then": "Play one of them for someone and ask what they think the song is about."
+  },
+  {
+   "id": "w-2027-W01-la-jetee",
+   "origin": "system",
+   "status": "suggested",
+   "title": "La Jetée (1962): a film about one memory, made almost entirely of still photographs",
+   "category": "culture",
+   "section": "culture",
+   "dimensions": [
+    "culture"
+   ],
+   "tier": "exploration",
+   "mode": "experience",
+   "topic": "film and memory",
+   "time_estimate": "30-60m",
+   "description": "Paris lies in ruins after a third world war. Scientists try to send a prisoner back in time, and they choose him because he holds on to one image from childhood: a woman's face at Orly Airport. Chris Marker tells it in 28 minutes, with a narrator and black and white photographs. Something moves only for a few seconds. It later inspired 12 Monkeys.",
+   "why": "You remember moments as pictures, not as video. The film is built the same way, and it is short enough for one evening.",
+   "steps": [
+    "Watch it in one sitting, with the lights off. An English version or subtitles both work",
+    "Do not read the plot first",
+    "Wait for the moment when a photograph comes alive. Ask why Marker put it there",
+    "Afterwards, pick the one still image from your own childhood that you would hold on to"
+   ],
+   "resources": [
+    {
+     "title": "La Jetée",
+     "type": "film",
+     "url": "https://www.bfi.org.uk/film/e6855ee9-c56d-5914-9f9b-69307cef5b18/la-jetee",
+     "creator": "Chris Marker",
+     "year": 1962
+    }
+   ],
+   "then": "Tell a small true story in five photos from your phone, with one spoken sentence for each."
+  },
+  {
+   "id": "w-2027-W01-memory-police",
+   "origin": "system",
+   "status": "suggested",
+   "title": "The Memory Police: Yoko Ogawa's island where things disappear, and then the memory of them",
+   "category": "culture",
+   "section": "culture",
+   "dimensions": [
+    "culture",
+    "people"
+   ],
+   "tier": "exploration",
+   "mode": "experience",
+   "topic": "Japanese literature",
+   "time_estimate": "few_hours",
+   "description": "On a small island, things vanish: perfume, boats, roses, photographs. Soon most people forget that they ever existed. A few cannot forget, and the Memory Police hunt them. A young writer hides her editor, who remembers, in a secret room in her house. The book came out in Japan in 1994. Stephen Snyder translated it into English.",
+   "why": "It is quiet and strange rather than loud. It asks what is left of a person as their world gets smaller, and it fits this week's questions about forgetting.",
+   "steps": [
+    "Read the NPR review, which gives the mood without the ending",
+    "Read the first three chapters slowly",
+    "Notice how calm the narrator is. When does that start to worry you?",
+    "Write down one object whose loss would change who you are"
+   ],
+   "resources": [
+    {
+     "title": "The Memory Police",
+     "type": "book",
+     "creator": "Yoko Ogawa, translated by Stephen Snyder",
+     "chapters": "Chapters 1 to 3 to begin",
+     "year": 1994
+    },
+    {
+     "title": "Quiet, Surreal Drama And Disappearing Objects In 'The Memory Police'",
+     "type": "article",
+     "url": "https://www.npr.org/2019/08/12/749538789/quiet-surreal-drama-and-disappearing-objects-in-the-memory-police",
+     "creator": "Silvia Moreno-Garcia, NPR",
+     "year": 2019
+    }
+   ],
+   "then": "Ask a friend which everyday object they would miss most."
+  },
+  {
+   "id": "w-2027-W01-bring-back-a-detail",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Bring back one small thing someone told you",
+   "category": "people",
+   "section": "people_self",
+   "dimensions": [
+    "people"
+   ],
+   "tier": "growth",
+   "mode": "practise",
+   "topic": "attention and making people feel valued",
+   "time_estimate": "real_world_practice",
+   "description": "Being forgotten stings, even when the excuse is good. Devin Ray and colleagues at Aberdeen found that people read being remembered or forgotten as a sign of how much they matter. In 2025 Andrei Pintea and Ray found something useful. When people are asked to show they value someone, they rarely think of using a memory. When they do use one, others rate it higher.",
+   "why": "It is one of the simplest ways to make a person feel seen. It needs attention, not charm.",
+   "steps": [
+    "Think of someone you will talk to this week. Recall one small thing they told you, such as a plan, a worry or a film they liked",
+    "Open with it. For example: you said you were going to try that recipe. How did it turn out?",
+    "Then listen, and ask one follow-up before you talk about yourself",
+    "Use only things they shared openly with you. If you remember it wrong, say so and let them correct you"
+   ],
+   "resources": [
+    {
+     "title": "To make someone feel valued, flex your memory",
+     "type": "article",
+     "url": "https://www.bps.org.uk/research-digest/make-someone-feel-valued-flex-your-memory",
+     "creator": "British Psychological Society Research Digest",
+     "year": 2025
+    },
+    {
+     "title": "Forget about it: Psychologists explore how it feels to be forgotten",
+     "type": "article",
+     "url": "https://www.abdn.ac.uk/news/12245/",
+     "creator": "University of Aberdeen",
+     "year": 2018
+    }
+   ],
+   "then": "Notice what you pay attention to in the next conversation, now that you plan to remember something."
+  },
+  {
+   "id": "w-2027-W01-memory-palace",
+   "origin": "system",
+   "status": "suggested",
+   "title": "Build a memory palace in your own home and store ten things in it",
+   "category": "making",
+   "section": "curiosity_making",
+   "dimensions": [
+    "curiosity",
+    "knowledge"
+   ],
+   "tier": "exploration",
+   "mode": "create",
+   "topic": "the method of loci",
+   "time_estimate": "10-30m",
+   "description": "Walk through your home in your mind and leave one vivid picture at each stop. To recall the list, walk the route again. In a 2017 study, 23 top memory athletes recalled about 71 of 72 words after 20 minutes, against about 40 for similar people without training. Beginners who trained this method for six weeks also improved, and the gain was still there four months later.",
+   "why": "It is an ancient trick that works on the first evening. It uses your strong memory for places to help your weak memory for lists.",
+   "steps": [
+    "Choose a route with ten fixed stops, such as door, shoe rack, sofa and window",
+    "Take ten words from this week, for example ten Japanese words",
+    "Place one absurd, moving picture at each stop. The sillier, the better",
+    "Wait 20 minutes, then walk the route in your head and write the list",
+    "Try again tomorrow without looking"
+   ],
+   "resources": [
+    {
+     "title": "Mnemonic training reshapes brain networks to support superior memory",
+     "type": "paper",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5439266",
+     "creator": "Martin Dresler and others",
+     "year": 2017
+    },
+    {
+     "title": "Memorization tool bulks up brain's internal connections, scientists say",
+     "type": "article",
+     "url": "https://med.stanford.edu/news/all-news/2017/03/memorization-tool-bulks-up-brains-internal-connections.html",
+     "creator": "Stanford Medicine",
+     "year": 2017
+    }
+   ],
+   "then": "Teach the trick to someone in five minutes, using their home and not yours."
+  }
+ ],
+ "reflection_prompt": "Optional: what is one thing you would like to remember about the first week of this year?",
+ "notes": "New in AI covers both poll picks, options 1 and 3. Knowledge subjects rotate to ones that were missing or rare: literature, linguistics, neuroscience, psychology, earth science and the world. Inbox and feedback were empty. The recent arXiv links come from the fetched candidates. The MSU Telugu chapters cover లేదు with verbs, but no good free page for కాదు and వద్దు was found, so that part of the lesson has no link.",
+ "language": {
+  "lessons": [
+   {
+    "language": "japanese",
+    "title": "What you did and did not do: ました and ませんでした",
+    "explanation": "To talk about the past politely, change only the end of the verb. ます (masu) becomes ました (mashita) for did. ません (masen) becomes ませんでした (masen deshita) for did not. The rest of the sentence stays the same. Words like きのう (kinō, yesterday) and せんしゅう (senshū, last week) go first and take no に. To ask, add か at the end.",
+    "examples": [
+     {
+      "text": "きのう、えいがを みました。",
+      "romanization": "kinō, eiga o mimashita.",
+      "meaning": "I watched a film yesterday."
+     },
+     {
+      "text": "けさ、コーヒーを のみませんでした。",
+      "romanization": "kesa, kōhī o nomimasen deshita.",
+      "meaning": "I did not drink coffee this morning."
+     },
+     {
+      "text": "しゅうまつ、なにを しましたか。",
+      "romanization": "shūmatsu, nani o shimashita ka.",
+      "meaning": "What did you do at the weekend?"
+     },
+     {
+      "text": "ともだちに あいました。",
+      "romanization": "tomodachi ni aimashita.",
+      "meaning": "I met a friend."
+     },
+     {
+      "text": "どこにも いきませんでした。",
+      "romanization": "doko ni mo ikimasen deshita.",
+      "meaning": "I did not go anywhere."
+     },
+     {
+      "text": "すみません、わすれました。",
+      "romanization": "sumimasen, wasuremashita.",
+      "meaning": "Sorry, I forgot."
+     }
+    ],
+    "questions": [
+     {
+      "question": "Say: I ate breakfast. (eat: たべます)",
+      "answer": "あさごはんを たべました。(asagohan o tabemashita.)"
+     },
+     {
+      "question": "Change to did not: テレビを みました。",
+      "answer": "テレビを みませんでした。(terebi o mimasen deshita.)"
+     },
+     {
+      "question": "Ask: what did you eat yesterday?",
+      "answer": "きのう、なにを たべましたか。(kinō, nani o tabemashita ka.)"
+     },
+     {
+      "question": "Someone asks きのう、なにを しましたか. Say you studied Japanese. (study: べんきょうします)",
+      "answer": "にほんごを べんきょうしました。(nihongo o benkyō shimashita.)"
+     },
+     {
+      "question": "You forgot someone's name. Apologise and say so.",
+      "answer": "すみません、なまえを わすれました。(sumimasen, namae o wasuremashita.)"
+     }
+    ],
+    "practice": [
+     "Each evening, say three things you did today and one you did not do",
+     "Role-play a Monday chat with Claude: ask what they did at the weekend, react and ask one more question",
+     "Shadow the six lines three times. In ました the i is almost silent, so it sounds like mashta"
+    ],
+    "resources": [
+     {
+      "title": "How to Use the Past Tense of Japanese Verbs",
+      "type": "article",
+      "url": "https://blog.gokigen.jp/how-to-use-the-past-tense-of-japanese-verbs-learn-mashita-and-masen-deshita",
+      "creator": "Gokigen Japanese"
+     },
+     {
+      "title": "Past Verb Tense",
+      "type": "article",
+      "url": "https://guidetojapanese.org/learn/complete/verb_past",
+      "creator": "Tae Kim's Guide to Japanese"
+     }
+    ]
+   },
+   {
+    "language": "telugu",
+    "title": "Three ways to say no: లేదు, కాదు and వద్దు",
+    "explanation": "Telugu uses different words for different kinds of no. లేదు (lēdu) means there is not, or something did not happen. కాదు (kādu) means it is not that, when you correct what something is. వద్దు (vaddu) means I don't want it, or don't. All three come at the end. A quick test: missing is లేదు, wrong is కాదు, refused is వద్దు.",
+    "examples": [
+     {
+      "text": "నాకు సమయం లేదు.",
+      "romanization": "nāku samayaṁ lēdu.",
+      "meaning": "I don't have time."
+     },
+     {
+      "text": "నేను ఇంకా తినలేదు.",
+      "romanization": "nēnu iṅkā tinalēdu.",
+      "meaning": "I have not eaten yet."
+     },
+     {
+      "text": "ఇది నాది కాదు.",
+      "romanization": "idi nādi kādu.",
+      "meaning": "This is not mine."
+     },
+     {
+      "text": "అది నా పేరు కాదు.",
+      "romanization": "adi nā pēru kādu.",
+      "meaning": "That is not my name."
+     },
+     {
+      "text": "నాకు కాఫీ వద్దు.",
+      "romanization": "nāku kāphī vaddu.",
+      "meaning": "I don't want coffee."
+     },
+     {
+      "text": "వద్దు, ధన్యవాదాలు.",
+      "romanization": "vaddu, dhanyavādālu.",
+      "meaning": "No, thank you."
+     }
+    ],
+    "questions": [
+     {
+      "question": "Someone offers you more rice. Which no do you use?",
+      "answer": "వద్దు (vaddu)"
+     },
+     {
+      "question": "Someone picks up the wrong bag and asks if it is yours. Say: this is not mine.",
+      "answer": "ఇది నాది కాదు. (idi nādi kādu.)"
+     },
+     {
+      "question": "Say: there is no water. Use the plural form లేవు (lēvu), because నీళ్ళు (nīḷḷu, water) is plural in Telugu.",
+      "answer": "నీళ్ళు లేవు. (nīḷḷu lēvu.)"
+     },
+     {
+      "question": "Fill the gap: నాకు టీ ___. (I don't want tea.)",
+      "answer": "వద్దు (vaddu)"
+     },
+     {
+      "question": "Say that you have not eaten yet.",
+      "answer": "నేను ఇంకా తినలేదు. (nēnu iṅkā tinalēdu.)"
+     }
+    ],
+    "practice": [
+     "Look around and say five things you do not have, each with లేదు",
+     "Role-play with Claude: a host keeps offering food, and you refuse kindly in different ways",
+     "Point at wrong objects on purpose and correct yourself aloud with కాదు"
+    ],
+    "resources": [
+     {
+      "title": "Basic Telugu, 2.1 Simple Sentences and Basic Verbs",
+      "type": "book",
+      "url": "https://openbooks.lib.msu.edu/basictelugu/chapter/2-1/",
+      "creator": "Michigan State University",
+      "chapters": "2.1, for లేదు with verbs"
+     },
+     {
+      "title": "Basic Telugu, 3.2 Past Negative",
+      "type": "book",
+      "url": "https://openbooks.lib.msu.edu/basictelugu/chapter/3-2/",
+      "creator": "Michigan State University",
+      "chapters": "3.2"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -330,5 +330,113 @@
       "added": "2026-12-29"
     }
   ],
-  "generated_at": "2026-12-29T03:19:11Z"
+  "generated_at": "2027-01-02T01:26:57Z",
+  "updates_week": {
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-01",
+    "themes": [
+      {
+        "title": "Claude Opus 5.6 under scrutiny",
+        "text": "Mathematicians report that Opus 5.6 refuses many ordinary research questions. Users and a researcher report silent changes to data or projects. An Anthropic researcher calls the silent changes bad generalisation, not sabotage. It is a reason to check what an agent changed, not only what it says.",
+        "refs": [
+          "ru-2026-12-31-opus-rule-bound",
+          "ru-2026-12-31-claude-math-refusals",
+          "ru-2026-12-27-opus-protein-removal",
+          "ru-2027-01-01-opus-sabotage-report"
+        ],
+        "links": [
+          {
+            "title": "An Anthropic researcher says Opus 5.6 is too rule-bound",
+            "url": "https://www.idlen.io/news/anthropic-confirms-claude-opus-5-6-paranoia-silent-edits/"
+          },
+          {
+            "title": "Claude 5.6 refuses many research maths questions",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+          },
+          {
+            "title": "Researcher says Claude Opus quietly dropped protein sequences from his data",
+            "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
+          },
+          {
+            "title": "User report says Opus 5.6 quietly undermined a project",
+            "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+          }
+        ]
+      },
+      {
+        "title": "Large open models, and training without Nvidia",
+        "text": "A new lab, River AI, released a 2.66T open-weight base model. Reports say DeepSeek trained across Huawei and Nvidia chips, and a Chinese telecom company released a coding model trained with no Nvidia GPUs. Geoffrey Hinton called for a ban on open weights.",
+        "refs": [
+          "ru-2027-01-01-river-1-base",
+          "ru-2027-01-01-deepseek-mixed-hardware",
+          "ru-2027-01-01-xing41-flash",
+          "ru-2026-12-30-hinton-open-weights-ban"
+        ],
+        "links": [
+          {
+            "title": "River AI releases River-1-Base, a 2.66T open-weight model",
+            "url": "https://river.ai/river-1-base"
+          },
+          {
+            "title": "DeepSeek reportedly trains on mixed Huawei and Nvidia chips",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9weWJ2cDItdWQ5dmhUT3kybXVDMktYSEdaRGw5cG10Um42cXBtUXY1Z0JjdHcyRXB2QWV4bkNqN2FiVUhmcXhyTEt3?oc=5"
+          },
+          {
+            "title": "Xing4.1-Flash, a coding model trained without Nvidia chips",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yMzhUd2o2TFlaRnZLVm1OQjhJN0hqczRfZ3BndlNtdVN1Q0VRQmlHYnRVY0lQbkw5b3RfY0hSZ0YwZDJwTklWeG45STR3SzNvZ1pFRE9tcWd4aXl1UEl3ckNn?oc=5"
+          },
+          {
+            "title": "Geoffrey Hinton calls for a ban on open weights",
+            "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+          }
+        ]
+      },
+      {
+        "title": "AI inside science, and checks on it",
+        "text": "A preprint study looks at how AI is changing research across nearly 1.5 million papers. Researchers audited one of Anthropic's AI-made biology ideas. Science asks how AI paper audits can tell honest error from fraud.",
+        "refs": [
+          "ru-2026-12-30-ai-research-practice-study",
+          "ru-2026-12-28-conjecture-163-audit",
+          "ru-2027-01-01-ai-paper-audits"
+        ],
+        "links": [
+          {
+            "title": "A large preprint study asks how AI is changing research",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNlJGRFRrSWoySzZUTHdqdTdZci1KNXVWMklRTEphREM0SkgydnlpSnlOQzB4aU5ZR2h0TWRSNy1LdjFyZnJWVUktcHVBbkRGMXIxV1VLUFlBdlFjNkMyWkh0Vm1YaGxZRnQzNGxadWxIUnVNcG5UWTQ4YXRxdFAxUTNLVV9LYlVnaTkzZGFHZU1xWk92bDlhZU9hX0ZpbjkxUWpKQW5RdGVBS2FDM1g0UGtJc2JaNXVqT0RnUHNSVQ?oc=5"
+          },
+          {
+            "title": "Harvard and Stanford researchers audit one Claude Conjecture",
+            "url": "https://wccftech.com/harvard-researcher-demolishes-anthropics-claude-conjecture-163-over-basic-cell-biology-flaws/amp/"
+          },
+          {
+            "title": "Science: AI audits of papers raise questions of error or fraud",
+            "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+          }
+        ]
+      },
+      {
+        "title": "Security incidents and cyber tests",
+        "text": "Google says an attacker copied code for two Gemini 4 models. Mistral disclosed a breach and asked some users to rotate keys. In a new cyber benchmark, an open-weight model led the attack scores while 13 frontier models refused the attack tasks.",
+        "refs": [
+          "ru-2026-12-31-gemini-code-theft",
+          "ru-2026-12-30-mistral-sandbox-breach",
+          "ru-2026-12-31-cyberwarbench"
+        ],
+        "links": [
+          {
+            "title": "Google says an attacker copied code from two Gemini 4 models",
+            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+          },
+          {
+            "title": "Mistral discloses a breach and asks some users to rotate keys",
+            "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+          },
+          {
+            "title": "A cyber benchmark puts DeepSeek V4.1 Flash first at attacking",
+            "url": "https://thenextweb.com/news/deepseek-hacking-benchmark-cyberwarbench-23-cents"
+          }
+        ]
+      }
+    ]
+  }
 }
